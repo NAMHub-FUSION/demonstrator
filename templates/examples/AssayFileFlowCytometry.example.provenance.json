@@ -1,0 +1,166 @@
+{
+ "template": "NAMhub-AssayFileFlowCytometry-0.2.0",
+ "written": true,
+ "landscape_id": "CCHMC-GIDiseases-003-flow-a",
+ "source_file": "cchmc_landscape_v3.csv",
+ "row_number": 69,
+ "assay_family": "AssayFileFlowCytometry",
+ "selection": "the first current row, by LandscapeId, of the template's family",
+ "skipped_rows": [],
+ "fields": [
+  {
+   "field": "Component",
+   "value": "AssayFileFlowCytometry",
+   "origin": {
+    "kind": "template constant"
+   }
+  },
+  {
+   "field": "landscapeId",
+   "value": "CCHMC-GIDiseases-003-flow-a",
+   "origin": {
+    "kind": "landscape column",
+    "column": "LandscapeId",
+    "steps": [
+     {
+      "declared": "CCHMC-GIDiseases-003-flow-a",
+      "rule": "verbatim",
+      "label": "CCHMC-GIDiseases-003-flow-a"
+     }
+    ]
+   }
+  },
+  {
+   "field": "datasetGroup",
+   "value": "CCHMC-GIDiseases-003-flow",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetGroup",
+    "steps": [
+     {
+      "declared": "CCHMC-GIDiseases-003-flow",
+      "rule": "verbatim",
+      "label": "CCHMC-GIDiseases-003-flow"
+     }
+    ]
+   }
+  },
+  {
+   "field": "namStudy",
+   "value": "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/3fbd64870e",
+   "origin": {
+    "kind": "unit 4b release",
+    "path": "dataset, assay, study, NAMStudy"
+   }
+  },
+  {
+   "field": "assay",
+   "value": "flow cytometry",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetAssay",
+    "steps": [
+     {
+      "declared": "flow cytometry",
+      "rule": "exact",
+      "label": "flow cytometry",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "dataType",
+   "value": "drug screen",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetCategory",
+    "steps": [
+     {
+      "declared": "drug screen",
+      "rule": "exact",
+      "label": "drug screen",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "fileFormat",
+   "value": "csv",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetFileFormat",
+    "steps": [
+     {
+      "declared": "csv",
+      "rule": "exact",
+      "label": "csv",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "processingLevel",
+   "value": "Level3",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetProcessingLevel",
+    "steps": [
+     {
+      "declared": "Level 3",
+      "rule": "letters and digits, case ignored",
+      "label": "Level3",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "species",
+   "value": "Homo sapiens",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetSpecies",
+    "steps": [
+     {
+      "declared": "Homo sapiens",
+      "rule": "exact",
+      "label": "Homo sapiens",
+      "label_source": "sage"
+     }
+    ]
+   }
+  }
+ ],
+ "information_gaps": [
+  {
+   "field": "derivedFrom",
+   "reason": "blank in the landscape row"
+  },
+  {
+   "field": "comments",
+   "reason": "blank in the landscape row"
+  }
+ ],
+ "fields_not_declared_in_landscape": [
+  "resourceType",
+  "derivedFrom",
+  "dataSubtype",
+  "modelSystemName",
+  "specimenID",
+  "parentSpecimenID",
+  "platform",
+  "comments",
+  "experimentalTimepoint",
+  "timepointUnit",
+  "readout",
+  "compoundName",
+  "compoundDoseUnit",
+  "plateFormat",
+  "reporterGene",
+  "compoundDose",
+  "cellType"
+ ]
+}

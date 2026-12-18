@@ -1,0 +1,2311 @@
+{
+  "format": "namhub-v2-landscape-lineage/1",
+  "source": {
+    "folder": "references/namhub-v2/landscape-2026-11-08",
+    "manifest": "manifest.csv",
+    "manifest_sha256": "cca2e003acb3cb7abfddc83116a8d26bfa74e453ef3901c09c80de7583585ad0",
+    "manifest_bytes": 2933
+  },
+  "files": [
+    {
+      "synapse_id": "syn78495639",
+      "version": 3,
+      "file": "119950116_push_data1280733897573700794.csv",
+      "tdc": "MIT-WomensHealth",
+      "t2_reference": {
+        "synapse_id": "syn76403833",
+        "version": 23,
+        "file": "119697450_push_data7447306111835574672.csv"
+      },
+      "rows": [
+        {
+          "landscape_id": "MIT-WomensHealth-001-rnaseq-a",
+          "base_study": "MIT-WomensHealth-001",
+          "dataset_group": "MIT-WomensHealth-001-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-001-spatial-a",
+          "base_study": "MIT-WomensHealth-001",
+          "dataset_group": "MIT-WomensHealth-001-spatial",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-001-spatial-h5ad-a",
+          "base_study": "MIT-WomensHealth-001",
+          "dataset_group": "MIT-WomensHealth-001-spatial-h5ad",
+          "derived_from": "MIT-WomensHealth-001-spatial",
+          "derived_from_resolved": [
+            "MIT-WomensHealth-001-spatial-a"
+          ]
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-002-a",
+          "base_study": "MIT-WomensHealth-002",
+          "dataset_group": "MIT-WomensHealth-002",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-002-b",
+          "base_study": "MIT-WomensHealth-002",
+          "dataset_group": "MIT-WomensHealth-002",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-004-a",
+          "base_study": "MIT-WomensHealth-004",
+          "dataset_group": "MIT-WomensHealth-004",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-005-a",
+          "base_study": "MIT-WomensHealth-005",
+          "dataset_group": "MIT-WomensHealth-005",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-006-a",
+          "base_study": "MIT-WomensHealth-006",
+          "dataset_group": "MIT-WomensHealth-006",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-007-a",
+          "base_study": "MIT-WomensHealth-007",
+          "dataset_group": "MIT-WomensHealth-007",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-008-a",
+          "base_study": "MIT-WomensHealth-008",
+          "dataset_group": "MIT-WomensHealth-008",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-009-a",
+          "base_study": "MIT-WomensHealth-009",
+          "dataset_group": "MIT-WomensHealth-009",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-010-a",
+          "base_study": "MIT-WomensHealth-010",
+          "dataset_group": "MIT-WomensHealth-010",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-010-b",
+          "base_study": "MIT-WomensHealth-010",
+          "dataset_group": "MIT-WomensHealth-010",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-011-a",
+          "base_study": "MIT-WomensHealth-011",
+          "dataset_group": "MIT-WomensHealth-011",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-011-b",
+          "base_study": "MIT-WomensHealth-011",
+          "dataset_group": "MIT-WomensHealth-011",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-012-a",
+          "base_study": "MIT-WomensHealth-012",
+          "dataset_group": "MIT-WomensHealth-012",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-013-a",
+          "base_study": "MIT-WomensHealth-013",
+          "dataset_group": "MIT-WomensHealth-013",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-017-a",
+          "base_study": "MIT-WomensHealth-017",
+          "dataset_group": "MIT-WomensHealth-017",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-017-b",
+          "base_study": "MIT-WomensHealth-017",
+          "dataset_group": "MIT-WomensHealth-017",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-017-c",
+          "base_study": "MIT-WomensHealth-017",
+          "dataset_group": "MIT-WomensHealth-017",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-018-a",
+          "base_study": "MIT-WomensHealth-018",
+          "dataset_group": "MIT-WomensHealth-018",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-018-b",
+          "base_study": "MIT-WomensHealth-018",
+          "dataset_group": "MIT-WomensHealth-018",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-018-c",
+          "base_study": "MIT-WomensHealth-018",
+          "dataset_group": "MIT-WomensHealth-018",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-019-a",
+          "base_study": "MIT-WomensHealth-019",
+          "dataset_group": "MIT-WomensHealth-019",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-019-b",
+          "base_study": "MIT-WomensHealth-019",
+          "dataset_group": "MIT-WomensHealth-019",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-019-c",
+          "base_study": "MIT-WomensHealth-019",
+          "dataset_group": "MIT-WomensHealth-019",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-020-a",
+          "base_study": "MIT-WomensHealth-020",
+          "dataset_group": "MIT-WomensHealth-020",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-020-b",
+          "base_study": "MIT-WomensHealth-020",
+          "dataset_group": "MIT-WomensHealth-020",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-020-c",
+          "base_study": "MIT-WomensHealth-020",
+          "dataset_group": "MIT-WomensHealth-020",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-021-a",
+          "base_study": "MIT-WomensHealth-021",
+          "dataset_group": "MIT-WomensHealth-021",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-021-b",
+          "base_study": "MIT-WomensHealth-021",
+          "dataset_group": "MIT-WomensHealth-021",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-021-c",
+          "base_study": "MIT-WomensHealth-021",
+          "dataset_group": "MIT-WomensHealth-021",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-022-a",
+          "base_study": "MIT-WomensHealth-022",
+          "dataset_group": "MIT-WomensHealth-022",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-022-b",
+          "base_study": "MIT-WomensHealth-022",
+          "dataset_group": "MIT-WomensHealth-022",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-022-c",
+          "base_study": "MIT-WomensHealth-022",
+          "dataset_group": "MIT-WomensHealth-022",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-023-bf-a",
+          "base_study": "MIT-WomensHealth-023",
+          "dataset_group": "MIT-WomensHealth-023-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-023-bf-b",
+          "base_study": "MIT-WomensHealth-023",
+          "dataset_group": "MIT-WomensHealth-023-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-023-bf-c",
+          "base_study": "MIT-WomensHealth-023",
+          "dataset_group": "MIT-WomensHealth-023-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-023-bf-d",
+          "base_study": "MIT-WomensHealth-023",
+          "dataset_group": "MIT-WomensHealth-023-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-023-if-a",
+          "base_study": "MIT-WomensHealth-023",
+          "dataset_group": "MIT-WomensHealth-023-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-023-if-b",
+          "base_study": "MIT-WomensHealth-023",
+          "dataset_group": "MIT-WomensHealth-023-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-023-if-c",
+          "base_study": "MIT-WomensHealth-023",
+          "dataset_group": "MIT-WomensHealth-023-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-023-if-d",
+          "base_study": "MIT-WomensHealth-023",
+          "dataset_group": "MIT-WomensHealth-023-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-024-bf-a",
+          "base_study": "MIT-WomensHealth-024",
+          "dataset_group": "MIT-WomensHealth-024-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-024-bf-b",
+          "base_study": "MIT-WomensHealth-024",
+          "dataset_group": "MIT-WomensHealth-024-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-024-bf-c",
+          "base_study": "MIT-WomensHealth-024",
+          "dataset_group": "MIT-WomensHealth-024-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-024-bf-d",
+          "base_study": "MIT-WomensHealth-024",
+          "dataset_group": "MIT-WomensHealth-024-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-024-if-a",
+          "base_study": "MIT-WomensHealth-024",
+          "dataset_group": "MIT-WomensHealth-024-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-024-if-b",
+          "base_study": "MIT-WomensHealth-024",
+          "dataset_group": "MIT-WomensHealth-024-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-024-if-c",
+          "base_study": "MIT-WomensHealth-024",
+          "dataset_group": "MIT-WomensHealth-024-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-024-if-d",
+          "base_study": "MIT-WomensHealth-024",
+          "dataset_group": "MIT-WomensHealth-024-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-025-bf-a",
+          "base_study": "MIT-WomensHealth-025",
+          "dataset_group": "MIT-WomensHealth-025-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-025-bf-b",
+          "base_study": "MIT-WomensHealth-025",
+          "dataset_group": "MIT-WomensHealth-025-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-025-bf-c",
+          "base_study": "MIT-WomensHealth-025",
+          "dataset_group": "MIT-WomensHealth-025-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-025-bf-d",
+          "base_study": "MIT-WomensHealth-025",
+          "dataset_group": "MIT-WomensHealth-025-bf",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-025-if-a",
+          "base_study": "MIT-WomensHealth-025",
+          "dataset_group": "MIT-WomensHealth-025-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-025-if-b",
+          "base_study": "MIT-WomensHealth-025",
+          "dataset_group": "MIT-WomensHealth-025-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-025-if-c",
+          "base_study": "MIT-WomensHealth-025",
+          "dataset_group": "MIT-WomensHealth-025-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-025-if-d",
+          "base_study": "MIT-WomensHealth-025",
+          "dataset_group": "MIT-WomensHealth-025-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-026-rnaseq-a",
+          "base_study": "MIT-WomensHealth-026",
+          "dataset_group": "MIT-WomensHealth-026-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-026-spatial-a",
+          "base_study": "MIT-WomensHealth-026",
+          "dataset_group": "MIT-WomensHealth-026-spatial",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-026-spatial-h5ad-a",
+          "base_study": "MIT-WomensHealth-026",
+          "dataset_group": "MIT-WomensHealth-026-spatial-h5ad",
+          "derived_from": "MIT-WomensHealth-026-spatial",
+          "derived_from_resolved": [
+            "MIT-WomensHealth-026-spatial-a"
+          ]
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-027-a",
+          "base_study": "MIT-WomensHealth-027",
+          "dataset_group": "MIT-WomensHealth-027",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-027-h5ad-a",
+          "base_study": "MIT-WomensHealth-027",
+          "dataset_group": "MIT-WomensHealth-027-h5ad",
+          "derived_from": "MIT-WomensHealth-027",
+          "derived_from_resolved": [
+            "MIT-WomensHealth-027-a"
+          ]
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-028-a",
+          "base_study": "MIT-WomensHealth-028",
+          "dataset_group": "MIT-WomensHealth-028",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-028-h5ad-a",
+          "base_study": "MIT-WomensHealth-028",
+          "dataset_group": "MIT-WomensHealth-028-h5ad",
+          "derived_from": "MIT-WomensHealth-028",
+          "derived_from_resolved": [
+            "MIT-WomensHealth-028-a"
+          ]
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-029-a",
+          "base_study": "MIT-WomensHealth-029",
+          "dataset_group": "MIT-WomensHealth-029",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-030-em-a",
+          "base_study": "MIT-WomensHealth-030",
+          "dataset_group": "MIT-WomensHealth-030-em",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-030-live-a",
+          "base_study": "MIT-WomensHealth-030",
+          "dataset_group": "MIT-WomensHealth-030-live",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-031-em-a",
+          "base_study": "MIT-WomensHealth-031",
+          "dataset_group": "MIT-WomensHealth-031-em",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-031-live-a",
+          "base_study": "MIT-WomensHealth-031",
+          "dataset_group": "MIT-WomensHealth-031-live",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-adult-donor-liver-nams-lcms-a",
+          "base_study": "MIT-WomensHealth-adult-donor-liver-nams-lcms",
+          "dataset_group": "MIT-WomensHealth-adult-donor-liver-nams-lcms",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-adult-donor-liver-nams-live-a",
+          "base_study": "MIT-WomensHealth-adult-donor-liver-nams-live",
+          "dataset_group": "MIT-WomensHealth-adult-donor-liver-nams-live",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-adult-donor-liver-nams-ms-a",
+          "base_study": "MIT-WomensHealth-adult-donor-liver-nams-ms",
+          "dataset_group": "MIT-WomensHealth-adult-donor-liver-nams-ms",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-adult-donor-liver-nams-rnaseq-a",
+          "base_study": "MIT-WomensHealth-adult-donor-liver-nams-rnaseq",
+          "dataset_group": "MIT-WomensHealth-adult-donor-liver-nams-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-liv2trans-translation-models-insilico-a",
+          "base_study": "MIT-WomensHealth-liv2trans-translation-models-insilico",
+          "dataset_group": "MIT-WomensHealth-liv2trans-translation-models-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-patient-phenotype-ml-models-insilico-a",
+          "base_study": "MIT-WomensHealth-patient-phenotype-ml-models-insilico",
+          "dataset_group": "MIT-WomensHealth-patient-phenotype-ml-models-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-pilot1-ipsc-microvascularized-liver-live-a",
+          "base_study": "MIT-WomensHealth-pilot1-ipsc-microvascularized-liver-live",
+          "dataset_group": "MIT-WomensHealth-pilot1-ipsc-microvascularized-liver-live",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-ms-a",
+          "base_study": "MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-ms",
+          "dataset_group": "MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-ms",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-rnaseq-a",
+          "base_study": "MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-rnaseq",
+          "dataset_group": "MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-pilot3-innervated-lesion-nams-calcium-a",
+          "base_study": "MIT-WomensHealth-pilot3-innervated-lesion-nams-calcium",
+          "dataset_group": "MIT-WomensHealth-pilot3-innervated-lesion-nams-calcium",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "MIT-WomensHealth-pilot3-innervated-lesion-nams-rnaseq-a",
+          "base_study": "MIT-WomensHealth-pilot3-innervated-lesion-nams-rnaseq",
+          "dataset_group": "MIT-WomensHealth-pilot3-innervated-lesion-nams-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        }
+      ],
+      "base_studies": [
+        {
+          "base_study": "MIT-WomensHealth-001",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-002",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-004",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-005",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-006",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-007",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-008",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-009",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-010",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-011",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-012",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-013",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-017",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-018",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-019",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-020",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-021",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-022",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-023",
+          "kind": "numbered",
+          "rows": 8,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-024",
+          "kind": "numbered",
+          "rows": 8,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-025",
+          "kind": "numbered",
+          "rows": 8,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-026",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-027",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-028",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-029",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-030",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-031",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "MIT-WomensHealth-adult-donor-liver-nams-lcms",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-adult-donor-liver-nams-live",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-adult-donor-liver-nams-ms",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-adult-donor-liver-nams-rnaseq",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-liv2trans-translation-models-insilico",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-patient-phenotype-ml-models-insilico",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-pilot1-ipsc-microvascularized-liver-live",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-ms",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-rnaseq",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-pilot3-innervated-lesion-nams-calcium",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "MIT-WomensHealth-pilot3-innervated-lesion-nams-rnaseq",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        }
+      ],
+      "t2_ids_carried": [
+        "MIT-WomensHealth-001",
+        "MIT-WomensHealth-002",
+        "MIT-WomensHealth-004",
+        "MIT-WomensHealth-005",
+        "MIT-WomensHealth-006",
+        "MIT-WomensHealth-007",
+        "MIT-WomensHealth-008",
+        "MIT-WomensHealth-009",
+        "MIT-WomensHealth-010",
+        "MIT-WomensHealth-011",
+        "MIT-WomensHealth-012",
+        "MIT-WomensHealth-013",
+        "MIT-WomensHealth-017",
+        "MIT-WomensHealth-018",
+        "MIT-WomensHealth-019",
+        "MIT-WomensHealth-020",
+        "MIT-WomensHealth-021",
+        "MIT-WomensHealth-022",
+        "MIT-WomensHealth-023",
+        "MIT-WomensHealth-024",
+        "MIT-WomensHealth-025",
+        "MIT-WomensHealth-026",
+        "MIT-WomensHealth-027",
+        "MIT-WomensHealth-028",
+        "MIT-WomensHealth-029",
+        "MIT-WomensHealth-030",
+        "MIT-WomensHealth-031"
+      ],
+      "t2_ids_not_carried": []
+    },
+    {
+      "synapse_id": "syn77978838",
+      "version": 2,
+      "file": "cchmc_landscape_v3.csv",
+      "tdc": "CCHMC-GIDiseases",
+      "t2_reference": {
+        "synapse_id": "syn76403830",
+        "version": 12,
+        "file": "104943507_push_data6230031045519666870.csv"
+      },
+      "rows": [
+        {
+          "landscape_id": "CCHMC-GIDiseases-005-snrna-a",
+          "base_study": "CCHMC-GIDiseases-005",
+          "dataset_group": "CCHMC-GIDiseases-005-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-005-snrna-b",
+          "base_study": "CCHMC-GIDiseases-005",
+          "dataset_group": "CCHMC-GIDiseases-005-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-005-snrna-c",
+          "base_study": "CCHMC-GIDiseases-005",
+          "dataset_group": "CCHMC-GIDiseases-005-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-005-snrna-h5ad-a",
+          "base_study": "CCHMC-GIDiseases-005",
+          "dataset_group": "CCHMC-GIDiseases-005-snrna-h5ad",
+          "derived_from": "CCHMC-GIDiseases-005-snrna",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-005-snrna-a",
+            "CCHMC-GIDiseases-005-snrna-b",
+            "CCHMC-GIDiseases-005-snrna-c"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-005-snatac-a",
+          "base_study": "CCHMC-GIDiseases-005",
+          "dataset_group": "CCHMC-GIDiseases-005-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-005-snatac-b",
+          "base_study": "CCHMC-GIDiseases-005",
+          "dataset_group": "CCHMC-GIDiseases-005-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-005-snatac-c",
+          "base_study": "CCHMC-GIDiseases-005",
+          "dataset_group": "CCHMC-GIDiseases-005-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-006-a",
+          "base_study": "CCHMC-GIDiseases-006",
+          "dataset_group": "CCHMC-GIDiseases-006",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-014-masld-hlo-mac-lines-flow-a",
+          "base_study": "CCHMC-GIDiseases-014",
+          "dataset_group": "CCHMC-GIDiseases-014-masld-hlo-mac-lines-flow",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab-a",
+          "base_study": "CCHMC-GIDiseases-014",
+          "dataset_group": "CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab-csv-a",
+          "base_study": "CCHMC-GIDiseases-014",
+          "dataset_group": "CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab-csv",
+          "derived_from": "CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab-a"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-masld-hlo-mac-lines-wes-a",
+          "base_study": "CCHMC-GIDiseases-masld-hlo-mac-lines-wes",
+          "dataset_group": "CCHMC-GIDiseases-masld-hlo-mac-lines-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-masld-hlo-mac-lines-wes-b",
+          "base_study": "CCHMC-GIDiseases-masld-hlo-mac-lines-wes",
+          "dataset_group": "CCHMC-GIDiseases-masld-hlo-mac-lines-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-008-snrna-a",
+          "base_study": "CCHMC-GIDiseases-008",
+          "dataset_group": "CCHMC-GIDiseases-008-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-008-snrna-b",
+          "base_study": "CCHMC-GIDiseases-008",
+          "dataset_group": "CCHMC-GIDiseases-008-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-008-snrna-c",
+          "base_study": "CCHMC-GIDiseases-008",
+          "dataset_group": "CCHMC-GIDiseases-008-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-008-snrna-h5ad-a",
+          "base_study": "CCHMC-GIDiseases-008",
+          "dataset_group": "CCHMC-GIDiseases-008-snrna-h5ad",
+          "derived_from": "CCHMC-GIDiseases-008-snrna",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-008-snrna-a",
+            "CCHMC-GIDiseases-008-snrna-b",
+            "CCHMC-GIDiseases-008-snrna-c"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-008-snatac-a",
+          "base_study": "CCHMC-GIDiseases-008",
+          "dataset_group": "CCHMC-GIDiseases-008-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-008-snatac-b",
+          "base_study": "CCHMC-GIDiseases-008",
+          "dataset_group": "CCHMC-GIDiseases-008-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-008-snatac-c",
+          "base_study": "CCHMC-GIDiseases-008",
+          "dataset_group": "CCHMC-GIDiseases-008-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-elisa-a",
+          "base_study": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-elisa",
+          "dataset_group": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-elisa",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-008-histo-a",
+          "base_study": "CCHMC-GIDiseases-008",
+          "dataset_group": "CCHMC-GIDiseases-008-histo",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab-a",
+          "base_study": "CCHMC-GIDiseases-014",
+          "dataset_group": "CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab-csv-a",
+          "base_study": "CCHMC-GIDiseases-014",
+          "dataset_group": "CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab-csv",
+          "derived_from": "CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab-a"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes-a",
+          "base_study": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes",
+          "dataset_group": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes-b",
+          "base_study": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes",
+          "dataset_group": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-flow-a",
+          "base_study": "CCHMC-GIDiseases-014",
+          "dataset_group": "CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-flow",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-snrna-a",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-snrna-b",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-snrna-c",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-snrna-h5ad-a",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-snrna-h5ad",
+          "derived_from": "CCHMC-GIDiseases-001-snrna",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-001-snrna-a",
+            "CCHMC-GIDiseases-001-snrna-b",
+            "CCHMC-GIDiseases-001-snrna-c"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-snatac-a",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-snatac-b",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-snatac-c",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-wes-a",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-wes-b",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-001-wes-c",
+          "base_study": "CCHMC-GIDiseases-001",
+          "dataset_group": "CCHMC-GIDiseases-001-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-ibd-intestinal-biopsies-clin-a",
+          "base_study": "CCHMC-GIDiseases-ibd-intestinal-biopsies-clin",
+          "dataset_group": "CCHMC-GIDiseases-ibd-intestinal-biopsies-clin",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-snrna-a",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-snrna-b",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-snrna-c",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-snrna-h5ad-a",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-snrna-h5ad",
+          "derived_from": "CCHMC-GIDiseases-004-snrna",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-004-snrna-a",
+            "CCHMC-GIDiseases-004-snrna-b",
+            "CCHMC-GIDiseases-004-snrna-c"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-snatac-a",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-snatac-b",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-snatac-c",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-wes-a",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-wes-b",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-004-wes-c",
+          "base_study": "CCHMC-GIDiseases-004",
+          "dataset_group": "CCHMC-GIDiseases-004-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-liver-biopsies-clin-a",
+          "base_study": "CCHMC-GIDiseases-liver-biopsies-clin",
+          "dataset_group": "CCHMC-GIDiseases-liver-biopsies-clin",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-snrna-a",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-snrna-b",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-snrna-c",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-snrna-h5ad-a",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-snrna-h5ad",
+          "derived_from": "CCHMC-GIDiseases-007-snrna",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-007-snrna-a",
+            "CCHMC-GIDiseases-007-snrna-b",
+            "CCHMC-GIDiseases-007-snrna-c"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-snatac-a",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-snatac-b",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-snatac-c",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-wes-a",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-wes-b",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-007-wes-c",
+          "base_study": "CCHMC-GIDiseases-007",
+          "dataset_group": "CCHMC-GIDiseases-007-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-pancreatic-biopsies-clin-a",
+          "base_study": "CCHMC-GIDiseases-pancreatic-biopsies-clin",
+          "dataset_group": "CCHMC-GIDiseases-pancreatic-biopsies-clin",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-002-snrna-a",
+          "base_study": "CCHMC-GIDiseases-002",
+          "dataset_group": "CCHMC-GIDiseases-002-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-002-snrna-b",
+          "base_study": "CCHMC-GIDiseases-002",
+          "dataset_group": "CCHMC-GIDiseases-002-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-002-snrna-c",
+          "base_study": "CCHMC-GIDiseases-002",
+          "dataset_group": "CCHMC-GIDiseases-002-snrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-002-snrna-h5ad-a",
+          "base_study": "CCHMC-GIDiseases-002",
+          "dataset_group": "CCHMC-GIDiseases-002-snrna-h5ad",
+          "derived_from": "CCHMC-GIDiseases-002-snrna",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-002-snrna-a",
+            "CCHMC-GIDiseases-002-snrna-b",
+            "CCHMC-GIDiseases-002-snrna-c"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-002-snatac-a",
+          "base_study": "CCHMC-GIDiseases-002",
+          "dataset_group": "CCHMC-GIDiseases-002-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-002-snatac-b",
+          "base_study": "CCHMC-GIDiseases-002",
+          "dataset_group": "CCHMC-GIDiseases-002-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-002-snatac-c",
+          "base_study": "CCHMC-GIDiseases-002",
+          "dataset_group": "CCHMC-GIDiseases-002-snatac",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-003-flow-a",
+          "base_study": "CCHMC-GIDiseases-003",
+          "dataset_group": "CCHMC-GIDiseases-003-flow",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-003-flow-fcs-a",
+          "base_study": "CCHMC-GIDiseases-003",
+          "dataset_group": "CCHMC-GIDiseases-003-flow-fcs",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-013-flow-a",
+          "base_study": "CCHMC-GIDiseases-013",
+          "dataset_group": "CCHMC-GIDiseases-013-flow",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-003-elisa-a",
+          "base_study": "CCHMC-GIDiseases-003",
+          "dataset_group": "CCHMC-GIDiseases-003-elisa",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-013-viab-a",
+          "base_study": "CCHMC-GIDiseases-013",
+          "dataset_group": "CCHMC-GIDiseases-013-viab",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-013-viab-csv-a",
+          "base_study": "CCHMC-GIDiseases-013",
+          "dataset_group": "CCHMC-GIDiseases-013-viab-csv",
+          "derived_from": "CCHMC-GIDiseases-013-viab",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-013-viab-a"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-ibd-hio-mac-lines-wes-a",
+          "base_study": "CCHMC-GIDiseases-ibd-hio-mac-lines-wes",
+          "dataset_group": "CCHMC-GIDiseases-ibd-hio-mac-lines-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-ibd-hio-mac-lines-wes-b",
+          "base_study": "CCHMC-GIDiseases-ibd-hio-mac-lines-wes",
+          "dataset_group": "CCHMC-GIDiseases-ibd-hio-mac-lines-wes",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-pilot3-vlamps-liver-nam-elisa-a",
+          "base_study": "CCHMC-GIDiseases-pilot3-vlamps-liver-nam-elisa",
+          "dataset_group": "CCHMC-GIDiseases-pilot3-vlamps-liver-nam-elisa",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-009-a",
+          "base_study": "CCHMC-GIDiseases-009",
+          "dataset_group": "CCHMC-GIDiseases-009",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-009-b",
+          "base_study": "CCHMC-GIDiseases-009",
+          "dataset_group": "CCHMC-GIDiseases-009",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-012-a",
+          "base_study": "CCHMC-GIDiseases-012",
+          "dataset_group": "CCHMC-GIDiseases-012",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-012-b",
+          "base_study": "CCHMC-GIDiseases-012",
+          "dataset_group": "CCHMC-GIDiseases-012",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-012-h5ad-a",
+          "base_study": "CCHMC-GIDiseases-012",
+          "dataset_group": "CCHMC-GIDiseases-012-h5ad",
+          "derived_from": "CCHMC-GIDiseases-012",
+          "derived_from_resolved": [
+            "CCHMC-GIDiseases-012-a",
+            "CCHMC-GIDiseases-012-b"
+          ]
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-010-ibd-pmx-qsp-model-insilico-a",
+          "base_study": "CCHMC-GIDiseases-010",
+          "dataset_group": "CCHMC-GIDiseases-010-ibd-pmx-qsp-model-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-010-ibd-pmx-qsp-model-insilico-b",
+          "base_study": "CCHMC-GIDiseases-010",
+          "dataset_group": "CCHMC-GIDiseases-010-ibd-pmx-qsp-model-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-010-masld-pmx-qsp-model-insilico-a",
+          "base_study": "CCHMC-GIDiseases-010",
+          "dataset_group": "CCHMC-GIDiseases-010-masld-pmx-qsp-model-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-010-masld-pmx-qsp-model-insilico-b",
+          "base_study": "CCHMC-GIDiseases-010",
+          "dataset_group": "CCHMC-GIDiseases-010-masld-pmx-qsp-model-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-pediatric-ibd-diagnostic-biopsies-histo-a",
+          "base_study": "CCHMC-GIDiseases-pediatric-ibd-diagnostic-biopsies-histo",
+          "dataset_group": "CCHMC-GIDiseases-pediatric-ibd-diagnostic-biopsies-histo",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-pediatric-ibd-diagnostic-biopsies-clin-a",
+          "base_study": "CCHMC-GIDiseases-pediatric-ibd-diagnostic-biopsies-clin",
+          "dataset_group": "CCHMC-GIDiseases-pediatric-ibd-diagnostic-biopsies-clin",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-011-a",
+          "base_study": "CCHMC-GIDiseases-011",
+          "dataset_group": "CCHMC-GIDiseases-011",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-011-b",
+          "base_study": "CCHMC-GIDiseases-011",
+          "dataset_group": "CCHMC-GIDiseases-011",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-combinatorial-prs-insilico-a",
+          "base_study": "CCHMC-GIDiseases-combinatorial-prs-insilico",
+          "dataset_group": "CCHMC-GIDiseases-combinatorial-prs-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-pilot2-masld-biopsies-histo-a",
+          "base_study": "CCHMC-GIDiseases-pilot2-masld-biopsies-histo",
+          "dataset_group": "CCHMC-GIDiseases-pilot2-masld-biopsies-histo",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-masld-digital-pathology-pipeline-insilico-a",
+          "base_study": "CCHMC-GIDiseases-masld-digital-pathology-pipeline-insilico",
+          "dataset_group": "CCHMC-GIDiseases-masld-digital-pathology-pipeline-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-data-processing-pipelines-insilico-a",
+          "base_study": "CCHMC-GIDiseases-data-processing-pipelines-insilico",
+          "dataset_group": "CCHMC-GIDiseases-data-processing-pipelines-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "CCHMC-GIDiseases-data-processing-pipelines-insilico-b",
+          "base_study": "CCHMC-GIDiseases-data-processing-pipelines-insilico",
+          "dataset_group": "CCHMC-GIDiseases-data-processing-pipelines-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        }
+      ],
+      "base_studies": [
+        {
+          "base_study": "CCHMC-GIDiseases-005",
+          "kind": "numbered",
+          "rows": 7,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-006",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-014",
+          "kind": "numbered",
+          "rows": 6,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-masld-hlo-mac-lines-wes",
+          "kind": "named",
+          "rows": 2,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-008",
+          "kind": "numbered",
+          "rows": 8,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-elisa",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes",
+          "kind": "named",
+          "rows": 2,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-001",
+          "kind": "numbered",
+          "rows": 10,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-ibd-intestinal-biopsies-clin",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-004",
+          "kind": "numbered",
+          "rows": 10,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-liver-biopsies-clin",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-007",
+          "kind": "numbered",
+          "rows": 10,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-pancreatic-biopsies-clin",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-002",
+          "kind": "numbered",
+          "rows": 7,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-003",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-013",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-ibd-hio-mac-lines-wes",
+          "kind": "named",
+          "rows": 2,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-pilot3-vlamps-liver-nam-elisa",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-009",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-012",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-010",
+          "kind": "numbered",
+          "rows": 4,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-pediatric-ibd-diagnostic-biopsies-histo",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-pediatric-ibd-diagnostic-biopsies-clin",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-011",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-combinatorial-prs-insilico",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-pilot2-masld-biopsies-histo",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-masld-digital-pathology-pipeline-insilico",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "CCHMC-GIDiseases-data-processing-pipelines-insilico",
+          "kind": "named",
+          "rows": 2,
+          "in_t2": false
+        }
+      ],
+      "t2_ids_carried": [
+        "CCHMC-GIDiseases-001",
+        "CCHMC-GIDiseases-002",
+        "CCHMC-GIDiseases-003",
+        "CCHMC-GIDiseases-004",
+        "CCHMC-GIDiseases-005",
+        "CCHMC-GIDiseases-006",
+        "CCHMC-GIDiseases-007",
+        "CCHMC-GIDiseases-008",
+        "CCHMC-GIDiseases-009",
+        "CCHMC-GIDiseases-010",
+        "CCHMC-GIDiseases-011",
+        "CCHMC-GIDiseases-012",
+        "CCHMC-GIDiseases-013",
+        "CCHMC-GIDiseases-014"
+      ],
+      "t2_ids_not_carried": []
+    },
+    {
+      "synapse_id": "syn78509347",
+      "version": 2,
+      "file": "120205530_push_data6799449111995216587.csv",
+      "tdc": "BWH-Musculoskeletal",
+      "t2_reference": {
+        "synapse_id": "syn76403832",
+        "version": 16,
+        "file": "113700849_push_data1510086858631699801.csv"
+      },
+      "rows": [
+        {
+          "landscape_id": "BWH-Musculoskeletal-001-a",
+          "base_study": "BWH-Musculoskeletal-001",
+          "dataset_group": "BWH-Musculoskeletal-001",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-002-fluor-a",
+          "base_study": "BWH-Musculoskeletal-002",
+          "dataset_group": "BWH-Musculoskeletal-002-fluor",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-002-histo-a",
+          "base_study": "BWH-Musculoskeletal-002",
+          "dataset_group": "BWH-Musculoskeletal-002-histo",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-003-rnaseq-a",
+          "base_study": "BWH-Musculoskeletal-003",
+          "dataset_group": "BWH-Musculoskeletal-003-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-003-scrna-a",
+          "base_study": "BWH-Musculoskeletal-003",
+          "dataset_group": "BWH-Musculoskeletal-003-scrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-003-scrna-h5ad-a",
+          "base_study": "BWH-Musculoskeletal-003",
+          "dataset_group": "BWH-Musculoskeletal-003-scrna-h5ad",
+          "derived_from": "BWH-Musculoskeletal-003-scrna",
+          "derived_from_resolved": [
+            "BWH-Musculoskeletal-003-scrna-a"
+          ]
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-004-if-a",
+          "base_study": "BWH-Musculoskeletal-004",
+          "dataset_group": "BWH-Musculoskeletal-004-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-004-shg-a",
+          "base_study": "BWH-Musculoskeletal-004",
+          "dataset_group": "BWH-Musculoskeletal-004-shg",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-005-a",
+          "base_study": "BWH-Musculoskeletal-005",
+          "dataset_group": "BWH-Musculoskeletal-005",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-006-a",
+          "base_study": "BWH-Musculoskeletal-006",
+          "dataset_group": "BWH-Musculoskeletal-006",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab-a",
+          "base_study": "BWH-Musculoskeletal-007",
+          "dataset_group": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-007-ivd-nams-viab-a",
+          "base_study": "BWH-Musculoskeletal-007",
+          "dataset_group": "BWH-Musculoskeletal-007-ivd-nams-viab",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-007-muscle-organoids-viab-a",
+          "base_study": "BWH-Musculoskeletal-007",
+          "dataset_group": "BWH-Musculoskeletal-007-muscle-organoids-viab",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-007-tendon-ligament-models-viab-a",
+          "base_study": "BWH-Musculoskeletal-007",
+          "dataset_group": "BWH-Musculoskeletal-007-tendon-ligament-models-viab",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-008-cell-packing-atlas-insilico-a",
+          "base_study": "BWH-Musculoskeletal-008",
+          "dataset_group": "BWH-Musculoskeletal-008-cell-packing-atlas-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-008-cell-packing-atlas-insilico-b",
+          "base_study": "BWH-Musculoskeletal-008",
+          "dataset_group": "BWH-Musculoskeletal-008-cell-packing-atlas-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-008-tissue-dynamics-models-insilico-a",
+          "base_study": "BWH-Musculoskeletal-008",
+          "dataset_group": "BWH-Musculoskeletal-008-tissue-dynamics-models-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-008-tissue-dynamics-models-insilico-b",
+          "base_study": "BWH-Musculoskeletal-008",
+          "dataset_group": "BWH-Musculoskeletal-008-tissue-dynamics-models-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico-a",
+          "base_study": "BWH-Musculoskeletal-008",
+          "dataset_group": "BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico-b",
+          "base_study": "BWH-Musculoskeletal-008",
+          "dataset_group": "BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-009-articular-cartilage-organoids-rnaseq-a",
+          "base_study": "BWH-Musculoskeletal-009",
+          "dataset_group": "BWH-Musculoskeletal-009-articular-cartilage-organoids-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-009-muscle-organoids-rnaseq-a",
+          "base_study": "BWH-Musculoskeletal-009",
+          "dataset_group": "BWH-Musculoskeletal-009-muscle-organoids-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-009-tendon-ligament-models-rnaseq-a",
+          "base_study": "BWH-Musculoskeletal-009",
+          "dataset_group": "BWH-Musculoskeletal-009-tendon-ligament-models-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-010-articular-cartilage-organoids-ms-a",
+          "base_study": "BWH-Musculoskeletal-010",
+          "dataset_group": "BWH-Musculoskeletal-010-articular-cartilage-organoids-ms",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-010-muscle-organoids-ms-a",
+          "base_study": "BWH-Musculoskeletal-010",
+          "dataset_group": "BWH-Musculoskeletal-010-muscle-organoids-ms",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-010-tendon-ligament-models-ms-a",
+          "base_study": "BWH-Musculoskeletal-010",
+          "dataset_group": "BWH-Musculoskeletal-010-tendon-ligament-models-ms",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-011-a",
+          "base_study": "BWH-Musculoskeletal-011",
+          "dataset_group": "BWH-Musculoskeletal-011",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-011-b",
+          "base_study": "BWH-Musculoskeletal-011",
+          "dataset_group": "BWH-Musculoskeletal-011",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-011-ome-tiff-a",
+          "base_study": "BWH-Musculoskeletal-011",
+          "dataset_group": "BWH-Musculoskeletal-011-ome-tiff",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-012-a",
+          "base_study": "BWH-Musculoskeletal-012",
+          "dataset_group": "BWH-Musculoskeletal-012",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-013-a",
+          "base_study": "BWH-Musculoskeletal-013",
+          "dataset_group": "BWH-Musculoskeletal-013",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-013-h5ad-a",
+          "base_study": "BWH-Musculoskeletal-013",
+          "dataset_group": "BWH-Musculoskeletal-013-h5ad",
+          "derived_from": "BWH-Musculoskeletal-013",
+          "derived_from_resolved": [
+            "BWH-Musculoskeletal-013-a"
+          ]
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-014-histo-a",
+          "base_study": "BWH-Musculoskeletal-014",
+          "dataset_group": "BWH-Musculoskeletal-014-histo",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-014-live-a",
+          "base_study": "BWH-Musculoskeletal-014",
+          "dataset_group": "BWH-Musculoskeletal-014-live",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-015-a",
+          "base_study": "BWH-Musculoskeletal-015",
+          "dataset_group": "BWH-Musculoskeletal-015",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-016-a",
+          "base_study": "BWH-Musculoskeletal-016",
+          "dataset_group": "BWH-Musculoskeletal-016",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-017-atac-homosapiens-a",
+          "base_study": "BWH-Musculoskeletal-017",
+          "dataset_group": "BWH-Musculoskeletal-017-atac-homosapiens",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-017-atac-homosapiens-b",
+          "base_study": "BWH-Musculoskeletal-017",
+          "dataset_group": "BWH-Musculoskeletal-017-atac-homosapiens",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-017-conf3d-a",
+          "base_study": "BWH-Musculoskeletal-017",
+          "dataset_group": "BWH-Musculoskeletal-017-conf3d",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-017-rnaseq-a",
+          "base_study": "BWH-Musculoskeletal-017",
+          "dataset_group": "BWH-Musculoskeletal-017-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-017-rnaseq-b",
+          "base_study": "BWH-Musculoskeletal-017",
+          "dataset_group": "BWH-Musculoskeletal-017-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-017-scrna-a",
+          "base_study": "BWH-Musculoskeletal-017",
+          "dataset_group": "BWH-Musculoskeletal-017-scrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-017-scrna-b",
+          "base_study": "BWH-Musculoskeletal-017",
+          "dataset_group": "BWH-Musculoskeletal-017-scrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-017-scrna-c",
+          "base_study": "BWH-Musculoskeletal-017",
+          "dataset_group": "BWH-Musculoskeletal-017-scrna",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-ivd-nams-ms-a",
+          "base_study": "BWH-Musculoskeletal-ivd-nams-ms",
+          "dataset_group": "BWH-Musculoskeletal-ivd-nams-ms",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-ivd-nams-rnaseq-a",
+          "base_study": "BWH-Musculoskeletal-ivd-nams-rnaseq",
+          "dataset_group": "BWH-Musculoskeletal-ivd-nams-rnaseq",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-muscle-organoids-live-a",
+          "base_study": "BWH-Musculoskeletal-muscle-organoids-live",
+          "dataset_group": "BWH-Musculoskeletal-muscle-organoids-live",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-open-source-software-insilico-a",
+          "base_study": "BWH-Musculoskeletal-open-source-software-insilico",
+          "dataset_group": "BWH-Musculoskeletal-open-source-software-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-open-source-software-insilico-b",
+          "base_study": "BWH-Musculoskeletal-open-source-software-insilico",
+          "dataset_group": "BWH-Musculoskeletal-open-source-software-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-open-source-software-insilico-c",
+          "base_study": "BWH-Musculoskeletal-open-source-software-insilico",
+          "dataset_group": "BWH-Musculoskeletal-open-source-software-insilico",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-pilot2-drug-testing-panel-if-a",
+          "base_study": "BWH-Musculoskeletal-pilot2-drug-testing-panel-if",
+          "dataset_group": "BWH-Musculoskeletal-pilot2-drug-testing-panel-if",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-tendon-ligament-models-em-a",
+          "base_study": "BWH-Musculoskeletal-tendon-ligament-models-em",
+          "dataset_group": "BWH-Musculoskeletal-tendon-ligament-models-em",
+          "derived_from": null,
+          "derived_from_resolved": null
+        },
+        {
+          "landscape_id": "BWH-Musculoskeletal-tendon-ligament-models-live-a",
+          "base_study": "BWH-Musculoskeletal-tendon-ligament-models-live",
+          "dataset_group": "BWH-Musculoskeletal-tendon-ligament-models-live",
+          "derived_from": null,
+          "derived_from_resolved": null
+        }
+      ],
+      "base_studies": [
+        {
+          "base_study": "BWH-Musculoskeletal-001",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-002",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-003",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-004",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-005",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-006",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-007",
+          "kind": "numbered",
+          "rows": 4,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-008",
+          "kind": "numbered",
+          "rows": 6,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-009",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-010",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-011",
+          "kind": "numbered",
+          "rows": 3,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-012",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-013",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-014",
+          "kind": "numbered",
+          "rows": 2,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-015",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-016",
+          "kind": "numbered",
+          "rows": 1,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-017",
+          "kind": "numbered",
+          "rows": 8,
+          "in_t2": true
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-ivd-nams-ms",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-ivd-nams-rnaseq",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-muscle-organoids-live",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-open-source-software-insilico",
+          "kind": "named",
+          "rows": 3,
+          "in_t2": false
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-pilot2-drug-testing-panel-if",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-tendon-ligament-models-em",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        },
+        {
+          "base_study": "BWH-Musculoskeletal-tendon-ligament-models-live",
+          "kind": "named",
+          "rows": 1,
+          "in_t2": false
+        }
+      ],
+      "t2_ids_carried": [
+        "BWH-Musculoskeletal-001",
+        "BWH-Musculoskeletal-002",
+        "BWH-Musculoskeletal-003",
+        "BWH-Musculoskeletal-004",
+        "BWH-Musculoskeletal-005",
+        "BWH-Musculoskeletal-006",
+        "BWH-Musculoskeletal-007",
+        "BWH-Musculoskeletal-008",
+        "BWH-Musculoskeletal-009",
+        "BWH-Musculoskeletal-010",
+        "BWH-Musculoskeletal-011",
+        "BWH-Musculoskeletal-012",
+        "BWH-Musculoskeletal-013",
+        "BWH-Musculoskeletal-014",
+        "BWH-Musculoskeletal-015",
+        "BWH-Musculoskeletal-016",
+        "BWH-Musculoskeletal-017"
+      ],
+      "t2_ids_not_carried": []
+    }
+  ]
+}

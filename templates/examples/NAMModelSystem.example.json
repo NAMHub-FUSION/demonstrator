@@ -1,0 +1,6 @@
+{
+ "Component": "NAMModelSystem",
+ "namoModelClass": "Organoid",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+ "species": "Homo sapiens"
+}

@@ -1,0 +1,92 @@
+{
+  "format": "namhub-v2-tdc-abstracts-findings/1",
+  "source": {
+    "path": "references/namhub-v2/tdc-abstracts/TDC_Abstracts_NIH_Reporter.xlsx",
+    "sha256": "593e240b78f0d23cfc38da12a00d37a0b57188200fbc9fbf21ef7e26b4f4b062",
+    "bytes": 20082
+  },
+  "findings": [
+    {
+      "id": "F-01",
+      "finding": "The NCATS row has no RePORTER URL and so no application id (an intramural centre).",
+      "consequence": "The Investigation keeps no funding id; a gap entry for unit 7.",
+      "evidence": {
+        "source_rows": [
+          8
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-02",
+      "finding": "The Brigham and Women's row has no contact email; the Texas A&M and NCATS rows have no laboratory website.",
+      "consequence": "Null, never guessed.",
+      "evidence": {
+        "email_empty_source_rows": [
+          5
+        ],
+        "laboratory_website_empty_source_rows": [
+          6,
+          8
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-03",
+      "finding": "Em dashes occur in the Brigham and Women's and Texas A&M abstracts.",
+      "consequence": "Upstream bytes, carried verbatim and admitted by the boundary guard and the standing rule, as for NAMO.",
+      "evidence": {
+        "count": 3,
+        "source_rows": [
+          5,
+          6
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-04",
+      "finding": "The header 'Labaratory Website' and the institution 'CINCIINNATI' are misspelled in the source.",
+      "consequence": "Carried verbatim; the display label in v2 records is unit 4's.",
+      "evidence": {
+        "header_column": 8,
+        "institution_source_rows": [
+          7
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-05",
+      "finding": "A second, smaller copy of the workbook sits under references/TDC Landscape in the NAMs working tree (6 data rows, 4 columns).",
+      "consequence": "Not the source, by Parsa's choice; not imported.",
+      "evidence": {
+        "path": "references/TDC Landscape/TDC Abstracts NIH Reporter.xlsx",
+        "sha256": "ac43504dde42d01ac0613a33f4757fec45d94f78a03cc41d3d055d5ae141ee6d",
+        "bytes": 15190,
+        "data_rows": 6,
+        "columns": [
+          "NIH Spending Categorization",
+          "Project Abstract",
+          "Contact PI",
+          "Institution"
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-06",
+      "finding": "Contact-PI names end in spaces.",
+      "consequence": "Verbatim here; the Person display name is trimmed in unit 4, the recorded string kept.",
+      "evidence": {
+        "source_rows": [
+          4,
+          5,
+          6
+        ]
+      },
+      "status": "open"
+    }
+  ]
+}

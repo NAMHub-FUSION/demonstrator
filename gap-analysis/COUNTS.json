@@ -1,0 +1,323 @@
+{
+ "format": "namhub-v2-gap-analysis/1/counts",
+ "obligation_details": {
+  "correction_by_detail": {
+   "identifier declared on rows": 2,
+   "two-digit year": 15,
+   "unregistered identifier prefix": 3
+  },
+  "missing_field_blank": 485,
+  "missing_field_by_column": {
+   "ApplicableStandards": 215,
+   "ContextOfUse": 24,
+   "DataContributionLead": 36,
+   "DatasetAssay": 3,
+   "DatasetDescription": 1,
+   "DatasetFileFormat": 22,
+   "DatasetProcessingLevel": 16,
+   "DatasetSpecies": 9,
+   "ExpectedNumberOfSamples": 51,
+   "FileRatio": 75,
+   "FileRatioUnit": 75,
+   "StudyAim": 18,
+   "StudyName": 8,
+   "UploadByDate": 26
+  },
+  "missing_field_placeholder": 94,
+  "missing_field_required_in_template": 364,
+  "model_type_not_stated": {
+   "abstract class only": 21,
+   "no NAMO cue": 62
+  },
+  "namo_field_not_stated_by_class": {
+   "CellularSystem": 8,
+   "CoCulture": 11,
+   "InSilicoModel": 180,
+   "MLModel": 28,
+   "OrganOnChip": 1200,
+   "Organoid": 1190,
+   "ThreeDCellCulture": 77
+  },
+  "unresolved_value_by_column": {
+   "ApplicableStandards": 65,
+   "DatasetAssay": 50,
+   "DatasetCategory": 16,
+   "DatasetFileFormat": 45,
+   "DatasetFileFormats": 3
+  }
+ },
+ "obligations": {
+  "by_tdc": {
+   "BWH-Musculoskeletal": {
+    "correction": 0,
+    "missing_field": 131,
+    "model_type_not_stated": 18,
+    "namo_field_not_stated": 584,
+    "total": 752,
+    "unresolved_value": 19
+   },
+   "CCHMC-GIDiseases": {
+    "correction": 0,
+    "missing_field": 212,
+    "model_type_not_stated": 59,
+    "namo_field_not_stated": 569,
+    "total": 963,
+    "unresolved_value": 123
+   },
+   "JHU-OrganoidIntelligence": {
+    "correction": 0,
+    "missing_field": 4,
+    "model_type_not_stated": 0,
+    "namo_field_not_stated": 112,
+    "total": 123,
+    "unresolved_value": 7
+   },
+   "MIT-WomensHealth": {
+    "correction": 0,
+    "missing_field": 182,
+    "model_type_not_stated": 0,
+    "namo_field_not_stated": 984,
+    "total": 1193,
+    "unresolved_value": 27
+   },
+   "NCATS-FibrosisPathologies": {
+    "correction": 18,
+    "missing_field": 15,
+    "model_type_not_stated": 5,
+    "namo_field_not_stated": 77,
+    "total": 115,
+    "unresolved_value": 0
+   },
+   "Stanford-CardiacOrganoids": {
+    "correction": 2,
+    "missing_field": 19,
+    "model_type_not_stated": 1,
+    "namo_field_not_stated": 176,
+    "total": 199,
+    "unresolved_value": 1
+   },
+   "TAMU-ChemicalToxicology": {
+    "correction": 0,
+    "missing_field": 16,
+    "model_type_not_stated": 0,
+    "namo_field_not_stated": 192,
+    "total": 210,
+    "unresolved_value": 2
+   }
+  },
+  "by_type": {
+   "correction": 20,
+   "missing_field": 579,
+   "model_type_not_stated": 83,
+   "namo_field_not_stated": 2694,
+   "unresolved_value": 179
+  },
+  "total": 3555
+ },
+ "optional_columns_blank": {
+  "Comments": 125,
+  "DatasetGroup": 15,
+  "DerivedFrom": 228
+ },
+ "placeholders_present": {
+  "ApplicableStandards | Pending NAMHub guidance (sentence)": 42,
+  "ApplicableStandards | TBD": 13,
+  "ContextOfUse | NA": 14,
+  "DataContributionLead | TBD": 18,
+  "DatasetAssay | Unknown": 3,
+  "DatasetDescription | Test": 1,
+  "DatasetSpecies | Unknown": 3
+ },
+ "reconciliation": [
+  {
+   "expected": 281,
+   "figure": "current rows",
+   "match": true,
+   "measured": 281
+  },
+  {
+   "expected": 278,
+   "figure": "rows placed",
+   "match": true,
+   "measured": 278
+  },
+  {
+   "expected": 3,
+   "figure": "rows not placed",
+   "match": true,
+   "measured": 3
+  },
+  {
+   "expected": 62,
+   "figure": "rows with no NAMO cue",
+   "match": true,
+   "measured": 62
+  },
+  {
+   "expected": 21,
+   "figure": "rows reaching only an abstract class",
+   "match": true,
+   "measured": 21
+  },
+  {
+   "expected": 216,
+   "figure": "NAMO proposals",
+   "match": true,
+   "measured": 216
+  },
+  {
+   "expected": 38,
+   "figure": "classification assertions",
+   "match": true,
+   "measured": 38
+  },
+  {
+   "expected": 3,
+   "figure": "unregistered prefix corrections",
+   "match": true,
+   "measured": 3
+  },
+  {
+   "expected": 16,
+   "figure": "blank processing levels in the v2 findings, all found as missing fields",
+   "match": true,
+   "measured": 16
+  },
+  {
+   "expected": 8,
+   "figure": "information-gap fields, CellularSystem",
+   "match": true,
+   "measured": 8
+  },
+  {
+   "expected": 11,
+   "figure": "information-gap fields, CoCulture",
+   "match": true,
+   "measured": 11
+  },
+  {
+   "expected": 9,
+   "figure": "information-gap fields, InSilicoModel",
+   "match": true,
+   "measured": 9
+  },
+  {
+   "expected": 14,
+   "figure": "information-gap fields, MLModel",
+   "match": true,
+   "measured": 14
+  },
+  {
+   "expected": 12,
+   "figure": "information-gap fields, OrganOnChip",
+   "match": true,
+   "measured": 12
+  },
+  {
+   "expected": 14,
+   "figure": "information-gap fields, Organoid",
+   "match": true,
+   "measured": 14
+  },
+  {
+   "expected": 11,
+   "figure": "information-gap fields, ThreeDCellCulture",
+   "match": true,
+   "measured": 11
+  },
+  {
+   "expected": 16,
+   "figure": "v2 findings, information_gap",
+   "match": true,
+   "measured": 16
+  },
+  {
+   "expected": 3,
+   "figure": "v2 findings, refused_unregistered_prefix",
+   "match": true,
+   "measured": 3
+  },
+  {
+   "expected": 1,
+   "figure": "v2 findings, source_fact",
+   "match": true,
+   "measured": 1
+  },
+  {
+   "expected": 188,
+   "figure": "v2 findings, spelling_crosswalk",
+   "match": true,
+   "measured": 188
+  }
+ ],
+ "release": "2026-11-08",
+ "rows": {
+  "current": 281,
+  "not_placed": 3,
+  "placed": 278,
+  "with_obligations": 281,
+  "without_obligations": 0
+ },
+ "unsupported": {
+  "landscape_columns": 22,
+  "landscape_columns_by_status": {
+   "carried": 9,
+   "carried_unresolved": 2,
+   "slot_not_populated": 11
+  },
+  "mapping_gap_kinds": 10,
+  "namo_fields_without_landscape_column": 30
+ },
+ "values": {
+  "ApplicableStandards": {
+   "blank_cells": 160,
+   "by_state": {
+    "close": 1,
+    "unresolved": 10
+   },
+   "distinct": 11
+  },
+  "DatasetAssay": {
+   "blank_cells": 0,
+   "by_state": {
+    "close": 8,
+    "exact": 24,
+    "unresolved": 7
+   },
+   "distinct": 39
+  },
+  "DatasetCategory": {
+   "blank_cells": 0,
+   "by_state": {
+    "close": 12,
+    "exact": 15,
+    "unresolved": 2
+   },
+   "distinct": 29
+  },
+  "DatasetFileFormats": {
+   "blank_cells": 22,
+   "by_state": {
+    "close": 2,
+    "exact": 23,
+    "unresolved": 7
+   },
+   "distinct": 32
+  },
+  "DatasetProcessingLevel": {
+   "blank_cells": 16,
+   "by_state": {
+    "model_value": 11
+   },
+   "distinct": 11
+  },
+  "DatasetSpecies": {
+   "blank_cells": 6,
+   "by_state": {
+    "exact": 2,
+    "unresolved": 1
+   },
+   "distinct": 3
+  }
+ }
+}

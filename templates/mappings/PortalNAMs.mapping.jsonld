@@ -1,0 +1,570 @@
+{
+ "@context": {
+  "namhub": "https://w3id.org/ndhcc/linkml/",
+  "namo": "https://w3id.org/monarch-initiative/namo/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "fusionLabel": {
+   "@id": "skos:altLabel"
+  }
+ },
+ "sage_model": {
+  "model": "nam-hub-models",
+  "version": "3.2.0",
+  "class": "NAMs"
+ },
+ "layer": "catalogue",
+ "curator_class": "NAMs",
+ "fields": [
+  {
+   "field": "nam_id",
+   "value_source": "curator",
+   "curator_slot": "nam_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/nam",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "nam_name",
+   "value_source": "curator",
+   "curator_slot": "nam_name",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/title",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "description",
+   "value_source": "curator",
+   "curator_slot": "description",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/description",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "development_status",
+   "value_source": "curator",
+   "curator_slot": "development_status",
+   "curator_range": "DevelopmentStatusEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/development_status",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "Validated",
+     "source": "curator",
+     "curator_key": "validated",
+     "term": null
+    },
+    {
+     "label": "In Development",
+     "source": "curator",
+     "curator_key": "in_development",
+     "term": null
+    },
+    {
+     "label": "Prototype",
+     "source": "curator",
+     "curator_key": "prototype",
+     "term": null
+    },
+    {
+     "label": "Deprecated",
+     "source": "curator",
+     "curator_key": "deprecated",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "namo_class",
+   "value_source": "curator",
+   "curator_slot": "namo_class",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/namo_class",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "NAMO class names in the mapping, not a schema enum",
+   "values": [
+    {
+     "label": "AnimalModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/AnimalModel",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "CellLineModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/CellLineModel",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "CellularSystem",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/CellularSystem",
+     "branch_only": true,
+     "schema_enum": false
+    },
+    {
+     "label": "CoCulture",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/CoCulture",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "DigitalTwin",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/DigitalTwin",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "InSilicoModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/InSilicoModel",
+     "branch_only": true,
+     "schema_enum": false
+    },
+    {
+     "label": "MLModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/MLModel",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "MetabolicModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/MetabolicModel",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "MicrophysiologicalSystem",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/MicrophysiologicalSystem",
+     "branch_only": true,
+     "schema_enum": false
+    },
+    {
+     "label": "OrganOnChip",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/OrganOnChip",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "Organoid",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/Organoid",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "PBPKModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/PBPKModel",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "QSARModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/QSARModel",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "ThreeDCellCulture",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "TissueOnChip",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/TissueOnChip",
+     "branch_only": false,
+     "schema_enum": false
+    },
+    {
+     "label": "TwoDCellCulture",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/TwoDCellCulture",
+     "branch_only": false,
+     "schema_enum": false
+    }
+   ]
+  },
+  {
+   "field": "namo_category",
+   "value_source": "curator",
+   "curator_slot": "namo_category",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/namo_category",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "namo_id",
+   "value_source": "curator",
+   "curator_slot": "namo_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/namo_term",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "organism",
+   "value_source": "curator",
+   "curator_slot": "organism",
+   "curator_range": "SpeciesEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/origin_species",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "Danio rerio",
+     "source": "curator",
+     "curator_key": "danio_rerio",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_7955"
+    },
+    {
+     "label": "Drosophila melanogaster",
+     "source": "curator",
+     "curator_key": "drosophila_melanogaster",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_7227"
+    },
+    {
+     "label": "Gallus gallus",
+     "source": "curator",
+     "curator_key": "gallus_gallus",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9031"
+    },
+    {
+     "label": "Homo sapiens",
+     "source": "curator",
+     "curator_key": "homo_sapiens",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9606"
+    },
+    {
+     "label": "Mus musculus",
+     "source": "curator",
+     "curator_key": "mus_musculus",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_10090"
+    },
+    {
+     "label": "Macaca nemestrina",
+     "source": "curator",
+     "curator_key": "macaca_nemestrina",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9545"
+    },
+    {
+     "label": "Mus musculus (humanized)",
+     "source": "curator",
+     "curator_key": "mus_musculus_humanized",
+     "term": null
+    },
+    {
+     "label": "Oryctolagus cuniculus",
+     "source": "curator",
+     "curator_key": "oryctolagus_cuniculus",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9986"
+    },
+    {
+     "label": "Pan troglodytes",
+     "source": "curator",
+     "curator_key": "pan_troglodytes",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9598"
+    },
+    {
+     "label": "Rattus norvegicus",
+     "source": "curator",
+     "curator_key": "rattus_norvegicus",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_10116"
+    },
+    {
+     "label": "Rhesus macaque",
+     "source": "curator",
+     "curator_key": "rhesus_macaque",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9544"
+    },
+    {
+     "label": "Sus scrofa",
+     "source": "curator",
+     "curator_key": "sus_scrofa",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9823"
+    },
+    {
+     "label": "Unknown",
+     "source": "curator",
+     "curator_key": "unknown",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_32644"
+    }
+   ]
+  },
+  {
+   "field": "tissue_or_cell_type",
+   "value_source": "curator",
+   "curator_slot": "tissue_or_cell_type",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/tissue",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "endpoints_measured",
+   "value_source": "curator",
+   "curator_slot": "endpoints_measured",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/endpoints_measured",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "study_id",
+   "value_source": "curator",
+   "curator_slot": "study_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/Study",
+    "relation": "skos:exactMatch",
+    "level": "element"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "dataset_id",
+   "value_source": "curator",
+   "curator_slot": "dataset_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/synapse_bindings",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "related_publications",
+   "value_source": "curator",
+   "curator_slot": "related_publications",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/related_publications",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "external_link",
+   "value_source": "curator",
+   "curator_slot": "external_link",
+   "curator_range": "uri",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/external_locator",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "synapse_entity_id",
+   "value_source": "curator",
+   "curator_slot": "synapse_entity_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/synapse_bindings",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "access_type",
+   "value_source": "curator",
+   "curator_slot": "access_type",
+   "curator_range": "AccessTypeEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/AccessCondition",
+    "relation": "skos:exactMatch",
+    "level": "element"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "Open",
+     "source": "curator",
+     "curator_key": "open",
+     "term": "http://purl.obolibrary.org/obo/DUO_0000004"
+    },
+    {
+     "label": "Controlled",
+     "source": "curator",
+     "curator_key": "controlled",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C61299"
+    },
+    {
+     "label": "Embargoed",
+     "source": "curator",
+     "curator_key": "embargoed",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "access_requirements",
+   "value_source": "curator",
+   "curator_slot": "access_requirements",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/AccessCondition",
+    "relation": "skos:exactMatch",
+    "level": "element"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "duo_code",
+   "value_source": "curator",
+   "curator_slot": "duo_code",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/duo_terms",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "acknowledgement_statements",
+   "value_source": "curator",
+   "curator_slot": "acknowledgement_statements",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/acknowledgement_statements",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "license",
+   "value_source": "curator",
+   "curator_slot": "license",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/licence",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "portal_display",
+   "value_source": "curator",
+   "curator_slot": "portal_display",
+   "curator_range": "boolean",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/ReleaseMember",
+    "relation": "skos:exactMatch",
+    "level": "element"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  }
+ ]
+}

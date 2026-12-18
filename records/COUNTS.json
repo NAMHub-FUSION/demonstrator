@@ -1,0 +1,44 @@
+{
+ "assays": 196,
+ "continuity": {
+  "Assay": {
+   "continued": 37,
+   "no_successor": 6,
+   "rekeyed": 12,
+   "superseded": 63
+  },
+  "Dataset": {
+   "continued": 37,
+   "no_successor": 6,
+   "rekeyed": 12,
+   "superseded": 63
+  },
+  "NAM": {
+   "continued": 31,
+   "rekeyed": 3
+  },
+  "Study": {
+   "continued": 31,
+   "rekeyed": 3
+  }
+ },
+ "datasets": 278,
+ "findings": {
+  "information_gap": 16,
+  "refused_unregistered_prefix": 3,
+  "source_fact": 1,
+  "spelling_crosswalk": 188
+ },
+ "investigations": 7,
+ "nam_kinds": {
+  "composite_nam": 8,
+  "in_silico_model": 3,
+  "in_vitro_cellular_system": 25
+ },
+ "nam_studies": 36,
+ "rows_admitted": 278,
+ "rows_current": 281,
+ "rows_refused": 3,
+ "source_versions": 15,
+ "tdcs": 7
+}

@@ -1,0 +1,169 @@
+{
+ "template": "NAMhub-AssayFileImmunoMicroscopy-0.2.0",
+ "written": true,
+ "landscape_id": "BWH-Musculoskeletal-004-if-a",
+ "source_file": "120205530_push_data6799449111995216587.csv",
+ "row_number": 8,
+ "assay_family": "AssayFileImmunoMicroscopy",
+ "selection": "the first current row, by LandscapeId, of the template's family",
+ "skipped_rows": [],
+ "fields": [
+  {
+   "field": "Component",
+   "value": "AssayFileImmunoMicroscopy",
+   "origin": {
+    "kind": "template constant"
+   }
+  },
+  {
+   "field": "landscapeId",
+   "value": "BWH-Musculoskeletal-004-if-a",
+   "origin": {
+    "kind": "landscape column",
+    "column": "LandscapeId",
+    "steps": [
+     {
+      "declared": "BWH-Musculoskeletal-004-if-a",
+      "rule": "verbatim",
+      "label": "BWH-Musculoskeletal-004-if-a"
+     }
+    ]
+   }
+  },
+  {
+   "field": "datasetGroup",
+   "value": "BWH-Musculoskeletal-004-if",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetGroup",
+    "steps": [
+     {
+      "declared": "BWH-Musculoskeletal-004-if",
+      "rule": "verbatim",
+      "label": "BWH-Musculoskeletal-004-if"
+     }
+    ]
+   }
+  },
+  {
+   "field": "namStudy",
+   "value": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+   "origin": {
+    "kind": "unit 4b release",
+    "path": "dataset, assay, study, NAMStudy"
+   }
+  },
+  {
+   "field": "assay",
+   "value": "immunofluorescence",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetAssay",
+    "steps": [
+     {
+      "declared": "immunofluorescence",
+      "rule": "exact",
+      "label": "immunofluorescence",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "dataType",
+   "value": "image",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetCategory",
+    "steps": [
+     {
+      "declared": "image",
+      "rule": "exact",
+      "label": "image",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "fileFormat",
+   "value": "ome-tiff",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetFileFormat",
+    "steps": [
+     {
+      "declared": "ome-tiff",
+      "rule": "exact",
+      "label": "ome-tiff",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "processingLevel",
+   "value": "Level1",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetProcessingLevel",
+    "steps": [
+     {
+      "declared": "Level 1",
+      "rule": "letters and digits, case ignored",
+      "label": "Level1",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "species",
+   "value": "Homo sapiens",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetSpecies",
+    "steps": [
+     {
+      "declared": "Homo sapiens",
+      "rule": "exact",
+      "label": "Homo sapiens",
+      "label_source": "sage"
+     }
+    ]
+   }
+  }
+ ],
+ "information_gaps": [
+  {
+   "field": "derivedFrom",
+   "reason": "blank in the landscape row"
+  },
+  {
+   "field": "comments",
+   "reason": "blank in the landscape row"
+  }
+ ],
+ "fields_not_declared_in_landscape": [
+  "resourceType",
+  "derivedFrom",
+  "dataSubtype",
+  "modelSystemName",
+  "specimenID",
+  "parentSpecimenID",
+  "platform",
+  "comments",
+  "imagingAssayType",
+  "objective",
+  "microscope",
+  "channel",
+  "nominalMagnification",
+  "stain",
+  "compoundDose",
+  "cellType",
+  "specimenPreparationMethod",
+  "immersion",
+  "compoundName",
+  "compoundDoseUnit"
+ ]
+}

@@ -1,0 +1,208 @@
+id: https://w3id.org/ndhcc/linkml/namhub_namo_bridge
+name: namhub_namo_bridge
+title: NAMHub to NAMO bridge (NAMHub LinkML v2.0)
+description: >-
+  The bridge between NAMHub and the New Approach Methodology Ontology (NAMO).
+  NAMO is compiled on its own and is never imported here (ADR-001). A NAMO
+  class is referred to by its full IRI under
+  https://w3id.org/monarch-initiative/namo/ and by the pin of the corrected
+  NAMO build it was checked against; this module declares no namo or NAMO
+  prefix, because the v1 core's namo prefix is the GitHub form and gen-owl
+  would emit that form (ADR-002). It holds the binding class that supersedes
+  v1's NAMOBinding for v2.0 data (ADR-006), the registry entry that records
+  how one NAMHub element relates to NAMO (never as an equivalence, KG-R-07;
+  ADR-003, ADR-004, ADR-005), and the enums they use.
+version: 2.0.0-dev
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  skos: http://www.w3.org/2004/02/skos/core#
+  xsd: http://www.w3.org/2001/XMLSchema#
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ../ndhcc/ndhcc_core
+
+# ---------------------------------------------------------------------------
+# Enumerations
+# ---------------------------------------------------------------------------
+enums:
+
+  NAMOBindingRelationEnum:
+    description: >-
+      How a NAMHub record relates to the NAMO class it is bound to. None of
+      them is an equivalence: a binding classifies or places a record, it does
+      not say the two classes have the same extension (KG-R-07).
+    permissible_values:
+      classified_as:
+        description: The record is an instance of the NAMO class, or is classified by it.
+      close_to:
+        description: The NAMO class is near what the record is, but not the same.
+      broader_than:
+        description: The NAMO class is broader than what the record is.
+      narrower_than:
+        description: The NAMO class is narrower than what the record is.
+
+  NAMOMappingRelationEnum:
+    description: >-
+      How a NAMHub schema element relates to a NAMO class in the mapping
+      registry. The five SKOS matches are admitted and owl:equivalentClass is
+      not (KG-R-07). no_mapping records, with its rationale, that NAMO has no
+      class for the element.
+    permissible_values:
+      "skos:exactMatch":
+        description: Same kind; used only after the NAMO expert's review or when the two definitions say the same.
+        meaning: skos:exactMatch
+      "skos:closeMatch":
+        description: Close, with a recorded difference in extension.
+        meaning: skos:closeMatch
+      "skos:broadMatch":
+        description: The NAMO class is broader than the NAMHub element.
+        meaning: skos:broadMatch
+      "skos:narrowMatch":
+        description: The NAMO class is narrower than the NAMHub element.
+        meaning: skos:narrowMatch
+      "skos:relatedMatch":
+        description: Related, not equivalent; any link is made by explicit statements, not by this entry.
+        meaning: skos:relatedMatch
+      no_mapping:
+        description: NAMO has no class for the element; the target is empty and the rationale says why.
+
+  NAMOMappingReviewStateEnum:
+    description: >-
+      The review state of a registry entry. ReviewStateEnum (v1) has no value
+      for a machine proposal, so the registry has its own.
+    permissible_values:
+      machine_proposed:
+        description: Proposed by the builder from the two schemas; no expert has seen it.
+      expert_accepted:
+        description: Accepted by the NAMO expert.
+      expert_amended:
+        description: Accepted by the NAMO expert after a change.
+      expert_rejected:
+        description: Rejected by the NAMO expert.
+
+# ---------------------------------------------------------------------------
+# Classes
+# ---------------------------------------------------------------------------
+classes:
+
+  NAMOPin:
+    description: >-
+      The version of NAMO a reference was made against: the upstream commit
+      and the sha256 of the corrected NAMO schema that the corrected build
+      (specs/namhub_v2/namo_corrected/PATCHES.json) records for namo.yaml.
+    class_uri: ndhcc:NAMOPin
+    attributes:
+      namo_commit:
+        range: string
+        required: true
+        pattern: "^[0-9a-f]{40}$"
+        description: The NAMO upstream commit (40 hex).
+      corrected_build_sha256:
+        range: string
+        required: true
+        pattern: "^[0-9a-f]{64}$"
+        description: The sha256 of the corrected NAMO schema, as PATCHES.json records it for namo.yaml.
+
+  NAMOClassBinding:
+    description: >-
+      The binding of one NAMHub record (a NAM, a model configuration or a model
+      system) to a class of NAMO, by the class's full IRI and the pin of the
+      NAMO build it was made against. It supersedes v1's NAMOBinding for v2.0
+      data (ADR-006); v1's class stays as frozen. It refers to NAMO and
+      imports nothing from it.
+    class_uri: ndhcc:NAMOClassBinding
+    slots:
+      - original_value
+      - asserted_by
+    attributes:
+      subject:
+        range: uriorcurie
+        required: true
+        description: The NAMHub record classified (a NAM, a model configuration or a model system).
+      namo_class:
+        range: uri
+        required: true
+        pattern: "^https://w3id\\.org/monarch-initiative/namo/[A-Za-z]+$"
+        description: The full IRI of the NAMO class, under https://w3id.org/monarch-initiative/namo/. Never a CURIE.
+      namo_pin:
+        range: NAMOPin
+        required: true
+        inlined: true
+        description: The NAMO commit and the corrected build the class was checked against.
+      relation:
+        range: NAMOBindingRelationEnum
+        required: true
+      assertion_method:
+        description: How the binding was made (for example curator, rule or machine proposal), as the asserter states it.
+      review_state:
+        range: ReviewStateEnum
+      recorded_at:
+        range: datetime
+        description: When the binding was recorded (UTC in the payload).
+
+  NAMHubNAMOMapping:
+    description: >-
+      One entry of the registry that says how a NAMHub schema element (a class,
+      a slot or an enum value) relates to a NAMO class, or that NAMO has none.
+      It is a statement with a relation, a loss note and a rationale, not an
+      equivalence; owl:equivalentClass is never used (KG-R-07). Every entry
+      carries a positive and a negative test, each a reference to a fixture in
+      the registry file.
+    class_uri: ndhcc:NAMHubNAMOMapping
+    attributes:
+      mapping_id:
+        range: string
+        identifier: true
+        required: true
+        description: The identifier of the entry, unique in the registry.
+      version:
+        range: string
+        required: true
+        description: The version of this entry.
+      source_schema:
+        range: uri
+        required: true
+        description: The id of the NAMHub schema module that defines the source element.
+      source_element:
+        range: string
+        required: true
+        description: >-
+          The NAMHub element: a class name or a slot name, or Enum.value for an
+          enum value (for example NAMKindEnum.organoid).
+      target:
+        range: uri
+        pattern: "^https://w3id\\.org/monarch-initiative/namo/[A-Za-z]+$"
+        description: The full IRI of the NAMO class, or empty when the relation is no_mapping.
+      relation:
+        range: NAMOMappingRelationEnum
+        required: true
+      applicability:
+        range: string
+        required: true
+        description: Where the entry applies (what the source element classifies) and where it does not.
+      loss_note:
+        range: string
+        required: true
+        description: What is lost or differs between the two sides under this relation.
+      rationale:
+        range: string
+        required: true
+        description: Why this relation and this target, in the reviewer's terms.
+      review_state:
+        range: NAMOMappingReviewStateEnum
+        required: true
+      positive_test:
+        range: string
+        required: true
+        description: The id of a fixture in the registry file that the registry must admit.
+      negative_test:
+        range: string
+        required: true
+        description: The id of a fixture in the registry file that the registry must refuse.

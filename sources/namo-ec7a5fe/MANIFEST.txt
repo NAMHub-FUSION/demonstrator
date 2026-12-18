@@ -1,0 +1,13 @@
+NAMO collection
+Collected (ET): 20261107T103745-ET
+Repository: https://github.com/monarch-initiative/namo
+Checked-out commit (main): ec7a5fe9e322240eb10f94f5f801976ee914902c
+Published documentation commit (gh-pages): ab6f71ded32bb025d50f67fe1b4a4290e8503d4b
+Published documentation: complete (gh-pages branch checkout)
+GitHub metadata: complete
+
+Scope:
+- Full mirrored Git repository (all 11 branches, no tags) and a main checkout.
+- Published documentation as the gh-pages branch checkout.
+- GitHub release, issue and pull request metadata via gh.
+- External publications, dependencies and off-site links are not downloaded.

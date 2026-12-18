@@ -1,0 +1,111 @@
+{
+ "content_sha256": "a846a3b53796dd80fa15f66c829ba1c31e473baa93634a6d24f1616da2c40d51",
+ "exported_at": "2026-11-03T11:34:32Z",
+ "graphs": {
+  "fusionKG:CHEBI": {
+   "cui_pages": 1,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/CHEBI> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 0,
+   "graph_iri": "https://w3id.org/skos/fusionKG/CHEBI",
+   "label_pages": 14,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/CHEBI> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 662499,
+   "part_sha256": "2d3f1b3d987179e1b62dd8d1eff3bd7025fb6880409a194ae68a9ef43ff11d46"
+  },
+  "fusionKG:CL": {
+   "cui_pages": 1,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/CL> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 0,
+   "graph_iri": "https://w3id.org/skos/fusionKG/CL",
+   "label_pages": 1,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/CL> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 7395,
+   "part_sha256": "9bc0de541becb18e3f68dda3ab036ba30aa380a69269670918394e9a597cc91b"
+  },
+  "fusionKG:CLO": {
+   "cui_pages": 1,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/CLO> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 0,
+   "graph_iri": "https://w3id.org/skos/fusionKG/CLO",
+   "label_pages": 1,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/CLO> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 39084,
+   "part_sha256": "71152253794093fad54df7b06856d0875b90911a789fea9e1ce19224bd298fb9"
+  },
+  "fusionKG:LNC": {
+   "cui_pages": 7,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/LNC> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 302568,
+   "graph_iri": "https://w3id.org/skos/fusionKG/LNC",
+   "label_pages": 15,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/LNC> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 740968,
+   "part_sha256": "14126d060b36d4538d603490daab6848a4e5c1ab7cd8afce45bbdf61f615eadf"
+  },
+  "fusionKG:MONDO": {
+   "cui_pages": 1,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/MONDO> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 21664,
+   "graph_iri": "https://w3id.org/skos/fusionKG/MONDO",
+   "label_pages": 3,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/MONDO> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 131238,
+   "part_sha256": "7d75f500c10b170c22520818042206a432f1625616ecabe990877502ae650626"
+  },
+  "fusionKG:RO": {
+   "cui_pages": 1,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/RO> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 0,
+   "graph_iri": "https://w3id.org/skos/fusionKG/RO",
+   "label_pages": 1,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/RO> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 881,
+   "part_sha256": "70314f99d84456b77f153642770383ca27fc112f9a870c94c55aba8ccf6a122e"
+  },
+  "fusionKG:RXNORM": {
+   "cui_pages": 5,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/RXNORM> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 226378,
+   "graph_iri": "https://w3id.org/skos/fusionKG/RXNORM",
+   "label_pages": 5,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/RXNORM> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 202786,
+   "part_sha256": "1a93be5084b84937f71e83be07fd56b8adab4ff417cf1e850c73c43e05164cc7"
+  },
+  "fusionKG:SNOMEDCT_US": {
+   "cui_pages": 12,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/SNOMEDCT_US> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 556809,
+   "graph_iri": "https://w3id.org/skos/fusionKG/SNOMEDCT_US",
+   "label_pages": 21,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/SNOMEDCT_US> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 1022277,
+   "part_sha256": "8f430560d2473f1a41e4af844396b96e68d19dc3ec6520605ee3ee31723d3050"
+  },
+  "fusionKG:UBERON": {
+   "cui_pages": 1,
+   "cui_query": "PREFIX skos: <http://www.w3.org/2004/02/skos/core#>\nSELECT ?concept ?cui WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/UBERON> {\n    ?concept skos:exactMatch ?cui .\n    FILTER(STRSTARTS(STR(?cui), \"https://w3id.org/skos/fusionKG/C\"))\n  }\n} ORDER BY ?concept ?cui LIMIT 50000 OFFSET 0",
+   "cui_rows": 3092,
+   "graph_iri": "https://w3id.org/skos/fusionKG/UBERON",
+   "label_pages": 2,
+   "label_query": "PREFIX skosxl: <http://www.w3.org/2008/05/skos-xl#>\nSELECT ?concept ?labelKind ?form WHERE {\n  GRAPH <https://w3id.org/skos/fusionKG/UBERON> {\n    VALUES ?labelKind { skosxl:prefLabel skosxl:altLabel }\n    ?concept ?labelKind ?l .\n    ?l skosxl:literalForm ?form .\n    FILTER(LANG(?form) = \"\" || LANG(?form) = \"en\")\n  }\n} ORDER BY ?l ?concept ?labelKind ?form LIMIT 50000 OFFSET 0",
+   "label_rows": 55837,
+   "part_sha256": "04cbd6c16128215e07653c7e5e239826a032b539b2695eb7abfa9af1aeaa4ba0"
+  }
+ },
+ "kg_statement_count": 139888061,
+ "kind": "kg_label_snapshot_manifest",
+ "languages": [
+  "en",
+  "untagged"
+ ],
+ "page_retries": 1,
+ "page_size": 50000,
+ "page_timeout_s": 120,
+ "repository": "fusion-umls",
+ "snapshot_file": "kg_label_snapshot.tsv.gz",
+ "snapshot_rows": 3973476,
+ "snapshot_sha256": "a7a562a6d38839f88331d5a3b6a80f4ed90f8759db003cf58ca27ebf1b912f28",
+ "tool": "kg_bind",
+ "tool_version": "1.0.0"
+}

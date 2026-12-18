@@ -1,0 +1,11 @@
+{
+ "Component": "AssayFileRNASeq",
+ "landscapeId": "BWH-Musculoskeletal-003-rnaseq-a",
+ "datasetGroup": "BWH-Musculoskeletal-003-rnaseq",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+ "assay": "RNA-seq",
+ "dataType": "gene expression",
+ "fileFormat": "fastq",
+ "processingLevel": "Level1",
+ "species": "Homo sapiens"
+}

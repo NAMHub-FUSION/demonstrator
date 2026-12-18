@@ -1,0 +1,22 @@
+id: https://w3id.org/ndhcc/linkml/namhub_descriptors_entry
+name: namhub_descriptors_entry
+title: NAMHub LinkML v2.0 with the role-distinct descriptors module (preview entry)
+description: >-
+  Entry schema that reads NAMHub LinkML v2.0 (namhub.yaml, unchanged) together with
+  the role-distinct descriptors module (namhub_descriptors.yaml). It defines no class,
+  slot or enum of its own. Validate the descriptors with
+  linkml-validate -s namhub_descriptors_entry.yaml -C NAMHubDescriptorRelease DESCRIPTORS.yaml.
+version: 2.0.0-dev
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - namhub
+  - namhub_descriptors

@@ -1,0 +1,372 @@
+id: https://w3id.org/ndhcc/linkml/namhub_descriptors
+name: namhub_descriptors
+title: NAMHub v2.0 Level 2 role-distinct descriptors (origin versus modelled, diagnosis versus modelled disease, input versus observed composition, measurement versus technology, data type versus format, planned versus actual)
+description: >-
+  Companion module of NAMHub LinkML v2.0 (unit nams-u-namhub-descriptors,
+  design-verification prototype). It keeps apart descriptors that name the
+  same kind of thing in different roles: the species or anatomy a material
+  came from versus the species or anatomy a model represents; the diagnosis of
+  the donor versus the disease a model represents; the cells or chemicals put
+  into a model versus those an assay observes; what an assay measures versus
+  the technology it uses; a dataset's data type versus its file format; and a
+  planned value versus an observed one. It reuses every role the model already
+  has (Assay technology_type, measurement_type and species; Dataset
+  dataset_category and file_formats; ModelSystem origin_species, tissue and
+  cell_types; Study disease_focus; the NAMO layer's organ_modeled,
+  anatomical_structure_modeled, cell_types, species, species_modeled and
+  phenotype slots; PlanningStateEnum and the planning_state slot) and adds
+  only the roles it lacks. It defines no subclass of any existing class: a
+  subclass of NAMStudy, NAMHubAssay, NAMHubDataset, ModelConfiguration or
+  ControlledValue would make every inlined range of that class polymorphic
+  under linkml-validate (open world, include_range_class_descendants), which
+  changes how existing records validate and what the release checks report
+  (measured 2026-11-09). The added roles therefore live on descriptor records
+  that name the v2 record they describe, and each value is a
+  DescriptorAssertion (a ControlledValue with its planning state and reading
+  provenance, shaped like CountAssertion and DateAssertion). Each new slot
+  names its ontology by the closure-root annotation the NAMO layer uses
+  (namo_closure_roots), its role, its counterpart role, and its NAMO
+  crosswalk; the bindings of the existing slots are recorded on the overlay
+  container. NAMO is not imported (ADR-001). NAMO's StudyDesignEnum,
+  InvestigativeProtocolEnum and SampleProcessingEnum (OBI roots, used by no
+  NAMO slot) are available, not bound, here.
+version: 2.0.0-dev
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - namhub_isa_v2
+  - namhub_model_records
+
+enums:
+
+  DescriptorMatchEnum:
+    description: >-
+      How a descriptor's original label met its ontology. Read beside
+      ResolutionStateEnum, which says whether a concept is bound at all.
+    permissible_values:
+      exact:
+        description: The label (or its landscape value-map key) denotes the bound concept (maps_to).
+      close:
+        description: The concept is near the label or generalises it (close_to or broader only), or the label is a common name of it.
+      unresolved:
+        description: No external concept is bound; the original label stands, possibly beside a locally minted provisional concept.
+
+classes:
+
+  DescriptorAssertion:
+    mixins:
+      - Provenanced
+    description: >-
+      One value in a role-distinct descriptor slot: the controlled value, its
+      planning state (PlanningStateEnum is set per slot value, never per
+      record), how its label met the ontology, and where it was read. Every
+      value is read from a stated fact: a landscape column, or a phrase whose
+      wording names the role (for example "liver organoid" names the modelled
+      anatomy); nothing is inferred beyond that wording. Shaped like
+      CountAssertion and DateAssertion.
+    class_uri: ndhcc:DescriptorAssertion
+    slots:
+      - planning_state
+    slot_usage:
+      planning_state:
+        required: true
+    attributes:
+      value:
+        range: ControlledValue
+        inlined: true
+        required: true
+        description: The controlled value, with its original label and its bound concept.
+      match:
+        range: DescriptorMatchEnum
+        required: true
+        description: exact, close or unresolved.
+      source_spans:
+        multivalued: true
+        description: The text spans the value was read from (whitespace collapsed), when the source is free text.
+      extraction_rule:
+        description: The ids of the reading rules that placed the value in its role.
+
+  OriginDescriptors:
+    mixin: true
+    description: >-
+      Where the material of a model came from: its species, its anatomical
+      site and its donor's diagnosis. NAMO has no slot for any of these.
+    attributes:
+      origin_species:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: NCBITaxon:1
+          descriptor_role: origin species
+          descriptor_counterpart: modelled_species
+          namo_crosswalk: none (NAMO AnimalModel.species is the animal itself, where origin and modelled species coincide)
+        description: >-
+          The species the model's cells or tissue came from (NCBITaxon), as
+          stated (for example "human iPSC-derived"). Counterpart:
+          modelled_species, the species the model represents. Same slot IRI
+          and role as ModelSystem.origin_species, carried at the NAM and
+          configuration level, where no ModelSystem record exists yet.
+      origin_anatomy:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: UBERON:0001062
+          descriptor_role: origin anatomy
+          descriptor_counterpart: modelled_anatomy
+          namo_crosswalk: none
+        description: >-
+          The anatomical site the source material was taken from (UBERON), as
+          stated (for example "liver biopsy donors"). Counterpart:
+          modelled_anatomy. Distinct from ModelSystem.tissue, the tissue a
+          system is composed of.
+      origin_diagnosis:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: MONDO:0000001
+          descriptor_role: donor diagnosis
+          descriptor_counterpart: modelled_disease
+          namo_crosswalk: none
+        description: >-
+          The diagnosis of the patient or donor the material came from
+          (MONDO), as stated (for example "IBD patient biopsies", "MASLD iPSC
+          line panel"). Counterpart: modelled_disease; a model built from a
+          patient's cells need not model that patient's disease.
+
+  ModelledDescriptors:
+    mixin: true
+    description: >-
+      What a model represents: species, anatomy, disease and phenotype, and
+      the cells put into it.
+    attributes:
+      modelled_species:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: NCBITaxon:1
+          descriptor_role: modelled species
+          descriptor_counterpart: origin_species
+          namo_crosswalk: NAMO AnimalModel.species (exact for an animal model); NAMO PBPKModel species_modeled (close)
+        description: >-
+          The species whose biology the model represents (NCBITaxon), as
+          stated (for example "models of the human musculoskeletal system").
+          Counterpart: origin_species. Assay.species (DatasetSpecies) is the
+          species of the data's subject, a third role the landscape form does
+          not split.
+      modelled_anatomy:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: UBERON:0010000
+          descriptor_role: modelled anatomy
+          descriptor_counterpart: origin_anatomy
+          namo_crosswalk: NAMO Organoid and OrganOnChip organ_modeled (closure UBERON:0000062) only when the term falls under organ; otherwise NAMO TissueOnChip anatomical_structure_modeled (UBERON:0010000); never forced into organ_modeled
+        description: >-
+          The organ, tissue or anatomical structure the model represents
+          (UBERON multicellular anatomical structure), as stated (for example
+          "tendon and ligament organoid"). Counterpart: origin_anatomy.
+      modelled_disease:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: MONDO:0000001
+          descriptor_role: modelled disease
+          descriptor_counterpart: origin_diagnosis
+          namo_crosswalk: none (NAMO has no disease slot; DigitalTwinScopeEnum DISEASE is a scope, not a disease)
+        description: >-
+          The disease state the model represents (MONDO), as stated (for
+          example "to model endometriosis", "pancreatitis NAMs"). Counterpart:
+          origin_diagnosis. Distinct from Study.disease_focus, the disease
+          area a study addresses, which a study may address with a healthy
+          model.
+      modelled_phenotypes:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: HP:0000118 MP:0000001
+          descriptor_role: modelled phenotype
+          descriptor_counterpart: NAMO PhenotypeOverlap model_specific_phenotypes and shared_phenotypes (observed results)
+          namo_crosswalk: NAMO PhenotypeOverlap phenotypes are observed results, not targets; related, not equal
+        description: >-
+          The phenotypes the model is built to reproduce (HP or MP), as stated
+          (for example "exhibits ductal pathology"). Counterpart: the
+          phenotypes a concordance result observes (NAMO PhenotypeOverlap).
+      input_cell_types:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: CL:0000000
+          descriptor_role: input composition (cells)
+          descriptor_counterpart: observed_cell_types (AssayDescriptors)
+          namo_crosswalk: NAMO CellularSystem and OrganOnChip cell_types (exact); ModelSystem.cell_types (exact)
+        description: >-
+          The cell types put into the model (CL), as stated (for example
+          "synovial fibroblast co-culture"). Counterpart: observed_cell_types,
+          the cell types an assay reports.
+
+  NAMStudyDescriptors:
+    mixins:
+      - OriginDescriptors
+      - ModelledDescriptors
+    description: The role-distinct model descriptors of one NAMStudy, naming the NAMStudy it describes.
+    class_uri: ndhcc:NAMStudyDescriptors
+    attributes:
+      describes:
+        range: NAMStudy
+        required: true
+        description: The NAMStudy these descriptors describe.
+
+  ModelConfigurationDescriptors:
+    mixins:
+      - OriginDescriptors
+      - ModelledDescriptors
+    description: >-
+      The role-distinct descriptors of one ModelConfiguration. Where the
+      configuration's namo_model carries a crosswalked NAMO slot, the NAMO slot
+      holds the value and the descriptor stays empty (namo_precedence).
+    class_uri: ndhcc:ModelConfigurationDescriptors
+    annotations:
+      namo_precedence: modelled_anatomy, modelled_species and input_cell_types stay empty when the configuration's namo_model states organ_modeled or anatomical_structure_modeled, species or species_modeled, or cell_types; linkml-validate cannot see across the two records, so a check verb refuses it.
+    attributes:
+      describes:
+        range: ModelConfiguration
+        required: true
+        description: The ModelConfiguration these descriptors describe.
+
+  AssayDescriptors:
+    description: >-
+      The composition one NAMHubAssay puts into a model versus what it
+      observes, naming the assay it describes. The assay's own technology_type,
+      measurement_type and species stay on the assay.
+    class_uri: ndhcc:AssayDescriptors
+    attributes:
+      describes:
+        range: NAMHubAssay
+        required: true
+        description: The NAMHubAssay these descriptors describe.
+      observed_cell_types:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: CL:0000000
+          descriptor_role: observed composition (cells)
+          descriptor_counterpart: input_cell_types
+          namo_crosswalk: NAMO CellTypeCoverage and CellTypeProportion cell types (results; related, not equal)
+        description: >-
+          The cell types the assay reports on (CL), as stated (for example
+          "relative abundance of monocyte, fibroblast and epithelial
+          populations"). Counterpart: input_cell_types of the model.
+      input_chemical_entities:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: CHEBI:24431
+          descriptor_role: input composition (chemicals)
+          descriptor_counterpart: observed_chemical_entities
+          namo_crosswalk: NAMO DoseResponseSimilarity compound_tested (a string inside a result; related)
+        description: >-
+          The chemicals the assay exposes the model to (ChEBI), as stated (for
+          example "exposed to lead, mercury"). Counterpart:
+          observed_chemical_entities.
+      observed_chemical_entities:
+        range: DescriptorAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          namo_closure_roots: CHEBI:24431
+          descriptor_role: observed composition (chemicals)
+          descriptor_counterpart: input_chemical_entities
+          namo_crosswalk: none
+        description: >-
+          The chemical analytes the assay measures (ChEBI), as stated (for
+          example "urea secretion"). Counterpart: input_chemical_entities.
+
+  NAMHubDescriptorRelease:
+    tree_root: true
+    description: >-
+      The descriptor overlay of one v2 release. assays and datasets hold, for
+      each v2 Assay and Dataset that states one, the record's identity and
+      required fields as the release has them and its existing role slots
+      filled (technology_type, measurement_type and species; dataset_category
+      and file_formats); the descriptor lists hold the added roles. Records
+      that state nothing are absent.
+    class_uri: ndhcc:NAMHubDescriptorRelease
+    attributes:
+      id:
+        identifier: true
+        range: uriorcurie
+      describes_release:
+        range: uriorcurie
+        required: true
+        description: The NAMHubRelease id whose records this overlay describes.
+      assays:
+        range: NAMHubAssay
+        description: The release's assays with their existing role slots filled where the landscape states them.
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          technology_type_closure_roots: OBI:0000070 EFO:0000001
+          technology_type_counterpart: measurement_type (what is measured versus the technology used)
+          measurement_type_closure_roots: OBI:0000070 EFO:0000001
+          measurement_type_counterpart: technology_type
+          species_closure_roots: NCBITaxon:1
+          species_counterpart: origin_species and modelled_species on NAMStudyDescriptors (the form does not say which DatasetSpecies is)
+      datasets:
+        range: NAMHubDataset
+        description: The release's datasets with their data type and file formats filled where the landscape states them.
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        annotations:
+          dataset_category_closure_roots: edam:topic_0003 edam:data_0006
+          dataset_category_counterpart: file_formats (what kind of data versus how it is serialised)
+          file_formats_closure_roots: edam:format_1915
+          file_formats_counterpart: dataset_category
+      nam_study_descriptors:
+        range: NAMStudyDescriptors
+        description: The role-distinct model descriptors of the release's NAM studies.
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      assay_descriptors:
+        range: AssayDescriptors
+        description: The input versus observed composition of the release's assays.
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      model_configuration_descriptors:
+        range: ModelConfigurationDescriptors
+        description: The role-distinct descriptors of the release's model configurations.
+        multivalued: true
+        inlined: true
+        inlined_as_list: true

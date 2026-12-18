@@ -1,0 +1,198 @@
+{
+  "unit": "nams-u-namo-corrected-build",
+  "design_version": "1.0",
+  "source": {
+    "repo_path": "references/namhub-v2/namo-ec7a5fe/namo.yaml",
+    "upstream_path": "src/namo/schema/namo.yaml",
+    "upstream_commit": "ec7a5fe9e322240eb10f94f5f801976ee914902c",
+    "sha256": "8108f2bdebf681214530a1f9581cc1a7e6a0075d77afe9efb97b525633e1f596",
+    "bytes": 70192
+  },
+  "patches": [
+    {
+      "id": "P-01",
+      "enum": "SpeciesEnum",
+      "line": 1568,
+      "before": "permissible_values:",
+      "after": "reachable_from:",
+      "reason": "LinkML expects reachable_from here. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of SpeciesEnum."
+    },
+    {
+      "id": "P-02",
+      "enum": "OrganEnum",
+      "line": 1576,
+      "before": "permissible_values:",
+      "after": "reachable_from:",
+      "reason": "LinkML expects reachable_from here. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of OrganEnum."
+    },
+    {
+      "id": "P-03",
+      "enum": "AnatomicalStructureEnum",
+      "line": 1589,
+      "before": "permissible_values:",
+      "after": "reachable_from:",
+      "reason": "LinkML expects reachable_from here. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of AnatomicalStructureEnum."
+    },
+    {
+      "id": "P-04",
+      "enum": "CellTypeEnum",
+      "line": 1598,
+      "before": "permissible_values:",
+      "after": "reachable_from:",
+      "reason": "LinkML expects reachable_from here. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of CellTypeEnum."
+    },
+    {
+      "id": "P-05",
+      "enum": "LifeStageEnum",
+      "line": 1613,
+      "before": "- permissible_values:",
+      "after": "- reachable_from:",
+      "reason": "LinkML expects reachable_from in this include item. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of the anonymous enum expression of LifeStageEnum."
+    },
+    {
+      "id": "P-06",
+      "enum": "LifeStageEnum",
+      "line": 1619,
+      "before": "- permissible_values:",
+      "after": "- reachable_from:",
+      "reason": "LinkML expects reachable_from in this include item. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of the anonymous enum expression of LifeStageEnum."
+    },
+    {
+      "id": "P-07",
+      "enum": "LifeStageEnum",
+      "line": 1625,
+      "before": "- permissible_values:",
+      "after": "- reachable_from:",
+      "reason": "LinkML expects reachable_from in this include item. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of the anonymous enum expression of LifeStageEnum."
+    },
+    {
+      "id": "P-08",
+      "enum": "PhenotypeEnum",
+      "line": 1637,
+      "before": "- permissible_values:",
+      "after": "- reachable_from:",
+      "reason": "LinkML expects reachable_from in this include item. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of the anonymous enum expression of PhenotypeEnum."
+    },
+    {
+      "id": "P-09",
+      "enum": "PhenotypeEnum",
+      "line": 1643,
+      "before": "- permissible_values:",
+      "after": "- reachable_from:",
+      "reason": "LinkML expects reachable_from in this include item. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of the anonymous enum expression of PhenotypeEnum."
+    },
+    {
+      "id": "P-10",
+      "enum": "StudyDesignEnum",
+      "line": 1666,
+      "before": "permissible_values:",
+      "after": "reachable_from:",
+      "reason": "LinkML expects reachable_from here. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of StudyDesignEnum."
+    },
+    {
+      "id": "P-11",
+      "enum": "InvestigativeProtocolEnum",
+      "line": 1674,
+      "before": "permissible_values:",
+      "after": "reachable_from:",
+      "reason": "LinkML expects reachable_from here. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of InvestigativeProtocolEnum."
+    },
+    {
+      "id": "P-12",
+      "enum": "SampleProcessingEnum",
+      "line": 1682,
+      "before": "permissible_values:",
+      "after": "reachable_from:",
+      "reason": "LinkML expects reachable_from here. Under permissible_values the keys source_nodes, is_direct and relationship_types become literal permissible values of SampleProcessingEnum."
+    }
+  ],
+  "tooling": {
+    "linkml": "1.9.4",
+    "linkml-runtime": "1.9.5",
+    "rdflib": "7.6.0"
+  },
+  "schema_view": {
+    "classes": 56,
+    "enums": 33
+  },
+  "owl_serialisation": "gen-owl output re-serialised as Turtle with sorted prefixes and canonical blank-node labels (rdflib to_canonical_graph); isomorphic to the generator output",
+  "generator_notes": {
+    "gen-owl": [
+      {
+        "message": "Ambiguous attribute: adjusted_p_value https://w3id.org/monarch-initiative/namo/adjusted_p_value",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: cell_source https://w3id.org/monarch-initiative/namo/cell_source",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: cell_type https://w3id.org/monarch-initiative/namo/cell_type",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: cell_type_coverage https://w3id.org/monarch-initiative/namo/cell_type_coverage",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: cell_types https://w3id.org/monarch-initiative/namo/cell_types",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: correlation_coefficient https://w3id.org/monarch-initiative/namo/correlation_coefficient",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: enrichment_score https://w3id.org/monarch-initiative/namo/enrichment_score",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: functional_parity https://w3id.org/monarch-initiative/namo/functional_parity",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: methodology https://w3id.org/monarch-initiative/namo/methodology",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: molecular_similarity https://w3id.org/monarch-initiative/namo/molecular_similarity",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: organ_modeled https://w3id.org/monarch-initiative/namo/organ_modeled",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: p_value https://w3id.org/monarch-initiative/namo/p_value",
+        "count": 3
+      },
+      {
+        "message": "Ambiguous attribute: pathway_concordance https://w3id.org/monarch-initiative/namo/pathway_concordance",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: phenotype_overlap https://w3id.org/monarch-initiative/namo/phenotype_overlap",
+        "count": 2
+      },
+      {
+        "message": "Ambiguous attribute: reproducibility https://w3id.org/monarch-initiative/namo/reproducibility",
+        "count": 2
+      }
+    ],
+    "gen-json-schema": []
+  },
+  "outputs": {
+    "namo.yaml": {
+      "sha256": "5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb",
+      "bytes": 70144
+    },
+    "namo.owl.ttl": {
+      "sha256": "d9c6340f14ae45a6cbeb00445efa324c624774d68aad662e21dce83362ae7326",
+      "bytes": 187275
+    },
+    "namo.schema.json": {
+      "sha256": "643b82082b66497586a6268a6981a510c1223c6698d3051640a3d7e7ac5846a9",
+      "bytes": 146650
+    }
+  }
+}

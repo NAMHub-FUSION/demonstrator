@@ -1,0 +1,105 @@
+# Landscape controlled-value resolution table, Wave 1 round 1.
+# Every IRI below was resolved to its label through OLS4 on 2026-10-29 13:21 ET
+# unless the entry says otherwise. Provisional entries name a locally minted
+# concept under ndhccc: (https://w3id.org/ndhcc/concept/) with concept_status
+# provisional; gap entries bind nothing. resolution_method for every row is
+# "curated table wave1r1".
+#
+# Keys per entry: canonical_label, maps_to, broader, close_to, target_scheme,
+# resolution_state (resolved | provisional | gap), note.
+
+DatasetAssay:
+  Massspectrometry: {canonical_label: mass spectrometry assay, maps_to: "obo:OBI_0000470", target_scheme: OBI, resolution_state: resolved}
+  ELISA: {canonical_label: enzyme-linked immunosorbent assay, maps_to: "obo:OBI_0000661", target_scheme: OBI, resolution_state: resolved}
+  Single-cellRNA-seq: {canonical_label: single-cell RNA sequencing, maps_to: "EFO:0008913", broader: "obo:OBI_0001271", target_scheme: EFO, resolution_state: resolved}
+  Highcontentscreen: {canonical_label: high content screen, maps_to: "EFO:0007550", broader: "obo:OBI_0000070", target_scheme: EFO, resolution_state: resolved}
+  RNA-seq: {canonical_label: RNA-seq assay, maps_to: "obo:OBI_0001271", target_scheme: OBI, resolution_state: resolved}
+  Single-nucleusRNA-seq: {canonical_label: single nucleus RNA sequencing, maps_to: "EFO:0009809", broader: "obo:OBI_0001271", target_scheme: EFO, resolution_state: resolved}
+  Multi-electrodearray: {canonical_label: multi-electrode array recording, close_to: "ndhccc:multi-electrode-array-recording", broader: "obo:OBI_0000070", target_scheme: ndhccc, resolution_state: provisional, note: No OBI or EFO term found offline; provisional concept minted in the gap area.}
+  Cellviabilityassay: {canonical_label: cell viability assay, close_to: "ndhccc:cell-viability-assay", broader: "obo:OBI_0000070", target_scheme: ndhccc, resolution_state: provisional, note: OBI_0001977 resolves to cytometry assay (wrong); the OBI cell viability term is CANNOT_TELL offline.}
+  Clinicaldata: {canonical_label: Clinical Data, maps_to: "obo:NCIT_C15783", broader: "obo:IAO_0000100", target_scheme: NCIT, resolution_state: resolved, note: The label names a data kind, not an assay; the Assay technology type is a data collection.}
+  Flowcytometry: {canonical_label: flow cytometry assay, maps_to: "obo:OBI_0000916", target_scheme: OBI, resolution_state: resolved}
+  Immunofluorescence: {canonical_label: immunofluorescence assay, broader: "obo:OBI_0001632", close_to: "obo:OBI_0002119", target_scheme: OBI, resolution_state: resolved, note: Bound by broader (immuno staining assay) and close_to (microscopy assay); no exact OBI term verified.}
+  Unknown: {canonical_label: null, resolution_state: gap, note: The submitter wrote Unknown; nothing is bound.}
+  Smallmoleculelibraryscreen: {canonical_label: small molecule library screen, close_to: "ndhccc:small-molecule-library-screen", broader: "EFO:0007550", target_scheme: ndhccc, resolution_state: provisional, note: BAO screening terms not verifiable offline (BAO purl did not resolve on OLS4).}
+  SinglecellATAC-seq: {canonical_label: scATAC-seq, maps_to: "EFO:0010891", broader: "obo:OBI_0002039", target_scheme: EFO, resolution_state: resolved}
+  3Dconfocalimaging: {canonical_label: confocal fluorescence microscopy assay, maps_to: "obo:CHMO_0000089", broader: "obo:OBI_0000185", target_scheme: CHMO, resolution_state: resolved}
+  Liquidchromatography/massspectrometry: {canonical_label: liquid chromatography mass spectrometry assay, maps_to: "obo:OBI_0003097", broader: "obo:OBI_0000470", target_scheme: OBI, resolution_state: resolved}
+  Spatialtranscriptomics: {canonical_label: spatial transcriptomics, maps_to: "EFO:0008994", target_scheme: EFO, resolution_state: resolved}
+  Atomicforcemicroscopy: {canonical_label: atomic force microscopy, maps_to: "obo:CHMO_0000113", broader: "obo:OBI_0002119", target_scheme: CHMO, resolution_state: resolved}
+  Fluorescencemicroscopyassay: {canonical_label: fluorescence microscopy, maps_to: "obo:CHMO_0000087", broader: "obo:OBI_0000185", target_scheme: CHMO, resolution_state: resolved}
+  Immunohistochemistry: {canonical_label: immunohistochemistry, maps_to: "obo:OBI_0001986", target_scheme: OBI, resolution_state: resolved}
+  ATAC-seq: {canonical_label: assay for transposase-accessible chromatin using sequencing, maps_to: "obo:OBI_0002039", target_scheme: OBI, resolution_state: resolved}
+  InsilicoModel: {canonical_label: in silico model, close_to: "ndhccc:in-silico-model", broader: "edam:data_0950", target_scheme: ndhccc, resolution_state: provisional, note: OBI_0000304 did not resolve on OLS4; provisional concept, broader EDAM Mathematical model.}
+  Insilicosynthesis: {canonical_label: in silico synthesis, close_to: "ndhccc:in-silico-synthesis", broader: "obo:OBI_0200000", target_scheme: ndhccc, resolution_state: provisional, note: The most frequent assay label (20 rows) has no external term; provisional concept, broader OBI data transformation.}
+  PharmocokineticADMEassay: {canonical_label: pharmacokinetic ADME assay, close_to: "ndhccc:pharmacokinetic-adme-assay", broader: "obo:OBI_0000070", target_scheme: ndhccc, resolution_state: provisional, note: Submitted spelling kept in original_label.}
+  Confocalmicroscopy: {canonical_label: confocal fluorescence microscopy assay, maps_to: "obo:CHMO_0000089", broader: "obo:OBI_0000185", target_scheme: CHMO, resolution_state: resolved}
+  Histology: {canonical_label: histology, maps_to: "obo:OBI_0600020", target_scheme: OBI, resolution_state: resolved}
+  Liveimaging: {canonical_label: live cell imaging, close_to: "ndhccc:live-cell-imaging", broader: "obo:OBI_0000185", target_scheme: ndhccc, resolution_state: provisional}
+
+DatasetCategory:
+  Geneexpression: {canonical_label: Gene expression, maps_to: "edam:topic_0203", target_scheme: EDAM, resolution_state: resolved}
+  Image: {canonical_label: Image, maps_to: "edam:data_2968", target_scheme: EDAM, resolution_state: resolved}
+  Drugscreen: {canonical_label: drug screen data, close_to: "ndhccc:drug-screen-data", broader: "edam:topic_3336", target_scheme: ndhccc, resolution_state: provisional}
+  Proteomics: {canonical_label: Proteomics, maps_to: "edam:topic_0121", target_scheme: EDAM, resolution_state: resolved}
+  Immunoassay: {canonical_label: immunoassay data, close_to: "ndhccc:immunoassay-data", broader: "obo:OBI_0001632", target_scheme: ndhccc, resolution_state: provisional}
+  Cellularphysiology: {canonical_label: cellular physiology data, close_to: "ndhccc:cellular-physiology-data", broader: "edam:topic_2229", target_scheme: ndhccc, resolution_state: provisional}
+  Network: {canonical_label: Pathway or network, close_to: "edam:data_2600", target_scheme: EDAM, resolution_state: resolved, note: close_to because the submitter's Network includes regulatory and interaction networks beyond pathways.}
+  Chromatinactivity: {canonical_label: chromatin accessibility data, close_to: "ndhccc:chromatin-accessibility-data", broader: "edam:topic_3173", target_scheme: ndhccc, resolution_state: provisional}
+  Metabolomics: {canonical_label: Metabolomics, maps_to: "edam:topic_3172", target_scheme: EDAM, resolution_state: resolved}
+  Clinical: {canonical_label: Clinical Data, maps_to: "obo:NCIT_C15783", target_scheme: NCIT, resolution_state: resolved}
+  Report: {canonical_label: Report, maps_to: "edam:data_2048", target_scheme: EDAM, resolution_state: resolved}
+  Electrophysiology: {canonical_label: electrophysiology data, close_to: "ndhccc:electrophysiology-data", broader: "edam:topic_3300", target_scheme: ndhccc, resolution_state: provisional}
+  Textdata: {canonical_label: Text data, maps_to: "edam:data_2526", target_scheme: EDAM, resolution_state: resolved}
+  Morphologyparameter: {canonical_label: morphology, broader: "obo:PATO_0000051", target_scheme: PATO, resolution_state: resolved, note: Bound by broader only; the parameter is a measurement of a PATO morphology quality.}
+  Characteristic: {canonical_label: null, resolution_state: gap, note: Too generic to bind; the row's description carries the meaning (biomaterial characterisation).}
+  Dataindex: {canonical_label: Data index, maps_to: "edam:data_0955", target_scheme: EDAM, resolution_state: resolved}
+  Model: {canonical_label: Mathematical model, close_to: "edam:data_0950", target_scheme: EDAM, resolution_state: resolved}
+  Pharmacokinetics: {canonical_label: pharmacokinetic data, close_to: "ndhccc:pharmacokinetic-data", broader: "edam:topic_0202", target_scheme: ndhccc, resolution_state: provisional}
+  Quantifiedgeneexpression: {canonical_label: Gene expression, broader: "edam:topic_0203", target_scheme: EDAM, resolution_state: resolved, note: Bound by broader; the quantified-expression data concept in EDAM (data_3111 is microarray-specific) does not fit.}
+  Massspectrometrydata: {canonical_label: Mass spectrometry data, maps_to: "edam:data_2536", target_scheme: EDAM, resolution_state: resolved}
+
+DatasetFileFormats:
+  Csv: {canonical_label: CSV, maps_to: "edam:format_3752", target_scheme: EDAM, resolution_state: resolved}
+  Zip: {canonical_label: ZIP format, maps_to: "edam:format_3987", target_scheme: EDAM, resolution_state: resolved}
+  Dockerimage: {canonical_label: Docker image, close_to: "ndhccc:format-docker-image", target_scheme: ndhccc, resolution_state: provisional, note: Not a file format in EDAM; it is a Container in the schema.}
+  GithubRepo: {canonical_label: GitHub repository, close_to: "ndhccc:format-github-repository", target_scheme: ndhccc, resolution_state: provisional, note: A Software repository_url, not a file format.}
+  Fastq: {canonical_label: FASTQ, maps_to: "edam:format_1930", target_scheme: EDAM, resolution_state: resolved}
+  Hdf5: {canonical_label: HDF5, maps_to: "edam:format_3590", target_scheme: EDAM, resolution_state: resolved}
+  H5: {canonical_label: HDF5, maps_to: "edam:format_3590", target_scheme: EDAM, resolution_state: resolved}
+  Ome-tiff: {canonical_label: OME-TIFF, maps_to: "edam:format_3727", target_scheme: EDAM, resolution_state: resolved}
+  MzML: {canonical_label: mzML, maps_to: "edam:format_3244", target_scheme: EDAM, resolution_state: resolved}
+  Excel: {canonical_label: xlsx, close_to: "edam:format_3620", target_scheme: EDAM, resolution_state: resolved, note: close_to because Excel may mean xls or xlsx.}
+  Rscript: {canonical_label: R script, maps_to: "edam:format_3999", target_scheme: EDAM, resolution_state: resolved}
+  Prism: {canonical_label: GraphPad Prism file, close_to: "ndhccc:format-graphpad-prism", target_scheme: ndhccc, resolution_state: provisional}
+  Fcs: {canonical_label: FCS, close_to: "ndhccc:format-fcs", target_scheme: ndhccc, resolution_state: provisional, note: The EDAM FCS format identifier is CANNOT_TELL offline (format_3591 is TIFF).}
+  Json: {canonical_label: JSON, maps_to: "edam:format_3464", target_scheme: EDAM, resolution_state: resolved}
+  NWB: {canonical_label: Neurodata Without Borders, close_to: "ndhccc:format-nwb", broader: "edam:format_3590", target_scheme: ndhccc, resolution_state: provisional, note: NWB files are HDF5; the EDAM NWB identifier is CANNOT_TELL offline.}
+  Tif: {canonical_label: TIFF, maps_to: "edam:format_3591", target_scheme: EDAM, resolution_state: resolved}
+  Pythonscript: {canonical_label: Python script, maps_to: "edam:format_3996", target_scheme: EDAM, resolution_state: resolved}
+  Bam: {canonical_label: BAM, maps_to: "edam:format_2572", target_scheme: EDAM, resolution_state: resolved}
+  Bed: {canonical_label: BED, maps_to: "edam:format_3003", target_scheme: EDAM, resolution_state: resolved}
+  Tsv: {canonical_label: TSV, maps_to: "edam:format_3475", target_scheme: EDAM, resolution_state: resolved}
+  Cram: {canonical_label: CRAM, maps_to: "edam:format_3462", target_scheme: EDAM, resolution_state: resolved}
+  Vcf: {canonical_label: VCF, maps_to: "edam:format_3016", target_scheme: EDAM, resolution_state: resolved}
+  Pdf: {canonical_label: PDF, maps_to: "edam:format_3508", target_scheme: EDAM, resolution_state: resolved}
+  Png: {canonical_label: PNG, maps_to: "edam:format_3603", target_scheme: EDAM, resolution_state: resolved}
+  BednarrowPeak: {canonical_label: ENCODE narrow peak format, maps_to: "edam:format_3613", target_scheme: EDAM, resolution_state: resolved}
+  Tar: {canonical_label: TAR format, maps_to: "edam:format_3981", target_scheme: EDAM, resolution_state: resolved}
+  Txt: {canonical_label: plain text format (unformatted), maps_to: "edam:format_1964", target_scheme: EDAM, resolution_state: resolved}
+  Mtx: {canonical_label: MTX, maps_to: "edam:format_3916", target_scheme: EDAM, resolution_state: resolved}
+
+DatasetSpecies:
+  Homosapiens: {canonical_label: Homo sapiens, maps_to: "obo:NCBITaxon_9606", target_scheme: NCBITaxon, resolution_state: resolved}
+  Musmusculus: {canonical_label: Mus musculus, maps_to: "obo:NCBITaxon_10090", target_scheme: NCBITaxon, resolution_state: resolved}
+
+# ApplicableStandards is matched by prefix rule in the builder: blank and TBD
+# are gaps (no standard supplied); named standards resolve to these entries.
+ApplicableStandards:
+  NWB: {canonical_label: Neurodata Without Borders standard, close_to: "ndhccc:standard-nwb", target_scheme: ndhccc, resolution_state: provisional}
+  OME: {canonical_label: Open Microscopy Environment data model, close_to: "ndhccc:standard-ome", target_scheme: ndhccc, resolution_state: provisional}
+  PNG/TIFF: {canonical_label: PNG or TIFF image files, close_to: "edam:format_3591", target_scheme: EDAM, resolution_state: resolved, note: A format statement, not a standard.}
+  PSI: {canonical_label: HUPO Proteomics Standards Initiative formats, close_to: "ndhccc:standard-hupo-psi", target_scheme: ndhccc, resolution_state: provisional}
+  MoTrPAC: {canonical_label: MoTrPAC data standards, close_to: "ndhccc:standard-motrpac", target_scheme: ndhccc, resolution_state: provisional}
+  SingleCellBestPractices: {canonical_label: Single Cell Best Practices Consortium, close_to: "ndhccc:standard-single-cell-best-practices", target_scheme: ndhccc, resolution_state: provisional}
+  PendingNAMHub: {canonical_label: null, resolution_state: gap, note: Pending NAMHub guidance; the expected-metadata sentence is kept verbatim as the original label.}

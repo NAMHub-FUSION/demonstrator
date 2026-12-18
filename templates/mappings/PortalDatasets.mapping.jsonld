@@ -1,0 +1,2800 @@
+{
+ "@context": {
+  "namhub": "https://w3id.org/ndhcc/linkml/",
+  "namo": "https://w3id.org/monarch-initiative/namo/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "fusionLabel": {
+   "@id": "skos:altLabel"
+  }
+ },
+ "sage_model": {
+  "model": "nam-hub-models",
+  "version": "3.2.0",
+  "class": "Datasets"
+ },
+ "layer": "catalogue",
+ "curator_class": "Datasets",
+ "fields": [
+  {
+   "field": "dataset_id",
+   "value_source": "curator",
+   "curator_slot": "dataset_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/synapse_bindings",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "title",
+   "value_source": "curator",
+   "curator_slot": "title",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/title",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "description",
+   "value_source": "curator",
+   "curator_slot": "description",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/description",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "study_id",
+   "value_source": "curator",
+   "curator_slot": "study_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/Study",
+    "relation": "skos:exactMatch",
+    "level": "element"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "study_name",
+   "value_source": "curator",
+   "curator_slot": "study_name",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/StudyName",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "assay",
+   "value_source": "curator",
+   "curator_slot": "assay",
+   "curator_range": "AssayEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/technology_type",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "ATAC-seq",
+     "source": "curator",
+     "curator_key": "atac_seq",
+     "term": "http://purl.obolibrary.org/obo/OBI_0002039"
+    },
+    {
+     "label": "CAPP-seq",
+     "source": "curator",
+     "curator_key": "capp_seq",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0008672"
+    },
+    {
+     "label": "CUT&RUN",
+     "source": "curator",
+     "curator_key": "cut_run",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0009973"
+    },
+    {
+     "label": "ChIP-seq",
+     "source": "curator",
+     "curator_key": "chip_seq",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C106049"
+    },
+    {
+     "label": "ERR bisulfite sequencing",
+     "source": "curator",
+     "curator_key": "err_bisulfite_sequencing",
+     "term": null
+    },
+    {
+     "label": "HI-C",
+     "source": "curator",
+     "curator_key": "hi_c",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0007693"
+    },
+    {
+     "label": "ISO-seq",
+     "source": "curator",
+     "curator_key": "iso_seq",
+     "term": null
+    },
+    {
+     "label": "NOMe-seq",
+     "source": "curator",
+     "curator_key": "nome_seq",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C106053"
+    },
+    {
+     "label": "RNA array",
+     "source": "curator",
+     "curator_key": "rna_array",
+     "term": null
+    },
+    {
+     "label": "RNA-seq",
+     "source": "curator",
+     "curator_key": "rna_seq",
+     "term": "http://purl.obolibrary.org/obo/OBI_0001271"
+    },
+    {
+     "label": "SNP array",
+     "source": "curator",
+     "curator_key": "snp_array",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0002703"
+    },
+    {
+     "label": "SaferSeqS",
+     "source": "curator",
+     "curator_key": "safer_seqs",
+     "term": null
+    },
+    {
+     "label": "Sanger sequencing",
+     "source": "curator",
+     "curator_key": "sanger_sequencing",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C19641"
+    },
+    {
+     "label": "T cell receptor repertoire sequencing",
+     "source": "curator",
+     "curator_key": "t_cell_receptor_repertoire_sequencing",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C189102"
+    },
+    {
+     "label": "bisulfite sequencing",
+     "source": "curator",
+     "curator_key": "bisulfite_sequencing",
+     "term": "http://edamontology.org/topic_4061"
+    },
+    {
+     "label": "jumping library",
+     "source": "curator",
+     "curator_key": "jumping_library",
+     "term": null
+    },
+    {
+     "label": "lncRNA-seq",
+     "source": "curator",
+     "curator_key": "lncrna_seq",
+     "term": null
+    },
+    {
+     "label": "methylation array",
+     "source": "curator",
+     "curator_key": "methylation_array",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C182158"
+    },
+    {
+     "label": "miRNA array",
+     "source": "curator",
+     "curator_key": "mirna_array",
+     "term": "http://edamontology.org/topic_3518"
+    },
+    {
+     "label": "miRNA-seq",
+     "source": "curator",
+     "curator_key": "mirna_seq",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C156057"
+    },
+    {
+     "label": "next-generation sequencing",
+     "source": "curator",
+     "curator_key": "next_generation_sequencing",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C101293"
+    },
+    {
+     "label": "next generation targeted sequencing",
+     "source": "curator",
+     "curator_key": "next_generation_targeted_sequencing",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C130177"
+    },
+    {
+     "label": "oxBS-seq",
+     "source": "curator",
+     "curator_key": "oxbs_seq",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0008840"
+    },
+    {
+     "label": "ribo-seq",
+     "source": "curator",
+     "curator_key": "ribo_seq",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0008891"
+    },
+    {
+     "label": "scCGI-seq",
+     "source": "curator",
+     "curator_key": "sccgi_seq",
+     "term": null
+    },
+    {
+     "label": "single cell ATAC-seq",
+     "source": "curator",
+     "curator_key": "single_cell_atac_seq",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0010891"
+    },
+    {
+     "label": "single-cell RNA-seq",
+     "source": "curator",
+     "curator_key": "single_cell_rna_seq",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0008913"
+    },
+    {
+     "label": "single-nucleus RNA-seq",
+     "source": "curator",
+     "curator_key": "single_nucleus_rna_seq",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0009809"
+    },
+    {
+     "label": "single-nucleus ATAC-seq",
+     "source": "curator",
+     "curator_key": "single_nucleus_atac_seq",
+     "term": "http://purl.obolibrary.org/obo/OBI_0002762"
+    },
+    {
+     "label": "spatial transcriptomics",
+     "source": "curator",
+     "curator_key": "spatial_transcriptomics",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0008994"
+    },
+    {
+     "label": "targeted exome sequencing",
+     "source": "curator",
+     "curator_key": "targeted_exome_sequencing",
+     "term": null
+    },
+    {
+     "label": "whole exome sequencing",
+     "source": "curator",
+     "curator_key": "whole_exome_sequencing",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C101295"
+    },
+    {
+     "label": "whole genome sequencing",
+     "source": "curator",
+     "curator_key": "whole_genome_sequencing",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C101294"
+    },
+    {
+     "label": "3D confocal imaging",
+     "source": "curator",
+     "curator_key": "three_d_confocal_imaging",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000089"
+    },
+    {
+     "label": "3D electron microscopy",
+     "source": "curator",
+     "curator_key": "three_d_electron_microscopy",
+     "term": null
+    },
+    {
+     "label": "3D imaging",
+     "source": "curator",
+     "curator_key": "three_d_imaging",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C18485"
+    },
+    {
+     "label": "CODEX",
+     "source": "curator",
+     "curator_key": "codex",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C181931"
+    },
+    {
+     "label": "DNA optical mapping",
+     "source": "curator",
+     "curator_key": "dna_optical_mapping",
+     "term": null
+    },
+    {
+     "label": "Fluorescence In Situ Hybridization",
+     "source": "curator",
+     "curator_key": "fluorescence_in_situ_hybridization",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17563"
+    },
+    {
+     "label": "Magnetization-Prepared Rapid Gradient Echo MRI",
+     "source": "curator",
+     "curator_key": "magnetization_prepared_rapid_gradient_echo_mri",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C118462"
+    },
+    {
+     "label": "SUSHI",
+     "source": "curator",
+     "curator_key": "sushi",
+     "term": null
+    },
+    {
+     "label": "atomic force microscopy",
+     "source": "curator",
+     "curator_key": "atomic_force_microscopy",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000113"
+    },
+    {
+     "label": "autoradiography",
+     "source": "curator",
+     "curator_key": "autoradiography",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C16314"
+    },
+    {
+     "label": "brightfield microscopy",
+     "source": "curator",
+     "curator_key": "brightfield_microscopy",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C19827"
+    },
+    {
+     "label": "calcium imaging",
+     "source": "curator",
+     "curator_key": "calcium_imaging",
+     "term": null
+    },
+    {
+     "label": "live imaging",
+     "source": "curator",
+     "curator_key": "live_imaging",
+     "term": null
+    },
+    {
+     "label": "histology",
+     "source": "curator",
+     "curator_key": "histology",
+     "term": "http://purl.obolibrary.org/obo/OBI_0600020"
+    },
+    {
+     "label": "confocal microscopy",
+     "source": "curator",
+     "curator_key": "confocal_microscopy",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000089"
+    },
+    {
+     "label": "electron microscopy",
+     "source": "curator",
+     "curator_key": "electron_microscopy",
+     "term": "http://edamontology.org/topic_0611"
+    },
+    {
+     "label": "conventional MRI",
+     "source": "curator",
+     "curator_key": "conventional_mri",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C142816"
+    },
+    {
+     "label": "diffusion MRI",
+     "source": "curator",
+     "curator_key": "diffusion_mri",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C20117"
+    },
+    {
+     "label": "fluorescence microscopy assay",
+     "source": "curator",
+     "curator_key": "fluorescence_microscopy_assay",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000087"
+    },
+    {
+     "label": "functional MRI",
+     "source": "curator",
+     "curator_key": "functional_mri",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17958"
+    },
+    {
+     "label": "gel filtration chromatography",
+     "source": "curator",
+     "curator_key": "gel_filtration_chromatography",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C16433"
+    },
+    {
+     "label": "high content screen",
+     "source": "curator",
+     "curator_key": "high_content_screen",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0007550"
+    },
+    {
+     "label": "high frequency ultrasound",
+     "source": "curator",
+     "curator_key": "high_frequency_ultrasound",
+     "term": null
+    },
+    {
+     "label": "immunocytochemistry",
+     "source": "curator",
+     "curator_key": "immunocytochemistry",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17731"
+    },
+    {
+     "label": "immunofluorescence",
+     "source": "curator",
+     "curator_key": "immunofluorescence",
+     "term": null
+    },
+    {
+     "label": "immunohistochemistry",
+     "source": "curator",
+     "curator_key": "immunohistochemistry",
+     "term": "http://purl.obolibrary.org/obo/OBI_0001986"
+    },
+    {
+     "label": "in vivo bioluminescence",
+     "source": "curator",
+     "curator_key": "in_vivo_bioluminescence",
+     "term": null
+    },
+    {
+     "label": "laser speckle imaging",
+     "source": "curator",
+     "curator_key": "laser_speckle_imaging",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C116492"
+    },
+    {
+     "label": "magnetic resonance angiography",
+     "source": "curator",
+     "curator_key": "magnetic_resonance_angiography",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C190557"
+    },
+    {
+     "label": "magnetic resonance spectroscopy",
+     "source": "curator",
+     "curator_key": "magnetic_resonance_spectroscopy",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C16810"
+    },
+    {
+     "label": "optical coherence tomography",
+     "source": "curator",
+     "curator_key": "optical_coherence_tomography",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C20828"
+    },
+    {
+     "label": "optical tomography",
+     "source": "curator",
+     "curator_key": "optical_tomography",
+     "term": null
+    },
+    {
+     "label": "phase-contrast microscopy",
+     "source": "curator",
+     "curator_key": "phase_contrast_microscopy",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C16857"
+    },
+    {
+     "label": "second harmonic generation imaging",
+     "source": "curator",
+     "curator_key": "second_harmonic_generation_imaging",
+     "term": null
+    },
+    {
+     "label": "photograph",
+     "source": "curator",
+     "curator_key": "photograph",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C86035"
+    },
+    {
+     "label": "positron emission tomography",
+     "source": "curator",
+     "curator_key": "positron_emission_tomography",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17007"
+    },
+    {
+     "label": "spatial frequency domain imaging",
+     "source": "curator",
+     "curator_key": "spatial_frequency_domain_imaging",
+     "term": null
+    },
+    {
+     "label": "traction force microscopy",
+     "source": "curator",
+     "curator_key": "traction_force_microscopy",
+     "term": null
+    },
+    {
+     "label": "transcranial doppler ultrasonography",
+     "source": "curator",
+     "curator_key": "transcranial_doppler_ultrasonography",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C122930"
+    },
+    {
+     "label": "western blot",
+     "source": "curator",
+     "curator_key": "western_blot",
+     "term": "http://www.bioassayontology.org/bao#BAO_0002424"
+    },
+    {
+     "label": "FIA-MSMS",
+     "source": "curator",
+     "curator_key": "fia_msms",
+     "term": null
+    },
+    {
+     "label": "FTIR spectroscopy",
+     "source": "curator",
+     "curator_key": "ftir_spectroscopy",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000636"
+    },
+    {
+     "label": "MIB/MS",
+     "source": "curator",
+     "curator_key": "mib_ms",
+     "term": null
+    },
+    {
+     "label": "MudPIT",
+     "source": "curator",
+     "curator_key": "mudpit",
+     "term": null
+    },
+    {
+     "label": "RPPA",
+     "source": "curator",
+     "curator_key": "rppa",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C184797"
+    },
+    {
+     "label": "TMT quantitation",
+     "source": "curator",
+     "curator_key": "tmt_quantitation",
+     "term": null
+    },
+    {
+     "label": "high-performance liquid chromatography/tandem mass spectrometry",
+     "source": "curator",
+     "curator_key": "high_performance_liquid_chromatography_tandem_mass_spectrometry",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C120691"
+    },
+    {
+     "label": "label free mass spectrometry",
+     "source": "curator",
+     "curator_key": "label_free_mass_spectrometry",
+     "term": null
+    },
+    {
+     "label": "liquid chromatography-electrochemical detection",
+     "source": "curator",
+     "curator_key": "liquid_chromatography_electrochemical_detection",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0001746"
+    },
+    {
+     "label": "liquid chromatography/mass spectrometry",
+     "source": "curator",
+     "curator_key": "liquid_chromatography_mass_spectrometry",
+     "term": "http://purl.obolibrary.org/obo/OBI_0003097"
+    },
+    {
+     "label": "liquid chromatography/tandem mass spectrometry",
+     "source": "curator",
+     "curator_key": "liquid_chromatography_tandem_mass_spectrometry",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C122168"
+    },
+    {
+     "label": "mass spectrometry",
+     "source": "curator",
+     "curator_key": "mass_spectrometry",
+     "term": "http://purl.obolibrary.org/obo/OBI_0000470"
+    },
+    {
+     "label": "proximity extension assay",
+     "source": "curator",
+     "curator_key": "proximity_extension_assay",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C221636"
+    },
+    {
+     "label": "SomaScan",
+     "source": "curator",
+     "curator_key": "soma_scan",
+     "term": null
+    },
+    {
+     "label": "ultra high-performance liquid chromatography/tandem mass spectrometry",
+     "source": "curator",
+     "curator_key": "ultra_high_performance_liquid_chromatography_tandem_mass_spectrometry",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C122176"
+    },
+    {
+     "label": "AlgometRx Nociometer",
+     "source": "curator",
+     "curator_key": "algomet_rx_nociometer",
+     "term": null
+    },
+    {
+     "label": "quantitative sensory testing",
+     "source": "curator",
+     "curator_key": "quantitative_sensory_testing",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C155860"
+    },
+    {
+     "label": "Child Behavior Checklist for Ages 1.5-5",
+     "source": "curator",
+     "curator_key": "child_behavior_checklist_for_ages_1_5_5",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C165712"
+    },
+    {
+     "label": "Child Behavior Checklist for Ages 6-18",
+     "source": "curator",
+     "curator_key": "child_behavior_checklist_for_ages_6_18",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C165711"
+    },
+    {
+     "label": "Children's Dermatology Life Quality Index Questionnaire",
+     "source": "curator",
+     "curator_key": "children_s_dermatology_life_quality_index_questionnaire",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C119092"
+    },
+    {
+     "label": "Corsi blocks",
+     "source": "curator",
+     "curator_key": "corsi_blocks",
+     "term": null
+    },
+    {
+     "label": "FACE-Q Appearance-related Distress",
+     "source": "curator",
+     "curator_key": "face_q_appearance_related_distress",
+     "term": null
+    },
+    {
+     "label": "Focus group",
+     "source": "curator",
+     "curator_key": "focus_group",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C154589"
+    },
+    {
+     "label": "Interview",
+     "source": "curator",
+     "curator_key": "interview",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C16751"
+    },
+    {
+     "label": "NIH Toolbox",
+     "source": "curator",
+     "curator_key": "nih_toolbox",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C154482"
+    },
+    {
+     "label": "PROMIS Cognitive Function",
+     "source": "curator",
+     "curator_key": "promis_cognitive_function",
+     "term": null
+    },
+    {
+     "label": "Riccardi and Ablon scales",
+     "source": "curator",
+     "curator_key": "riccardi_and_ablon_scales",
+     "term": null
+    },
+    {
+     "label": "Skindex-16",
+     "source": "curator",
+     "curator_key": "skindex_16",
+     "term": null
+    },
+    {
+     "label": "Social Responsiveness Scale",
+     "source": "curator",
+     "curator_key": "social_responsiveness_scale",
+     "term": null
+    },
+    {
+     "label": "Social Responsiveness Scale Second Edition",
+     "source": "curator",
+     "curator_key": "social_responsiveness_scale_second_edition",
+     "term": null
+    },
+    {
+     "label": "Von Frey test",
+     "source": "curator",
+     "curator_key": "von_frey_test",
+     "term": null
+    },
+    {
+     "label": "actigraphy",
+     "source": "curator",
+     "curator_key": "actigraphy",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C180883"
+    },
+    {
+     "label": "active avoidance learning behavior assay",
+     "source": "curator",
+     "curator_key": "active_avoidance_learning_behavior_assay",
+     "term": null
+    },
+    {
+     "label": "auditory brainstem response",
+     "source": "curator",
+     "curator_key": "auditory_brainstem_response",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C184949"
+    },
+    {
+     "label": "blood chemistry measurement",
+     "source": "curator",
+     "curator_key": "blood_chemistry_measurement",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C47868"
+    },
+    {
+     "label": "body size trait measurement",
+     "source": "curator",
+     "curator_key": "body_size_trait_measurement",
+     "term": null
+    },
+    {
+     "label": "cNF-Skindex",
+     "source": "curator",
+     "curator_key": "cnf_skindex",
+     "term": null
+    },
+    {
+     "label": "clinical data",
+     "source": "curator",
+     "curator_key": "clinical_data",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C15783"
+    },
+    {
+     "label": "cognitive assessment",
+     "source": "curator",
+     "curator_key": "cognitive_assessment",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C62736"
+    },
+    {
+     "label": "contextual conditioning behavior assay",
+     "source": "curator",
+     "curator_key": "contextual_conditioning_behavior_assay",
+     "term": null
+    },
+    {
+     "label": "distortion product otoacoustic emissions",
+     "source": "curator",
+     "curator_key": "distortion_product_otoacoustic_emissions",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C184951"
+    },
+    {
+     "label": "elevated plus maze test",
+     "source": "curator",
+     "curator_key": "elevated_plus_maze_test",
+     "term": null
+    },
+    {
+     "label": "feeding assay",
+     "source": "curator",
+     "curator_key": "feeding_assay",
+     "term": null
+    },
+    {
+     "label": "gait measurement",
+     "source": "curator",
+     "curator_key": "gait_measurement",
+     "term": null
+    },
+    {
+     "label": "genotyping",
+     "source": "curator",
+     "curator_key": "genotyping",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C45447"
+    },
+    {
+     "label": "grip strength",
+     "source": "curator",
+     "curator_key": "grip_strength",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C139210"
+    },
+    {
+     "label": "hand-held dynamometry",
+     "source": "curator",
+     "curator_key": "hand_held_dynamometry",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C186193"
+    },
+    {
+     "label": "metabolic screening",
+     "source": "curator",
+     "curator_key": "metabolic_screening",
+     "term": null
+    },
+    {
+     "label": "n-back task",
+     "source": "curator",
+     "curator_key": "n_back_task",
+     "term": null
+    },
+    {
+     "label": "neuropsychological assessment",
+     "source": "curator",
+     "curator_key": "neuropsychological_assessment",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C165543"
+    },
+    {
+     "label": "novelty response behavior assay",
+     "source": "curator",
+     "curator_key": "novelty_response_behavior_assay",
+     "term": null
+    },
+    {
+     "label": "open field test",
+     "source": "curator",
+     "curator_key": "open_field_test",
+     "term": null
+    },
+    {
+     "label": "optokinetic reflex assay",
+     "source": "curator",
+     "curator_key": "optokinetic_reflex_assay",
+     "term": null
+    },
+    {
+     "label": "pattern electroretinogram",
+     "source": "curator",
+     "curator_key": "pattern_electroretinogram",
+     "term": null
+    },
+    {
+     "label": "polysomnography",
+     "source": "curator",
+     "curator_key": "polysomnography",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C114185"
+    },
+    {
+     "label": "pure tone average",
+     "source": "curator",
+     "curator_key": "pure_tone_average",
+     "term": null
+    },
+    {
+     "label": "questionnaire",
+     "source": "curator",
+     "curator_key": "questionnaire",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17048"
+    },
+    {
+     "label": "rotarod performance test",
+     "source": "curator",
+     "curator_key": "rotarod_performance_test",
+     "term": null
+    },
+    {
+     "label": "scale",
+     "source": "curator",
+     "curator_key": "scale",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C25664"
+    },
+    {
+     "label": "six-minute walk test",
+     "source": "curator",
+     "curator_key": "six_minute_walk_test",
+     "term": null
+    },
+    {
+     "label": "weight",
+     "source": "curator",
+     "curator_key": "weight",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C25208"
+    },
+    {
+     "label": "survival",
+     "source": "curator",
+     "curator_key": "survival",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17177"
+    },
+    {
+     "label": "word recognition score",
+     "source": "curator",
+     "curator_key": "word_recognition_score",
+     "term": null
+    },
+    {
+     "label": "2D AlamarBlue absorbance",
+     "source": "curator",
+     "curator_key": "two_d_alamar_blue_absorbance",
+     "term": null
+    },
+    {
+     "label": "2D AlamarBlue fluorescence",
+     "source": "curator",
+     "curator_key": "two_d_alamar_blue_fluorescence",
+     "term": null
+    },
+    {
+     "label": "3D microtissue viability",
+     "source": "curator",
+     "curator_key": "three_d_microtissue_viability",
+     "term": null
+    },
+    {
+     "label": "ATPase activity assay",
+     "source": "curator",
+     "curator_key": "atpase_activity_assay",
+     "term": null
+    },
+    {
+     "label": "BrdU proliferation assay",
+     "source": "curator",
+     "curator_key": "brdu_proliferation_assay",
+     "term": null
+    },
+    {
+     "label": "ELISA",
+     "source": "curator",
+     "curator_key": "elisa",
+     "term": "http://purl.obolibrary.org/obo/OBI_0000661"
+    },
+    {
+     "label": "EdU proliferation assay",
+     "source": "curator",
+     "curator_key": "edu_proliferation_assay",
+     "term": null
+    },
+    {
+     "label": "FLIPR high-throughput cellular screening",
+     "source": "curator",
+     "curator_key": "flipr_high_throughput_cellular_screening",
+     "term": null
+    },
+    {
+     "label": "HPLC",
+     "source": "curator",
+     "curator_key": "hplc",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C16434"
+    },
+    {
+     "label": "Luminex",
+     "source": "curator",
+     "curator_key": "luminex",
+     "term": "http://www.bioassayontology.org/bao#BAO_0002021"
+    },
+    {
+     "label": "Migration Assay",
+     "source": "curator",
+     "curator_key": "migration_assay",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C19425"
+    },
+    {
+     "label": "STR profile",
+     "source": "curator",
+     "curator_key": "str_profile",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C129889"
+    },
+    {
+     "label": "TIDE",
+     "source": "curator",
+     "curator_key": "tide",
+     "term": null
+    },
+    {
+     "label": "TriKinetics activity monitoring",
+     "source": "curator",
+     "curator_key": "tri_kinetics_activity_monitoring",
+     "term": null
+    },
+    {
+     "label": "array",
+     "source": "curator",
+     "curator_key": "array",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C26358"
+    },
+    {
+     "label": "blue native PAGE",
+     "source": "curator",
+     "curator_key": "blue_native_page",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0002276"
+    },
+    {
+     "label": "SDS-PAGE",
+     "source": "curator",
+     "curator_key": "sds_page",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0010936"
+    },
+    {
+     "label": "bone histomorphometry",
+     "source": "curator",
+     "curator_key": "bone_histomorphometry",
+     "term": null
+    },
+    {
+     "label": "cAMP-Glo Max Assay",
+     "source": "curator",
+     "curator_key": "camp_glo_max_assay",
+     "term": null
+    },
+    {
+     "label": "calcium retention capacity assay",
+     "source": "curator",
+     "curator_key": "calcium_retention_capacity_assay",
+     "term": null
+    },
+    {
+     "label": "cell competition",
+     "source": "curator",
+     "curator_key": "cell_competition",
+     "term": null
+    },
+    {
+     "label": "cell count",
+     "source": "curator",
+     "curator_key": "cell_count",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C48938"
+    },
+    {
+     "label": "cell painting",
+     "source": "curator",
+     "curator_key": "cell_painting",
+     "term": null
+    },
+    {
+     "label": "cell permeability assay",
+     "source": "curator",
+     "curator_key": "cell_permeability_assay",
+     "term": "http://www.bioassayontology.org/bao#BAO_0002778"
+    },
+    {
+     "label": "cell proliferation",
+     "source": "curator",
+     "curator_key": "cell_proliferation",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C18081"
+    },
+    {
+     "label": "cell viability assay",
+     "source": "curator",
+     "curator_key": "cell_viability_assay",
+     "term": null
+    },
+    {
+     "label": "combination library screen",
+     "source": "curator",
+     "curator_key": "combination_library_screen",
+     "term": null
+    },
+    {
+     "label": "combination screen",
+     "source": "curator",
+     "curator_key": "combination_screen",
+     "term": null
+    },
+    {
+     "label": "complex II enzyme activity assay",
+     "source": "curator",
+     "curator_key": "complex_ii_enzyme_activity_assay",
+     "term": null
+    },
+    {
+     "label": "compound screen",
+     "source": "curator",
+     "curator_key": "compound_screen",
+     "term": "http://www.ebi.ac.uk/efo/EFO_0007553"
+    },
+    {
+     "label": "current clamp assay",
+     "source": "curator",
+     "curator_key": "current_clamp_assay",
+     "term": "http://purl.obolibrary.org/obo/OBI_0002185"
+    },
+    {
+     "label": "differential scanning calorimetry",
+     "source": "curator",
+     "curator_key": "differential_scanning_calorimetry",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000684"
+    },
+    {
+     "label": "dynamic light scattering",
+     "source": "curator",
+     "curator_key": "dynamic_light_scattering",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000167"
+    },
+    {
+     "label": "electrochemiluminescence",
+     "source": "curator",
+     "curator_key": "electrochemiluminescence",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C111193"
+    },
+    {
+     "label": "electrophoretic light scattering",
+     "source": "curator",
+     "curator_key": "electrophoretic_light_scattering",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C78868"
+    },
+    {
+     "label": "flow cytometry",
+     "source": "curator",
+     "curator_key": "flow_cytometry",
+     "term": "http://purl.obolibrary.org/obo/OBI_0000916"
+    },
+    {
+     "label": "focus forming assay",
+     "source": "curator",
+     "curator_key": "focus_forming_assay",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C202399"
+    },
+    {
+     "label": "gel permeation chromatography",
+     "source": "curator",
+     "curator_key": "gel_permeation_chromatography",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0001011"
+    },
+    {
+     "label": "immunoassay",
+     "source": "curator",
+     "curator_key": "immunoassay",
+     "term": "http://www.bioassayontology.org/bao#BAO_0000129"
+    },
+    {
+     "label": "in silico synthesis",
+     "source": "curator",
+     "curator_key": "in_silico_synthesis",
+     "term": null
+    },
+    {
+     "label": "in vitro tumorigenesis",
+     "source": "curator",
+     "curator_key": "in_vitro_tumorigenesis",
+     "term": null
+    },
+    {
+     "label": "in vivo PDX viability",
+     "source": "curator",
+     "curator_key": "in_vivo_pdx_viability",
+     "term": null
+    },
+    {
+     "label": "in vivo tumor growth",
+     "source": "curator",
+     "curator_key": "in_vivo_tumor_growth",
+     "term": null
+    },
+    {
+     "label": "light scattering assay",
+     "source": "curator",
+     "curator_key": "light_scattering_assay",
+     "term": null
+    },
+    {
+     "label": "local field potential recording",
+     "source": "curator",
+     "curator_key": "local_field_potential_recording",
+     "term": "http://purl.obolibrary.org/obo/OBI_0002189"
+    },
+    {
+     "label": "long term potentiation assay",
+     "source": "curator",
+     "curator_key": "long_term_potentiation_assay",
+     "term": null
+    },
+    {
+     "label": "massively parallel reporter assay",
+     "source": "curator",
+     "curator_key": "massively_parallel_reporter_assay",
+     "term": "http://purl.obolibrary.org/obo/OBI_0002675"
+    },
+    {
+     "label": "microrheology",
+     "source": "curator",
+     "curator_key": "microrheology",
+     "term": null
+    },
+    {
+     "label": "multi-electrode array",
+     "source": "curator",
+     "curator_key": "multi_electrode_array",
+     "term": null
+    },
+    {
+     "label": "nanoparticle tracking analysis",
+     "source": "curator",
+     "curator_key": "nanoparticle_tracking_analysis",
+     "term": null
+    },
+    {
+     "label": "oscillatory rheology",
+     "source": "curator",
+     "curator_key": "oscillatory_rheology",
+     "term": null
+    },
+    {
+     "label": "oxygen consumption assay",
+     "source": "curator",
+     "curator_key": "oxygen_consumption_assay",
+     "term": null
+    },
+    {
+     "label": "perineurial cell thickness",
+     "source": "curator",
+     "curator_key": "perineurial_cell_thickness",
+     "term": null
+    },
+    {
+     "label": "pharmacokinetic ADME assay",
+     "source": "curator",
+     "curator_key": "pharmacokinetic_adme_assay",
+     "term": null
+    },
+    {
+     "label": "polymerase chain reaction",
+     "source": "curator",
+     "curator_key": "polymerase_chain_reaction",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17003"
+    },
+    {
+     "label": "quantitative PCR",
+     "source": "curator",
+     "curator_key": "quantitative_pcr",
+     "term": "http://www.bioassayontology.org/bao#BAO_0003031"
+    },
+    {
+     "label": "reactive oxygen species assay",
+     "source": "curator",
+     "curator_key": "reactive_oxygen_species_assay",
+     "term": null
+    },
+    {
+     "label": "reporter gene assay",
+     "source": "curator",
+     "curator_key": "reporter_gene_assay",
+     "term": "http://www.bioassayontology.org/bao#BAO_0003006"
+    },
+    {
+     "label": "split-GFP assay",
+     "source": "curator",
+     "curator_key": "split_gfp_assay",
+     "term": null
+    },
+    {
+     "label": "rheometry",
+     "source": "curator",
+     "curator_key": "rheometry",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000915"
+    },
+    {
+     "label": "sandwich ELISA",
+     "source": "curator",
+     "curator_key": "sandwich_elisa",
+     "term": "http://www.bioassayontology.org/bao#BAO_0002421"
+    },
+    {
+     "label": "single molecule drug screen assay",
+     "source": "curator",
+     "curator_key": "single_molecule_drug_screen_assay",
+     "term": null
+    },
+    {
+     "label": "small molecule library screen",
+     "source": "curator",
+     "curator_key": "small_molecule_library_screen",
+     "term": null
+    },
+    {
+     "label": "sorbitol dehydrogenase activity level assay",
+     "source": "curator",
+     "curator_key": "sorbitol_dehydrogenase_activity_level_assay",
+     "term": "http://purl.obolibrary.org/obo/OBI_0003434"
+    },
+    {
+     "label": "static histomorphometry",
+     "source": "curator",
+     "curator_key": "static_histomorphometry",
+     "term": null
+    },
+    {
+     "label": "static light scattering",
+     "source": "curator",
+     "curator_key": "static_light_scattering",
+     "term": "http://purl.obolibrary.org/obo/CHMO_0000180"
+    },
+    {
+     "label": "trans-endothelial electrical resistance",
+     "source": "curator",
+     "curator_key": "trans_endothelial_electrical_resistance",
+     "term": null
+    },
+    {
+     "label": "twin spot assay",
+     "source": "curator",
+     "curator_key": "twin_spot_assay",
+     "term": null
+    },
+    {
+     "label": "whole-cell patch clamp",
+     "source": "curator",
+     "curator_key": "whole_cell_patch_clamp",
+     "term": null
+    },
+    {
+     "label": "Unknown",
+     "source": "curator",
+     "curator_key": "unknown",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "data_type",
+   "value_source": "curator",
+   "curator_slot": "data_type",
+   "curator_range": "DataCategoryEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/dataset_category",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "aligned reads",
+     "source": "curator",
+     "curator_key": "aligned_reads",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C164052"
+    },
+    {
+     "label": "annotated germline variants",
+     "source": "curator",
+     "curator_key": "annotated_germline_variants",
+     "term": null
+    },
+    {
+     "label": "annotated somatic mutation",
+     "source": "curator",
+     "curator_key": "annotated_somatic_mutation",
+     "term": null
+    },
+    {
+     "label": "audio transcript",
+     "source": "curator",
+     "curator_key": "audio_transcript",
+     "term": null
+    },
+    {
+     "label": "behavioral data",
+     "source": "curator",
+     "curator_key": "behavioral_data",
+     "term": null
+    },
+    {
+     "label": "capsid sequence",
+     "source": "curator",
+     "curator_key": "capsid_sequence",
+     "term": null
+    },
+    {
+     "label": "cellular physiology",
+     "source": "curator",
+     "curator_key": "cellular_physiology",
+     "term": null
+    },
+    {
+     "label": "characteristic",
+     "source": "curator",
+     "curator_key": "characteristic",
+     "term": null
+    },
+    {
+     "label": "chromatin activity",
+     "source": "curator",
+     "curator_key": "chromatin_activity",
+     "term": null
+    },
+    {
+     "label": "clinical",
+     "source": "curator",
+     "curator_key": "clinical",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C15783"
+    },
+    {
+     "label": "copy number variants",
+     "source": "curator",
+     "curator_key": "copy_number_variants",
+     "term": null
+    },
+    {
+     "label": "count matrix",
+     "source": "curator",
+     "curator_key": "count_matrix",
+     "term": "http://edamontology.org/data_3917"
+    },
+    {
+     "label": "data index",
+     "source": "curator",
+     "curator_key": "data_index",
+     "term": "http://edamontology.org/data_0955"
+    },
+    {
+     "label": "data sharing plan",
+     "source": "curator",
+     "curator_key": "data_sharing_plan",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C219697"
+    },
+    {
+     "label": "demographics",
+     "source": "curator",
+     "curator_key": "demographics",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C16495"
+    },
+    {
+     "label": "drug combination screen",
+     "source": "curator",
+     "curator_key": "drug_combination_screen",
+     "term": null
+    },
+    {
+     "label": "drug screen",
+     "source": "curator",
+     "curator_key": "drug_screen",
+     "term": null
+    },
+    {
+     "label": "electrophysiology",
+     "source": "curator",
+     "curator_key": "electrophysiology",
+     "term": null
+    },
+    {
+     "label": "epidemiological data",
+     "source": "curator",
+     "curator_key": "epidemiological_data",
+     "term": null
+    },
+    {
+     "label": "gene expression",
+     "source": "curator",
+     "curator_key": "gene_expression",
+     "term": "http://edamontology.org/topic_0203"
+    },
+    {
+     "label": "gene expression matrix",
+     "source": "curator",
+     "curator_key": "gene_expression_matrix",
+     "term": "http://edamontology.org/data_3112"
+    },
+    {
+     "label": "quantified gene expression",
+     "source": "curator",
+     "curator_key": "quantified_gene_expression",
+     "term": null
+    },
+    {
+     "label": "genomic features",
+     "source": "curator",
+     "curator_key": "genomic_features",
+     "term": "http://edamontology.org/data_1276"
+    },
+    {
+     "label": "genomic variants",
+     "source": "curator",
+     "curator_key": "genomic_variants",
+     "term": null
+    },
+    {
+     "label": "germline variants",
+     "source": "curator",
+     "curator_key": "germline_variants",
+     "term": null
+    },
+    {
+     "label": "guide RNA sequence",
+     "source": "curator",
+     "curator_key": "guide_rna_sequence",
+     "term": null
+    },
+    {
+     "label": "image",
+     "source": "curator",
+     "curator_key": "image",
+     "term": "http://edamontology.org/data_2968"
+    },
+    {
+     "label": "immunoassay",
+     "source": "curator",
+     "curator_key": "immunoassay",
+     "term": null
+    },
+    {
+     "label": "isoform expression",
+     "source": "curator",
+     "curator_key": "isoform_expression",
+     "term": null
+    },
+    {
+     "label": "kinomics",
+     "source": "curator",
+     "curator_key": "kinomics",
+     "term": null
+    },
+    {
+     "label": "mask image",
+     "source": "curator",
+     "curator_key": "mask_image",
+     "term": null
+    },
+    {
+     "label": "mass spectrometry data",
+     "source": "curator",
+     "curator_key": "mass_spectrometry_data",
+     "term": "http://edamontology.org/data_2536"
+    },
+    {
+     "label": "metabolomics",
+     "source": "curator",
+     "curator_key": "metabolomics",
+     "term": "http://edamontology.org/topic_3172"
+    },
+    {
+     "label": "model",
+     "source": "curator",
+     "curator_key": "model",
+     "term": null
+    },
+    {
+     "label": "molecular property",
+     "source": "curator",
+     "curator_key": "molecular_property",
+     "term": "http://edamontology.org/data_2087"
+    },
+    {
+     "label": "morphology parameter",
+     "source": "curator",
+     "curator_key": "morphology_parameter",
+     "term": null
+    },
+    {
+     "label": "network",
+     "source": "curator",
+     "curator_key": "network",
+     "term": null
+    },
+    {
+     "label": "nucleic acid sequence record",
+     "source": "curator",
+     "curator_key": "nucleic_acid_sequence_record",
+     "term": "http://edamontology.org/data_2887"
+    },
+    {
+     "label": "over-representation data",
+     "source": "curator",
+     "curator_key": "over_representation_data",
+     "term": "http://edamontology.org/data_3753"
+    },
+    {
+     "label": "particle characterization",
+     "source": "curator",
+     "curator_key": "particle_characterization",
+     "term": null
+    },
+    {
+     "label": "pharmacokinetics",
+     "source": "curator",
+     "curator_key": "pharmacokinetics",
+     "term": null
+    },
+    {
+     "label": "physiology parameter",
+     "source": "curator",
+     "curator_key": "physiology_parameter",
+     "term": "http://edamontology.org/data_3722"
+    },
+    {
+     "label": "plasmid sequence",
+     "source": "curator",
+     "curator_key": "plasmid_sequence",
+     "term": null
+    },
+    {
+     "label": "plot",
+     "source": "curator",
+     "curator_key": "plot",
+     "term": "http://edamontology.org/data_2884"
+    },
+    {
+     "label": "primer sequence",
+     "source": "curator",
+     "curator_key": "primer_sequence",
+     "term": null
+    },
+    {
+     "label": "probe sequence",
+     "source": "curator",
+     "curator_key": "probe_sequence",
+     "term": null
+    },
+    {
+     "label": "promoter sequence",
+     "source": "curator",
+     "curator_key": "promoter_sequence",
+     "term": null
+    },
+    {
+     "label": "protein interaction data",
+     "source": "curator",
+     "curator_key": "protein_interaction_data",
+     "term": "http://edamontology.org/data_0906"
+    },
+    {
+     "label": "protein interaction raw data",
+     "source": "curator",
+     "curator_key": "protein_interaction_raw_data",
+     "term": "http://edamontology.org/data_0905"
+    },
+    {
+     "label": "proteomics",
+     "source": "curator",
+     "curator_key": "proteomics",
+     "term": "http://edamontology.org/topic_0121"
+    },
+    {
+     "label": "raw counts",
+     "source": "curator",
+     "curator_key": "raw_counts",
+     "term": null
+    },
+    {
+     "label": "reference sequence",
+     "source": "curator",
+     "curator_key": "reference_sequence",
+     "term": null
+    },
+    {
+     "label": "report",
+     "source": "curator",
+     "curator_key": "report",
+     "term": "http://edamontology.org/data_2048"
+    },
+    {
+     "label": "somatic variants",
+     "source": "curator",
+     "curator_key": "somatic_variants",
+     "term": null
+    },
+    {
+     "label": "structural variants",
+     "source": "curator",
+     "curator_key": "structural_variants",
+     "term": null
+    },
+    {
+     "label": "survey data",
+     "source": "curator",
+     "curator_key": "survey_data",
+     "term": null
+    },
+    {
+     "label": "text data",
+     "source": "curator",
+     "curator_key": "text_data",
+     "term": "http://edamontology.org/data_2526"
+    },
+    {
+     "label": "volume",
+     "source": "curator",
+     "curator_key": "volume",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C25335"
+    },
+    {
+     "label": "weight",
+     "source": "curator",
+     "curator_key": "weight",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C25208"
+    },
+    {
+     "label": "Unknown",
+     "source": "curator",
+     "curator_key": "unknown",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17998"
+    }
+   ]
+  },
+  {
+   "field": "species",
+   "value_source": "curator",
+   "curator_slot": "species",
+   "curator_range": "SpeciesEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/species",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "Danio rerio",
+     "source": "curator",
+     "curator_key": "danio_rerio",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_7955"
+    },
+    {
+     "label": "Drosophila melanogaster",
+     "source": "curator",
+     "curator_key": "drosophila_melanogaster",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_7227"
+    },
+    {
+     "label": "Gallus gallus",
+     "source": "curator",
+     "curator_key": "gallus_gallus",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9031"
+    },
+    {
+     "label": "Homo sapiens",
+     "source": "curator",
+     "curator_key": "homo_sapiens",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9606"
+    },
+    {
+     "label": "Mus musculus",
+     "source": "curator",
+     "curator_key": "mus_musculus",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_10090"
+    },
+    {
+     "label": "Macaca nemestrina",
+     "source": "curator",
+     "curator_key": "macaca_nemestrina",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9545"
+    },
+    {
+     "label": "Mus musculus (humanized)",
+     "source": "curator",
+     "curator_key": "mus_musculus_humanized",
+     "term": null
+    },
+    {
+     "label": "Oryctolagus cuniculus",
+     "source": "curator",
+     "curator_key": "oryctolagus_cuniculus",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9986"
+    },
+    {
+     "label": "Pan troglodytes",
+     "source": "curator",
+     "curator_key": "pan_troglodytes",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9598"
+    },
+    {
+     "label": "Rattus norvegicus",
+     "source": "curator",
+     "curator_key": "rattus_norvegicus",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_10116"
+    },
+    {
+     "label": "Rhesus macaque",
+     "source": "curator",
+     "curator_key": "rhesus_macaque",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9544"
+    },
+    {
+     "label": "Sus scrofa",
+     "source": "curator",
+     "curator_key": "sus_scrofa",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_9823"
+    },
+    {
+     "label": "Unknown",
+     "source": "curator",
+     "curator_key": "unknown",
+     "term": "http://purl.obolibrary.org/obo/NCBITaxon_32644"
+    }
+   ]
+  },
+  {
+   "field": "format",
+   "value_source": "curator",
+   "curator_slot": "format",
+   "curator_range": "FileFormatEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/file_formats",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "bai",
+     "source": "curator",
+     "curator_key": "bai",
+     "term": "http://edamontology.org/format_3327"
+    },
+    {
+     "label": "bam",
+     "source": "curator",
+     "curator_key": "bam",
+     "term": "http://edamontology.org/format_2572"
+    },
+    {
+     "label": "bcf",
+     "source": "curator",
+     "curator_key": "bcf",
+     "term": "http://edamontology.org/format_3020"
+    },
+    {
+     "label": "bed",
+     "source": "curator",
+     "curator_key": "bed",
+     "term": "http://edamontology.org/format_3003"
+    },
+    {
+     "label": "bed broadPeak",
+     "source": "curator",
+     "curator_key": "bed_broad_peak",
+     "term": null
+    },
+    {
+     "label": "bed gappedPeak",
+     "source": "curator",
+     "curator_key": "bed_gapped_peak",
+     "term": null
+    },
+    {
+     "label": "bed narrowPeak",
+     "source": "curator",
+     "curator_key": "bed_narrow_peak",
+     "term": "http://edamontology.org/format_3613"
+    },
+    {
+     "label": "bedgraph",
+     "source": "curator",
+     "curator_key": "bedgraph",
+     "term": "http://edamontology.org/format_3583"
+    },
+    {
+     "label": "bgzip",
+     "source": "curator",
+     "curator_key": "bgzip",
+     "term": "http://edamontology.org/format_3615"
+    },
+    {
+     "label": "cloupe",
+     "source": "curator",
+     "curator_key": "cloupe",
+     "term": null
+    },
+    {
+     "label": "bigwig",
+     "source": "curator",
+     "curator_key": "bigwig",
+     "term": "http://edamontology.org/format_3006"
+    },
+    {
+     "label": "cnn",
+     "source": "curator",
+     "curator_key": "cnn",
+     "term": null
+    },
+    {
+     "label": "cnr",
+     "source": "curator",
+     "curator_key": "cnr",
+     "term": null
+    },
+    {
+     "label": "cns",
+     "source": "curator",
+     "curator_key": "cns",
+     "term": null
+    },
+    {
+     "label": "crai",
+     "source": "curator",
+     "curator_key": "crai",
+     "term": null
+    },
+    {
+     "label": "cram",
+     "source": "curator",
+     "curator_key": "cram",
+     "term": "http://edamontology.org/format_3462"
+    },
+    {
+     "label": "csi",
+     "source": "curator",
+     "curator_key": "csi",
+     "term": null
+    },
+    {
+     "label": "ctab",
+     "source": "curator",
+     "curator_key": "ctab",
+     "term": null
+    },
+    {
+     "label": "dup",
+     "source": "curator",
+     "curator_key": "dup",
+     "term": null
+    },
+    {
+     "label": "fasta",
+     "source": "curator",
+     "curator_key": "fasta",
+     "term": "http://edamontology.org/format_1929"
+    },
+    {
+     "label": "fastq",
+     "source": "curator",
+     "curator_key": "fastq",
+     "term": "http://edamontology.org/format_1930"
+    },
+    {
+     "label": "flagstat",
+     "source": "curator",
+     "curator_key": "flagstat",
+     "term": null
+    },
+    {
+     "label": "gct",
+     "source": "curator",
+     "curator_key": "gct",
+     "term": null
+    },
+    {
+     "label": "gff3",
+     "source": "curator",
+     "curator_key": "gff3",
+     "term": "http://edamontology.org/format_1975"
+    },
+    {
+     "label": "gtf",
+     "source": "curator",
+     "curator_key": "gtf",
+     "term": "http://edamontology.org/format_2306"
+    },
+    {
+     "label": "hic",
+     "source": "curator",
+     "curator_key": "hic",
+     "term": null
+    },
+    {
+     "label": "maf",
+     "source": "curator",
+     "curator_key": "maf",
+     "term": "http://edamontology.org/format_3008"
+    },
+    {
+     "label": "h5ad",
+     "source": "curator",
+     "curator_key": "h5ad",
+     "term": null
+    },
+    {
+     "label": "mtx",
+     "source": "curator",
+     "curator_key": "mtx",
+     "term": "http://edamontology.org/format_3916"
+    },
+    {
+     "label": "plink",
+     "source": "curator",
+     "curator_key": "plink",
+     "term": null
+    },
+    {
+     "label": "recal",
+     "source": "curator",
+     "curator_key": "recal",
+     "term": null
+    },
+    {
+     "label": "sam",
+     "source": "curator",
+     "curator_key": "sam",
+     "term": "http://edamontology.org/format_2573"
+    },
+    {
+     "label": "seg",
+     "source": "curator",
+     "curator_key": "seg",
+     "term": null
+    },
+    {
+     "label": "sf",
+     "source": "curator",
+     "curator_key": "sf",
+     "term": null
+    },
+    {
+     "label": "sra",
+     "source": "curator",
+     "curator_key": "sra",
+     "term": "http://edamontology.org/format_3698"
+    },
+    {
+     "label": "tagAlign",
+     "source": "curator",
+     "curator_key": "tag_align",
+     "term": null
+    },
+    {
+     "label": "tbi",
+     "source": "curator",
+     "curator_key": "tbi",
+     "term": "http://edamontology.org/format_3616"
+    },
+    {
+     "label": "tranches",
+     "source": "curator",
+     "curator_key": "tranches",
+     "term": null
+    },
+    {
+     "label": "vcf",
+     "source": "curator",
+     "curator_key": "vcf",
+     "term": "http://edamontology.org/format_3016"
+    },
+    {
+     "label": "wiggle",
+     "source": "curator",
+     "curator_key": "wiggle",
+     "term": null
+    },
+    {
+     "label": "DICOM",
+     "source": "curator",
+     "curator_key": "dicom",
+     "term": null
+    },
+    {
+     "label": "NWB",
+     "source": "curator",
+     "curator_key": "nwb",
+     "term": null
+    },
+    {
+     "label": "PAR",
+     "source": "curator",
+     "curator_key": "par",
+     "term": null
+    },
+    {
+     "label": "REC",
+     "source": "curator",
+     "curator_key": "rec",
+     "term": null
+    },
+    {
+     "label": "aci",
+     "source": "curator",
+     "curator_key": "aci",
+     "term": null
+    },
+    {
+     "label": "avi",
+     "source": "curator",
+     "curator_key": "avi",
+     "term": "http://edamontology.org/format_3990"
+    },
+    {
+     "label": "bmp",
+     "source": "curator",
+     "curator_key": "bmp",
+     "term": "http://edamontology.org/format_3592"
+    },
+    {
+     "label": "czi",
+     "source": "curator",
+     "curator_key": "czi",
+     "term": null
+    },
+    {
+     "label": "dm3",
+     "source": "curator",
+     "curator_key": "dm3",
+     "term": null
+    },
+    {
+     "label": "hdr",
+     "source": "curator",
+     "curator_key": "hdr",
+     "term": null
+    },
+    {
+     "label": "img",
+     "source": "curator",
+     "curator_key": "img",
+     "term": null
+    },
+    {
+     "label": "jpg",
+     "source": "curator",
+     "curator_key": "jpg",
+     "term": "http://edamontology.org/format_3579"
+    },
+    {
+     "label": "lif",
+     "source": "curator",
+     "curator_key": "lif",
+     "term": null
+    },
+    {
+     "label": "mov",
+     "source": "curator",
+     "curator_key": "mov",
+     "term": null
+    },
+    {
+     "label": "nii",
+     "source": "curator",
+     "curator_key": "nii",
+     "term": "http://edamontology.org/format_3549"
+    },
+    {
+     "label": "ome-tiff",
+     "source": "curator",
+     "curator_key": "ome_tiff",
+     "term": "http://edamontology.org/format_3727"
+    },
+    {
+     "label": "png",
+     "source": "curator",
+     "curator_key": "png",
+     "term": "http://edamontology.org/format_3603"
+    },
+    {
+     "label": "svs",
+     "source": "curator",
+     "curator_key": "svs",
+     "term": null
+    },
+    {
+     "label": "sws",
+     "source": "curator",
+     "curator_key": "sws",
+     "term": null
+    },
+    {
+     "label": "tif",
+     "source": "curator",
+     "curator_key": "tif",
+     "term": "http://edamontology.org/format_3591"
+    },
+    {
+     "label": "tom",
+     "source": "curator",
+     "curator_key": "tom",
+     "term": null
+    },
+    {
+     "label": "Sentrix descriptor file",
+     "source": "curator",
+     "curator_key": "sentrix_descriptor_file",
+     "term": null
+    },
+    {
+     "label": "bpm",
+     "source": "curator",
+     "curator_key": "bpm",
+     "term": null
+    },
+    {
+     "label": "cel",
+     "source": "curator",
+     "curator_key": "cel",
+     "term": "http://edamontology.org/format_1638"
+    },
+    {
+     "label": "chp",
+     "source": "curator",
+     "curator_key": "chp",
+     "term": "http://edamontology.org/format_1644"
+    },
+    {
+     "label": "dat",
+     "source": "curator",
+     "curator_key": "dat",
+     "term": "http://edamontology.org/format_1637"
+    },
+    {
+     "label": "idat",
+     "source": "curator",
+     "curator_key": "idat",
+     "term": "http://edamontology.org/format_3578"
+    },
+    {
+     "label": "locs",
+     "source": "curator",
+     "curator_key": "locs",
+     "term": null
+    },
+    {
+     "label": "msf",
+     "source": "curator",
+     "curator_key": "msf",
+     "term": "http://edamontology.org/format_3702"
+    },
+    {
+     "label": "mzML",
+     "source": "curator",
+     "curator_key": "mzml",
+     "term": "http://edamontology.org/format_3244"
+    },
+    {
+     "label": ".d",
+     "source": "curator",
+     "curator_key": "bruker_d",
+     "term": null
+    },
+    {
+     "label": "raw",
+     "source": "curator",
+     "curator_key": "raw",
+     "term": "http://edamontology.org/format_1957"
+    },
+    {
+     "label": "Skyline",
+     "source": "curator",
+     "curator_key": "skyline",
+     "term": null
+    },
+    {
+     "label": "RCC",
+     "source": "curator",
+     "curator_key": "rcc",
+     "term": "http://edamontology.org/format_3580"
+    },
+    {
+     "label": "csv",
+     "source": "curator",
+     "curator_key": "csv",
+     "term": "http://edamontology.org/format_3752"
+    },
+    {
+     "label": "excel",
+     "source": "curator",
+     "curator_key": "excel",
+     "term": null
+    },
+    {
+     "label": "parquet",
+     "source": "curator",
+     "curator_key": "parquet",
+     "term": null
+    },
+    {
+     "label": "tsv",
+     "source": "curator",
+     "curator_key": "tsv",
+     "term": "http://edamontology.org/format_3475"
+    },
+    {
+     "label": "MATLAB script",
+     "source": "curator",
+     "curator_key": "matlab_script",
+     "term": "http://edamontology.org/format_4007"
+    },
+    {
+     "label": "Python script",
+     "source": "curator",
+     "curator_key": "python_script",
+     "term": "http://edamontology.org/format_3996"
+    },
+    {
+     "label": "R script",
+     "source": "curator",
+     "curator_key": "r_script",
+     "term": "http://edamontology.org/format_3999"
+    },
+    {
+     "label": "bash script",
+     "source": "curator",
+     "curator_key": "bash_script",
+     "term": null
+    },
+    {
+     "label": "js",
+     "source": "curator",
+     "curator_key": "js",
+     "term": null
+    },
+    {
+     "label": "MATLAB data",
+     "source": "curator",
+     "curator_key": "matlab_data",
+     "term": null
+    },
+    {
+     "label": "RData",
+     "source": "curator",
+     "curator_key": "rdata",
+     "term": null
+    },
+    {
+     "label": "SDAT",
+     "source": "curator",
+     "curator_key": "sdat",
+     "term": null
+    },
+    {
+     "label": "SPAR",
+     "source": "curator",
+     "curator_key": "spar",
+     "term": null
+    },
+    {
+     "label": "json",
+     "source": "curator",
+     "curator_key": "json",
+     "term": "http://edamontology.org/format_3464"
+    },
+    {
+     "label": "prism",
+     "source": "curator",
+     "curator_key": "prism",
+     "term": null
+    },
+    {
+     "label": "rds",
+     "source": "curator",
+     "curator_key": "rds",
+     "term": null
+    },
+    {
+     "label": "Seurat Object",
+     "source": "curator",
+     "curator_key": "seurat_object",
+     "term": null
+    },
+    {
+     "label": "sqlite",
+     "source": "curator",
+     "curator_key": "sqlite",
+     "term": null
+    },
+    {
+     "label": "xml",
+     "source": "curator",
+     "curator_key": "xml",
+     "term": "http://edamontology.org/format_2332"
+    },
+    {
+     "label": "yaml",
+     "source": "curator",
+     "curator_key": "yaml",
+     "term": "http://edamontology.org/format_3750"
+    },
+    {
+     "label": "7z",
+     "source": "curator",
+     "curator_key": "seven_z",
+     "term": null
+    },
+    {
+     "label": "docker image",
+     "source": "curator",
+     "curator_key": "docker_image",
+     "term": null
+    },
+    {
+     "label": "gzip",
+     "source": "curator",
+     "curator_key": "gzip",
+     "term": "http://edamontology.org/format_3989"
+    },
+    {
+     "label": "tar",
+     "source": "curator",
+     "curator_key": "tar",
+     "term": "http://edamontology.org/format_3981"
+    },
+    {
+     "label": "zip",
+     "source": "curator",
+     "curator_key": "zip",
+     "term": "http://edamontology.org/format_3987"
+    },
+    {
+     "label": "ai",
+     "source": "curator",
+     "curator_key": "ai",
+     "term": null
+    },
+    {
+     "label": "doc",
+     "source": "curator",
+     "curator_key": "doc",
+     "term": "http://edamontology.org/format_3506"
+    },
+    {
+     "label": "html",
+     "source": "curator",
+     "curator_key": "html",
+     "term": "http://edamontology.org/format_2331"
+    },
+    {
+     "label": "hyperlink",
+     "source": "curator",
+     "curator_key": "hyperlink",
+     "term": null
+    },
+    {
+     "label": "md",
+     "source": "curator",
+     "curator_key": "md",
+     "term": null
+    },
+    {
+     "label": "pdf",
+     "source": "curator",
+     "curator_key": "pdf",
+     "term": "http://edamontology.org/format_3508"
+    },
+    {
+     "label": "powerpoint",
+     "source": "curator",
+     "curator_key": "powerpoint",
+     "term": null
+    },
+    {
+     "label": "txt",
+     "source": "curator",
+     "curator_key": "txt",
+     "term": "http://edamontology.org/format_1964"
+    },
+    {
+     "label": "MPEG-4",
+     "source": "curator",
+     "curator_key": "mpeg_4",
+     "term": "http://edamontology.org/format_3997"
+    },
+    {
+     "label": "ab1",
+     "source": "curator",
+     "curator_key": "ab1",
+     "term": "http://edamontology.org/format_3000"
+    },
+    {
+     "label": "abf",
+     "source": "curator",
+     "curator_key": "abf",
+     "term": null
+    },
+    {
+     "label": "dna",
+     "source": "curator",
+     "curator_key": "dna",
+     "term": "http://edamontology.org/topic_0654"
+    },
+    {
+     "label": "edat3",
+     "source": "curator",
+     "curator_key": "edat3",
+     "term": null
+    },
+    {
+     "label": "fcs",
+     "source": "curator",
+     "curator_key": "fcs",
+     "term": null
+    },
+    {
+     "label": "fig",
+     "source": "curator",
+     "curator_key": "fig",
+     "term": null
+    },
+    {
+     "label": "gb",
+     "source": "curator",
+     "curator_key": "gb",
+     "term": null
+    },
+    {
+     "label": "h5",
+     "source": "curator",
+     "curator_key": "h5",
+     "term": "http://edamontology.org/format_3590"
+    },
+    {
+     "label": "hdf5",
+     "source": "curator",
+     "curator_key": "hdf5",
+     "term": "http://edamontology.org/format_3590"
+    },
+    {
+     "label": "idx",
+     "source": "curator",
+     "curator_key": "idx",
+     "term": null
+    },
+    {
+     "label": "psydat",
+     "source": "curator",
+     "curator_key": "psydat",
+     "term": null
+    },
+    {
+     "label": "pzfx",
+     "source": "curator",
+     "curator_key": "pzfx",
+     "term": null
+    },
+    {
+     "label": "rmd",
+     "source": "curator",
+     "curator_key": "rmd",
+     "term": null
+    },
+    {
+     "label": "sav",
+     "source": "curator",
+     "curator_key": "sav",
+     "term": null
+    },
+    {
+     "label": "sdf",
+     "source": "curator",
+     "curator_key": "sdf",
+     "term": "http://edamontology.org/format_3814"
+    },
+    {
+     "label": "sif",
+     "source": "curator",
+     "curator_key": "sif",
+     "term": "http://edamontology.org/format_3619"
+    },
+    {
+     "label": "svg",
+     "source": "curator",
+     "curator_key": "svg",
+     "term": "http://edamontology.org/format_3604"
+    },
+    {
+     "label": "Unknown",
+     "source": "curator",
+     "curator_key": "unknown",
+     "term": null
+    },
+    {
+     "label": "Ome-zarr",
+     "source": "curator",
+     "curator_key": "ome_zarr",
+     "term": null
+    },
+    {
+     "label": "Github Repo",
+     "source": "curator",
+     "curator_key": "github_repo",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "repository",
+   "value_source": "curator",
+   "curator_slot": "repository",
+   "curator_range": "RepositoryEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/repository",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "Synapse",
+     "source": "curator",
+     "curator_key": "synapse",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C13281"
+    },
+    {
+     "label": "GEO",
+     "source": "curator",
+     "curator_key": "geo",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C16634"
+    },
+    {
+     "label": "SRA",
+     "source": "curator",
+     "curator_key": "sra",
+     "term": "http://edamontology.org/format_3698"
+    },
+    {
+     "label": "Zenodo",
+     "source": "curator",
+     "curator_key": "zenodo",
+     "term": null
+    },
+    {
+     "label": "Other",
+     "source": "curator",
+     "curator_key": "other",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17649"
+    }
+   ]
+  },
+  {
+   "field": "external_link",
+   "value_source": "curator",
+   "curator_slot": "external_link",
+   "curator_range": "uri",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/external_locator",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "doi",
+   "value_source": "curator",
+   "curator_slot": "doi",
+   "curator_range": "uri",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/doi",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "release_date",
+   "value_source": "curator",
+   "curator_slot": "release_date",
+   "curator_range": "date",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/release_date",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "dataset_item_count",
+   "value_source": "curator",
+   "curator_slot": "dataset_item_count",
+   "curator_range": "integer",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/dataset_item_count",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "dataset_size_in_bytes",
+   "value_source": "curator",
+   "curator_slot": "dataset_size_in_bytes",
+   "curator_range": "integer",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/dataset_size_in_bytes",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "has_croissant_metadata",
+   "value_source": "curator",
+   "curator_slot": "has_croissant_metadata",
+   "curator_range": "boolean",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/croissant_metadata_url",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "croissant_metadata_url",
+   "value_source": "curator",
+   "curator_slot": "croissant_metadata_url",
+   "curator_range": "uri",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/croissant_metadata_url",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "access_type",
+   "value_source": "curator",
+   "curator_slot": "access_type",
+   "curator_range": "AccessTypeEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/AccessCondition",
+    "relation": "skos:exactMatch",
+    "level": "element"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "Open",
+     "source": "curator",
+     "curator_key": "open",
+     "term": "http://purl.obolibrary.org/obo/DUO_0000004"
+    },
+    {
+     "label": "Controlled",
+     "source": "curator",
+     "curator_key": "controlled",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C61299"
+    },
+    {
+     "label": "Embargoed",
+     "source": "curator",
+     "curator_key": "embargoed",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "nam_id",
+   "value_source": "curator",
+   "curator_slot": "nam_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/nam",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  }
+ ]
+}

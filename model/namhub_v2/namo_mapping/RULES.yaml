@@ -1,0 +1,54 @@
+version: 0.1.0
+rules:
+- id: R01
+  namo_class: OrganOnChip
+  pattern: organ[- ]?on[- ]?(a[- ])?chip|\bmps\b|microphysiolog\w*|microfluidic\w*|\bchip\b
+  abstract_branch: false
+- id: R02
+  namo_class: TissueOnChip
+  pattern: tissue[- ]?on[- ]?(a[- ])?chip|tissue chip
+  abstract_branch: false
+- id: R03
+  namo_class: Organoid
+  pattern: organoid\w*|assembloid\w*
+  abstract_branch: false
+- id: R04
+  namo_class: CoCulture
+  pattern: co-?culture\w*
+  abstract_branch: false
+- id: R05
+  namo_class: ThreeDCellCulture
+  pattern: spheroid\w*|\b3d\b (micro)?tissue\w*|three[- ]dimensional|bioprint\w*|microtissue\w*
+  abstract_branch: false
+- id: R06
+  namo_class: CellLineModel
+  pattern: cell lines?\b|\bhepg2\b|\bhek293\b
+  abstract_branch: false
+- id: R07
+  namo_class: MLModel
+  pattern: machine learning|deep learning|\bml\b|\bai\b|neural network|random forest|explainable ai|\bxai\b
+  abstract_branch: false
+- id: R08
+  namo_class: PBPKModel
+  pattern: \bpbpk\b|physiologically based pharmacokinetic
+  abstract_branch: false
+- id: R09
+  namo_class: QSARModel
+  pattern: \bqsar\b|read-?across
+  abstract_branch: false
+- id: R10
+  namo_class: DigitalTwin
+  pattern: digital twin
+  abstract_branch: false
+- id: R11
+  namo_class: InSilicoModel
+  pattern: in silico|computational model\w*|simulat\w*
+  abstract_branch: true
+- id: R12
+  namo_class: AnimalModel
+  pattern: \bin vivo\b|\bmice\b|\bmouse model\b|\brat model\b|zebrafish
+  abstract_branch: false
+- id: R13
+  namo_class: CellularSystem
+  pattern: \bipsc\w*|primary cells?|cell culture|cells? derived
+  abstract_branch: true

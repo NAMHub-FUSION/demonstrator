@@ -1,0 +1,11 @@
+{
+ "Component": "AssayFileCellBasedScreen",
+ "landscapeId": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab-a",
+ "datasetGroup": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+ "assay": "cell viability assay",
+ "dataType": "cellular physiology",
+ "fileFormat": "csv",
+ "processingLevel": "Level3",
+ "species": "Homo sapiens"
+}

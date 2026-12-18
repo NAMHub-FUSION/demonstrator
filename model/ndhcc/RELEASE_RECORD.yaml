@@ -1,0 +1,39 @@
+# Release record for NDHCC-LinkML, design v1.3 with amendment v1.1 (c).
+# Each landed file is a byte-identical copy of its source in the round 4 set,
+# except specs/ndhcc/origin_shapes.ttl, which nams-u-origin-verb-land-cure4
+# edits (design v1.6, cure C5): its sha256 below is the post-edit digest, and the
+# pre-edit digest was ec6b2992e9a21e982cb92f89295edeb8527f175882185611b605cc6ca2264b24.
+# tests/specs/test_ndhcc_release.py re-checks every sha256 below against the file.
+version: 1.2.0-nfp-mvp1.1
+hash_algorithm: sha256
+source_manifest: ROUND4_MANIFEST.sha256
+source_manifest_sha256: 08c062293dc6763b48a1d641a4b987beaad2836ac7b66817be0c05e3f84082c8
+files:
+  - file: specs/ndhcc/credibility.yaml
+    sha256: 7f505e6aa5d21b8b8703750ffb01765b2244072d8b5b8690c7e5036a3e1bb413
+  - file: specs/ndhcc/evidence.yaml
+    sha256: 7e3a7a59f9a0d282b255b79303b086d62a6ddf1ce5992d18349df366dd4f5795
+  - file: specs/ndhcc/landscape_value_map.yaml
+    sha256: 1b42fb6abb497761227b4d9cf7d98dba0e76b66d704b223cdde826d319b12904
+  - file: specs/ndhcc/ndhcc.yaml
+    sha256: 63860384080c961bf794ede8152309954f2b5e59f8780137ce3560c9f73b8ebe
+  - file: specs/ndhcc/ndhcc_core.yaml
+    sha256: e3a05e0e0c47873b12b9c03b55d130192ecfea09e732180d0039e644315f8c65
+  - file: specs/ndhcc/ndhcc_cou.yaml
+    sha256: 20fe0901974337d0cc561057a811e76840306a6765e003229b53e811f4e1022b
+  - file: specs/ndhcc/ndhcc_isa.yaml
+    sha256: 998894986cf662ecaca74c441fbc53fe795173816b45b4b9958f4dbaa9cb3242
+  - file: specs/ndhcc/ndhcc_qc.yaml
+    sha256: 951fb2afdfa3f7eb44f233127fdd162875ba350f429397682cafc36ea09d6922
+  - file: specs/ndhcc/projection.yaml
+    sha256: 73c0e93d4bf04e9b0ede227d387d9bdb70c6a25c7f9c4f1730bb88e3e6404e35
+  - file: specs/ndhcc/quality.yaml
+    sha256: 10d06b2d87e7568d17031da5e8d1bc3d77d9f9c40be1db6ff932a5f7b6cf7817
+  - file: specs/ndhcc/release.yaml
+    sha256: f28a2e2176237a50d0f4f42d1153ec7013a6a7c8a568eedf81e059a2ac479b1c
+  - file: specs/ndhcc/sage_machinery.yaml
+    sha256: a1cd72b6779e40ffedb52e8ed9918f3f9133b9ce0524b930615227644310d227
+  - file: specs/ndhcc/origin_shapes.ttl
+    sha256: c676f7667bf6458887e7cdca2e20c4fea229cff187db02a5c3dba5fddda2cdf1
+  - file: tests/specs/fixtures/landscape_instantiation.yaml
+    sha256: d5e7798488a2c6348f9981885e8fbc2742f231305d4bad78c229a757f9b88f02

@@ -1,0 +1,58 @@
+{
+ "copied_bytes": 20762763,
+ "copied_files": 233,
+ "format": "namhub-sage-package-counts/1",
+ "generated_files": [
+  "COUNTS.json",
+  "MANIFEST.sha256",
+  "PACKAGE_MANIFEST.json",
+  "README.md",
+  "index.html"
+ ],
+ "package": "namhub-package-1.0.0",
+ "part_count": 9,
+ "parts": {
+  "descriptors": {
+   "bytes": 928776,
+   "files": 4
+  },
+  "gap-analysis": {
+   "bytes": 3027020,
+   "files": 14
+  },
+  "isa-json": {
+   "bytes": 997347,
+   "files": 10
+  },
+  "isa-namo-view": {
+   "bytes": 661709,
+   "files": 8
+  },
+  "manifest": {
+   "bytes": 994899,
+   "files": 1
+  },
+  "model": {
+   "bytes": 5091232,
+   "files": 65
+  },
+  "records": {
+   "bytes": 403197,
+   "files": 5
+  },
+  "sources": {
+   "bytes": 878203,
+   "files": 20
+  },
+  "templates": {
+   "bytes": 7780380,
+   "files": 106
+  }
+ },
+ "scope": "files copied into the package, by part; the generated files below are not counted",
+ "sources": {
+  "landscape-2026-11-08": 13,
+  "namo-ec7a5fe": 6,
+  "tdc-abstracts": 1
+ }
+}

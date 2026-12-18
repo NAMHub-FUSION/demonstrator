@@ -1,0 +1,717 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_core
+name: ndhcc_core
+title: NDHCC-LinkML core (Wave 2, round 2)
+description: >-
+  The context-neutral foundation of NDHCC-LinkML: identity, record origin
+  (submitted, synthetic or derived, structural on every record), provenance,
+  the planned-versus-observed state, controlled values with three distinct
+  mapping relations and three distinct resolution states, date and count
+  assertions that keep the submitted value beside the normalised one,
+  non-Boolean assessment results, findings and typed refusals. Every other
+  NDHCC-LinkML module imports this one. kbcore's own invariants (identity,
+  bitemporal assertion, supersession, release identity) stay normative in the
+  Fusion Framework and are not restated here. Identity and keying rules live
+  in each class's identity annotation and in IDENTITY_DECISION.md, never in a
+  definition's differentia.
+version: 1.2.0-wave2r4
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  ndhccd: https://data.namhub.org/ndhcc/
+  ndhccs: https://data.namhub.org/ndhcc-synthetic/
+  ndhccc: https://w3id.org/ndhcc/concept/
+  fusionKG: https://w3id.org/skos/fusionKG/
+  obo: http://purl.obolibrary.org/obo/
+  EFO: http://www.ebi.ac.uk/efo/EFO_
+  BAO: http://www.bioassayontology.org/bao#BAO_
+  AOPO: http://aopkb.org/aop_ontology#
+  edam: http://edamontology.org/
+  dsstox: https://comptox.epa.gov/dashboard/chemical/details/
+  prov: http://www.w3.org/ns/prov#
+  dcat: http://www.w3.org/ns/dcat#
+  dcterms: http://purl.org/dc/terms/
+  schema: http://schema.org/
+  skos: http://www.w3.org/2004/02/skos/core#
+  skosxl: http://www.w3.org/2008/05/skos-xl#
+  SSSOM: https://w3id.org/sssom/
+  xsd: http://www.w3.org/2001/XMLSchema#
+  isa: https://isa-specs.readthedocs.io/en/latest/isajson.html#
+  c2m2: https://osf.io/3sra4/#
+  sage: https://repo-prod.prod.sagebase.org/repo/v1/schema/type/registered/
+  namo: https://github.com/monarch-initiative/namo/
+  biolink: https://w3id.org/biolink/vocab/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+
+# ---------------------------------------------------------------------------
+# Enumerations
+# ---------------------------------------------------------------------------
+enums:
+
+  OriginScopeEnum:
+    description: >-
+      The origin scope a container (an instance file, a graph, a write
+      bundle) declares once for all its records. Production holds submitted
+      and derived records under the production base ndhccd; synthetic holds
+      synthetic records under the fixture base ndhccs. A container never
+      holds both (R_ORIGIN_01).
+    permissible_values:
+      production:
+        description: Submitted and derived records only, every IRI under https://data.namhub.org/ndhcc/.
+      synthetic:
+        description: Synthetic records only, every IRI under https://data.namhub.org/ndhcc-synthetic/.
+
+  RecordOriginEnum:
+    description: >-
+      The structural origin of a record (Wave 2, verdict defect 3). It is
+      set on every record that carries a Hub IRI and is refused when absent.
+      Synthetic records never share an instance file, graph or bundle with
+      submitted or derived ones (refusal R_ORIGIN_01), and each scope lives
+      under its own instance base: submitted and derived under the
+      production base ndhccd (https://data.namhub.org/ndhcc/), synthetic
+      under the fixture base ndhccs (https://data.namhub.org/ndhcc-synthetic/).
+      A name check (a path segment, a bucket name) is never the separation;
+      this field and the base are, and scripts/check_record_origin.py is the
+      verb that refuses.
+    permissible_values:
+      submitted:
+        description: Born from material a TDC or another submitter delivered (a survey row, a specimen sheet, a file manifest).
+      synthetic:
+        description: Invented for a fixture, a test or a demonstration; carries no claim about the world; lives under the fixture base only.
+      derived:
+        description: Computed by the Hub from submitted records (a canonical asset, a NAM inferred from a study group, a QC result over a submitted file); lives under the production base.
+
+  PlanningStateEnum:
+    description: >-
+      Whether a count, date or state is a plan stated by the submitter or an
+      observation made against delivered material. Every survey value is a
+      plan. The state is set per slot value, never per record.
+    permissible_values:
+      planned:
+        description: Stated as intent or expectation by the submitter.
+      observed:
+        description: Measured against delivered artifacts by the Hub.
+      cannot_tell:
+        description: The source does not say which it is.
+
+  ResolutionStateEnum:
+    description: >-
+      The state of a controlled value's resolution to a concept. Resolved,
+      provisional and gap are distinct and are never collapsed (legacy L-16).
+    permissible_values:
+      resolved:
+        description: Bound to an endorsed external or endorsed local concept.
+      provisional:
+        description: Bound to a locally minted provisional concept awaiting endorsement.
+      gap:
+        description: No adequate concept found; the original label stands alone.
+      not_attempted:
+        description: Resolution has not run on this value.
+
+  MappingRelationEnum:
+    description: >-
+      The three distinct relations a controlled value may hold to a concept.
+      They are never collapsed into a SKOS match sub-property (legacy L-07).
+    permissible_values:
+      maps_to:
+        description: The concept denotes the same thing the label denotes.
+        meaning: skos:exactMatch
+      broader:
+        description: The concept is a generalisation of what the label denotes.
+        meaning: skos:broadMatch
+      close_to:
+        description: The concept is near what the label denotes but not the same.
+        meaning: skos:closeMatch
+
+  ConceptStatusEnum:
+    description: Lifecycle of a locally minted NAMs concept (legacy L-23).
+    permissible_values:
+      provisional:
+      endorsed:
+      deprecated:
+
+  ReviewStateEnum:
+    description: The human review state of a machine-produced parse or mapping.
+    permissible_values:
+      unreviewed:
+      machine_parsed:
+      curator_accepted:
+      curator_amended:
+      curator_rejected:
+
+  DateFormatEnum:
+    description: The syntactic form a submitted date arrived in.
+    permissible_values:
+      iso_8601_date:
+        description: YYYY-MM-DD
+      iso_8601_slash:
+        description: YYYY/MM/DD
+      us_month_day_year:
+        description: MM/DD/YYYY
+      epoch_milliseconds:
+        description: Integer milliseconds since 1970-01-01T00:00:00Z
+      unparseable:
+
+  ProcessingLevelEnum:
+    description: >-
+      The data processing level as the landscape surveys use it (7 values
+      measured across 134 rows on 2026-10-29). The mapping to the Blueprint's
+      L1 to L4 data levels is recorded on each value's meaning.
+    permissible_values:
+      Level1:
+        description: Raw or minimally processed output of acquisition.
+      Level2:
+        description: Processed, aligned or normalised data.
+      Level3:
+        description: Derived features, aggregates or analysis results.
+      Level4:
+        description: Integrated, modelled or published summaries.
+      NotApplicable:
+        description: No processing level applies (for example code or a report).
+      Metadata:
+        description: The asset is metadata about other assets.
+      Auxiliary:
+        description: Supporting material such as plate maps or standard curves.
+
+  RefusalKindEnum:
+    description: >-
+      The typed refusals the landscape ingestion verb issues. A refusal names
+      the rule, the row and the value; it never silently drops a row.
+    permissible_values:
+      R_LS_01_missing_landscape_id:
+        description: LandscapeId is blank.
+      R_LS_02_malformed_landscape_id:
+        description: LandscapeId does not match <Institution>-<Program>-<NNN>.
+      R_LS_03_unknown_tdc_prefix:
+        description: The LandscapeId prefix is not one of the seven registered TDC prefixes.
+      R_LS_04_missing_study_name:
+        description: StudyName is blank, so the row cannot join a Study.
+      R_LS_05_missing_dataset_name:
+        description: DatasetName is blank, so the Assay and Dataset cannot be titled.
+      R_LS_06_unknown_processing_level:
+        description: DatasetProcessingLevel is outside the seven survey values.
+      R_LS_07_unparseable_date:
+        description: UploadByDate matches none of the four admitted forms.
+      R_LS_08_negative_count:
+        description: ExpectedNumberOfFiles or ExpectedNumberOfSamples is negative or non-numeric and not null.
+      R_LS_09_header_mismatch:
+        description: The file does not carry exactly the 17 landscape columns (order may vary).
+      R_LS_10_duplicate_file:
+        description: The file is a byte copy of a file already ingested; its second ingestion is refused whole and no row is read (round 3; round 2 recorded a finding).
+      R_LS_11_unparseable_formats:
+        description: DatasetFileFormats is not a JSON array of strings.
+      R_LS_12_species_unresolvable:
+        description: DatasetSpecies cannot be resolved to NCBITaxon and no gap concept exists.
+      R_ORIGIN_01_mixed_record_origin:
+        description: >-
+          An instance file, graph or write bundle carries a synthetic record
+          beside a submitted or derived one, or a record whose IRI base does
+          not match its origin (synthetic under ndhccs, submitted and derived
+          under ndhccd), or a record whose origin disagrees with the
+          container's declared origin_scope, or a record with no
+          record_origin at all. The whole file is refused; nothing is
+          partially loaded. Fixture: instances/fixtures/origin/.
+
+  AssessmentStatusEnum:
+    description: Lifecycle of an assessment result.
+    permissible_values:
+      draft:
+      issued:
+      superseded:
+      withdrawn:
+
+  SeverityEnum:
+    permissible_values:
+      info:
+      warning:
+      error:
+
+  SynapseEntityKindEnum:
+    description: The kinds of Synapse entity an NDHCC record may be bound to (round 2b, Lane C request S-10; read from nam-hub-models, linkml-curator register.py and namhub-dcc landscape.py).
+    permissible_values:
+      project:
+      table:
+      recordset:
+      folder:
+      file:
+      dataset:
+      curation_task:
+      grid:
+      registered_schema:
+      user:
+
+# ---------------------------------------------------------------------------
+# Slots shared across modules
+# ---------------------------------------------------------------------------
+slots:
+
+  id:
+    identifier: true
+    range: uriorcurie
+    description: The Hub IRI of the record, minted once under the NDHCC instance base and never re-minted.
+    slot_uri: schema:identifier
+
+  record_origin:
+    range: RecordOriginEnum
+    required: true
+    description: >-
+      Structural origin of the record: submitted, synthetic or derived. Required
+      on every identified record; the container declares its origin_scope once,
+      and R_ORIGIN_01 refuses any record outside that scope or base.
+    slot_uri: ndhcc:record_origin
+
+  origin_scope:
+    range: OriginScopeEnum
+    required: true
+    description: The one origin scope (production or synthetic) every record in this container belongs to.
+    slot_uri: ndhcc:origin_scope
+
+  instance_base:
+    range: uri
+    required: true
+    description: The instance base every record IRI in this container starts with (ndhccd for production, ndhccs for synthetic).
+    slot_uri: ndhcc:instance_base
+
+  source_identifier:
+    description: The identifier the submitter used (for example a LandscapeId). Preserved verbatim, never assumed unique.
+    slot_uri: dcterms:identifier
+
+  title:
+    slot_uri: dcterms:title
+  description:
+    slot_uri: dcterms:description
+  comments:
+    multivalued: true
+    slot_uri: schema:comment
+    description: Free-text qualification supplied with the record, verbatim.
+
+  planning_state:
+    range: PlanningStateEnum
+    description: Planned or observed, set on every count and date (section 4.3 of the prompt).
+
+  original_value:
+    description: The submitted value, byte for byte.
+    slot_uri: skos:notation
+  normalised_value:
+    description: The Hub's normalised rendering of the submitted value.
+
+  source_locators:
+    range: SourceLocator
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+    description: Where in the submitted material this record's values come from.
+    slot_uri: prov:wasDerivedFrom
+
+  observed_at:
+    range: datetime
+    description: When the Hub observed the value (knowledge time, UTC in the payload, ET when rendered).
+    slot_uri: prov:generatedAtTime
+
+  asserted_by:
+    range: uriorcurie
+    description: The agent (person, organisation or software) that asserted the value.
+    slot_uri: prov:wasAttributedTo
+
+  synapse_bindings:
+    range: SynapseBinding
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+    description: The Synapse entities this record is bound to (a project, table, dataset, file, user or registered schema), each with its syn id; round 2b, S-10.
+
+  technical_parameters:
+    range: TechnicalParameter
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+    description: >-
+      Named, typed parameters a submitter's template carries for which NDHCC has
+      no element of its own (round 3, Lane B Q-B3: HTAN sequencing and imaging
+      technical fields such as TARGET_DEPTH, FRAGMENT_MEAN_LENGTH, UMI_TAG,
+      CYCLE_NUMBER, DILUTION). Kept structured with their source template and
+      property name, never dropped and never promoted to a core slot until the
+      meaning is NDHCC-wide; the ISA analogue is a parameter value.
+
+# ---------------------------------------------------------------------------
+# Classes
+# ---------------------------------------------------------------------------
+classes:
+
+  NamedThing:
+    abstract: true
+    description: Anything with a Hub IRI, a record origin, a source identifier and a title.
+    class_uri: schema:Thing
+    annotations:
+      identity: The id is minted under the base its record_origin selects (ndhccd for submitted and derived, ndhccs for synthetic) from the class's key recipe in the kbcore manifest; see IDENTITY_DECISION.md.
+    slots:
+      - id
+      - record_origin
+      - source_identifier
+      - title
+      - description
+      - comments
+      - synapse_bindings
+      - technical_parameters
+    exact_mappings:
+      - biolink:NamedThing
+
+  SynapseBinding:
+    description: >-
+      One binding of an NDHCC record to a Synapse entity (round 2b, S-10):
+      the syn id with its pattern, the entity kind, the organisation and the
+      registered schema name under linkml-curator's rule
+      <org>-<Class>-<version>, and the NDHCC class the binding projects.
+      Read from nam-hub-models (class descriptions naming syn75404711 and
+      siblings, project syn74360399), linkml-curator register.py and
+      namhub-dcc landscape.py (upsert key LandscapeId on
+      NAMhub-Landscape-1.0.0). A binding is provenance of where a record
+      lives or was registered at Sage; it never keys the record.
+    class_uri: ndhcc:SynapseBinding
+    attributes:
+      synapse_entity_id:
+        pattern: "^syn\\d+$"
+        description: The syn id; for a user binding the numeric Synapse user id is kept in user_id instead.
+      user_id:
+        description: A Synapse user account id (People.synapse_id in CURATOR), digits.
+      entity_kind:
+        range: SynapseEntityKindEnum
+        required: true
+      entity_version:
+        description: The entity version, when pinned (the chatbot pins tables by synId.version).
+      organisation:
+        description: The Synapse organisation that registered the schema (NAMhub).
+      registered_schema_name:
+        pattern: "^[A-Za-z0-9]+-[A-Za-z0-9_]+-\\d+\\.\\d+\\.\\d+$"
+        description: linkml-curator's registered name <org>-<Class>-<version>.
+      schema_version:
+        description: The model version the registered schema was generated from (nam-hub-models version, 3.0.0 at commit 97bc15b).
+      upsert_key:
+        description: The property a RecordSet upserts on (LandscapeId in namhub-dcc).
+      machinery_acts:
+        range: uriorcurie
+        multivalued: true
+        description: >-
+          The Sage-mastered machinery acts (sage_machinery MachineryAct IRIs, that is folder creation, registration, binding, RecordSet, submission) this binding was made or used by (round 4, decision-596); the data layer points, the machinery layer records.
+      bound_class:
+        range: uriorcurie
+        description: The NDHCC class IRI the bound entity holds records of.
+
+  Provenanced:
+    mixin: true
+    description: Carries source locators, observation time and the asserting agent.
+    class_uri: prov:Entity
+    slots:
+      - source_locators
+      - observed_at
+      - asserted_by
+
+  SourceLocator:
+    description: >-
+      A pointer into a submitted file: the file's sha256, its name, the row
+      (1-based line in the CSV) and the column. Deterministic and replayable.
+    class_uri: prov:Entity
+    attributes:
+      file_sha256:
+        range: string
+        pattern: "^[0-9a-f]{64}$"
+      file_name:
+        range: string
+      row_number:
+        range: integer
+        description: 1-based line number in the CSV, the header being line 1.
+      column_name:
+        range: string
+      ingestion_run:
+        range: uriorcurie
+        description: The ingestion run that read the file.
+
+  DateAssertion:
+    description: >-
+      A date as submitted and as normalised. The four admitted syntaxes are
+      ISO date, ISO with slashes, US month-day-year, and epoch milliseconds.
+      The original is kept; conflicting dates across source variants are
+      kept as separate assertions, never resolved silently.
+    mixins:
+      - Provenanced
+    attributes:
+      original_value:
+        required: true
+      normalised_value:
+        range: date
+      format_detected:
+        range: DateFormatEnum
+        required: true
+      planning_state:
+        range: PlanningStateEnum
+        required: true
+
+  CountAssertion:
+    description: >-
+      An integer count as submitted and as normalised, with its planning
+      state. A null submission is kept as original_value "null" with no
+      normalised value, which is distinct from zero.
+    mixins:
+      - Provenanced
+    attributes:
+      original_value:
+        required: true
+      normalised_value:
+        range: integer
+      unit_label:
+        range: string
+        description: What is counted (files, samples).
+      planning_state:
+        range: PlanningStateEnum
+        required: true
+
+  ControlledValue:
+    description: >-
+      A controlled value as a structured object (legacy L-07, re-modelled):
+      the original label, the canonical label, the resolution state, the
+      method, and up to three distinct relations to concepts. A value may
+      carry a maps_to and a broader at once; the relations are never
+      collapsed into one SKOS match.
+    class_uri: skos:Concept
+    mixins:
+      - Provenanced
+    attributes:
+      original_label:
+        required: true
+        slot_uri: skosxl:literalForm
+        description: The label exactly as submitted.
+      canonical_label:
+        slot_uri: skos:prefLabel
+        description: The preferred label of the concept the value resolves to.
+      resolution_state:
+        range: ResolutionStateEnum
+        required: true
+      resolution_method:
+        range: string
+        description: How the binding was made (curated table, provider lookup, curator).
+      maps_to:
+        range: uriorcurie
+        slot_uri: skos:exactMatch
+        description: The concept that denotes the same thing.
+      broader:
+        range: uriorcurie
+        slot_uri: skos:broadMatch
+        description: A concept that generalises the label.
+      close_to:
+        range: uriorcurie
+        slot_uri: skos:closeMatch
+        description: A concept near the label but not the same.
+      target_scheme:
+        range: uriorcurie
+        description: The concept scheme (ontology release graph in the Fusion KG) the concept belongs to.
+      concept_status:
+        range: ConceptStatusEnum
+        description: Set only when the bound concept is locally minted.
+      review_state:
+        range: ReviewStateEnum
+      inferred:
+        range: boolean
+        description: True when the value was inferred rather than submitted. This flag is about provenance, not quality; it is not an assessment.
+      source_key:
+        description: >-
+          The key the source vocabulary uses for this value (round 2b, S-11):
+          for a CURATOR permissible value its snake_case name, distinct from
+          the stored string (its title). Kept so a value set projects back to
+          CURATOR with its key and the structural diff has no unexplained
+          difference.
+      source_description:
+        description: The source vocabulary's own description of the value (a CURATOR permissible value description, which becomes a oneOf entry), verbatim.
+      sort_key:
+        range: integer
+        description: The value's position in the source vocabulary's order, when the projection must reproduce it.
+
+  QuantityValue:
+    description: A number with a unit, both kept beside the submitted string.
+    attributes:
+      original_value:
+      value:
+        range: float
+      unit:
+        range: ControlledValue
+        inlined: true
+        description: Bound to UO or UCUM.
+
+  AssessmentResult:
+    abstract: true
+    description: >-
+      A method-qualified, versioned result. No property named validated,
+      FAIR, credible or qualified is ever a Boolean; each is an
+      AssessmentResult. Multiple results for one target coexist.
+    class_uri: prov:Entity
+    mixins:
+      - Provenanced
+    slots:
+      - id
+      - record_origin
+    attributes:
+      target:
+        range: uriorcurie
+        required: true
+        description: The record or mapping assessed.
+      assessment_dimension:
+        range: string
+        required: true
+        description: What is assessed (conformance, completeness, credibility, FAIR facet, confidence).
+      method:
+        range: uriorcurie
+        required: true
+        description: The rubric, validator or method, pinned by version.
+      method_version:
+        range: string
+      scale:
+        range: string
+        description: The scale the value is read on (ordinal, 0 to 1, pass or fail with findings).
+      value_literal:
+        range: string
+        description: The result on its scale, as a string so that scales are never confused.
+      rationale:
+        range: string
+      assessor:
+        range: uriorcurie
+      assessed_at:
+        range: datetime
+      evidence_basis:
+        range: uriorcurie
+        multivalued: true
+      status:
+        range: AssessmentStatusEnum
+      supersedes:
+        range: uriorcurie
+
+  Finding:
+    description: A durable finding produced by ingestion or validation, with severity, message and subjects.
+    slots:
+      - id
+      - record_origin
+    mixins:
+      - Provenanced
+    attributes:
+      finding_kind:
+        range: string
+        required: true
+      severity:
+        range: SeverityEnum
+        required: true
+      message:
+        range: string
+        required: true
+      subjects:
+        range: uriorcurie
+        multivalued: true
+
+  CollisionFinding:
+    is_a: Finding
+    description: >-
+      A submitter identifier reused for distinct assets. Each asset stays a
+      distinct instance; this finding records the reuse (prompt section 6.2).
+    attributes:
+      landscape_id:
+        required: true
+      distinct_asset_count:
+        range: integer
+        required: true
+
+  SourceVariantFinding:
+    is_a: Finding
+    description: >-
+      One asset reported by two source files with differing field values. The
+      variant values stay visible on the asset's assertions; this finding
+      names the differing columns.
+    attributes:
+      differing_columns:
+        multivalued: true
+
+  Refusal:
+    description: The typed refusal an inadmissible row, file or bundle receives. Fail closed, name the rule.
+    slots:
+      - id
+      - record_origin
+    mixins:
+      - Provenanced
+    attributes:
+      refusal_kind:
+        range: RefusalKindEnum
+        required: true
+      message:
+        required: true
+      subjects:
+        range: uriorcurie
+        multivalued: true
+        description: The records the refused item would have touched or duplicated (round 3, R_LS_10 names the already ingested file whose byte copy was refused), as Finding.subjects.
+      offending_value:
+
+  Person:
+    is_a: NamedThing
+    class_uri: schema:Person
+    description: >-
+      A person named as a contribution lead, study lead, investigator or
+      contact. The submitted name string is kept in title; given_name and
+      family_name hold the parts only when the submitter supplied them apart
+      (the CURATOR People table does), never split by the Hub. No role is
+      inferred; investigator_role holds a stated role (round 2b, S-7).
+    annotations:
+      identity: Keyed by the submitted name string (lead_string) for landscape leads; by investigator_id (source_identifier) when a submitter supplies one; path person/{lead_key}.
+    attributes:
+      orcid:
+        range: uriorcurie
+        description: The ORCID as an IRI (https://orcid.org/0000-0000-0000-0000).
+      orcid_id:
+        pattern: "^\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]$"
+        description: The bare ORCID identifier (CURATOR People.orcid_id, NCIT_C188272 ORCID); derivable from orcid and kept for the projection.
+      email:
+        pattern: "^[^@]+@[^@]+\\.[^@]+$"
+        description: Contact email address, verbatim (CURATOR People.email pattern).
+      given_name:
+        slot_uri: schema:givenName
+      family_name:
+        slot_uri: schema:familyName
+      investigator_role:
+        range: ControlledValue
+        inlined: true
+        description: "The stated role in the programme (CURATOR RoleEnum: principal investigator, co-investigator, collaborator, coordinating center, trainee, other), bound to OBI_0000103 principal investigator role where the term exists."
+      affiliation:
+        range: Organization
+
+  Organization:
+    is_a: NamedThing
+    class_uri: schema:Organization
+    attributes:
+      ror:
+        range: uriorcurie
+
+  TechnicalParameter:
+    description: >-
+      One named technical parameter carried verbatim from a submitter's
+      template (round 3, Q-B3): the parameter name, its value as submitted,
+      the value as a quantity when it is one, the template and property it
+      was born from. A ControlledValue may bind the name to an ontology term
+      (OBI, EDAM) when the value map has one.
+    attributes:
+      parameter_name:
+        required: true
+      parameter_concept:
+        range: ControlledValue
+        inlined: true
+      value_text:
+        description: The submitted value verbatim.
+      value_quantity:
+        range: QuantityValue
+        inlined: true
+      value_list:
+        multivalued: true
+      source_template:
+        range: uriorcurie
+        description: The template (for example a Sage schema $id) the parameter was born from.
+      source_property:
+        description: The property name in that template.

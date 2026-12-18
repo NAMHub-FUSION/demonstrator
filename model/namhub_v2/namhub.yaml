@@ -1,0 +1,26 @@
+id: https://w3id.org/ndhcc/linkml/namhub
+name: namhub
+title: NAMHub LinkML v2.0
+description: >-
+  Entry schema of NAMHub LinkML v2.0. It imports the landed v2 entry
+  (../ndhcc_v2/ndhcc_v2) unchanged and the NAMO bridge (namhub_namo_bridge),
+  and defines no class, slot or enum of its own. Its identifiers keep the
+  ndhcc namespace (names only change). The frozen trees specs/ndhcc and
+  specs/ndhcc_v2 are not edited. NAMO is not imported (ADR-001).
+version: 2.0.0-dev
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ../ndhcc_v2/ndhcc_v2
+  - namhub_namo_bridge
+  - namhub_namo_layer
+  - namhub_isa_v2
+  - namhub_model_records

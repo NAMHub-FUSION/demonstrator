@@ -1,0 +1,407 @@
+{
+  "format": "namhub-v2-landscape-findings/1",
+  "source": {
+    "folder": "references/namhub-v2/landscape-2026-11-08",
+    "manifest": "manifest.csv",
+    "manifest_sha256": "cca2e003acb3cb7abfddc83116a8d26bfa74e453ef3901c09c80de7583585ad0",
+    "manifest_bytes": 2933
+  },
+  "findings": [
+    {
+      "id": "F-01",
+      "finding": "A LandscapeId occurs on more than one row of a file: BWH-Musculoskeletal-017 on five rows of the BWH T2 file, Stanford-CardiacOrganoids-012 on two rows of each Stanford file. The rows of one id differ in every case (the evidence lists the differing columns), so the rows are not duplicates; the design expected the five BWH rows to be identical and they are not.",
+      "consequence": "No row is collapsed. The shared id names a Study and each row is its own Dataset, identified by its file and source row; the descriptors unit carries that ruling. The occurrence count is a source fact.",
+      "evidence": {
+        "duplicates": [
+          {
+            "synapse_id": "syn76392155",
+            "version": 3,
+            "landscape_id": "Stanford-CardiacOrganoids-012",
+            "occurrences": 2,
+            "rows_identical": false,
+            "differing_columns": [
+              "Comments",
+              "StudyAim",
+              "StudyName",
+              "DatasetName",
+              "ContextOfUse",
+              "UploadByDate",
+              "DatasetCategory",
+              "DatasetDescription",
+              "DatasetFileFormats",
+              "DatasetProcessingLevel"
+            ],
+            "source_rows": [
+              13,
+              14
+            ]
+          },
+          {
+            "synapse_id": "syn76403831",
+            "version": 7,
+            "landscape_id": "Stanford-CardiacOrganoids-012",
+            "occurrences": 2,
+            "rows_identical": false,
+            "differing_columns": [
+              "Comments",
+              "StudyAim",
+              "StudyName",
+              "DatasetName",
+              "ContextOfUse",
+              "UploadByDate",
+              "DatasetCategory",
+              "DatasetDescription",
+              "DatasetFileFormats",
+              "DatasetProcessingLevel"
+            ],
+            "source_rows": [
+              13,
+              14
+            ]
+          },
+          {
+            "synapse_id": "syn76403832",
+            "version": 16,
+            "landscape_id": "BWH-Musculoskeletal-017",
+            "occurrences": 5,
+            "rows_identical": false,
+            "differing_columns": [
+              "Comments",
+              "StudyAim",
+              "DatasetName",
+              "ContextOfUse",
+              "DatasetAssay",
+              "UploadByDate",
+              "DatasetSpecies",
+              "DatasetCategory",
+              "DatasetDescription",
+              "DatasetFileFormats",
+              "DataContributionLead",
+              "ExpectedNumberOfFiles",
+              "DatasetProcessingLevel",
+              "ExpectedNumberOfSamples"
+            ],
+            "source_rows": [
+              18,
+              19,
+              20,
+              21,
+              22
+            ]
+          }
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-02",
+      "finding": "UploadByDate comes in five forms (ISO, YYYY/MM/DD, MM/DD/YYYY, M/D/YY with two-digit years, epoch milliseconds) and is blank in some rows.",
+      "consequence": "Verbatim here; normalised in the descriptors unit with the original kept; a two-digit year is a review item, never guessed.",
+      "evidence": {
+        "totals": {
+          "blank": 26,
+          "epoch_ms": 47,
+          "iso": 174,
+          "m/d/yy": 15,
+          "mm/dd/yyyy": 12,
+          "yyyy/mm/dd": 93
+        },
+        "two_digit_year_values": [
+          "1/1/31",
+          "11/1/27"
+        ],
+        "blank_rows_by_entity": {
+          "syn78495639": 11,
+          "syn77978838": 15
+        },
+        "by_file": [
+          {
+            "synapse_id": "syn76403829",
+            "version": 11,
+            "forms": {
+              "iso": 8
+            }
+          },
+          {
+            "synapse_id": "syn76392155",
+            "version": 3,
+            "forms": {
+              "iso": 13
+            }
+          },
+          {
+            "synapse_id": "syn76403831",
+            "version": 7,
+            "forms": {
+              "iso": 1,
+              "mm/dd/yyyy": 12
+            }
+          },
+          {
+            "synapse_id": "syn76392157",
+            "version": 3,
+            "forms": {
+              "epoch_ms": 1,
+              "iso": 10
+            }
+          },
+          {
+            "synapse_id": "syn76403833",
+            "version": 23,
+            "forms": {
+              "iso": 27
+            }
+          },
+          {
+            "synapse_id": "syn78495639",
+            "version": 3,
+            "forms": {
+              "blank": 11,
+              "iso": 71
+            }
+          },
+          {
+            "synapse_id": "syn76403828",
+            "version": 10,
+            "forms": {
+              "m/d/yy": 15
+            }
+          },
+          {
+            "synapse_id": "syn76403834",
+            "version": 7,
+            "forms": {
+              "iso": 16
+            }
+          },
+          {
+            "synapse_id": "syn76403830",
+            "version": 12,
+            "forms": {
+              "yyyy/mm/dd": 14
+            }
+          },
+          {
+            "synapse_id": "syn77978838",
+            "version": 2,
+            "forms": {
+              "blank": 15,
+              "yyyy/mm/dd": 79
+            }
+          },
+          {
+            "synapse_id": "syn76403832",
+            "version": 16,
+            "forms": {
+              "iso": 21
+            }
+          },
+          {
+            "synapse_id": "syn78509347",
+            "version": 2,
+            "forms": {
+              "epoch_ms": 46,
+              "iso": 7
+            }
+          }
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-03",
+      "finding": "Stanford and MIT carry an older T1 entity beside T2, and MIT, BWH and CCHMC a T3 entity: up to three files describe one TDC.",
+      "consequence": "Decision 722 row 1 selects the current file per TDC (CURRENT.json); the others are superseded source versions, kept.",
+      "evidence": {
+        "tdcs_with_more_than_one_file": [
+          {
+            "tdc": "Stanford-CardiacOrganoids",
+            "files": [
+              {
+                "synapse_id": "syn76392155",
+                "version": 3,
+                "template": "T1"
+              },
+              {
+                "synapse_id": "syn76403831",
+                "version": 7,
+                "template": "T2"
+              }
+            ]
+          },
+          {
+            "tdc": "MIT-WomensHealth",
+            "files": [
+              {
+                "synapse_id": "syn76392157",
+                "version": 3,
+                "template": "T1"
+              },
+              {
+                "synapse_id": "syn76403833",
+                "version": 23,
+                "template": "T2"
+              },
+              {
+                "synapse_id": "syn78495639",
+                "version": 3,
+                "template": "T3"
+              }
+            ]
+          },
+          {
+            "tdc": "CCHMC-GIDiseases",
+            "files": [
+              {
+                "synapse_id": "syn76403830",
+                "version": 12,
+                "template": "T2"
+              },
+              {
+                "synapse_id": "syn77978838",
+                "version": 2,
+                "template": "T3"
+              }
+            ]
+          },
+          {
+            "tdc": "BWH-Musculoskeletal",
+            "files": [
+              {
+                "synapse_id": "syn76403832",
+                "version": 16,
+                "template": "T2"
+              },
+              {
+                "synapse_id": "syn78509347",
+                "version": 2,
+                "template": "T3"
+              }
+            ]
+          }
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-04",
+      "finding": "The Synapse version numbers of the superseded v1 files are not recorded in the v1 index or the manifest.",
+      "consequence": "version is null, with the superseding version named.",
+      "evidence": {
+        "revisions": [
+          {
+            "superseded_by": "syn76403833.23",
+            "superseded_file": "100569346_push_data1045851097085964536.csv",
+            "superseded_sha256": "74d325b921eb8802003040dc0b7ad16c04429aa2f346f3088e10ecc1c31afb21",
+            "version": null
+          },
+          {
+            "superseded_by": "syn76403828.10",
+            "superseded_file": "110982943_push_data2509411972598537130.csv",
+            "superseded_sha256": "be834a2170e01bec8a39b9faa4443312b18783469318dc5d8876bbec7479d09d",
+            "version": null
+          },
+          {
+            "superseded_by": "syn76403832.16",
+            "superseded_file": "98803612_push_data14465871211712675391.csv",
+            "superseded_sha256": "a470d2e62df0d8723d78f485d58c6d4223d2cf64234b1b2b5f3a670074a55cd2",
+            "version": null
+          }
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-05",
+      "finding": "The NCATS file has a hybrid header: the T2 columns plus five T3 columns.",
+      "consequence": "Read as T2 with the extra columns kept.",
+      "evidence": {
+        "files": [
+          {
+            "synapse_id": "syn76403828",
+            "version": 10,
+            "columns": 22,
+            "extra_columns": [
+              "FileRatioUnit",
+              "FileRatio",
+              "DerivedFrom",
+              "DatasetGroup",
+              "DatasetFileFormat"
+            ]
+          }
+        ]
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-06",
+      "finding": "The zip equals the loose files; a .DS_Store and an empty unpacked folder sit beside them.",
+      "consequence": "Transport only; not imported.",
+      "evidence": {
+        "name": "NAMHub_Landscapes_11_08.zip",
+        "sha256": "70120c699824a491b784b4df4b45464f0492909d332c1c1348bcf7d1747d435a",
+        "members": 13,
+        "members_equal_loose_files": true,
+        "also_beside_the_files": [
+          ".DS_Store",
+          "an empty unpacked folder"
+        ],
+        "measured_at_source": true,
+        "re_checkable_from_repository": false
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-07",
+      "finding": "createdBy and modifiedBy are Synapse principal numbers; the manifest holds no names.",
+      "consequence": "Kept as numbers; resolution to persons is a later, reviewed act.",
+      "evidence": {
+        "created_by": [
+          "3510065",
+          "3602587"
+        ],
+        "modified_by": [
+          "2199872",
+          "3421105",
+          "3510065",
+          "3537715",
+          "3601650",
+          "3601915",
+          "3602587",
+          "3603243"
+        ],
+        "names_in_manifest": false
+      },
+      "status": "open"
+    },
+    {
+      "id": "F-08",
+      "finding": "Some files are byte-identical to v1 pins, some revise a v1 file and some are new entities.",
+      "consequence": "Unchanged files are linked to the v1 pin, not reproduced as new.",
+      "evidence": {
+        "counts": {
+          "unchanged": 6,
+          "revision": 3,
+          "new_entity": 3
+        },
+        "v1_index_entries": 10,
+        "v1_distinct_sha256": 9,
+        "by_entity": {
+          "syn76403829": "unchanged",
+          "syn76392155": "unchanged",
+          "syn76403831": "unchanged",
+          "syn76392157": "unchanged",
+          "syn76403833": "revision",
+          "syn78495639": "new_entity",
+          "syn76403828": "revision",
+          "syn76403834": "unchanged",
+          "syn76403830": "unchanged",
+          "syn77978838": "new_entity",
+          "syn76403832": "revision",
+          "syn78509347": "new_entity"
+        }
+      },
+      "status": "open"
+    }
+  ]
+}

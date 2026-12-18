@@ -1,0 +1,12 @@
+{
+ "Component": "AssayFileMicroscopy",
+ "landscapeId": "BWH-Musculoskeletal-001-a",
+ "datasetGroup": "BWH-Musculoskeletal-001",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+ "assay": "confocal microscopy",
+ "dataType": "image",
+ "fileFormat": "tif",
+ "processingLevel": "Level1",
+ "species": "Homo sapiens",
+ "comments": "Potential overlap with BWH-Musculoskeletal-011 (Aging MSK Organoid Functional\u00a0 Characterization), both are confocal/immunofluorescence imaging of\u00a0iPSC-derived MSK organoids measuring myofiber morphometry and   contractile\u00a0\u00a0 force. Confirm these are   distinct experimental runs and not sub-studies that\u00a0\u00a0 should be merged."
+}

@@ -1,0 +1,4277 @@
+NAMModelSystem:
+  layer: entity
+  role: nam_native
+  kind: model-system (entity) template with NAMO conditionals
+  lineage: NAMHubModelSystem
+  fields:
+  - name: Component
+    value_source: const
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: namoModelClass
+    value_source: namo
+    linkml_slot:
+      class: ModelConfiguration
+      slot: namo_model
+      iri: https://w3id.org/ndhcc/linkml/namo_model
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: ModelConfiguration
+      slot: configuration_of
+      iri: https://w3id.org/ndhcc/linkml/configuration_of
+      namo_iri: null
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+  - name: organ
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: organ
+      values: 26
+  - name: tissue
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-BiospecimenMetadataTemplate
+      property: tissue
+      values: 93
+  - name: sex
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-Demographics
+      property: SEX
+      values: 5
+  - name: age
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: age
+      values: 0
+  - name: ageUnit
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: ageUnit
+      values: 7
+  - name: diagnosis
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: diagnosis
+      values: 16
+  - name: organModeled
+    value_source: kg:UBERON
+    namo_slot:
+      class: NAMOOrganoid
+      slot: organ_modeled
+      iri: https://w3id.org/ndhcc/linkml/organ_modeled
+      namo_iri: https://w3id.org/monarch-initiative/namo/organ_modeled
+  - name: cellTypes
+    value_source: kg:CL
+    namo_slot:
+      class: NAMOOrganOnChip
+      slot: cell_types
+      iri: https://w3id.org/ndhcc/linkml/cell_types
+      namo_iri: https://w3id.org/monarch-initiative/namo/cell_types
+  - name: cellSource
+    value_source: free
+    namo_slot:
+      class: NAMOCellularSystem
+      slot: cell_source
+      iri: https://w3id.org/ndhcc/linkml/cell_source
+      namo_iri: https://w3id.org/monarch-initiative/namo/cell_source
+  - name: cultureConditions
+    value_source: free
+    namo_slot:
+      class: NAMOCellularSystem
+      slot: culture_conditions
+      iri: https://w3id.org/ndhcc/linkml/culture_conditions
+      namo_iri: https://w3id.org/monarch-initiative/namo/culture_conditions
+  - name: differentiationMethod
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-BiospecimenInvitroMetadataTemplate
+      property: differentiationMethod
+      values: 2
+    namo_slot:
+      class: NAMOOrganoid
+      slot: differentiation_method
+      iri: https://w3id.org/ndhcc/linkml/differentiation_method
+      namo_iri: https://w3id.org/monarch-initiative/namo/differentiation_method
+  - name: cultureSystem
+    value_source: free
+    namo_slot:
+      class: NAMOOrganoid
+      slot: culture_system
+      iri: https://w3id.org/ndhcc/linkml/culture_system
+      namo_iri: https://w3id.org/monarch-initiative/namo/culture_system
+  - name: threeDArchitecture
+    value_source: namo
+    namo_slot:
+      class: NAMOThreeDCellCulture
+      slot: three_d_architecture
+      iri: https://w3id.org/ndhcc/linkml/three_d_architecture
+      namo_iri: https://w3id.org/monarch-initiative/namo/three_d_architecture
+  - name: microfluidicArchitecture
+    value_source: namo
+    namo_slot:
+      class: NAMOMicrofluidicDesign
+      slot: architecture_type
+      iri: https://w3id.org/ndhcc/linkml/architecture_type
+      namo_iri: https://w3id.org/monarch-initiative/namo/architecture_type
+  - name: sensorIntegration
+    value_source: namo
+    namo_slot:
+      class: NAMOMicrophysiologicalSystem
+      slot: sensor_integration
+      iri: https://w3id.org/ndhcc/linkml/sensor_integration
+      namo_iri: https://w3id.org/monarch-initiative/namo/sensor_integration
+  - name: passageRange
+    value_source: free
+    namo_slot:
+      class: NAMOCellLineModel
+      slot: passage_range
+      iri: https://w3id.org/ndhcc/linkml/passage_range
+      namo_iri: https://w3id.org/monarch-initiative/namo/passage_range
+  - name: authenticationMethod
+    value_source: free
+    namo_slot:
+      class: NAMOCellLineModel
+      slot: authentication_method
+      iri: https://w3id.org/ndhcc/linkml/authentication_method
+      namo_iri: https://w3id.org/monarch-initiative/namo/authentication_method
+  - name: cocultureConfiguration
+    value_source: namo
+    namo_slot:
+      class: NAMOCoCulture
+      slot: coculture_configuration
+      iri: https://w3id.org/ndhcc/linkml/coculture_configuration
+      namo_iri: https://w3id.org/monarch-initiative/namo/coculture_configuration
+  - name: strain
+    value_source: kg:NCBITaxon
+    namo_slot:
+      class: NAMOAnimalModel
+      slot: strain
+      iri: https://w3id.org/ndhcc/linkml/strain
+      namo_iri: https://w3id.org/monarch-initiative/namo/strain
+  - name: lifeStage
+    value_source: kg:UBERON
+    namo_slot:
+      class: NAMOAnimalModel
+      slot: life_stage
+      iri: https://w3id.org/ndhcc/linkml/life_stage
+      namo_iri: https://w3id.org/monarch-initiative/namo/life_stage
+  category: C
+  use_for: the biological model behind a NAM (organoid, organ-on-chip, cell line, co-culture or animal model)
+  sage_assigned: none
+NAMInSilicoModel:
+  layer: resource
+  role: nam_native
+  kind: in silico model (resource) template with NAMO conditionals
+  lineage: NAMHubInSilicoModel
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: namoModelClass
+    value_source: namo
+    linkml_slot:
+      class: ModelConfiguration
+      slot: namo_model
+      iri: https://w3id.org/ndhcc/linkml/namo_model
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: ModelConfiguration
+      slot: configuration_of
+      iri: https://w3id.org/ndhcc/linkml/configuration_of
+      namo_iri: null
+  - name: toolType
+    value_source: free
+    sage_source:
+      schema: sage.schemas.elite-ComputationalToolsTemplate
+      property: toolType
+      values: 0
+  - name: softwareType
+    value_source: free
+    sage_source:
+      schema: sage.schemas.elite-ComputationalToolsTemplate
+      property: softwareType
+      values: 0
+  - name: programmingLanguage
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-sourcecodetemplate
+      property: programmingLanguage
+      values: 9
+  - name: toolLicense
+    value_source: free
+    sage_source:
+      schema: sage.schemas.elite-ComputationalToolsTemplate
+      property: toolLicense
+      values: 0
+  - name: toolVersion
+    value_source: free
+    sage_source:
+      schema: sage.schemas.elite-ComputationalToolsTemplate
+      property: toolVersion
+      values: 0
+  - name: toolDoi
+    value_source: free
+    sage_source:
+      schema: sage.schemas.elite-ComputationalToolsTemplate
+      property: toolDoi
+      values: 0
+  - name: toolHomepage
+    value_source: free
+    sage_source:
+      schema: sage.schemas.elite-ComputationalToolsTemplate
+      property: toolHomepage
+      values: 0
+  - name: computationalMethod
+    value_source: free
+    namo_slot:
+      class: NAMOInSilicoModel
+      slot: computational_method
+      iri: https://w3id.org/ndhcc/linkml/computational_method
+      namo_iri: https://w3id.org/monarch-initiative/namo/computational_method
+  - name: softwarePlatform
+    value_source: free
+    namo_slot:
+      class: NAMOInSilicoModel
+      slot: software_platform
+      iri: https://w3id.org/ndhcc/linkml/software_platform
+      namo_iri: https://w3id.org/monarch-initiative/namo/software_platform
+  - name: predictionScope
+    value_source: free
+    namo_slot:
+      class: NAMOInSilicoModel
+      slot: prediction_scope
+      iri: https://w3id.org/ndhcc/linkml/prediction_scope
+      namo_iri: https://w3id.org/monarch-initiative/namo/prediction_scope
+  - name: mlAlgorithm
+    value_source: namo
+    namo_slot:
+      class: NAMOMLModel
+      slot: ml_algorithm
+      iri: https://w3id.org/ndhcc/linkml/ml_algorithm
+      namo_iri: https://w3id.org/monarch-initiative/namo/ml_algorithm
+  - name: featureTypes
+    value_source: namo
+    namo_slot:
+      class: NAMOMLModel
+      slot: feature_types
+      iri: https://w3id.org/ndhcc/linkml/feature_types
+      namo_iri: https://w3id.org/monarch-initiative/namo/feature_types
+  - name: modelInterpretability
+    value_source: namo
+    namo_slot:
+      class: NAMOMLModel
+      slot: model_interpretability
+      iri: https://w3id.org/ndhcc/linkml/model_interpretability
+      namo_iri: https://w3id.org/monarch-initiative/namo/model_interpretability
+  - name: twinScope
+    value_source: namo
+    namo_slot:
+      class: NAMODigitalTwin
+      slot: twin_scope
+      iri: https://w3id.org/ndhcc/linkml/twin_scope
+      namo_iri: https://w3id.org/monarch-initiative/namo/twin_scope
+  - name: activityEndpoint
+    value_source: free
+    namo_slot:
+      class: NAMOQSARModel
+      slot: activity_endpoint
+      iri: https://w3id.org/ndhcc/linkml/activity_endpoint
+      namo_iri: https://w3id.org/monarch-initiative/namo/activity_endpoint
+  - name: compartmentTypes
+    value_source: namo
+    namo_slot:
+      class: NAMOPBPKCompartment
+      slot: compartment_type
+      iri: https://w3id.org/ndhcc/linkml/compartment_type
+      namo_iri: https://w3id.org/monarch-initiative/namo/compartment_type
+  category: C
+  use_for: a computational NAM
+  sage_assigned: replaces NF GenericDataResourceTemplate (Sage's stand-in for Insilicosynthesis)
+AssayFileRNASeq:
+  layer: file
+  role: mirror
+  kind: assay data file template for bulk RNA-seq files
+  lineage: NAMHubSequencingAssay
+  mirrors:
+    dcc: NF
+    sage_template: RNASeqTemplate
+    file: RNASeqTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/RNASeqTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: libraryPreparationMethod
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: libraryPreparationMethod
+      values: 20
+    merge_values:
+    - input: mirrors
+      schema: RNASeqTemplate
+      property: libraryPreparationMethod
+      values: 25
+    alignment:
+    - rule: values_added
+      source: NF libraryPreparationMethod (the kit, same name and concept)
+      values: NF 25 merged, marked NF
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: runType
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: runType
+      values: 2
+  - name: nucleicAcidSource
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: NUCLEIC_ACID_SOURCE
+      values: 3
+  - name: singleCellIsolationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: SINGLE_CELL_ISOLATION_METHOD
+      values: 6
+  - name: dissociationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: DISSOCIATION_METHOD
+      values: 4
+  - name: readLength
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-BulkWESLevel1
+      property: READ_LENGTH
+      values: 0
+  - name: libraryStrand
+    value_source: new
+  - name: alignmentReference
+    value_source: sage
+    fusion_label: referenceGenome
+    sage_source:
+      input: mirrors
+      schema: ark.SnRNASeqAssayMetadataTemplate
+      property: alignmentReference
+      values: 14
+    alignment:
+    - rule: renamed_to_sage
+      former: referenceGenome
+      values: ARK 14 added, marked ARK
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: genePerturbationTechnology
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationTechnology
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbationType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationType
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbed
+    value_source: free
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbed
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: libraryPrep
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: libraryPrep
+      values: 6
+    alignment:
+    - rule: adopted
+      test: value
+      values: 'NF 6: the library selection method, distinct from the kit'
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: bulk RNA-seq files
+  sage_assigned: extends NF RNASeqTemplate
+AssayFileSingleCellRNASeq:
+  layer: file
+  role: mirror
+  kind: assay data file template for single-cell RNA-seq
+  lineage: NAMHubSequencingAssay
+  mirrors:
+    dcc: NF
+    sage_template: ScRNASeqTemplate
+    file: ScRNASeqTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/ScRNASeqTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: libraryPreparationMethod
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: libraryPreparationMethod
+      values: 20
+    merge_values:
+    - input: mirrors
+      schema: ScRNASeqTemplate
+      property: libraryPreparationMethod
+      values: 25
+    alignment:
+    - rule: values_added
+      source: NF libraryPreparationMethod (the kit, same name and concept)
+      values: NF 25 merged, marked NF
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: runType
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: runType
+      values: 2
+  - name: nucleicAcidSource
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: NUCLEIC_ACID_SOURCE
+      values: 3
+  - name: singleCellIsolationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: SINGLE_CELL_ISOLATION_METHOD
+      values: 6
+  - name: dissociationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: DISSOCIATION_METHOD
+      values: 4
+  - name: readLength
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-BulkWESLevel1
+      property: READ_LENGTH
+      values: 0
+  - name: libraryStrand
+    value_source: new
+  - name: alignmentReference
+    value_source: sage
+    fusion_label: referenceGenome
+    sage_source:
+      input: mirrors
+      schema: ark.SnRNASeqAssayMetadataTemplate
+      property: alignmentReference
+      values: 14
+    alignment:
+    - rule: renamed_to_sage
+      former: referenceGenome
+      values: ARK 14 added, marked ARK
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ScRNASeqTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: genePerturbationTechnology
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ScRNASeqTemplate
+      property: genePerturbationTechnology
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbationType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ScRNASeqTemplate
+      property: genePerturbationType
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbed
+    value_source: free
+    sage_source:
+      input: mirrors
+      schema: ScRNASeqTemplate
+      property: genePerturbed
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ScRNASeqTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: libraryPrep
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ScRNASeqTemplate
+      property: libraryPrep
+      values: 6
+    alignment:
+    - rule: adopted
+      test: value
+      values: 'NF 6: the library selection method, distinct from the kit'
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: single-cell RNA-seq
+  sage_assigned: extends NF ScRNASeqTemplate
+AssayFileSingleNucleusRNASeq:
+  layer: file
+  role: mirror
+  kind: assay data file template for single-nucleus RNA-seq
+  lineage: NAMHubSequencingAssay
+  mirrors:
+    dcc: ARK
+    sage_template: SnRNASeqAssayMetadataTemplate
+    file: ark.SnRNASeqAssayMetadataTemplate.json
+    repo: https://github.com/ARK-Portal/data_model
+    commit: 2865a84
+    path: model_json_schema/ark.SnRNASeqAssayMetadataTemplate.schema.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: libraryPrepMethod
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: libraryPreparationMethod
+      values: 20
+    fusion_label: libraryPreparationMethod
+    merge_values:
+    - input: mirrors
+      schema: ark.SnRNASeqAssayMetadataTemplate
+      property: libraryPrepMethod
+      values: 41
+    alignment:
+    - rule: renamed_to_sage
+      former: libraryPreparationMethod
+      values: ARK 41 merged into libraryPreparationMethod, marked ARK
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: runType
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: runType
+      values: 2
+  - name: nucleicAcidSource
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: NUCLEIC_ACID_SOURCE
+      values: 3
+  - name: singleCellIsolationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: SINGLE_CELL_ISOLATION_METHOD
+      values: 6
+  - name: dissociationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: DISSOCIATION_METHOD
+      values: 4
+  - name: readLength
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-BulkWESLevel1
+      property: READ_LENGTH
+      values: 0
+  - name: libraryStrand
+    value_source: new
+  - name: alignmentReference
+    value_source: sage
+    fusion_label: referenceGenome
+    sage_source:
+      input: mirrors
+      schema: ark.SnRNASeqAssayMetadataTemplate
+      property: alignmentReference
+      values: 14
+    alignment:
+    - rule: renamed_to_sage
+      former: referenceGenome
+      values: ARK 14 added, marked ARK
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: genePerturbationTechnology
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationTechnology
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbationType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationType
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbed
+    value_source: free
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbed
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: libraryPrep
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: libraryPrep
+      values: 6
+    alignment:
+    - rule: adopted
+      test: value
+      values: 'NF 6: the library selection method, distinct from the kit'
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: single-nucleus RNA-seq
+  sage_assigned: extends ARK SnRNASeqAssayMetadataTemplate
+AssayFileSingleNucleusATACSeq:
+  layer: file
+  role: mirror
+  kind: assay data file template for single-nucleus and single-cell ATAC-seq
+  lineage: NAMHubSequencingAssay
+  mirrors:
+    dcc: ARK
+    sage_template: SnATACseqAssayMetadataTemplate
+    file: ark.SnATACseqAssayMetadataTemplate.json
+    repo: https://github.com/ARK-Portal/data_model
+    commit: 2865a84
+    path: model_json_schema/ark.SnATACseqAssayMetadataTemplate.schema.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: libraryPrepMethod
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: libraryPreparationMethod
+      values: 20
+    fusion_label: libraryPreparationMethod
+    merge_values:
+    - input: mirrors
+      schema: ark.SnATACseqAssayMetadataTemplate
+      property: libraryPrepMethod
+      values: 41
+    alignment:
+    - rule: renamed_to_sage
+      former: libraryPreparationMethod
+      values: ARK 41 merged into libraryPreparationMethod, marked ARK
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: runType
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: runType
+      values: 2
+  - name: nucleicAcidSource
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: NUCLEIC_ACID_SOURCE
+      values: 3
+  - name: singleCellIsolationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: SINGLE_CELL_ISOLATION_METHOD
+      values: 6
+  - name: dissociationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: DISSOCIATION_METHOD
+      values: 4
+  - name: readLength
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-BulkWESLevel1
+      property: READ_LENGTH
+      values: 0
+  - name: libraryStrand
+    value_source: new
+  - name: alignmentReference
+    value_source: sage
+    fusion_label: referenceGenome
+    sage_source:
+      input: mirrors
+      schema: ark.SnATACseqAssayMetadataTemplate
+      property: alignmentReference
+      values: 14
+    alignment:
+    - rule: renamed_to_sage
+      former: referenceGenome
+      values: ARK 14 added, marked ARK
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: genePerturbationTechnology
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationTechnology
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbationType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationType
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbed
+    value_source: free
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbed
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: libraryPrep
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: libraryPrep
+      values: 6
+    alignment:
+    - rule: adopted
+      test: value
+      values: 'NF 6: the library selection method, distinct from the kit'
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: single-nucleus and single-cell ATAC-seq
+  sage_assigned: extends ARK SnATACseqAssayMetadataTemplate
+AssayFileSpatialTranscriptomics:
+  layer: file
+  role: mirror
+  kind: assay data file template for spatial transcriptomics
+  lineage: NAMHubSequencingAssay
+  mirrors:
+    dcc: NF
+    sage_template: SpatialTranscriptomicsSequencingTemplate
+    file: SpatialTranscriptomicsSequencingTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/SpatialTranscriptomicsSequencingTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: libraryPreparationMethod
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: libraryPreparationMethod
+      values: 20
+    merge_values:
+    - input: mirrors
+      schema: SpatialTranscriptomicsSequencingTemplate
+      property: libraryPreparationMethod
+      values: 25
+    alignment:
+    - rule: values_added
+      source: NF libraryPreparationMethod (the kit, same name and concept)
+      values: NF 25 merged, marked NF
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: runType
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: runType
+      values: 2
+  - name: nucleicAcidSource
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: NUCLEIC_ACID_SOURCE
+      values: 3
+  - name: singleCellIsolationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: SINGLE_CELL_ISOLATION_METHOD
+      values: 6
+  - name: dissociationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: DISSOCIATION_METHOD
+      values: 4
+  - name: readLength
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-BulkWESLevel1
+      property: READ_LENGTH
+      values: 0
+  - name: libraryStrand
+    value_source: new
+  - name: alignmentReference
+    value_source: sage
+    fusion_label: referenceGenome
+    sage_source:
+      input: mirrors
+      schema: ark.SnRNASeqAssayMetadataTemplate
+      property: alignmentReference
+      values: 14
+    alignment:
+    - rule: renamed_to_sage
+      former: referenceGenome
+      values: ARK 14 added, marked ARK
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: genePerturbationTechnology
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationTechnology
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbationType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationType
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbed
+    value_source: free
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbed
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: SpatialTranscriptomicsSequencingTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: libraryPrep
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: SpatialTranscriptomicsSequencingTemplate
+      property: libraryPrep
+      values: 6
+    alignment:
+    - rule: adopted
+      test: value
+      values: 'NF 6: the library selection method, distinct from the kit'
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: spatial transcriptomics
+  sage_assigned: extends NF SpatialTranscriptomicsSequencingTemplate
+AssayFileOtherSequencing:
+  layer: file
+  role: nam_native
+  kind: assay data file template for whole-exome sequencing and bulk ATAC-seq
+  lineage: NAMHubSequencingAssay
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: libraryPreparationMethod
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: libraryPreparationMethod
+      values: 20
+  - name: runType
+    value_source: sage
+    sage_source:
+      schema: sage.schemas.ad-AssayATACSeqMetadataTemplate
+      property: runType
+      values: 2
+  - name: nucleicAcidSource
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: NUCLEIC_ACID_SOURCE
+      values: 3
+  - name: singleCellIsolationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: SINGLE_CELL_ISOLATION_METHOD
+      values: 6
+  - name: dissociationMethod
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-scRNALevel1
+      property: DISSOCIATION_METHOD
+      values: 4
+  - name: readLength
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-BulkWESLevel1
+      property: READ_LENGTH
+      values: 0
+  - name: libraryStrand
+    value_source: new
+  - name: alignmentReference
+    value_source: sage
+    fusion_label: referenceGenome
+    sage_source:
+      input: mirrors
+      schema: ark.SnRNASeqAssayMetadataTemplate
+      property: alignmentReference
+      values: 14
+    alignment:
+    - rule: renamed_to_sage
+      former: referenceGenome
+      values: ARK 14 added, marked ARK
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: genePerturbationTechnology
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationTechnology
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbationType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbationType
+      values: 4
+    alignment:
+    - rule: adopted
+      test: landscape
+      values: NF 4
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: genePerturbed
+    value_source: free
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: genePerturbed
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 16 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: libraryPrep
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: libraryPrep
+      values: 6
+    alignment:
+    - rule: adopted
+      test: value
+      values: 'NF 6: the library selection method, distinct from the kit'
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: whole-exome sequencing and bulk ATAC-seq
+  sage_assigned: none
+AssayFileMicroscopy:
+  layer: file
+  role: mirror
+  kind: assay data file template for confocal, fluorescence, live, brightfield, electron, calcium and second-harmonic imaging, and atomic force microscopy
+  lineage: NAMHubImagingAssay
+  mirrors:
+    dcc: NF
+    sage_template: MicroscopyAssayTemplate
+    file: MicroscopyAssayTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/MicroscopyAssayTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: imagingAssayType
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-MultiplexMicroscopyLevel2
+      property: IMAGING_ASSAY_TYPE
+      values: 14
+  - name: objective
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: OBJECTIVE
+      values: 0
+  - name: microscope
+    value_source: kg:OBI
+  - name: channel
+    value_source: free
+  - name: nominalMagnification
+    value_source: free
+    fusion_label: magnification
+    sage_source:
+      input: mirrors
+      schema: MicroscopyAssayTemplate
+      property: nominalMagnification
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: magnification
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: stain
+    value_source: kg:CHEBI
+    merge_values:
+    - input: mirrors
+      schema: HTAN.DigitalPathologyData-v1.5.0
+      property: STAINING_METHOD
+      values: 14
+    alignment:
+    - rule: values_added
+      source: HTAN2 STAINING_METHOD
+      values: 14
+      marked: HTAN2
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: immersion
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: MicroscopyAssayTemplate
+      property: immersion
+      values: 4
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 4
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: confocal, fluorescence, live, brightfield, electron, calcium and second-harmonic imaging, and atomic force microscopy
+  sage_assigned: extends NF MicroscopyAssayTemplate; replaces NF MaterialScienceAssayTemplate (Sage's stand-in for Atomic force microscopy)
+AssayFileImmunoMicroscopy:
+  layer: file
+  role: mirror
+  kind: assay data file template for immunofluorescence and immunohistochemistry
+  lineage: NAMHubImagingAssay
+  mirrors:
+    dcc: NF
+    sage_template: ImmunoMicroscopyTemplate
+    file: ImmunoMicroscopyTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/ImmunoMicroscopyTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: imagingAssayType
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-MultiplexMicroscopyLevel2
+      property: IMAGING_ASSAY_TYPE
+      values: 14
+  - name: objective
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: OBJECTIVE
+      values: 0
+  - name: microscope
+    value_source: kg:OBI
+  - name: channel
+    value_source: free
+  - name: nominalMagnification
+    value_source: free
+    fusion_label: magnification
+    sage_source:
+      input: mirrors
+      schema: ImmunoMicroscopyTemplate
+      property: nominalMagnification
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: magnification
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: stain
+    value_source: kg:CHEBI
+    merge_values:
+    - input: mirrors
+      schema: HTAN.DigitalPathologyData-v1.5.0
+      property: STAINING_METHOD
+      values: 14
+    alignment:
+    - rule: values_added
+      source: HTAN2 STAINING_METHOD
+      values: 14
+      marked: HTAN2
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: immersion
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: MicroscopyAssayTemplate
+      property: immersion
+      values: 4
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 4
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: immunofluorescence and immunohistochemistry
+  sage_assigned: extends NF ImmunoMicroscopyTemplate
+AssayFileDigitalPathology:
+  layer: file
+  role: mirror
+  kind: assay data file template for histology
+  lineage: NAMHubImagingAssay
+  mirrors:
+    dcc: HTAN2
+    sage_template: HTAN.DigitalPathologyData
+    file: HTAN.DigitalPathologyData-v1.5.0.json
+    repo: https://github.com/ncihtan/htan2-data-model
+    commit: v1.5.0
+    path: JSON_Schemas/v1.5.0/HTAN.DigitalPathologyData-v1.5.0-schema.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: FILE_FORMAT
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+    fusion_label: fileFormat
+    alignment:
+    - rule: mirror_name
+      sage_name: FILE_FORMAT
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: SPECIES
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+    fusion_label: species
+    alignment:
+    - rule: mirror_name
+      sage_name: SPECIES
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: imagingAssayType
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-MultiplexMicroscopyLevel2
+      property: IMAGING_ASSAY_TYPE
+      values: 14
+  - name: OBJECTIVE
+    value_source: free
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: OBJECTIVE
+      values: 0
+    fusion_label: objective
+    alignment:
+    - rule: mirror_name
+      sage_name: OBJECTIVE
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: microscope
+    value_source: kg:OBI
+  - name: channel
+    value_source: free
+  - name: NOMINAL_MAGNIFICATION
+    value_source: free
+    fusion_label: magnification
+    sage_source:
+      input: mirrors
+      schema: MicroscopyAssayTemplate
+      property: nominalMagnification
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: magnification
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: mirror_name
+      sage_name: NOMINAL_MAGNIFICATION
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: stain
+    value_source: kg:CHEBI
+    merge_values:
+    - input: mirrors
+      schema: HTAN.DigitalPathologyData-v1.5.0
+      property: STAINING_METHOD
+      values: 14
+    alignment:
+    - rule: values_added
+      source: HTAN2 STAINING_METHOD
+      values: 14
+      marked: HTAN2
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  - name: specimenPreparationMethod
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: RNASeqTemplate
+      property: specimenPreparationMethod
+      values: 9
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 9
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: IMMERSION
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: MicroscopyAssayTemplate
+      property: immersion
+      values: 4
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 4
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: mirror_name
+      sage_name: IMMERSION
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: immersion
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: histology
+  sage_assigned: extends HTAN2 HTAN.DigitalPathologyData
+AssayFileMassSpectrometry:
+  layer: file
+  role: mirror
+  kind: assay data file template for mass spectrometry and LC/MS
+  lineage: NAMHubMassSpectrometryAssay
+  mirrors:
+    dcc: NF
+    sage_template: MassSpecAssayTemplate
+    file: MassSpecAssayTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/MassSpecAssayTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: dataCollectionMode
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-massspecassaytemplate
+      property: dataCollectionMode
+      values: 3
+  - name: isMultiplexed
+    value_source: new
+  - name: detectionMethod
+    value_source: kg:CHMO
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: proteinExtractSource
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: MassSpecAssayTemplate
+      property: proteinExtractSource
+      values: 4
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 4
+      applies_to_0_1_0:
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: mass spectrometry and LC/MS
+  sage_assigned: extends NF MassSpecAssayTemplate
+AssayFileFlowCytometry:
+  layer: file
+  role: mirror
+  kind: assay data file template for flow cytometry
+  lineage: NAMHubCellBasedAssay
+  mirrors:
+    dcc: NF
+    sage_template: FlowCytometryTemplate
+    file: FlowCytometryTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/FlowCytometryTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: experimentalTimepoint
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-behavioralassaytemplate
+      property: experimentalTimepoint
+      values: 0
+  - name: timepointUnit
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-behavioralassaytemplate
+      property: timepointUnit
+      values: 7
+  - name: readout
+    value_source: kg:OBI
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: plateFormat
+    value_source: new
+  - name: reporterGene
+    value_source: new
+    fusion_label: reporter
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: reporterGene
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: reporter
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: FlowCytometryTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  category: B
+  use_for: flow cytometry
+  sage_assigned: extends NF FlowCytometryTemplate
+AssayFileElectrophysiology:
+  layer: file
+  role: mirror
+  kind: assay data file template for multi-electrode array recordings
+  lineage: NAMHubElectrophysiologyAssay
+  mirrors:
+    dcc: NF
+    sage_template: ElectrophysiologyAssayTemplate
+    file: ElectrophysiologyAssayTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/ElectrophysiologyAssayTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: recordingTechnique
+    value_source: kg:OBI
+  - name: electrodeType
+    value_source: new
+  - name: recordingSource
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: recordingSource
+      values: 5
+    alignment:
+    - rule: adopted
+      test: value
+      values: NF 5
+      applies_to_0_1_0:
+      - NAMHubElectrophysiologyAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: experimentalTimepoint
+    value_source: free
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: experimentalTimepoint
+      values: 0
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubElectrophysiologyAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: timepointUnit
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: timepointUnit
+      values: 7
+    alignment:
+    - rule: extended
+      applies_to_0_1_0:
+      - NAMHubElectrophysiologyAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  category: B
+  use_for: multi-electrode array recordings
+  sage_assigned: extends NF ElectrophysiologyAssayTemplate
+AssayFileCellBasedScreen:
+  layer: file
+  role: nam_native
+  kind: assay data file template for viability assays, compound screens, ELISA and high-content screening
+  lineage: NAMHubCellBasedAssay
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  - name: experimentalTimepoint
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-behavioralassaytemplate
+      property: experimentalTimepoint
+      values: 0
+  - name: timepointUnit
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-behavioralassaytemplate
+      property: timepointUnit
+      values: 7
+  - name: readout
+    value_source: kg:OBI
+  - name: compoundName
+    value_source: kg:CHEBI
+    fusion_label: compound
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundName
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: compound
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDoseUnit
+    value_source: kg:UO
+    fusion_label: concentrationUnit
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDoseUnit
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: concentrationUnit
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: plateFormat
+    value_source: new
+  - name: reporterGene
+    value_source: new
+    fusion_label: reporter
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: reporterGene
+      values: 0
+    alignment:
+    - rule: renamed_to_sage
+      former: reporter
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: compoundDose
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-platebasedreporterassaytemplate
+      property: compoundDose
+      values: 0
+    alignment:
+    - rule: adopted
+      test: landscape
+      evidence: 105 rows name drugs, doses or treatment
+      applies_to_0_1_0:
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      - NAMHubSequencingAssay
+      - NAMHubMassSpectrometryAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+  - name: cellType
+    value_source: sage
+    sage_source:
+      input: mirrors
+      schema: ElectrophysiologyAssayTemplate
+      property: cellType
+      values: 35
+    alignment:
+    - rule: adopted
+      test: both
+      values: NF 35, mapped to CL
+      evidence: 40 rows
+      applies_to_0_1_0:
+      - NAMHubSequencingAssay
+      - NAMHubCellBasedAssay
+      - NAMHubImagingAssay
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    - rule: fusion_name
+      fusion_label: assayCellType
+      scope: assay templates only; NAMModelSystem keeps NAMO's cellTypes (decision 734)
+      ruling: SAGE_ALIGNMENT.yaml (0.2.0, ruled 2026-11-09, with the library-prep correction and decisions 733 to 735)
+    fusion_label: assayCellType
+  category: B
+  use_for: viability assays, compound screens, ELISA and high-content screening
+  sage_assigned: replaces NF AffinityProteomicsTemplate (Sage's stand-in for ELISA); replaces NF MicroscopyAssayTemplate (Sage's stand-in for High content screen); replaces NF PlateBasedReporterAssayTemplate (Sage's stand-in for Cell viability assay, Small molecule library screen)
+AssayFileClinicalData:
+  layer: file
+  role: mirror
+  kind: assay data file template for clinical comparator data
+  lineage: null
+  mirrors:
+    dcc: NF
+    sage_template: ClinicalAssayTemplate
+    file: ClinicalAssayTemplate.json
+    repo: https://github.com/nf-osi/nf-metadata-dictionary
+    commit: 1f42548
+    path: registered-json-schemas/ClinicalAssayTemplate.json
+  fields:
+  - name: Component
+    value_source: const
+  - name: resourceType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: resourceType
+      values: 9
+  - name: landscapeId
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: landscape_id
+      iri: https://w3id.org/ndhcc/linkml/landscape_id
+      namo_iri: null
+  - name: datasetGroup
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: dataset_group
+      iri: https://w3id.org/ndhcc/linkml/dataset_group
+      namo_iri: null
+  - name: derivedFrom
+    value_source: free
+    linkml_slot:
+      class: NAMHubDataset
+      slot: derived_from_assay
+      iri: https://w3id.org/ndhcc/linkml/derived_from_assay
+      namo_iri: null
+  - name: namStudy
+    value_source: free
+    linkml_slot:
+      class: NAMHubAssay
+      slot: study
+      iri: https://w3id.org/ndhcc/linkml/study
+      namo_iri: null
+  - name: assay
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: assay
+      values: 15
+    linkml_slot:
+      class: Assay
+      slot: technology_type
+      iri: http://purl.obolibrary.org/obo/technology_type
+      namo_iri: null
+  - name: dataType
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-generalmeasuredatatemplate
+      property: dataType
+      values: 58
+    linkml_slot:
+      class: Dataset
+      slot: dataset_category
+      iri: https://w3id.org/ndhcc/linkml/dataset_category
+      namo_iri: null
+  - name: dataSubtype
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: dataSubtype
+      values: 6
+  - name: fileFormat
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: FILE_FORMAT
+      values: 3
+    linkml_slot:
+      class: Dataset
+      slot: file_formats
+      iri: https://w3id.org/ndhcc/linkml/file_formats
+      namo_iri: null
+  - name: processingLevel
+    value_source: sage
+    sage_source:
+      schema: MC2Center-ImagingLevel1-13.0.0
+      property: FileLevel
+      values: 7
+    linkml_slot:
+      class: Dataset
+      slot: processing_level
+      iri: https://w3id.org/ndhcc/linkml/processing_level
+      namo_iri: null
+  - name: species
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-DigitalPathologyData
+      property: SPECIES
+      values: 1
+    linkml_slot:
+      class: Assay
+      slot: species
+      iri: http://purl.obolibrary.org/obo/species
+      namo_iri: null
+  - name: modelSystemName
+    value_source: sage
+    sage_source:
+      schema: org.synapse.nf-animalindividualtemplate
+      property: modelSystemName
+      values: 809
+  - name: specimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: specimenID
+      values: 0
+  - name: parentSpecimenID
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: parentSpecimenID
+      values: 0
+  - name: platform
+    value_source: sage
+    sage_source:
+      schema: HTAN2Organization-SpatialLevel1
+      property: PLATFORM
+      values: 6
+  - name: comments
+    value_source: free
+    sage_source:
+      schema: org.synapse.nf-affinityproteomicstemplate
+      property: comments
+      values: 0
+  category: B
+  use_for: clinical comparator data
+  sage_assigned: extends NF ClinicalAssayTemplate

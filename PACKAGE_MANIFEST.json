@@ -1,0 +1,2695 @@
+{
+ "figures": [
+  {
+   "key": "release",
+   "source": "gap-analysis/COUNTS.json",
+   "value": "2026-11-08"
+  },
+  {
+   "key": "tdcs",
+   "source": "records/COUNTS.json",
+   "value": 7
+  },
+  {
+   "key": "rows_current",
+   "source": "records/COUNTS.json",
+   "value": 281
+  },
+  {
+   "key": "copied_files",
+   "source": "COUNTS.json",
+   "value": 233
+  },
+  {
+   "key": "part_count",
+   "source": "COUNTS.json",
+   "value": 9
+  },
+  {
+   "key": "len:register_order",
+   "source": "templates/REGISTRATION_MANIFEST.json",
+   "value": 16
+  },
+  {
+   "key": "lines^=mappings/Portal",
+   "source": "templates/MANIFEST.sha256",
+   "value": 7
+  },
+  {
+   "key": "len:register_order[name^=NAM]",
+   "source": "templates/REGISTRATION_MANIFEST.json",
+   "value": 2
+  },
+  {
+   "key": "len:register_order[name^=AssayFile]",
+   "source": "templates/REGISTRATION_MANIFEST.json",
+   "value": 14
+  },
+  {
+   "key": "investigations",
+   "source": "records/COUNTS.json",
+   "value": 7
+  },
+  {
+   "key": "nam_studies",
+   "source": "records/COUNTS.json",
+   "value": 36
+  },
+  {
+   "key": "assays",
+   "source": "records/COUNTS.json",
+   "value": 196
+  },
+  {
+   "key": "datasets",
+   "source": "records/COUNTS.json",
+   "value": 278
+  },
+  {
+   "key": "rows_admitted",
+   "source": "records/COUNTS.json",
+   "value": 278
+  },
+  {
+   "key": "rows_current",
+   "source": "records/COUNTS.json",
+   "value": 281
+  },
+  {
+   "key": "rows_refused",
+   "source": "records/COUNTS.json",
+   "value": 3
+  },
+  {
+   "key": "nam_kinds.in_vitro_cellular_system",
+   "source": "records/COUNTS.json",
+   "value": 25
+  },
+  {
+   "key": "nam_kinds.composite_nam",
+   "source": "records/COUNTS.json",
+   "value": 8
+  },
+  {
+   "key": "nam_kinds.in_silico_model",
+   "source": "records/COUNTS.json",
+   "value": 3
+  },
+  {
+   "key": "findings.spelling_crosswalk",
+   "source": "records/COUNTS.json",
+   "value": 188
+  },
+  {
+   "key": "findings.information_gap",
+   "source": "records/COUNTS.json",
+   "value": 16
+  },
+  {
+   "key": "findings.refused_unregistered_prefix",
+   "source": "records/COUNTS.json",
+   "value": 3
+  },
+  {
+   "key": "findings.source_fact",
+   "source": "records/COUNTS.json",
+   "value": 1
+  },
+  {
+   "key": "documents",
+   "source": "isa-json/COUNTS.json",
+   "value": 7
+  },
+  {
+   "key": "totals.studies",
+   "source": "isa-json/COUNTS.json",
+   "value": 36
+  },
+  {
+   "key": "totals.assays",
+   "source": "isa-json/COUNTS.json",
+   "value": 196
+  },
+  {
+   "key": "totals.data_files",
+   "source": "isa-json/COUNTS.json",
+   "value": 278
+  },
+  {
+   "key": "totals.namo_annotations",
+   "source": "isa-json/COUNTS.json",
+   "value": 38
+  },
+  {
+   "key": "totals.studies_with_namo",
+   "source": "isa-json/COUNTS.json",
+   "value": 32
+  },
+  {
+   "key": "rows_current",
+   "source": "isa-namo-view/COUNTS.json",
+   "value": 281
+  },
+  {
+   "key": "rows_admitted",
+   "source": "isa-namo-view/COUNTS.json",
+   "value": 278
+  },
+  {
+   "key": "proposals",
+   "source": "isa-namo-view/COUNTS.json",
+   "value": 216
+  },
+  {
+   "key": "no_proposal",
+   "source": "isa-namo-view/COUNTS.json",
+   "value": 62
+  },
+  {
+   "key": "abstract_branch",
+   "source": "isa-namo-view/COUNTS.json",
+   "value": 21
+  },
+  {
+   "key": "classification_assertions",
+   "source": "isa-namo-view/COUNTS.json",
+   "value": 38
+  },
+  {
+   "key": "values_total",
+   "source": "descriptors/COUNTS.json",
+   "value": 1135
+  },
+  {
+   "key": "values_from_columns",
+   "source": "descriptors/COUNTS.json",
+   "value": 931
+  },
+  {
+   "key": "values_from_text",
+   "source": "descriptors/COUNTS.json",
+   "value": 204
+  },
+  {
+   "key": "values_by_match.exact",
+   "source": "descriptors/COUNTS.json",
+   "value": 679
+  },
+  {
+   "key": "values_by_match.close",
+   "source": "descriptors/COUNTS.json",
+   "value": 213
+  },
+  {
+   "key": "values_by_match.unresolved",
+   "source": "descriptors/COUNTS.json",
+   "value": 243
+  },
+  {
+   "key": "values_by_planning_state.planned",
+   "source": "descriptors/COUNTS.json",
+   "value": 1135
+  },
+  {
+   "key": "values_by_planning_state.observed",
+   "source": "descriptors/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.total",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 3555
+  },
+  {
+   "key": "rows.current",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 281
+  },
+  {
+   "key": "obligations.by_type.missing_field",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 579
+  },
+  {
+   "key": "obligations.by_type.namo_field_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 2694
+  },
+  {
+   "key": "obligations.by_type.model_type_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 83
+  },
+  {
+   "key": "obligations.by_type.correction",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 20
+  },
+  {
+   "key": "obligations.by_type.unresolved_value",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 179
+  },
+  {
+   "key": "obligations.by_tdc.BWH-Musculoskeletal.missing_field",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 131
+  },
+  {
+   "key": "obligations.by_tdc.BWH-Musculoskeletal.namo_field_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 584
+  },
+  {
+   "key": "obligations.by_tdc.BWH-Musculoskeletal.model_type_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 18
+  },
+  {
+   "key": "obligations.by_tdc.BWH-Musculoskeletal.correction",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.BWH-Musculoskeletal.unresolved_value",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 19
+  },
+  {
+   "key": "obligations.by_tdc.BWH-Musculoskeletal.total",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 752
+  },
+  {
+   "key": "obligations.by_tdc.CCHMC-GIDiseases.missing_field",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 212
+  },
+  {
+   "key": "obligations.by_tdc.CCHMC-GIDiseases.namo_field_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 569
+  },
+  {
+   "key": "obligations.by_tdc.CCHMC-GIDiseases.model_type_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 59
+  },
+  {
+   "key": "obligations.by_tdc.CCHMC-GIDiseases.correction",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.CCHMC-GIDiseases.unresolved_value",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 123
+  },
+  {
+   "key": "obligations.by_tdc.CCHMC-GIDiseases.total",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 963
+  },
+  {
+   "key": "obligations.by_tdc.JHU-OrganoidIntelligence.missing_field",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 4
+  },
+  {
+   "key": "obligations.by_tdc.JHU-OrganoidIntelligence.namo_field_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 112
+  },
+  {
+   "key": "obligations.by_tdc.JHU-OrganoidIntelligence.model_type_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.JHU-OrganoidIntelligence.correction",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.JHU-OrganoidIntelligence.unresolved_value",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 7
+  },
+  {
+   "key": "obligations.by_tdc.JHU-OrganoidIntelligence.total",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 123
+  },
+  {
+   "key": "obligations.by_tdc.MIT-WomensHealth.missing_field",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 182
+  },
+  {
+   "key": "obligations.by_tdc.MIT-WomensHealth.namo_field_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 984
+  },
+  {
+   "key": "obligations.by_tdc.MIT-WomensHealth.model_type_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.MIT-WomensHealth.correction",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.MIT-WomensHealth.unresolved_value",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 27
+  },
+  {
+   "key": "obligations.by_tdc.MIT-WomensHealth.total",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 1193
+  },
+  {
+   "key": "obligations.by_tdc.NCATS-FibrosisPathologies.missing_field",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 15
+  },
+  {
+   "key": "obligations.by_tdc.NCATS-FibrosisPathologies.namo_field_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 77
+  },
+  {
+   "key": "obligations.by_tdc.NCATS-FibrosisPathologies.model_type_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 5
+  },
+  {
+   "key": "obligations.by_tdc.NCATS-FibrosisPathologies.correction",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 18
+  },
+  {
+   "key": "obligations.by_tdc.NCATS-FibrosisPathologies.unresolved_value",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.NCATS-FibrosisPathologies.total",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 115
+  },
+  {
+   "key": "obligations.by_tdc.Stanford-CardiacOrganoids.missing_field",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 19
+  },
+  {
+   "key": "obligations.by_tdc.Stanford-CardiacOrganoids.namo_field_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 176
+  },
+  {
+   "key": "obligations.by_tdc.Stanford-CardiacOrganoids.model_type_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 1
+  },
+  {
+   "key": "obligations.by_tdc.Stanford-CardiacOrganoids.correction",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 2
+  },
+  {
+   "key": "obligations.by_tdc.Stanford-CardiacOrganoids.unresolved_value",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 1
+  },
+  {
+   "key": "obligations.by_tdc.Stanford-CardiacOrganoids.total",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 199
+  },
+  {
+   "key": "obligations.by_tdc.TAMU-ChemicalToxicology.missing_field",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 16
+  },
+  {
+   "key": "obligations.by_tdc.TAMU-ChemicalToxicology.namo_field_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 192
+  },
+  {
+   "key": "obligations.by_tdc.TAMU-ChemicalToxicology.model_type_not_stated",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.TAMU-ChemicalToxicology.correction",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 0
+  },
+  {
+   "key": "obligations.by_tdc.TAMU-ChemicalToxicology.unresolved_value",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 2
+  },
+  {
+   "key": "obligations.by_tdc.TAMU-ChemicalToxicology.total",
+   "source": "gap-analysis/COUNTS.json",
+   "value": 210
+  },
+  {
+   "key": "sources.landscape-2026-11-08",
+   "source": "COUNTS.json",
+   "value": 13
+  },
+  {
+   "key": "sources.tdc-abstracts",
+   "source": "COUNTS.json",
+   "value": 1
+  },
+  {
+   "key": "sources.namo-ec7a5fe",
+   "source": "COUNTS.json",
+   "value": 6
+  }
+ ],
+ "files": [
+  {
+   "bytes": 982,
+   "part": "package",
+   "path": "COUNTS.json",
+   "sha256": "859141bb29afb486667cda355dd6f7df3eac2a64681806ae997bbdd2bc49ccfd",
+   "source": "written by assemble_appendix_n.py",
+   "state": "generated"
+  },
+  {
+   "bytes": 48835,
+   "part": "package",
+   "path": "README.md",
+   "sha256": "35703df5c3c4436982929ab2838e9991c25b73fe48208a4030c57bfd6ad7eeba",
+   "source": "written by assemble_appendix_n.py",
+   "state": "generated"
+  },
+  {
+   "bytes": 12917,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "descriptors",
+   "path": "descriptors/COUNTS.json",
+   "sha256": "cc59d657c07265eaf642575cb700fc25a1aeded80f0099b8f080f4cf1a05b1d3",
+   "source": "releases/namhub-v2-descriptors/2026-11-08/COUNTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 10547,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "descriptors",
+   "path": "descriptors/DESCRIPTORS.md",
+   "sha256": "bb595497ab50c353e7d30924a3d580a5099a3e5b9c981351bc783bed93f231b4",
+   "source": "releases/namhub-v2-descriptors/2026-11-08/DESCRIPTORS.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 901407,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "descriptors",
+   "path": "descriptors/DESCRIPTORS.yaml",
+   "sha256": "a7472596ad6a49fbc768746ae79fb80c4d2ef78ab9a172c1ec8d7407a76b6151",
+   "source": "releases/namhub-v2-descriptors/2026-11-08/DESCRIPTORS.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 3905,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "descriptors",
+   "path": "descriptors/INPUTS.json",
+   "sha256": "63481fd436f3260d79c45cd2832231b3eb010284c76f9cb8035e445f91a9f784",
+   "source": "releases/namhub-v2-descriptors/2026-11-08/INPUTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 2452122,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/COLLECTION_OBLIGATIONS.json",
+   "sha256": "62168bc6b3ba39fcfdfd609e0a41d842b315ec7572c2b40c56ee426b4e9f66a3",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/COLLECTION_OBLIGATIONS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 6584,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/COUNTS.json",
+   "sha256": "7ac3d464fa5f4fa069adaf818f69b6d12805ced3f6b2b467e0096783f181d781",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/COUNTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 9271,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/GAP_ANALYSIS.html",
+   "sha256": "9766bed1131c3b1f294172463b5fbe3a5cf8f4713f29e89c92fb587b4b234628",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/GAP_ANALYSIS.html",
+   "state": "landed"
+  },
+  {
+   "bytes": 6510,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/GAP_ANALYSIS.md",
+   "sha256": "4387a1a93150ea9c971f55f7b6bbb3d7cd0299f46c342011ff975ba08055f002",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/GAP_ANALYSIS.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 7379,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/INPUTS.json",
+   "sha256": "99bffe879bfba85f516fe19ddbbc02e34d270de843bf4fe9dcc85eb59db03b2e",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/INPUTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 354724,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/UNRESOLVED_MAPPINGS.json",
+   "sha256": "fdb08db479d47573dcd5f0822843c4be0a1406d4451871d821dbccd3ee61f85c",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/UNRESOLVED_MAPPINGS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 26803,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/UNSUPPORTED_CONCEPTS.json",
+   "sha256": "fb28fedf6082b8002d72545d9136a8a4fa47e90f5039ca089616dae28c0e2020",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/UNSUPPORTED_CONCEPTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 32111,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/docs/BWH-Musculoskeletal.md",
+   "sha256": "453d1997aaf86bf5b46afdd905a27214868649eb59bf8a9668692c59ac58a503",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/docs/BWH-Musculoskeletal.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 49289,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/docs/CCHMC-GIDiseases.md",
+   "sha256": "38f728d115fde2d8e546fbd30ab2b7b29aa776b06f6874ef8d3c961fe9e756bd",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/docs/CCHMC-GIDiseases.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 10055,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/docs/JHU-OrganoidIntelligence.md",
+   "sha256": "4f804df99d7ad8a7c85af08f29d47d3b1a2e903c92477e0e363b50c28c44fd15",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/docs/JHU-OrganoidIntelligence.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 39524,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/docs/MIT-WomensHealth.md",
+   "sha256": "f1692b56b939f37668f6358c7c18f16a7f83cd1368bcb46cf480700703adb0eb",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/docs/MIT-WomensHealth.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 12755,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/docs/NCATS-FibrosisPathologies.md",
+   "sha256": "76545f9720818b1e33db2e2fcc107753b5ef31e92c985abe5afd69fda36c0f28",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/docs/NCATS-FibrosisPathologies.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 10381,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/docs/Stanford-CardiacOrganoids.md",
+   "sha256": "6a2b449eb1a681deebe050683baaf383845362d08207be3b2db5a1a30371d442",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/docs/Stanford-CardiacOrganoids.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 9512,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "gap-analysis",
+   "path": "gap-analysis/docs/TAMU-ChemicalToxicology.md",
+   "sha256": "af672f264fdcf83c77e2d0da7b046931535faf363ba3102935efc3f1dea6af49",
+   "source": "releases/namhub-v2-gap-analysis/2026-11-08/docs/TAMU-ChemicalToxicology.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 71737,
+   "part": "package",
+   "path": "index.html",
+   "sha256": "e8f0d63acca8b136b2204a3bfb331aeb04d6b73ded09af3d2c7f8aa99f39175b",
+   "source": "written by assemble_appendix_n.py",
+   "state": "generated"
+  },
+  {
+   "bytes": 213614,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/BWH-Musculoskeletal.isa.json",
+   "sha256": "b605166df81baf36d47b35f87f61970a2241cab1b98853e951caebd2a5ada00f",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/BWH-Musculoskeletal.isa.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 279450,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/CCHMC-GIDiseases.isa.json",
+   "sha256": "1aa824ffc72f1dba58f0b465c6fbc6f67e997b91e57bc8c86cf8cb116126b21b",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/CCHMC-GIDiseases.isa.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 2074,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/COUNTS.json",
+   "sha256": "7b9c81c460e160d1658822053376195e3ac2555257f816cf0bc7b4859daad6ee",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/COUNTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1515,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/INPUTS.json",
+   "sha256": "85dde51bba0cbc1407229ddceeed45e0422c395444a19cf0c79e8f432d5f6018",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/INPUTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 5974,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/ISA_JSON.md",
+   "sha256": "f7af6668370c388ec27c8a92fc4ac22d7a51306c0c03dffb66e0572066321deb",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/ISA_JSON.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 61513,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/JHU-OrganoidIntelligence.isa.json",
+   "sha256": "946554cbbfa92a2c6f0242d790d8bd4743456c05b81d1a3e306010a82e739688",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/JHU-OrganoidIntelligence.isa.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 233385,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/MIT-WomensHealth.isa.json",
+   "sha256": "6f4d3d139adc5cfb83741641817a8297c1bd1c09ba530cfbac4d1a569e40ebaf",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/MIT-WomensHealth.isa.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 74400,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/NCATS-FibrosisPathologies.isa.json",
+   "sha256": "db93188ade5c89982dc9786b369636451d26a5814672761c263b3fb9c766b7f5",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/NCATS-FibrosisPathologies.isa.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 62374,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/Stanford-CardiacOrganoids.isa.json",
+   "sha256": "ee61867b58f8a6940b3c7e4b4d21f7756f73fe971ffd2ca2f99efc0ab743c5a8",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/Stanford-CardiacOrganoids.isa.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 63048,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-json",
+   "path": "isa-json/TAMU-ChemicalToxicology.isa.json",
+   "sha256": "92a3b1b55873d6a05f8fa35dafc714e02a23ac81e6591816e521b1bf6e82e1f3",
+   "source": "releases/namhub-v2-isa-json/2026-11-08/TAMU-ChemicalToxicology.isa.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 668,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-namo-view",
+   "path": "isa-namo-view/COUNTS.json",
+   "sha256": "c082eb9b5ea5362207a20e92f535619eb2165f9548076d33e46ad7b2c94e1e48",
+   "source": "releases/namhub-v2-isa-namo-view/2026-11-08/COUNTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 116939,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-namo-view",
+   "path": "isa-namo-view/INFORMATION_GAPS.json",
+   "sha256": "c68ededc354af056670ab3f89d23934b9286e97f17fd0e30b028268a7a8b86bb",
+   "source": "releases/namhub-v2-isa-namo-view/2026-11-08/INFORMATION_GAPS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1503,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-namo-view",
+   "path": "isa-namo-view/INPUTS.json",
+   "sha256": "0ea1bb74baa275794228d13f551967dbed91b389123aa1744c4b4d8c0a51d5c5",
+   "source": "releases/namhub-v2-isa-namo-view/2026-11-08/INPUTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1735,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-namo-view",
+   "path": "isa-namo-view/ISA_NAMO_VIEW.html",
+   "sha256": "e170959d85a4e6eda8c5d3fae89b15a8039203ba9b9ec4ffe1e581598b8430d6",
+   "source": "releases/namhub-v2-isa-namo-view/2026-11-08/ISA_NAMO_VIEW.html",
+   "state": "landed"
+  },
+  {
+   "bytes": 501169,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-namo-view",
+   "path": "isa-namo-view/ISA_NAMO_VIEW.json",
+   "sha256": "89f8c9965136e0ca03acd179d69c73c59a83ce3198e959d9e222b2f5e2672e3a",
+   "source": "releases/namhub-v2-isa-namo-view/2026-11-08/ISA_NAMO_VIEW.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1439,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-namo-view",
+   "path": "isa-namo-view/ISA_NAMO_VIEW.md",
+   "sha256": "fbecc3ba46b1f8e8a0ff8df4474f989376e6e1117c0fbf3b6527c5109dd018ae",
+   "source": "releases/namhub-v2-isa-namo-view/2026-11-08/ISA_NAMO_VIEW.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3205,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-namo-view",
+   "path": "isa-namo-view/MAPPING_GAPS.json",
+   "sha256": "d5b0d732785675e49242fa8579bd5cf6d33ffb36a826e59a2b6c9f7866f7ca19",
+   "source": "releases/namhub-v2-isa-namo-view/2026-11-08/MAPPING_GAPS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 35051,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "isa-namo-view",
+   "path": "isa-namo-view/NAMO_CLASSIFICATIONS.yaml",
+   "sha256": "4d26d828386db65bc4a6c5c6a638f4b7cc43f0fcdb3761b73b466cc0b3ce50ed",
+   "source": "releases/namhub-v2-isa-namo-view/2026-11-08/NAMO_CLASSIFICATIONS.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 994899,
+   "part": "manifest",
+   "path": "manifest/NFP-MVP1-MANIFEST.html",
+   "sha256": "cc8c5cbac7f5271550c4e5aa056178ed63568fd7500fcec85e937f9c447620ba",
+   "source": "nams-zone/architecture/units/manifest-addendum-drafts/reference/NFP-MVP1-MANIFEST_2026-11-09.html",
+   "staging_path": "nams-zone/architecture/units/manifest-addendum-drafts/reference/NFP-MVP1-MANIFEST_2026-11-09.html",
+   "state": "addendum with Appendix N, landing with this package"
+  },
+  {
+   "bytes": 2903,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-001-separate-compile.md",
+   "sha256": "5fc0f768d04cfd19c281274ce6b4baf1e2a01327de59e0780c949bac24390561",
+   "source": "specs/namhub_v2/adr/ADR-001-separate-compile.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3024,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-002-frozen-namo-prefix.md",
+   "sha256": "e58f657a47bf42b82692df9c79e1886b75ab43d8c3a4a58bfff84ae00fed4589",
+   "source": "specs/namhub_v2/adr/ADR-002-frozen-namo-prefix.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 1608,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-003-dataset-non-equivalence.md",
+   "sha256": "e05563f0a05e39721eca365c629c6b029374b1c0e31214ee8f36d6cc9eaed5ac",
+   "source": "specs/namhub_v2/adr/ADR-003-dataset-non-equivalence.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 1894,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-004-modelsystem-non-equivalence.md",
+   "sha256": "e85eb3e497731bfa077e9a0c332ea1e0ab43b6cefb6193bdd72bf29c87fea275",
+   "source": "specs/namhub_v2/adr/ADR-004-modelsystem-non-equivalence.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 1837,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-005-in-chemico-is-namhub-own.md",
+   "sha256": "b63d6442aef15fabfdc2dcacca0ade76f1b78f68bd4507648917874fbcbf71f5",
+   "source": "specs/namhub_v2/adr/ADR-005-in-chemico-is-namhub-own.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 1942,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-006-namobinding-superseded.md",
+   "sha256": "def2c954e2ea8f914b8b7d5f5d91ef185c469cd1ccc10af391db31e451ae43d9",
+   "source": "specs/namhub_v2/adr/ADR-006-namobinding-superseded.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3412,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-007-isa-rules-against-the-integration-package.md",
+   "sha256": "a8d566fe3bc016116694346ff78c1c449842c131f0f15d795e9f20d615c7e89c",
+   "source": "specs/namhub_v2/adr/ADR-007-isa-rules-against-the-integration-package.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 2113,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-008-v2-subclasses-beside-frozen-classes.md",
+   "sha256": "f135e1f5659b626f703c1f81c7a3479a179264ce46e51f9f2aa07575627c7e5c",
+   "source": "specs/namhub_v2/adr/ADR-008-v2-subclasses-beside-frozen-classes.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 2370,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-009-validator-limits-and-the-check-verb.md",
+   "sha256": "28545441d01a7316b9ee6d149bf6e9e45aea10c2fd7fb4490296ddddb79b70c9",
+   "source": "specs/namhub_v2/adr/ADR-009-validator-limits-and-the-check-verb.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3912,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/adr/ADR-010-the-namo-layer.md",
+   "sha256": "45d639b70d94e2d4bec271e8c1efe44e4ae847ef88bad1202ad31b61868feb4b",
+   "source": "specs/namhub_v2/adr/ADR-010-the-namo-layer.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 5080,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/application_profile/APPLICATION_PROFILE.yaml",
+   "sha256": "78ad93f49692aaa1fbd3f87d27192e530c19dc62af36767cfe1a961246afb84c",
+   "source": "specs/namhub_v2/application_profile/APPLICATION_PROFILE.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 6910,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/inventory/FINDINGS.json",
+   "sha256": "8c84449789a14e24ca8df621d32bdb01692a35dbc3d08ce9653d4b06d5ba34b4",
+   "source": "specs/namhub_v2/inventory/FINDINGS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 4445,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/inventory/IDENTITY_AUDIT.json",
+   "sha256": "270211ac9caa69700b602d28b4ab650db584e3bd68ac7ad906c34bd9987ffcf0",
+   "source": "specs/namhub_v2/inventory/IDENTITY_AUDIT.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 22626,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/inventory/SOURCE_MANIFEST.json",
+   "sha256": "a71ee90f7d8567a1d43b13be9f4e953c50192128e5dacdfdd5009155771d8759",
+   "source": "specs/namhub_v2/inventory/SOURCE_MANIFEST.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 4133,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/landscape_release/CURRENT.json",
+   "sha256": "a9c10fc49c7662ab539286f0fa3456154f4c140e5d44ba5e9b86b52c888943cc",
+   "source": "specs/namhub_v2/landscape_release/CURRENT.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 12017,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/landscape_release/FINDINGS.json",
+   "sha256": "7b64ef87c005651bebf9bce5c448735a0ee29e7ba48a25ec7d326be638bc011f",
+   "source": "specs/namhub_v2/landscape_release/FINDINGS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 81395,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/landscape_release/LINEAGE.json",
+   "sha256": "a14f6a58311418205054d9762f8dbe6fe15d1a7ca3b6fa2b6409d521f24271cf",
+   "source": "specs/namhub_v2/landscape_release/LINEAGE.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 18332,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/landscape_release/SOURCES.json",
+   "sha256": "6da61d70c7f5b6f0cc197a704e8008f83d19c35aa13752e1fc39605564d6f2f9",
+   "source": "specs/namhub_v2/landscape_release/SOURCES.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 25730,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/landscape_release/VERSION_HISTORY.json",
+   "sha256": "cd810bac9b0b8cadb52b5e17932278b56a43e3411fa8366353a0679436c0d1de",
+   "source": "specs/namhub_v2/landscape_release/VERSION_HISTORY.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 11749,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/mappings/namo_mappings.yaml",
+   "sha256": "66c9001b5e5a4b9fbc853132b80d1d604f8c62632ed8ea4d5562fcadf0be3631",
+   "source": "specs/namhub_v2/mappings/namo_mappings.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 797,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namhub.yaml",
+   "sha256": "ac416a6f4e576c97653a99a042cf0ca97da8ad73e0c441b100d1e9a9c4f85184",
+   "source": "specs/namhub_v2/namhub.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 16960,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namhub_descriptors.yaml",
+   "sha256": "e0dcbf643cdf3ff1ad8d94caf5383bca348c325b867b2a91a3961386fab966ed",
+   "source": "specs/namhub_v2/namhub_descriptors.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 779,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namhub_descriptors_entry.yaml",
+   "sha256": "3ea1f2be080b55dc75d8e008ea813f1875ce04fe66eabf27cdd4b9a739f0b1e4",
+   "source": "specs/namhub_v2/namhub_descriptors_entry.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 11183,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namhub_isa_v2.yaml",
+   "sha256": "da1416aecb8124158c3198dbdf2b95214643b26c26fd6766cba010ead8cc103a",
+   "source": "specs/namhub_v2/namhub_isa_v2.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 13767,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namhub_model_records.yaml",
+   "sha256": "cc055cdd81afcd2be971e9fe6bee854ff94eeddc9614c2acba273bbf6804188c",
+   "source": "specs/namhub_v2/namhub_model_records.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 8423,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namhub_namo_bridge.yaml",
+   "sha256": "0289b57039069518dd497329e77f6d07c18759febdfaf60dbdfe8c87594b4873",
+   "source": "specs/namhub_v2/namhub_namo_bridge.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 75612,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namhub_namo_layer.yaml",
+   "sha256": "5513f07caaf880d2e94ea65dc3f4ad9cf4c695cf0d5e8f0d0fdfc606e23807b0",
+   "source": "specs/namhub_v2/namhub_namo_layer.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 7944,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namo_corrected/PATCHES.json",
+   "sha256": "d8e4d28db4be1f9747f77c6c5dccf1abc514e91238b7345d18b8d49af7464914",
+   "source": "specs/namhub_v2/namo_corrected/PATCHES.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3471,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namo_corrected/UPSTREAM_ISSUE.md",
+   "sha256": "1ff145edfcd4850ab63aa07b9be71778c17893037f5f4910f717f49307e42f97",
+   "source": "specs/namhub_v2/namo_corrected/UPSTREAM_ISSUE.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 187275,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namo_corrected/namo.owl.ttl",
+   "sha256": "d9c6340f14ae45a6cbeb00445efa324c624774d68aad662e21dce83362ae7326",
+   "source": "specs/namhub_v2/namo_corrected/namo.owl.ttl",
+   "state": "landed"
+  },
+  {
+   "bytes": 146650,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namo_corrected/namo.schema.json",
+   "sha256": "643b82082b66497586a6268a6981a510c1223c6698d3051640a3d7e7ac5846a9",
+   "source": "specs/namhub_v2/namo_corrected/namo.schema.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 70144,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namo_corrected/namo.yaml",
+   "sha256": "5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb",
+   "source": "specs/namhub_v2/namo_corrected/namo.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 76830,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namo_layer/NAMO_LAYER_CATALOGUE.json",
+   "sha256": "f229b4c03ae9b2ebb67b6346c540f60ead1fc352970ea73d8d2650120d989b1c",
+   "source": "specs/namhub_v2/namo_layer/NAMO_LAYER_CATALOGUE.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1579,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/namo_mapping/RULES.yaml",
+   "sha256": "e4e10fe234f3fada0c0fe373516bb5d5712851da9209110e1bbee04e5137a8e4",
+   "source": "specs/namhub_v2/namo_mapping/RULES.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 2241,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/sage_templates/ASSAY_FAMILIES.json",
+   "sha256": "785f5d23720fb2e18f8cb86ee1104de6d9224412cb10698fffa5ce7f4856d42e",
+   "source": "specs/namhub_v2/sage_templates/ASSAY_FAMILIES.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 43521,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/sage_templates/NEAR_DUPLICATE_VALUES.md",
+   "sha256": "3d8f42b5474db43fd6d3aab070266c737e65d72d07790392794b8eb14551016a",
+   "source": "specs/namhub_v2/sage_templates/NEAR_DUPLICATE_VALUES.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 130701,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/sage_templates/TEMPLATE_PLAN.yaml",
+   "sha256": "58a1922959187587371f4dd07d4262d6c2b2eacdfe83c7bf11d0c27affc4ec0e",
+   "source": "specs/namhub_v2/sage_templates/TEMPLATE_PLAN.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 2006,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/tdc_abstracts/CROSSWALK.json",
+   "sha256": "65f74ee39786552cb22358e488599a12be50bca63daa26247a6a2dfdf535fa5a",
+   "source": "specs/namhub_v2/tdc_abstracts/CROSSWALK.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 2740,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/tdc_abstracts/FINDINGS.json",
+   "sha256": "151a0c9b3cfcbca54207f9bcad9a347f3091a926a7fb2f0d8c6f47fcf6c5f7c9",
+   "source": "specs/namhub_v2/tdc_abstracts/FINDINGS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 24110,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/namhub_v2/tdc_abstracts/TDC_ABSTRACTS.json",
+   "sha256": "c52ba0563a078c681bd1f185baadb760bb76b6366694c8a10ba24fed9f45f460",
+   "source": "specs/namhub_v2/tdc_abstracts/TDC_ABSTRACTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 2295,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/RELEASE_RECORD.yaml",
+   "sha256": "8ddbacec2c6c37f4f99f56ee0ac966738cf5b07436028dfaa42964f73ab3cab6",
+   "source": "specs/ndhcc/RELEASE_RECORD.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 9364,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/bindings/KG_BINDING_REPORT.md",
+   "sha256": "d277b8f7e57296a77f381f658fb1e4280313d9d68506bc74eda27ae407e01045",
+   "source": "specs/ndhcc/bindings/KG_BINDING_REPORT.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 9358,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/bindings/kg_label_snapshot.manifest.json",
+   "sha256": "4961939d8ca43d55c9a6214383f3d1b3e20c860979fb47a23abdcb7721638778",
+   "source": "specs/ndhcc/bindings/kg_label_snapshot.manifest.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 2883287,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/bindings/ndhcc_kg_bindings.sssom.tsv",
+   "sha256": "fa7846ae8b31ea42db96e2470e0c26a70c39d54ac75a082c3aa6e26356f407c5",
+   "source": "specs/ndhcc/bindings/ndhcc_kg_bindings.sssom.tsv",
+   "state": "landed"
+  },
+  {
+   "bytes": 755071,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/bindings/ndhcc_kg_proposals.json",
+   "sha256": "1767de8eeea1edf62027624ee1e6c6cd602db0c2d716d59dfa946bb30046528e",
+   "source": "specs/ndhcc/bindings/ndhcc_kg_proposals.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 58266,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/bindings/routing.json",
+   "sha256": "3a0a8a4b00acf897eb3beee361ee85fc05e598c502432520958bfd6685eca3af",
+   "source": "specs/ndhcc/bindings/routing.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 11549,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/credibility.yaml",
+   "sha256": "7f505e6aa5d21b8b8703750ffb01765b2244072d8b5b8690c7e5036a3e1bb413",
+   "source": "specs/ndhcc/credibility.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 10409,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/evidence.yaml",
+   "sha256": "7e3a7a59f9a0d282b255b79303b086d62a6ddf1ce5992d18349df366dd4f5795",
+   "source": "specs/ndhcc/evidence.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 14273,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/landscape_value_map.yaml",
+   "sha256": "1b42fb6abb497761227b4d9cf7d98dba0e76b66d704b223cdde826d319b12904",
+   "source": "specs/ndhcc/landscape_value_map.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 1796,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/ndhcc.yaml",
+   "sha256": "63860384080c961bf794ede8152309954f2b5e59f8780137ce3560c9f73b8ebe",
+   "source": "specs/ndhcc/ndhcc.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 27495,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/ndhcc_core.yaml",
+   "sha256": "e3a05e0e0c47873b12b9c03b55d130192ecfea09e732180d0039e644315f8c65",
+   "source": "specs/ndhcc/ndhcc_core.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 13884,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/ndhcc_cou.yaml",
+   "sha256": "20fe0901974337d0cc561057a811e76840306a6765e003229b53e811f4e1022b",
+   "source": "specs/ndhcc/ndhcc_cou.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 48002,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/ndhcc_isa.yaml",
+   "sha256": "998894986cf662ecaca74c441fbc53fe795173816b45b4b9958f4dbaa9cb3242",
+   "source": "specs/ndhcc/ndhcc_isa.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 28340,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/ndhcc_qc.yaml",
+   "sha256": "951fb2afdfa3f7eb44f233127fdd162875ba350f429397682cafc36ea09d6922",
+   "source": "specs/ndhcc/ndhcc_qc.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 51167,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/origin_shapes.ttl",
+   "sha256": "c676f7667bf6458887e7cdca2e20c4fea229cff187db02a5c3dba5fddda2cdf1",
+   "source": "specs/ndhcc/origin_shapes.ttl",
+   "state": "landed"
+  },
+  {
+   "bytes": 33352,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/projection.yaml",
+   "sha256": "73c0e93d4bf04e9b0ede227d387d9bdb70c6a25c7f9c4f1730bb88e3e6404e35",
+   "source": "specs/ndhcc/projection.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 9985,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/quality.yaml",
+   "sha256": "10d06b2d87e7568d17031da5e8d1bc3d77d9f9c40be1db6ff932a5f7b6cf7817",
+   "source": "specs/ndhcc/quality.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 8428,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/release.yaml",
+   "sha256": "f28a2e2176237a50d0f4f42d1153ec7013a6a7c8a568eedf81e059a2ac479b1c",
+   "source": "specs/ndhcc/release.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 7582,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc/sage_machinery.yaml",
+   "sha256": "a1cd72b6779e40ffedb52e8ed9918f3f9133b9ce0524b930615227644310d227",
+   "source": "specs/ndhcc/sage_machinery.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 3781,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc_v2/RELEASE_RECORD.yaml",
+   "sha256": "89ec1dd326c21b56ef9ae196470447a3e05a74d3768009837b4c25e0005f9869",
+   "source": "specs/ndhcc_v2/RELEASE_RECORD.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 3281,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc_v2/RELEASE_RECORD_projection_v2.yaml",
+   "sha256": "6ab4c9f5bbe69b73e69dfbb846c1751fc2a291698cba62b873e364867349922a",
+   "source": "specs/ndhcc_v2/RELEASE_RECORD_projection_v2.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 18557,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc_v2/ndhcc_cou_v2.yaml",
+   "sha256": "7972cb71775a428328d962529b3eeaef08b823e31e6c6fcf66c1ad0b41f38b8b",
+   "source": "specs/ndhcc_v2/ndhcc_cou_v2.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 10702,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc_v2/ndhcc_projection_v2.yaml",
+   "sha256": "21defc606dc74c9c0d84e2d8c672b6d38a2bced901a247a76c0dacb88acc7a3c",
+   "source": "specs/ndhcc_v2/ndhcc_projection_v2.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 26175,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc_v2/ndhcc_qc_v2.yaml",
+   "sha256": "6c83ef222d556c915e9d8b8293b0b7d79b3378b1b6aca3e1df8ae1e813475da0",
+   "source": "specs/ndhcc_v2/ndhcc_qc_v2.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 668,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "model",
+   "path": "model/ndhcc_v2/ndhcc_v2.yaml",
+   "sha256": "28a30a015a5f2bcd767b71e15f2c5fcb4fbbcc2703f5e13070cedcb46f7bc069",
+   "source": "specs/ndhcc_v2/ndhcc_v2.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 87980,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "records",
+   "path": "records/CONTINUITY.json",
+   "sha256": "10fa79a811ffd8c335ac6060a41ad1824ae574770bd1f866f75c574dbd98b270",
+   "source": "records/namhub_v2/landscape-2026-11-08/CONTINUITY.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 730,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "records",
+   "path": "records/COUNTS.json",
+   "sha256": "d5165461cebda9c0562c80431b0a86f44703f2628fe4f1782f3e0a3549c44373",
+   "source": "records/namhub_v2/landscape-2026-11-08/COUNTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 38510,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "records",
+   "path": "records/FINDINGS.json",
+   "sha256": "d055e4b9bc251d300f083bfeae175ee83fb5f032c4eb4058691890fb3182aaa5",
+   "source": "records/namhub_v2/landscape-2026-11-08/FINDINGS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1595,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "records",
+   "path": "records/INPUTS.json",
+   "sha256": "5d2f6501c6bbfe8e7669b91f618133d2790bdb4b22ff0b033ff15a0d86c19e3f",
+   "source": "records/namhub_v2/landscape-2026-11-08/INPUTS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 274382,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "records",
+   "path": "records/NAMHUB_RELEASE.yaml",
+   "sha256": "08304b0abca3f45e932408a5e8b7c0c2bb7cb5167cc2b5226f345a2e6cf0a5f3",
+   "source": "records/namhub_v2/landscape-2026-11-08/NAMHUB_RELEASE.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 12029,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/104943507_push_data6230031045519666870.csv",
+   "sha256": "6dac9569679b108ea2e5757a11599f9f5451a41beb3799a6742d7800fc81a959",
+   "source": "references/namhub-v2/landscape-2026-11-08/104943507_push_data6230031045519666870.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 8720,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/108558000_push_data3538764692067970742.csv",
+   "sha256": "ce99d3d4d49db7a9565a5fb25d3ac140eea13b1289c4c4d3af32b4ae5fbb7c24",
+   "source": "references/namhub-v2/landscape-2026-11-08/108558000_push_data3538764692067970742.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 21857,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/113700849_push_data1510086858631699801.csv",
+   "sha256": "50e5ebc157b6d156cac5d33ce81833e4be081ae4637d2009358b6b34bc0178c4",
+   "source": "references/namhub-v2/landscape-2026-11-08/113700849_push_data1510086858631699801.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 9705,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/115748145_push_data2412730577936776254.csv",
+   "sha256": "1039cc36eebbc9919b43df52eb63c933be2959c8b501e3338700e05e4c8f8ba1",
+   "source": "references/namhub-v2/landscape-2026-11-08/115748145_push_data2412730577936776254.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 27922,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/119697450_push_data7447306111835574672.csv",
+   "sha256": "228b32c85422bc05612a4b9a985249280459c8891c3888a0278aa565a0fe2f2b",
+   "source": "references/namhub-v2/landscape-2026-11-08/119697450_push_data7447306111835574672.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 91982,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/119950116_push_data1280733897573700794.csv",
+   "sha256": "f433e4311a5548e2956bd49fb9b2e5b955e25c7ca8388dd04a3f118c075518ff",
+   "source": "references/namhub-v2/landscape-2026-11-08/119950116_push_data1280733897573700794.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 48191,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/120205530_push_data6799449111995216587.csv",
+   "sha256": "81ff2a2591e84fa530dad7d89d5ca328d934c2d4da7e8281ee4612bd3daa6e4e",
+   "source": "references/namhub-v2/landscape-2026-11-08/120205530_push_data6799449111995216587.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 11001,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/96488546_push_data12752989248743415391.csv",
+   "sha256": "fae276d48800a9db20d4130fe2edfe26319f0e1918454819df03b58b136dd8c5",
+   "source": "references/namhub-v2/landscape-2026-11-08/96488546_push_data12752989248743415391.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 5920,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/97091843_push_data11648957121327967817.csv",
+   "sha256": "04c103f10c9127d7fe5a90382b58b0742408f11a9241ae20bbce626791319c87",
+   "source": "references/namhub-v2/landscape-2026-11-08/97091843_push_data11648957121327967817.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 8720,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/Job-950384439298347245596194048.csv",
+   "sha256": "8105d600f317c7cafc27de147cd3e6e3ee821f1bb197a22d725d3f8738b4cad7",
+   "source": "references/namhub-v2/landscape-2026-11-08/Job-950384439298347245596194048.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 8904,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/Job-9503861912268750558379077882.csv",
+   "sha256": "f57af462054a64e16c383a40df0f8045ed46a750d10ac9c948a67f7203f57d57",
+   "source": "references/namhub-v2/landscape-2026-11-08/Job-9503861912268750558379077882.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 72075,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/cchmc_landscape_v3.csv",
+   "sha256": "9efae4b1ebdf8237b32c50a629d26ccb7ad767780e35fb554fc95e2cf3021f24",
+   "source": "references/namhub-v2/landscape-2026-11-08/cchmc_landscape_v3.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 2933,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/landscape-2026-11-08/manifest.csv",
+   "sha256": "cca2e003acb3cb7abfddc83116a8d26bfa74e453ef3901c09c80de7583585ad0",
+   "source": "references/namhub-v2/landscape-2026-11-08/manifest.csv",
+   "state": "landed"
+  },
+  {
+   "bytes": 1481,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/namo-ec7a5fe/LICENSE",
+   "sha256": "a31a0ddb3e442e7d545c55b7ca70bc3b25107b6e02518e787f52afcdaabad878",
+   "source": "references/namhub-v2/namo-ec7a5fe/LICENSE",
+   "state": "landed"
+  },
+  {
+   "bytes": 626,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/namo-ec7a5fe/MANIFEST.txt",
+   "sha256": "136a666677427548da76278b3b1e5eed11c63e3b8707fa9e257dc7f44a2c457a",
+   "source": "references/namhub-v2/namo-ec7a5fe/MANIFEST.txt",
+   "state": "landed"
+  },
+  {
+   "bytes": 104711,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/namo-ec7a5fe/SHA256SUMS.txt",
+   "sha256": "e8b47ae454ac3a058e805afb6017eee36b7d06fdd116ee8a285ac76b7a2c9479",
+   "source": "references/namhub-v2/namo-ec7a5fe/SHA256SUMS.txt",
+   "state": "landed"
+  },
+  {
+   "bytes": 216780,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/namo-ec7a5fe/namo.owl.ttl",
+   "sha256": "689178bfe9998340d6ab4326215ff84bcd983b5a5e6823a2210f39224e6eec11",
+   "source": "references/namhub-v2/namo-ec7a5fe/namo.owl.ttl",
+   "state": "landed"
+  },
+  {
+   "bytes": 134372,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/namo-ec7a5fe/namo.shacl.ttl",
+   "sha256": "205d64b160416765ab2c361196ba715587351db61999589946dadd0486ac0217",
+   "source": "references/namhub-v2/namo-ec7a5fe/namo.shacl.ttl",
+   "state": "landed"
+  },
+  {
+   "bytes": 70192,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/namo-ec7a5fe/namo.yaml",
+   "sha256": "8108f2bdebf681214530a1f9581cc1a7e6a0075d77afe9efb97b525633e1f596",
+   "source": "references/namhub-v2/namo-ec7a5fe/namo.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 20082,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "sources",
+   "path": "sources/tdc-abstracts/TDC_Abstracts_NIH_Reporter.xlsx",
+   "sha256": "593e240b78f0d23cfc38da12a00d37a0b57188200fbc9fbf21ef7e26b4f4b062",
+   "source": "references/namhub-v2/tdc-abstracts/TDC_Abstracts_NIH_Reporter.xlsx",
+   "state": "landed"
+  },
+  {
+   "bytes": 15510,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/CACHE_KEY.yaml",
+   "sha256": "d26386ee88d3b013165acac18e205014ac11229f2a7ea231aed93d61a64f33f1",
+   "source": "releases/namhub-sage-templates/0.2.0/CACHE_KEY.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 737,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/CHANGELOG.md",
+   "sha256": "7abcb4f232b5cda694567c64bfd1a99ff4742db3c22ef7bcd2d373feee836316",
+   "source": "releases/namhub-sage-templates/0.2.0/CHANGELOG.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 9570,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/LOSS_REPORT.md",
+   "sha256": "4f7e8358a4463de462324f29e961c0c5c35048f7044a65de4dad8c4500708f23",
+   "source": "releases/namhub-sage-templates/0.2.0/LOSS_REPORT.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 11181,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/MANIFEST.sha256",
+   "sha256": "4233fd06db3045cc851fb7847ca4e557a92de17c3e9bc54e6cf257211a1424e4",
+   "source": "releases/namhub-sage-templates/0.2.0/MANIFEST.sha256",
+   "state": "landed"
+  },
+  {
+   "bytes": 256960,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/PROVENANCE_MATRIX.json",
+   "sha256": "a01bbac9d4e9b59210dcd0f40d087a9168abefa7779ff15457e2fe15b819dcf1",
+   "source": "releases/namhub-sage-templates/0.2.0/PROVENANCE_MATRIX.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 43648,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/PROVENANCE_MATRIX.md",
+   "sha256": "254fc479b96ab40f4f9342c5a82fce5c9f2847b0a92302b0ee8ff6319d14e91c",
+   "source": "releases/namhub-sage-templates/0.2.0/PROVENANCE_MATRIX.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 4431,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/REGISTRATION_MANIFEST.json",
+   "sha256": "121dd4fdd3db8efaf370f10ddbaa0502414fad93375dfbeaabf0439ee311bb5d",
+   "source": "releases/namhub-sage-templates/0.2.0/REGISTRATION_MANIFEST.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3457,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileCellBasedScreen.md",
+   "sha256": "8c7c7a1dad64d6160c94de7b9b30af8804f6536cb3908244a9ccbe55528562af",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileCellBasedScreen.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 2105,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileClinicalData.md",
+   "sha256": "7f337c1ddffc145e8e48dc691b992d6a56b893ca5d43007d98c312eb75a02099",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileClinicalData.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 4257,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileDigitalPathology.md",
+   "sha256": "8de3d733a659e519430f67ba703861285f55f73522f6cd23fd601fcc800c28be",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileDigitalPathology.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 2761,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileElectrophysiology.md",
+   "sha256": "1dc6fbab03d3f338286e2eac713070ef7d36d5c5c704e844c46c46936d5859fa",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileElectrophysiology.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3360,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileFlowCytometry.md",
+   "sha256": "5f8edafabca8479e763647fd296f431c2d0471654ac901477ffb78276314a3df",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileFlowCytometry.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3940,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileImmunoMicroscopy.md",
+   "sha256": "d32e6cfaefe91398d6d7fbb3edcf6e69d8f28a036c51860d2b6a4f9dc039de3e",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileImmunoMicroscopy.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3210,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileMassSpectrometry.md",
+   "sha256": "6eecc87ad90c4b25d6f8bc5fd69c59b0ad2a1cb9a961b2c36be0d34282f70704",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileMassSpectrometry.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3981,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileMicroscopy.md",
+   "sha256": "fc94ab13056e5d708b2c1989f3836735fdc5d62b3d6d4523bda606ef6e4d2505",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileMicroscopy.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 4543,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileOtherSequencing.md",
+   "sha256": "126465c9294c87b3c84003701830be5fb0bb9362239bbd061e124bd6c305dba8",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileOtherSequencing.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 4645,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileRNASeq.md",
+   "sha256": "0e9e38f7af154b695f0a3abf8202d6755399d87c7832ed3e8ae2b1ea65674ec5",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileRNASeq.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 4695,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileSingleCellRNASeq.md",
+   "sha256": "59e031efb4b60780b589a500e922a8c0a4e6d2cb0b83c6da77d33962041fb211",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileSingleCellRNASeq.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 4774,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileSingleNucleusATACSeq.md",
+   "sha256": "13435d852ffe6dfc53250edcdd69006743bd8c7d188ab4ee93fec10f1248a9b4",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileSingleNucleusATACSeq.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 4725,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileSingleNucleusRNASeq.md",
+   "sha256": "bc393623a648766b18faa2379f36fd37ae5ec0ba82532b5dbf5d4f7ec7078fbe",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileSingleNucleusRNASeq.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 4720,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/AssayFileSpatialTranscriptomics.md",
+   "sha256": "10d86cc8ff44b4f22a21a8aa3a87a503affca994dbda6c56d5b38cf432ad7ce9",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/AssayFileSpatialTranscriptomics.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 9226,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/INDEX.md",
+   "sha256": "1c2467e00017107a39dedada4308a67d693553743b5565b7059fa225a680c6f6",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/INDEX.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 2841,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/NAMInSilicoModel.md",
+   "sha256": "403eb19eb2be9ea6f45b22197a308ffb1a87b22dbbb151b56d959c331dac8a8a",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/NAMInSilicoModel.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3880,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/NAMModelSystem.md",
+   "sha256": "bc5ae9912289c09098b4627860b1a25a22aa086425237bf31701c87935bce6e8",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/NAMModelSystem.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 43521,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/NEAR_DUPLICATE_VALUES.md",
+   "sha256": "3d8f42b5474db43fd6d3aab070266c737e65d72d07790392794b8eb14551016a",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/NEAR_DUPLICATE_VALUES.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 5507,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/NEXT_RELEASE.md",
+   "sha256": "0360d8a78dc73ce84abb9894c9235a068896526c6351a28ad8d1c9ae79f04f39",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/NEXT_RELEASE.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 20893,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/docs/index.html",
+   "sha256": "60f6303b39654b0704deb3aa0fc47bc4975f4c3551259a9d377fede998ace7d9",
+   "source": "releases/namhub-sage-templates/0.2.0/docs/index.html",
+   "state": "landed"
+  },
+  {
+   "bytes": 435,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileCellBasedScreen.example.json",
+   "sha256": "df3b55340ce7a8bd43896472c304e88f26ac9f442314ce94dab0e2241aa9b96a",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileCellBasedScreen.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3614,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileCellBasedScreen.example.provenance.json",
+   "sha256": "72686910556a128d883e1acc8fbec0b652a32ebd5f02e235bd7ea8c607154f4b",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileCellBasedScreen.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 363,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileClinicalData.example.json",
+   "sha256": "05fef60dc71dc392f5bc2bd16138a18d508e724d3e4b22282e026445301d76c1",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileClinicalData.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3089,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileClinicalData.example.provenance.json",
+   "sha256": "9a57259fcfd0a0f93445ee0d2ae6d82a5df04700238a9747a534fc5f69b34df2",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileClinicalData.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 354,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileDigitalPathology.example.json",
+   "sha256": "cf6176792b77f733fbded5351627a0c18a912f1214bbc5a82e067fd9b12e3d73",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileDigitalPathology.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3395,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileDigitalPathology.example.provenance.json",
+   "sha256": "947aeccc708d70d92dc6556246a96393db3d0cbe2df6fc5915354a4a77dee0cb",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileDigitalPathology.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 360,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileElectrophysiology.example.json",
+   "sha256": "6fbfb68740e4f60d22eed9758b7f8a19be3fe25824b5091f647b573aa8f4ad1d",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileElectrophysiology.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3353,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileElectrophysiology.example.provenance.json",
+   "sha256": "123afdfeecabbe4a28dc07e39804465cc69338cb1d707eb2baf204b15282157b",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileElectrophysiology.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 350,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileFlowCytometry.example.json",
+   "sha256": "60a40a6782d1b2c51352dedd8039cca69ba5ff34dabc110e2f49f6feef198120",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileFlowCytometry.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3312,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileFlowCytometry.example.provenance.json",
+   "sha256": "a634dc53c5ef482fa4869a328693fd6fac5464bc30446ee9a8e1932083878195",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileFlowCytometry.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 361,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileImmunoMicroscopy.example.json",
+   "sha256": "4a7e8b9bf701c1c1aee53bb7b18d91938608a5ed5c4d8a216de4d82956b5f3b7",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileImmunoMicroscopy.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3414,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileImmunoMicroscopy.example.provenance.json",
+   "sha256": "1790b9a436331b7a3ace02684b64ef7d2ca68a3e92f307d9183762377de7944f",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileImmunoMicroscopy.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 425,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileMassSpectrometry.example.json",
+   "sha256": "9ec9b2662a11a264804adc4f44a9dff3d81986a4df7e28192b5adcad3338ca77",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileMassSpectrometry.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3564,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileMassSpectrometry.example.provenance.json",
+   "sha256": "213287a01e53df96ffcd5704a8c6ac43dda1dfdc5da7df9bb6a1a2744416f6b6",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileMassSpectrometry.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 714,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileMicroscopy.example.json",
+   "sha256": "d7993a70bf64a6ae231b5edfdf119ac167754ca03138f73be6f990a102d8eda1",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileMicroscopy.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 4558,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileMicroscopy.example.provenance.json",
+   "sha256": "0ef4622f0f44f9851a2a3ee35c515ad087f390feb47368164627421c83b38f2a",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileMicroscopy.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 519,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileOtherSequencing.example.json",
+   "sha256": "171396e7123954f17a12705cdb7625015530bda333a5c77ab102e86bf6ed49bd",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileOtherSequencing.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 4147,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileOtherSequencing.example.provenance.json",
+   "sha256": "fda2c845d96c3c04532fdb9e955b03f61f010ba9f0867ad0209ce31d6217c2ad",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileOtherSequencing.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 355,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileRNASeq.example.json",
+   "sha256": "ee706c2b07a59078bb5187e84f4cb10767020a1b2c822a09e5cfb873026c4eee",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileRNASeq.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3556,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileRNASeq.example.provenance.json",
+   "sha256": "a7756523f4d61911dce8de42943b326d49e54baea2c1a54e5c446ad96ef7c8e0",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileRNASeq.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 375,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileSingleCellRNASeq.example.json",
+   "sha256": "3a5ec9479be7c53775f31d07116f7b13b79b85565c81d67ced0cdc8e34cfe345",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileSingleCellRNASeq.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3615,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileSingleCellRNASeq.example.provenance.json",
+   "sha256": "88faaa8f09c107563810bd4cc7b872fdb3a8f0bc2474dcea21b0ffeda1301480",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileSingleCellRNASeq.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 572,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileSingleNucleusATACSeq.example.json",
+   "sha256": "ac66cc306260bdec067d9b69b382f839e6f785eddf7a5dcb952bf800ed874150",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileSingleNucleusATACSeq.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 4271,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileSingleNucleusATACSeq.example.provenance.json",
+   "sha256": "9e041476b71b10a78ceef84fb64de86bd7b70e9d7a95b4c475f9cd169d0b9517",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileSingleNucleusATACSeq.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 564,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileSingleNucleusRNASeq.example.json",
+   "sha256": "d93926a526a1c8528b3eeabcef877fd2cc8df250fc3dc4f732c5697f16985944",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileSingleNucleusRNASeq.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 4247,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileSingleNucleusRNASeq.example.provenance.json",
+   "sha256": "bf9d052e5308d436a3c1270b0455a9ed8165228f0325b0d261cd29e1b03e87f6",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileSingleNucleusRNASeq.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 361,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileSpatialTranscriptomics.example.json",
+   "sha256": "206fc16e9c2ba024eea1cd2c9c2070247f41d5d06b1a28ee9f4fd86739349b29",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileSpatialTranscriptomics.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 3551,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/AssayFileSpatialTranscriptomics.example.provenance.json",
+   "sha256": "37a1d40705011ce9646b323f8ca53308827e5ff6bb1bc23a3d6b18c56490c855",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/AssayFileSpatialTranscriptomics.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 154,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/NAMInSilicoModel.example.json",
+   "sha256": "d03c0f8a9a09da0b473b80076da1dcaed71cac3eec9ce4989ec3c75c9e58efe2",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/NAMInSilicoModel.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1836,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/NAMInSilicoModel.example.provenance.json",
+   "sha256": "c08f60e1e8186d1ff6ac2587159f31404f8f4132911d973f11d6a22d93cb6649",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/NAMInSilicoModel.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 175,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/NAMModelSystem.example.json",
+   "sha256": "583374c37c9d3156c31ef71dc0d7ee81b0ddd76984ddf8a8cfedf349668d2b01",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/NAMModelSystem.example.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 2149,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/examples/NAMModelSystem.example.provenance.json",
+   "sha256": "14b5c9e6b438f4657d6df1458c4a5925a41e1ca92649c6e22866db50b1900c6b",
+   "source": "releases/namhub-sage-templates/0.2.0/examples/NAMModelSystem.example.provenance.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 116939,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/isa-namo-view/INFORMATION_GAPS.json",
+   "sha256": "c68ededc354af056670ab3f89d23934b9286e97f17fd0e30b028268a7a8b86bb",
+   "source": "releases/namhub-sage-templates/0.2.0/isa-namo-view/INFORMATION_GAPS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1735,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/isa-namo-view/ISA_NAMO_VIEW.html",
+   "sha256": "e170959d85a4e6eda8c5d3fae89b15a8039203ba9b9ec4ffe1e581598b8430d6",
+   "source": "releases/namhub-sage-templates/0.2.0/isa-namo-view/ISA_NAMO_VIEW.html",
+   "state": "landed"
+  },
+  {
+   "bytes": 501169,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/isa-namo-view/ISA_NAMO_VIEW.json",
+   "sha256": "89f8c9965136e0ca03acd179d69c73c59a83ce3198e959d9e222b2f5e2672e3a",
+   "source": "releases/namhub-sage-templates/0.2.0/isa-namo-view/ISA_NAMO_VIEW.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 1439,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/isa-namo-view/ISA_NAMO_VIEW.md",
+   "sha256": "fbecc3ba46b1f8e8a0ff8df4474f989376e6e1117c0fbf3b6527c5109dd018ae",
+   "source": "releases/namhub-sage-templates/0.2.0/isa-namo-view/ISA_NAMO_VIEW.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 3205,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/isa-namo-view/MAPPING_GAPS.json",
+   "sha256": "d5b0d732785675e49242fa8579bd5cf6d33ffb36a826e59a2b6c9f7866f7ca19",
+   "source": "releases/namhub-sage-templates/0.2.0/isa-namo-view/MAPPING_GAPS.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 35051,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/isa-namo-view/NAMO_CLASSIFICATIONS.yaml",
+   "sha256": "4d26d828386db65bc4a6c5c6a638f4b7cc43f0fcdb3761b73b466cc0b3ce50ed",
+   "source": "releases/namhub-sage-templates/0.2.0/isa-namo-view/NAMO_CLASSIFICATIONS.yaml",
+   "state": "landed"
+  },
+  {
+   "bytes": 367962,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileCellBasedScreen.mapping.jsonld",
+   "sha256": "0c00af637f246fa620425cee11e38644f837d369ee057cf7e0e25c872dba3176",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileCellBasedScreen.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 353180,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileClinicalData.mapping.jsonld",
+   "sha256": "f7cac73bcf075267073ccd1dedb9f9179f5e43be730b8fcc8b7da08d3db6641e",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileClinicalData.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 379399,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileDigitalPathology.mapping.jsonld",
+   "sha256": "1a39f04aa29df1eb6ee09d1f2e107cddf3ca79264e2b0768f994091181368ca4",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileDigitalPathology.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 358061,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileElectrophysiology.mapping.jsonld",
+   "sha256": "b7edcc9eb5aaa26e1bda5aa90d155c4da0027602404b6347c8c2c511c4f4c1b6",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileElectrophysiology.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 367557,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileFlowCytometry.mapping.jsonld",
+   "sha256": "0571cf18fbec6e835d7bd52eabf48c92eff19b5aa0ea4ab0f1bab6e4b0b420e9",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileFlowCytometry.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 378504,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileImmunoMicroscopy.mapping.jsonld",
+   "sha256": "4aa8ca938948be0cb0f0e7a7c5bcb3b2faf3e62085d66e2d944b9d882d88d030",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileImmunoMicroscopy.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 358435,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileMassSpectrometry.mapping.jsonld",
+   "sha256": "e81669c4e27f5251958daf3b60186826bd8524d901b4227fe9ac1858528be65a",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileMassSpectrometry.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 379213,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileMicroscopy.mapping.jsonld",
+   "sha256": "360fb700ace0c15fb46e5e652b674f1ef6f15af7ecfc260b476b6cf0f83dd349",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileMicroscopy.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 389050,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileOtherSequencing.mapping.jsonld",
+   "sha256": "56c9d20fdfe6fc55c6e74dbdfdb67d5d1c9a0b86f38d2a781dd9979f1d7c5990",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileOtherSequencing.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 394574,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileRNASeq.mapping.jsonld",
+   "sha256": "a5d52b8140046f548164b53054f90945c32f00db0634ede1d110ced43fef58ef",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileRNASeq.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 394182,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileSingleCellRNASeq.mapping.jsonld",
+   "sha256": "87cc53523e65dd2db462f1b0e73eb5e136fdcc4129a5d508b47f8503ac6418aa",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileSingleCellRNASeq.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 402093,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileSingleNucleusATACSeq.mapping.jsonld",
+   "sha256": "4c2a91f4b9abcc1661299ef06dbc8e732f12b7db972c24f57e1138e5843e9111",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileSingleNucleusATACSeq.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 401740,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileSingleNucleusRNASeq.mapping.jsonld",
+   "sha256": "e566e527771f975b356a2fde0de91f3abee620193d22a9e2c4a1962f87cf1942",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileSingleNucleusRNASeq.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 395614,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/AssayFileSpatialTranscriptomics.mapping.jsonld",
+   "sha256": "52714da551658a2d5f827eab1567890bc1a719575d57e6b654a3bfb9f0780ece",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/AssayFileSpatialTranscriptomics.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 17759,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/NAMInSilicoModel.mapping.jsonld",
+   "sha256": "6838fb4f401b126db21490062be3561a593cea21bc77f178b3b3a5c07719e368",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/NAMInSilicoModel.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 236317,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/NAMModelSystem.mapping.jsonld",
+   "sha256": "32cef3d838af919d77f1b7ad27948460f355d18083c780fbec0e2f90e88dc6ce",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/NAMModelSystem.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 68527,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/PortalDatasets.mapping.jsonld",
+   "sha256": "960f44aec4de86aa9ac3832a4fd665a89959bbb33405fcba400fd9f6e65fc029",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/PortalDatasets.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 3633,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/PortalGrants.mapping.jsonld",
+   "sha256": "8df37ff01bf60bc854b608c308763c41d16b5e0330833a144cb02490bb2d226a",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/PortalGrants.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 69166,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/PortalLandscape.mapping.jsonld",
+   "sha256": "c3d73cefc6165c2c0adb60c821737a89480596ec089a0d52942a15ebd19e2dba",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/PortalLandscape.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 14260,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/PortalNAMs.mapping.jsonld",
+   "sha256": "f9a674230db57039754ea54563ace8fe183d08f382d75af2751b3b30822285f6",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/PortalNAMs.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 5262,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/PortalPeople.mapping.jsonld",
+   "sha256": "d29b6ac5618daa28cf20549067548c767ffe49d0b08ecf46635c891669e6e846",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/PortalPeople.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 47500,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/PortalPublications.mapping.jsonld",
+   "sha256": "5f0615a1d72ee8a36f9453b9cc4726d166a9f6e4a2720cd3b5029736aa977cfe",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/PortalPublications.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 4708,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/mappings/PortalStudies.mapping.jsonld",
+   "sha256": "54c421325809eabdd6053b363965675b2af18f7dc8d5c0411cd047a75b9cc51b",
+   "source": "releases/namhub-sage-templates/0.2.0/mappings/PortalStudies.mapping.jsonld",
+   "state": "landed"
+  },
+  {
+   "bytes": 2574,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/register/README.md",
+   "sha256": "80ed8e030fa5053e8018c955e7ba57a927c36e5747236361f99d23c90cd099ae",
+   "source": "releases/namhub-sage-templates/0.2.0/register/README.md",
+   "state": "landed"
+  },
+  {
+   "bytes": 6595,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/register/register_namhub_templates.py",
+   "sha256": "057d2825de0b2518529d2fa7295d09489b3cd72e8e40ef68455e04e080a5b47a",
+   "source": "releases/namhub-sage-templates/0.2.0/register/register_namhub_templates.py",
+   "state": "landed"
+  },
+  {
+   "bytes": 50809,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileCellBasedScreen.json",
+   "sha256": "6f5461bcc82ca31f89545ce2b4c43745c405b1c1d1437cfbcfd6b448d7cd0efb",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileCellBasedScreen.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 47446,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileClinicalData.json",
+   "sha256": "ae282e80bb693a275a8189be17271a083a0da28988362f42144bed36b229b66a",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileClinicalData.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 51853,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileDigitalPathology.json",
+   "sha256": "e969a04198a4bb8561d75fb4cccf59f78885661fce3db9cb627a0de087f7f87f",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileDigitalPathology.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 48566,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileElectrophysiology.json",
+   "sha256": "dab0edb897baa35684d5aea2ed70563278241a48f6e76ff2220c60d2d8690691",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileElectrophysiology.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 50749,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileFlowCytometry.json",
+   "sha256": "f322e419dfbd1209297796681dbd4aa5f2d1d0dce434cda360e47c7179728c92",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileFlowCytometry.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 51906,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileImmunoMicroscopy.json",
+   "sha256": "a487b8ff69bc299c816f9268414e717eb7573d08fcd1bda76930c448c5ee6558",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileImmunoMicroscopy.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 49245,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileMassSpectrometry.json",
+   "sha256": "ba1469e8efd0cbcb6423792816defaf5aab4eba05a4f9719b6787e1b9a758b3a",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileMassSpectrometry.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 52043,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileMicroscopy.json",
+   "sha256": "d0ad54efe4916a57b3ada872a0022d0ddb10873563bd7f9400624e2a9f732e53",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileMicroscopy.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 54287,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileOtherSequencing.json",
+   "sha256": "4f7279eb1f40a11c18f26af3a31ee410931eeb61f0ff07dfb31ec2f998abcbed",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileOtherSequencing.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 54994,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileRNASeq.json",
+   "sha256": "c917bf6157e3701f3cfb205420849694896ca5a66f66c95926b02419271f96dd",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileRNASeq.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 55025,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileSingleCellRNASeq.json",
+   "sha256": "7d7cea55adfb8d73602dae48a3b4e7a524ac4a00475ed9ab2ffb8965393ef7fe",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileSingleCellRNASeq.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 56078,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileSingleNucleusATACSeq.json",
+   "sha256": "f9723f06bd82561fedce3589615d416ce084c76cea70edfa219f4ad5ce22deb2",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileSingleNucleusATACSeq.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 56023,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileSingleNucleusRNASeq.json",
+   "sha256": "e6ca737b3170d3287fe239d86cc5178d9bd0b09f55df738591dfe52d0a938ea2",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileSingleNucleusRNASeq.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 55047,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/AssayFileSpatialTranscriptomics.json",
+   "sha256": "24e4d74ac3f77d9485d577390fb8620a9d34438c9ad51e2d8726201c45dd114b",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/AssayFileSpatialTranscriptomics.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 8170,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/NAMInSilicoModel.json",
+   "sha256": "be41bbfee515262dd07fcbfb03105625d5e2e8bf4316118053cd581c70d11333",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/NAMInSilicoModel.json",
+   "state": "landed"
+  },
+  {
+   "bytes": 37550,
+   "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+   "part": "templates",
+   "path": "templates/schemas/NAMModelSystem.json",
+   "sha256": "09b273a30e9172b590bd2e89d38aa70133703eeedcd7cc2b274c59e7114dc1bf",
+   "source": "releases/namhub-sage-templates/0.2.0/schemas/NAMModelSystem.json",
+   "state": "landed"
+  }
+ ],
+ "format": "namhub-sage-package-manifest/1",
+ "nams_commit": "bb949096bcae95c423357081541541c4f39884a9",
+ "notes": [
+  "landed parts: source is the path in the NAMs repository at nams_commit",
+  "the manifest part (state: addendum with Appendix N, landing with this package): staging_path is relative to the folder that holds nams-zone",
+  "generated files are written by assemble_appendix_n.py",
+  "this manifest does not list itself or MANIFEST.sha256; MANIFEST.sha256 covers this manifest"
+ ],
+ "package": "namhub-package-1.0.0",
+ "parts": [
+  {
+   "bytes": 928776,
+   "files": 4,
+   "part": "descriptors",
+   "states": [
+    "landed"
+   ]
+  },
+  {
+   "bytes": 3027020,
+   "files": 14,
+   "part": "gap-analysis",
+   "states": [
+    "landed"
+   ]
+  },
+  {
+   "bytes": 997347,
+   "files": 10,
+   "part": "isa-json",
+   "states": [
+    "landed"
+   ]
+  },
+  {
+   "bytes": 661709,
+   "files": 8,
+   "part": "isa-namo-view",
+   "states": [
+    "landed"
+   ]
+  },
+  {
+   "bytes": 994899,
+   "files": 1,
+   "part": "manifest",
+   "states": [
+    "addendum with Appendix N, landing with this package"
+   ]
+  },
+  {
+   "bytes": 5091232,
+   "files": 65,
+   "part": "model",
+   "states": [
+    "landed"
+   ]
+  },
+  {
+   "bytes": 121554,
+   "files": 3,
+   "part": "package",
+   "states": [
+    "generated"
+   ]
+  },
+  {
+   "bytes": 403197,
+   "files": 5,
+   "part": "records",
+   "states": [
+    "landed"
+   ]
+  },
+  {
+   "bytes": 878203,
+   "files": 20,
+   "part": "sources",
+   "states": [
+    "landed"
+   ]
+  },
+  {
+   "bytes": 7780380,
+   "files": 106,
+   "part": "templates",
+   "states": [
+    "landed"
+   ]
+  }
+ ],
+ "status": "release assembly",
+ "version": "1.0.0"
+}

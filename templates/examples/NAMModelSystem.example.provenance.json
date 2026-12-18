@@ -1,0 +1,98 @@
+{
+ "template": "NAMhub-NAMModelSystem-0.2.0",
+ "written": true,
+ "landscape_id": "BWH-Musculoskeletal-001-a",
+ "source_file": "120205530_push_data6799449111995216587.csv",
+ "row_number": 2,
+ "assay_family": "AssayFileMicroscopy",
+ "selection": "the first current row, by LandscapeId, for which unit 4d proposes a class this template lists",
+ "skipped_rows": [],
+ "fields": [
+  {
+   "field": "Component",
+   "value": "NAMModelSystem",
+   "origin": {
+    "kind": "template constant"
+   }
+  },
+  {
+   "field": "namoModelClass",
+   "value": "Organoid",
+   "origin": {
+    "kind": "unit 4d view",
+    "rule": "R03",
+    "matched_text": "organoids",
+    "state": "machine_proposed",
+    "provisional": true,
+    "branch_only": false
+   }
+  },
+  {
+   "field": "namStudy",
+   "value": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+   "origin": {
+    "kind": "unit 4b release",
+    "path": "dataset, assay, study, NAMStudy"
+   }
+  },
+  {
+   "field": "species",
+   "value": "Homo sapiens",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetSpecies",
+    "steps": [
+     {
+      "declared": "Homo sapiens",
+      "rule": "exact",
+      "label": "Homo sapiens",
+      "label_source": "sage"
+     }
+    ]
+   }
+  }
+ ],
+ "information_gaps": [],
+ "fields_not_declared_in_landscape": [
+  "modelSystemName",
+  "specimenID",
+  "parentSpecimenID",
+  "organ",
+  "tissue",
+  "sex",
+  "age",
+  "ageUnit",
+  "diagnosis",
+  "organModeled",
+  "cellTypes",
+  "cellSource",
+  "cultureConditions",
+  "differentiationMethod",
+  "cultureSystem",
+  "threeDArchitecture",
+  "microfluidicArchitecture",
+  "sensorIntegration",
+  "passageRange",
+  "authenticationMethod",
+  "cocultureConfiguration",
+  "strain",
+  "lifeStage"
+ ],
+ "view_information_gaps": [
+  "biological_organization_level",
+  "cell_source",
+  "cell_types",
+  "complexity_level",
+  "culture_conditions",
+  "culture_system",
+  "differentiation_method",
+  "matrix_composition",
+  "models",
+  "organ_modeled",
+  "references",
+  "size_range",
+  "spatial_context",
+  "three_d_architecture"
+ ],
+ "provisional": "the class is machine-proposed by unit 4d and awaits curator review"
+}

@@ -1,0 +1,311 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_stubs_quality
+name: quality
+title: NDHCC-LinkML quality assessment plane stub (Wave 1, round 1)
+description: >-
+  Modality-neutral quality assessment: the Blueprint's validation levels L0
+  to L7 (Fusion-aligned implementation blueprint, Validation architecture
+  table, adopted), QualityAssessment as a versioned AssessmentResult,
+  controls and replicates as specifications, QC thresholds as data (an
+  AcceptanceCriterion with a scope), validation runs as durable objects, and
+  coverage records that distinguish absence from not-applicable. Modality
+  extensions layer transcriptomics (decision-571), imaging, mass
+  spectrometry, electrophysiology and in silico QC on top. Attachment
+  points: QualityAssessment.target is an Assay, Dataset or DataFile IRI;
+  QCThreshold.selected_by_cou is the ContextOfUse that selects the
+  threshold. At most twelve neutral classes.
+version: 1.0.0-wave1r1
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+  - ndhcc_isa
+  - ndhcc_cou
+
+enums:
+
+  ValidationLevelEnum:
+    description: The Blueprint's eight validation levels, adopted verbatim as the scope of a ValidationRun.
+    permissible_values:
+      L0_transport:
+        description: "Readability, package integrity, checksum, media type, malware and transfer checks."
+      L1_payload_and_schema:
+        description: "Required fields, datatypes, cardinalities, enumerations, identifiers; LinkML, JSON Schema and API models."
+      L2_referential_and_identity:
+        description: "Resolvable relationships, uniqueness, canonical convergence, no dangling references."
+      L3_semantic:
+        description: "Approved ontology and version, unit compatibility, mapping policy, namespace and temporal consistency."
+      L4_domain_and_scientific:
+        description: "Modality rules, controls, replicates, acquisition, exposure, file format and quality requirements."
+      L5_credibility:
+        description: "Context, comparator, acceptance criteria, evidence, uncertainty, applicability, limitations and review."
+      L6_policy_privacy_release:
+        description: "Licence, access, consent and use, disclosure, provenance, PID, membership, fixity, documentation."
+      L7_projection_and_reconciliation:
+        description: "Target syntax and business rules, source coverage, traceability, loss, exclusions, redaction, deterministic repeatability."
+
+  ControlKindEnum:
+    permissible_values:
+      negative_control:
+      positive_control:
+      vehicle_control:
+      untreated_control:
+      reference_material:
+      spike_in:
+      blank:
+      calibration_standard:
+
+  ReplicateKindEnum:
+    permissible_values:
+      technical_replicate:
+      biological_replicate:
+      donor_replicate:
+      run_replicate:
+
+  MissingnessEnum:
+    description: Why a value is absent; the Blueprint requires these to be distinguished from true absence.
+    permissible_values:
+      true_absence:
+      not_applicable:
+      not_collected:
+      unknown:
+      redacted:
+      deferred:
+      extraction_failure:
+
+  QCModalityEnum:
+    permissible_values:
+      transcriptomics:
+      imaging:
+      mass_spectrometry:
+      electrophysiology:
+      in_silico:
+      immunoassay:
+      flow_cytometry:
+      in_chemico:
+      in_vivo:
+
+classes:
+
+  ValidationRun:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: One execution of a validator at one level over one input, with its findings. Durable; a Release links the exact runs used.
+    class_uri: ndhcc:ValidationRun
+    attributes:
+      level:
+        range: ValidationLevelEnum
+        required: true
+      validator:
+        range: uriorcurie
+        required: true
+        description: The validator identity (linkml-validate, the ISA validator, frictionless, a SHACL engine).
+      validator_version:
+        required: true
+      executed_profile:
+        range: uriorcurie
+        description: The NDHCC-LinkML module and version the run executed.
+      input:
+        range: uriorcurie
+        required: true
+      executed_at:
+        range: datetime
+      findings:
+        range: Finding
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      outcome:
+        range: QualityAssessment
+        inlined: true
+        description: The run's result as an assessment, never a Boolean.
+
+  QualityAssessment:
+    is_a: AssessmentResult
+    description: >-
+      A method-qualified quality result for an Assay, Dataset or DataFile
+      against a QCThreshold or a validation level. Multiple assessments of
+      one target coexist.
+    class_uri: ndhcc:QualityAssessment
+    attributes:
+      level:
+        range: ValidationLevelEnum
+      against_threshold:
+        range: QCThreshold
+      measured:
+        range: QuantityValue
+        inlined: true
+      modality:
+        range: QCModalityEnum
+      controls_used:
+        range: ControlSpecification
+        multivalued: true
+      replicates_used:
+        range: ReplicateSpecification
+        multivalued: true
+
+  QCThreshold:
+    is_a: AcceptanceCriterion
+    description: >-
+      A QC threshold as data, scoped to a modality and a processing level
+      and selected by a Context of Use. Example from the landscape: the
+      survey rows that state expected metadata (plate maps, standard curves)
+      and the Blueprint's example of post-thaw viability at least 70 per
+      cent for cryopreserved cells.
+    class_uri: ndhcc:QCThreshold
+    attributes:
+      applies_to_modality:
+        range: QCModalityEnum
+      applies_to_level:
+        range: ProcessingLevelEnum
+      selected_by_cou:
+        range: ContextOfUse
+        description: The Context of Use whose decision consequence makes this threshold binding.
+      threshold_source:
+        range: uriorcurie
+        description: The guideline, protocol version or survey statement the threshold comes from.
+
+  ControlSpecification:
+    is_a: NamedThing
+    description: "A control the assay plan includes: its kind, material and expected behaviour."
+    class_uri: ndhcc:ControlSpecification
+    attributes:
+      control_kind:
+        range: ControlKindEnum
+        required: true
+      material:
+        range: ControlledValue
+        inlined: true
+      expected_behaviour:
+      planning_state:
+        range: PlanningStateEnum
+
+  ReplicateSpecification:
+    description: Replicates planned or observed, by kind.
+    class_uri: ndhcc:ReplicateSpecification
+    attributes:
+      replicate_kind:
+        range: ReplicateKindEnum
+        required: true
+      count:
+        range: CountAssertion
+        inlined: true
+
+  CoverageRecord:
+    is_a: NamedThing
+    description: What a run or a projection covered of its population, and why the rest is missing.
+    class_uri: ndhcc:CoverageRecord
+    attributes:
+      population:
+        range: string
+        required: true
+      population_size:
+        range: integer
+      covered:
+        range: integer
+      missingness:
+        range: MissingnessEnum
+        multivalued: true
+      excluded:
+        range: uriorcurie
+        multivalued: true
+
+  # ----- modality extension stubs ------------------------------------------
+
+  TranscriptomicsQC:
+    is_a: QualityAssessment
+    description: Transcriptomics QC (decision-571). Sequencing families are 20 of 134 rows; this is the richest stub.
+    class_uri: ndhcc:TranscriptomicsQC
+    attributes:
+      rna_integrity_number:
+        range: QuantityValue
+        inlined: true
+      read_depth:
+        range: QuantityValue
+        inlined: true
+        description: Reads per sample or per cell.
+      mapping_rate:
+        range: QuantityValue
+        inlined: true
+      mitochondrial_fraction:
+        range: QuantityValue
+        inlined: true
+      cells_passing_filter:
+        range: QuantityValue
+        inlined: true
+      reference_genome_build:
+        range: ControlledValue
+        inlined: true
+
+  ImagingQC:
+    is_a: QualityAssessment
+    description: Imaging QC for OME-TIFF and TIFF assets (16 Image rows).
+    class_uri: ndhcc:ImagingQC
+    attributes:
+      ome_metadata_valid:
+        range: ControlledValue
+        inlined: true
+        description: The OME validator's result as a controlled value with the validator version, never a Boolean.
+      channel_count:
+        range: integer
+      pixel_size:
+        range: QuantityValue
+        inlined: true
+      focus_metric:
+        range: QuantityValue
+        inlined: true
+
+  MassSpectrometryQC:
+    is_a: QualityAssessment
+    description: Mass spectrometry QC (12 rows plus 2 LC-MS rows); HUPO PSI formats.
+    class_uri: ndhcc:MassSpectrometryQC
+    attributes:
+      mass_accuracy:
+        range: QuantityValue
+        inlined: true
+      identification_rate:
+        range: QuantityValue
+        inlined: true
+      total_ion_current_stability:
+        range: QuantityValue
+        inlined: true
+      psi_format_valid:
+        range: ControlledValue
+        inlined: true
+
+  ElectrophysiologyQC:
+    is_a: QualityAssessment
+    description: Multi-electrode array QC (6 rows, NWB files).
+    class_uri: ndhcc:ElectrophysiologyQC
+    attributes:
+      nwb_inspector_result:
+        range: ControlledValue
+        inlined: true
+      active_electrode_fraction:
+        range: QuantityValue
+        inlined: true
+      recording_duration:
+        range: QuantityValue
+        inlined: true
+
+  InSilicoQC:
+    is_a: QualityAssessment
+    description: In silico asset QC (22 rows of in silico synthesis and models delivered as code or containers).
+    class_uri: ndhcc:InSilicoQC
+    attributes:
+      container_digest_verified:
+        range: ControlledValue
+        inlined: true
+      environment_lockfile:
+        range: uriorcurie
+      reproduction_run:
+        range: uriorcurie
+        description: The ValidationRun that re-executed the artifact.

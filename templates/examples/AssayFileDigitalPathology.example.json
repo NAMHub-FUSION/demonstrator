@@ -1,0 +1,11 @@
+{
+ "Component": "AssayFileDigitalPathology",
+ "landscapeId": "BWH-Musculoskeletal-002-histo-a",
+ "datasetGroup": "BWH-Musculoskeletal-002-histo",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+ "assay": "histology",
+ "dataType": "image",
+ "FILE_FORMAT": "tif",
+ "processingLevel": "Level1",
+ "SPECIES": "Homo sapiens"
+}

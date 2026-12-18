@@ -1,0 +1,45 @@
+{
+  "format": "namhub-v2-tdc-crosswalk/1",
+  "source": {
+    "path": "references/namhub-v2/tdc-abstracts/TDC_Abstracts_NIH_Reporter.xlsx",
+    "sha256": "593e240b78f0d23cfc38da12a00d37a0b57188200fbc9fbf21ef7e26b4f4b062",
+    "bytes": 20082
+  },
+  "entries": [
+    {
+      "institution_as_recorded": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
+      "tdc": "https://data.namhub.org/ndhcc/tdc/MIT-WomensHealth",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/MIT-WomensHealth"
+    },
+    {
+      "institution_as_recorded": "STANFORD UNIVERSITY",
+      "tdc": "https://data.namhub.org/ndhcc/tdc/Stanford-CardiacOrganoids",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/Stanford-CardiacOrganoids"
+    },
+    {
+      "institution_as_recorded": "JOHNS HOPKINS UNIVERSITY Center for Alternatives to Animal Testing (CAAT)",
+      "tdc": "https://data.namhub.org/ndhcc/tdc/JHU-OrganoidIntelligence",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/JHU-OrganoidIntelligence"
+    },
+    {
+      "institution_as_recorded": "BRIGHAM AND WOMEN'S HOSPITAL",
+      "tdc": "https://data.namhub.org/ndhcc/tdc/BWH-Musculoskeletal",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/BWH-Musculoskeletal"
+    },
+    {
+      "institution_as_recorded": "TEXAS A&M AGRILIFE RESEARCH",
+      "tdc": "https://data.namhub.org/ndhcc/tdc/TAMU-ChemicalToxicology",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/TAMU-ChemicalToxicology"
+    },
+    {
+      "institution_as_recorded": "CINCINNATI CHILDRENS HOSP MED CTR/UNIVERSITY OF CINCIINNATI",
+      "tdc": "https://data.namhub.org/ndhcc/tdc/CCHMC-GIDiseases",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/CCHMC-GIDiseases"
+    },
+    {
+      "institution_as_recorded": "NCATS",
+      "tdc": "https://data.namhub.org/ndhcc/tdc/NCATS-FibrosisPathologies",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/NCATS-FibrosisPathologies"
+    }
+  ]
+}

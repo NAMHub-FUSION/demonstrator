@@ -1,0 +1,110 @@
+profile_version: 2.0.0-dev
+comments:
+  - comment_name: NAMHub Material URI
+    scope: material_scoped
+    attaches_to: [source, sample, other_material, extract]
+    resolves_to_class: Material
+    cardinality: exactly_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: stable_record
+    round_trip: The URI returns unchanged on the node it left; a node without it projects back with no Material link and an unknown state, never a minted one.
+  - comment_name: NAMHub Model Record URI
+    scope: material_scoped
+    attaches_to: [source, sample, other_material]
+    resolves_to_class: ModelDescriptorRecord
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: stable_record
+    round_trip: The stable record URI returns unchanged; its version travels in the Model Record Version URI comment.
+  - comment_name: NAMHub Model Record Version URI
+    scope: material_scoped
+    attaches_to: [source, sample, other_material]
+    resolves_to_class: ModelDescriptorVersion
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: version_pinned
+    round_trip: The exact version URI returns unchanged; a frozen release names it exactly and a newer version is a new URI, never an overwrite.
+  - comment_name: NAMHub Model Binding URI
+    scope: material_scoped
+    attaches_to: [source, sample, other_material, extract]
+    resolves_to_class: MaterialModelBinding
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: version_pinned
+    round_trip: One binding returns with its role; two or more bindings travel only as a Model Binding Set URI.
+  - comment_name: NAMHub Model Binding Set URI
+    scope: material_scoped
+    attaches_to: [source, sample, other_material, extract]
+    resolves_to_class: ModelBindingSet
+    cardinality: zero_or_more_via_binding_set
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: version_pinned
+    round_trip: The set URI returns unchanged and resolves to the same members; a delimiter-joined list is refused on the way in.
+  - comment_name: NAMHub NAM URI
+    scope: other_scoped
+    attaches_to: [study, assay]
+    resolves_to_class: NAMStudy
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: stable_record
+    round_trip: The NAMStudy URI returns unchanged; a v1 Study or NAM IRI is accepted on the way in and resolved through continues_iris.
+  - comment_name: NAMHub Dataset URI
+    scope: other_scoped
+    attaches_to: [assay, data_file]
+    resolves_to_class: NAMHubDataset
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: stable_record
+    round_trip: The Dataset URI returns unchanged; no native ISA Dataset object is created.
+  - comment_name: NAMHub CoU URI
+    scope: other_scoped
+    attaches_to: [study, assay]
+    resolves_to_class: ContextOfUse
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: keep_both_flagged
+    version_policy: version_pinned
+    round_trip: The CoU URI returns unchanged; two CoUs on one node are kept and flagged, never merged.
+  - comment_name: NAMHub Execution URI
+    scope: other_scoped
+    attaches_to: [process]
+    resolves_to_class: Process
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: stable_record
+    round_trip: The Process URI returns unchanged; an execution record class is v2.1 work and refines this target then.
+  - comment_name: NAMHub Capture Profile URI
+    scope: other_scoped
+    attaches_to: [study, assay]
+    resolves_to_class: reserved_v2_1
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: version_pinned
+    round_trip: Reserved; the capture profile class is v2.1 work. A value arriving before then is kept verbatim and flagged.
+  - comment_name: NAMHub Integration Sidecar URI
+    scope: other_scoped
+    attaches_to: [investigation, study, assay]
+    resolves_to_class: reserved_v2_2
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: version_pinned
+    round_trip: Reserved; the integration sidecar is v2.2 projection work. A value arriving before then is kept verbatim and flagged.
+  - comment_name: NAMHub Record State
+    scope: other_scoped
+    attaches_to: [investigation, study, assay, source, sample, other_material, data_file]
+    resolves_to_class: ReviewStateEnum
+    cardinality: zero_or_one
+    missing_policy: absent_means_unknown
+    conflict_policy: refuse_and_report
+    version_policy: stable_record
+    round_trip: The review state value returns unchanged; it is a value of ReviewStateEnum, not a URI.

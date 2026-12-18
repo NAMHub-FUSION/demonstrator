@@ -1,0 +1,563 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_qc_v2
+name: ndhcc_qc_v2
+title: NDHCC-LinkML QC frameworks, result shapes and applicability (Wave 3, Lane F1 draft)
+description: >-
+  Extends the landed granular QC module (ndhcc_qc, version 1.2.0-wave2r4) with
+  three things the landed module lacks and the Wave 3 charge (decision-627)
+  asks for. (1) QCFramework: one QC framework as a first-class record (the
+  py-dcqc suites, the three namhub_qc_scripts pipelines, the NAMHub QC metrics
+  workbook sheets, the quality-plane modality stubs, the Sage template QC
+  properties), with its kind, its source pin, its implementation status and
+  the test definitions, selection rules and modality templates it provides.
+  (2) QCResultShape: the shape of a framework's outputs as data (row unit,
+  fields with type, scale and unit, outcome vocabulary, serialization, file
+  pattern), so a viewer can see what a result looks like before any run
+  exists. (3) QCApplicability: the hinge record from a landscape survey record
+  (and its Assay and Dataset) to the frameworks that apply, with the coverage
+  state, the gaps and the confidence, so a viewer can see which dataset is
+  QCed by which frameworks. Nothing in the landed module is redefined; this
+  module only imports it. Draft only: not landed, not registered. The
+  relative import paths below are an artefact of the draft's location and
+  become bare module names when the module lands beside ndhcc_qc.yaml.
+version: 2.0.0-wave3f1-draft
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  obo: http://purl.obolibrary.org/obo/
+  NCIT: http://purl.obolibrary.org/obo/NCIT_
+  edam: http://edamontology.org/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ../ndhcc/ndhcc_core
+  - ../ndhcc/ndhcc_isa
+  - ../ndhcc/ndhcc_cou
+  - ../ndhcc/quality
+  - ../ndhcc/ndhcc_qc
+
+enums:
+
+  QCFrameworkKindEnum:
+    description: >-
+      The kinds of QC framework found in the Sage code estate and the landed
+      model (Lane F1, measured 2026-11-01). Each value names its source.
+    permissible_values:
+      file_integrity_suite:
+        description: A format-selected suite of file-level tests (py-dcqc SuiteABC subclasses, src/dcqc/suites/suites.py lines 6 to 89 at commit b8c697f).
+      pipeline_metric_scripts:
+        description: Scripts that summarise a processing pipeline's output tree into per-unit metric tables (namhub_qc_scripts at commit b7f2227, three pipelines).
+      curated_metric_workbook:
+        description: A curated sheet of tests with tool, threshold, failure mode and output columns (NAMHub QC Metrics by data type.xlsx, sha256 200a15bc...).
+      schema_qc_properties:
+        description: QC-named properties a submission template asks the submitter to fill (16 properties across 7 of the 50 Sage JSON Schemas, for example PASSED_QC, QC_COMMENT, QC_TOTAL_NUMBER_OF_READS).
+      modality_stub:
+        description: A QualityAssessment subclass in the landed quality plane that names the metrics a modality should report but has no implementation (quality.yaml TranscriptomicsQC, ImagingQC, MassSpectrometryQC, ElectrophysiologyQC, InSilicoQC).
+      external_validator:
+        description: A third-party validator invoked as a whole (NWB Inspector, OME XML validator, Bio-Formats) whose verdict is read back.
+
+  QCFrameworkStatusEnum:
+    description: How far a framework exists, measured at the source, never assumed.
+    permissible_values:
+      implemented:
+        description: Code exists at a pinned commit and writes a result file whose shape is catalogued.
+      declared_only:
+        description: The framework is declared (a stub class, a schema property, a header-only sheet) and nothing computes it.
+      placeholder:
+        description: Named only; the source is empty (an empty workbook sheet).
+      proposed:
+        description: Named by this design as needed; no source exists.
+
+  QCCoverageStateEnum:
+    description: What a landscape record's modality is covered by.
+    permissible_values:
+      modality_specific:
+        description: At least one implemented modality-specific framework applies (a populated template or a pipeline).
+      modality_specific_partial_input:
+        description: >-
+          An implemented modality-specific framework exists for the record's family, but none of the
+          record's delivered formats is among the framework's required_input_formats (read from the
+          code as text), so the framework cannot run on what is delivered as it stands. Confidence is
+          medium at most. Round 2, B2: 5 of 134 landscape rows (2 bulk ATAC-seq delivering Bed,
+          narrowPeak and Tar against --bam-dir required; 2 single-cell delivering Hdf5 against
+          matrix.mtx; 1 bulk RNA-seq delivering Bed, Txt, Excel and Tar against an nf-core tree).
+      modality_specific_file_level:
+        description: Only format-level tests specific to the modality's file type apply (TIFF and OME-TIFF suites for imaging).
+      generic_only:
+        description: Only the wildcard file-integrity tests apply (FileExtensionTest, Md5ChecksumTest) or a declared stub.
+      none_applicable:
+        description: The delivered unit is not a file (a Docker image, a GitHub repository) and no framework applies to it.
+      not_determined:
+        description: The assay is Unknown or the record does not say what is delivered.
+
+  QCOutcomeVocabularyEnum:
+    description: The outcome vocabularies the frameworks actually write, each pinned to its source.
+    permissible_values:
+      py_dcqc_test_status:
+        description: pending, failed, passed, skipped, error (src/dcqc/tests/base_test.py lines 20 to 27).
+      py_dcqc_suite_status:
+        description: NONE, GREEN, RED, AMBER, GREY (src/dcqc/suites/suite_abc.py lines 17 to 24).
+      scrna_four_state:
+        description: FAIL, WARN, PASS, INFO (scrnaseq_qc_pipeline/qc_common.py line 22).
+      workbook_fail_flag:
+        description: Fail, Flag, blank (the workbook's Failure Mode column).
+      fastqc_module_status:
+        description: pass, warn, fail per FastQC module, written r1/r2.
+      fq_lint_status:
+        description: pass, fail, incomplete (rnaseq data dictionary, fq-lint section).
+      idr_three_state:
+        description: pass, borderline, fail (IDR reproducibility column).
+      numeric_only:
+        description: A number with no verdict; the threshold rule, when any, yields the outcome.
+      boolean_passed_qc:
+        description: A submitter-entered true or false (Sage PASSED_QC). NDHCC never stores it as a Boolean; it is projected onto a QualityAssessment with method unknown.
+
+  QCFieldTypeEnum:
+    description: The data type of one result field as the source writes it.
+    permissible_values:
+      string:
+      integer:
+      float:
+      fraction_0_1:
+      percent_0_100:
+      enum:
+      boolean:
+      list:
+      uri:
+      identifier:
+
+  QCSerializationEnum:
+    description: The physical shape of a framework's output.
+    permissible_values:
+      tsv_wide_per_unit:
+        description: One row per sample, run, library or group; one column per metric (namhub_qc_scripts).
+      csv_long_findings:
+        description: One row per finding with columns sample, check, metric, status, entity_id (scrnaseq pipeline).
+      json_suite_report:
+        description: One JSON document per target with type, target, suite_status and tests (py-dcqc JsonReport).
+      csv_manifest_columns:
+        description: Columns appended to the input manifest (py-dcqc CsvUpdater dcqc_status and siblings).
+      schema_properties:
+        description: Values typed into a Sage template row, validated by its JSON Schema.
+      workbook_row:
+        description: The eleven columns of a curated workbook row.
+
+  QCCoverageGapKindEnum:
+    description: Why a record is not covered by a modality-specific framework.
+    permissible_values:
+      no_format_suite:
+        description: The delivered format is not a registered py-dcqc file type (mzML, FCS, NWB, Zip, BED, MTX, CRAM, VCF).
+      no_modality_template:
+        description: No workbook sheet and no pipeline exists for the modality (mass spectrometry, flow cytometry, electrophysiology, plate-based assays, clinical data).
+      workbook_sheet_empty:
+        description: The sheet exists and is empty (ELISA, Luminex, ATACSeq single cell) or header-only (RNASeq single cell).
+      stub_without_implementation:
+        description: Only a quality-plane stub names the metrics.
+      boolean_only_in_source:
+        description: The only QC element is a submitter-entered Boolean (Sage PASSED_QC).
+      not_a_file:
+        description: The delivered unit is a Docker image or a GitHub repository.
+      assay_unknown:
+        description: The record's DatasetAssay is Unknown.
+      required_input_not_delivered:
+        description: An implemented framework applies to the family but none of its required_input_formats is delivered (coverage state modality_specific_partial_input).
+      vacuous_test:
+        description: >-
+          A test the framework declares cannot fail as written. Round 2, C4: py-dcqc FileExtensionTest
+          for TSV, CSV, BAM and H5AD, because src/dcqc/file.py lines 112, 113, 114 and 117 register a
+          bare string, FileType.__init__ (line 56) applies tuple() to it, which splits it into
+          characters, and tests/file_extension_test.py line 16 then accepts any name ending in one of them.
+
+  QCModalityProposedEnum:
+    description: >-
+      PROPOSED (round 2, Q-F1-1 to Q-F1-3). The three coarse modalities the landed QCModalityEnum
+      (quality.yaml lines 83 to 93) lacks and 21 of the 134 landscape records need. Proposed as
+      additions to QCModalityEnum in U-F1-1; until ruled, QCApplicability.modality_proposed carries
+      one of these and modality is absent. Each value is marked proposed in its description.
+    permissible_values:
+      plate_based_assay:
+        description: "PROPOSED. Plate-reader outputs of cell viability assays and small-molecule library screens (11 landscape rows: Cellviabilityassay 6, Smallmoleculelibraryscreen 5); the two families share plate-reader outputs and the same missing QC."
+      clinical_observation:
+        description: "PROPOSED. Clinical data (5 landscape rows); not an assay modality, its QC is L1 payload and schema validation (ValidationLevelEnum L1), not a modality template."
+      not_determined:
+        description: "PROPOSED. The DatasetAssay is Unknown (5 landscape rows); a state, not a modality, so the record stays navigable and the display rule says so."
+
+  MappingConfidenceEnum:
+    description: The confidence of a provisional mapping, stated by the mapper with its basis.
+    permissible_values:
+      high:
+        description: The framework source names the assay and format of the record.
+      medium:
+        description: >-
+          The framework applies by format or by stub only; or only generic
+          file-level QC applies (coverage_state generic_only); or an implemented
+          framework exists that none of the delivered formats can feed
+          (modality_specific_partial_input). Round 3, N1: a generic_only row is
+          never high.
+      low:
+        description: The assignment rests on a label or a guess the mapper states.
+      provisional:
+        description: The record gives too little to map; the row is a placeholder for curation.
+
+  QCModalityFamilyEnum:
+    description: >-
+      Finer QC families under the landed QCModalityEnum (quality.yaml lines 83
+      to 93), one per Lane A template or per landscape assay group. The
+      coarse value each family rolls up to is in its description; the three
+      families whose coarse value the landed enum lacks say PROPOSED and are
+      questions Q-F1-1 to Q-F1-3 for the module update.
+    permissible_values:
+      bulk_rnaseq:
+        description: transcriptomics; template rnaseq-bulk.
+      single_cell_rnaseq:
+        description: transcriptomics; template rnaseq-single-cell; covers single-cell and single-nucleus RNA-seq.
+      spatial_transcriptomics:
+        description: transcriptomics; no template.
+      bulk_atacseq:
+        description: transcriptomics (as Lane A filed it); template atacseq-bulk.
+      single_cell_atacseq:
+        description: transcriptomics; template atacseq-single-cell (placeholder).
+      mass_spectrometry:
+        description: mass_spectrometry; stub only.
+      plate_immunoassay:
+        description: immunoassay; templates elisa and luminex (placeholders).
+      flow_cytometry:
+        description: flow_cytometry; nothing.
+      fluorescence_microscopy:
+        description: imaging; py-dcqc TIFF and OME-TIFF suites, ImagingQC stub.
+      histology_imaging:
+        description: imaging; as fluorescence_microscopy.
+      biomechanical_microscopy:
+        description: imaging (atomic force microscopy delivered as CSV); nominal.
+      high_content_screen:
+        description: imaging; delivered as Zip or CSV.
+      mea_electrophysiology:
+        description: electrophysiology; ElectrophysiologyQC stub; NWB.
+      in_silico_code_or_model:
+        description: in_silico; InSilicoQC stub; Docker image, GitHub repository, scripts.
+      pk_pd_model:
+        description: in_silico; as in_silico_code_or_model.
+      plate_viability_assay:
+        description: PROPOSED plate_based_assay; CSV.
+      compound_library_screen:
+        description: PROPOSED plate_based_assay; Zip.
+      clinical_data:
+        description: PROPOSED clinical_observation; CSV.
+      document_or_index:
+        description: PROPOSED not_determined; JSON, PDF, PNG.
+
+classes:
+
+  QCFramework:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      One QC framework as data. Genus: a plan specification (IAO_0000104).
+      Differentia: it is the unit a viewer or a selection verb names when it
+      says which framework QCs a dataset; it groups test definitions,
+      selection rules and modality templates that share one source and one
+      implementation status, and it owns the shapes of its outputs.
+      Competency questions: which frameworks apply to this dataset; what does
+      each check; is it implemented or only declared; what do its results
+      look like; where was it read from and at which commit.
+    class_uri: ndhcc:QCFramework
+    broad_mappings:
+      - obo:IAO_0000104
+    close_mappings:
+      - NCIT:C15311
+    annotations:
+      identity: Keyed by (framework_kind, source pin); path qc/framework/{framework_key}.
+    attributes:
+      framework_kind:
+        range: QCFrameworkKindEnum
+        required: true
+        description: The kind of framework, by source.
+      status:
+        range: QCFrameworkStatusEnum
+        required: true
+      source_document:
+        range: QCSourceDocument
+        description: The QCSourceDocument (landed ndhcc_qc) the framework was read from, with sha256 or commit.
+      software:
+        range: Software
+        multivalued: true
+        description: The Software records that implement or run the framework.
+      source_pin:
+        description: The commit, sha256 or schema $id the framework was read at, verbatim.
+      applies_to_modalities:
+        range: QCModalityEnum
+        multivalued: true
+      applies_to_families:
+        range: QCModalityFamilyEnum
+        multivalued: true
+      applies_to_formats:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The EDAM formats the framework selects on (file-integrity suites), when it selects by format.
+      selection_basis:
+        description: How the framework selects its targets (format only; assay and format; submitter choice; none), verbatim from the source.
+      required_input_formats:
+        multivalued: true
+        description: >-
+          Round 2, B2. The landscape format labels the framework must be fed to run, read from the code
+          as text (an argparse required=True input, a file-name pattern the code selects), with the
+          file and line in required_input_source. The applicability rule compares these with the
+          record's delivered formats; no overlap gives coverage state modality_specific_partial_input.
+      required_input_source:
+        description: The file and line the required_input_formats were read from, verbatim.
+      known_gaps:
+        range: QCCoverageGap
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Round 2, C4. Gaps of the framework itself, measured at its source (a vacuous test, a declared metric nothing computes), so a check_summary never overstates what the framework does.
+      modality_templates:
+        range: QCModalityTemplate
+        multivalued: true
+      selection_rules:
+        range: QCTestSelectionRule
+        multivalued: true
+      defines_tests:
+        range: QCTestDefinition
+        multivalued: true
+      result_shapes:
+        range: QCResultShape
+        multivalued: true
+        description: The shapes of this framework's outputs.
+      check_summary:
+        description: One sentence per check family, for the viewer; a projection of defines_tests, never the source of truth.
+      governing_reference:
+        multivalued: true
+        description: The external body whose thresholds the framework cites (ENCODE, FastQC built-in), verbatim.
+      measured_counts:
+        range: QCSetting
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Counts measured at the source (tests, suites, columns, sheets) as key and value, with the measuring statement in MEASUREMENTS.md.
+
+  QCResultShape:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      The shape of one framework output as data. Genus: a data item
+      specification (IAO_0000104 as a plan for a datum). Differentia: it says
+      what unit a row is about, what fields it has with their types, scales
+      and units, which outcome vocabulary it uses, how it is serialized and
+      which NDHCC class a row is born as. A viewer renders the shape to show
+      what a result would look like; a collector validates a run against it.
+    class_uri: ndhcc:QCResultShape
+    broad_mappings:
+      - obo:IAO_0000104
+    annotations:
+      identity: Keyed by (framework key, serialization, file pattern); path qc/shape/{framework_key}/{shape_key}.
+    attributes:
+      framework:
+        range: QCFramework
+      row_type:
+        range: QCRowTypeEnum
+        required: true
+      serialization:
+        range: QCSerializationEnum
+        required: true
+      outcome_vocabulary:
+        range: QCOutcomeVocabularyEnum
+        multivalued: true
+      born_as_class:
+        range: uriorcurie
+        required: true
+        description: The NDHCC class one row becomes (ndhcc:QCMetricResult, ndhcc:QCFinding, ndhcc:QualityAssessment).
+      fields:
+        range: QCResultField
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The fields of one row or document, as the source writes them.
+      field_count:
+        range: integer
+        description: The number of columns measured in the source header or dictionary, with the measurement in MEASUREMENTS.md.
+      file_pattern:
+        description: The output file name or pattern, verbatim.
+      example_locator:
+        range: SourceLocator
+        inlined: true
+        description: A reference output in the source repository (test_outputs), by file and sha256 when known.
+      metric_columns:
+        range: QCMetricColumn
+        multivalued: true
+        description: The landed QCMetricColumn records this shape's fields correspond to, when catalogued.
+
+  QCResultField:
+    description: One field of a result shape; the column or JSON key as the source writes it.
+    attributes:
+      field_name:
+        required: true
+      field_type:
+        range: QCFieldTypeEnum
+        required: true
+      scale:
+        range: QCColumnScaleEnum
+      unit:
+        range: ControlledValue
+        inlined: true
+      allowed_values:
+        multivalued: true
+        description: For an enum field, the values verbatim from the source.
+      definition:
+        description: The source's own definition, verbatim.
+      threshold_rule:
+        range: QCTestThreshold
+        description: The landed threshold rule that reads this field, when one exists.
+      maps_to_slot:
+        range: uriorcurie
+        description: The NDHCC slot the value lands in (ndhcc:measured, ndhcc:value_text, ndhcc:outcome, ndhcc:status).
+
+  QCCoverageGap:
+    description: One stated gap between a record's modality and the frameworks that exist.
+    attributes:
+      gap_kind:
+        range: QCCoverageGapKindEnum
+        required: true
+      statement:
+        required: true
+        description: What is missing, measured at the source (file and line).
+      closable_by:
+        description: The build unit or external act that would close it (UNITS.md id), or CANNOT_TELL.
+
+  QCApplicability:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      The hinge from a landscape survey record to its QC. Genus: a directive
+      information entity (IAO_0000033). Differentia: it binds one survey
+      record, its Assay and Dataset to the modality and family, the
+      frameworks that apply, the py-dcqc suites its formats select, the
+      coverage state, the gaps and a stated confidence. One per survey
+      record. It is a mapping, never a result: a QCRun's results point back
+      at it through selection_rule and modality_template.
+    class_uri: ndhcc:QCApplicability
+    broad_mappings:
+      - obo:IAO_0000033
+    annotations:
+      identity: Keyed by the survey record id; path qc/applicability/{record_key}.
+    attributes:
+      survey_record:
+        range: LandscapeSurveyRecord
+        required: true
+      landscape_id:
+        description: The LandscapeId verbatim (not unique; the survey record is the key).
+      assay:
+        range: Assay
+      dataset:
+        range: Dataset
+      modality:
+        range: QCModalityEnum
+        description: The coarse modality; absent when the family's coarse value is PROPOSED (then modality_proposed carries it).
+      modality_proposed:
+        range: QCModalityProposedEnum
+        description: A coarse value the landed QCModalityEnum lacks (plate_based_assay, clinical_observation, not_determined), PROPOSED as additions in U-F1-1 (Q-F1-1 to Q-F1-3). Exactly one of modality and modality_proposed is present (rule below).
+      input_match:
+        description: Round 2, B2. The comparison of the family's implemented framework required_input_formats with the record's delivered formats, verbatim from the builder (required, delivered, match or NONE, and CANNOT_TELL for an archive).
+      modality_family:
+        range: QCModalityFamilyEnum
+        required: true
+      frameworks:
+        range: QCFramework
+        multivalued: true
+        description: The frameworks that apply to this record's modality and formats.
+      selected_suites:
+        multivalued: true
+        description: The py-dcqc suite class names the record's formats select, verbatim.
+      coverage_state:
+        range: QCCoverageStateEnum
+        required: true
+      gaps:
+        range: QCCoverageGap
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: What is missing for modality-specific coverage, each gap measured at its source.
+      confidence:
+        range: MappingConfidenceEnum
+        required: true
+        description: The mapper's stated confidence, by the rubric in DESIGN.md section 3.5.
+      evidence_text:
+        description: File and line of every source the mapping rests on.
+      review_state:
+        range: ReviewStateEnum
+        required: true
+      mapping_method:
+        range: ParseMethodEnum
+        required: true
+        description: rule_based_lead_phrase for the Lane F1 rule table; curator once accepted.
+    rules:
+      - description: Round 2, B2 (R-F1-05 family). A partial-input coverage state is never high confidence.
+        preconditions:
+          slot_conditions:
+            coverage_state:
+              equals_string: modality_specific_partial_input
+        postconditions:
+          slot_conditions:
+            confidence:
+              any_of:
+                - equals_string: medium
+                - equals_string: low
+      - description: >-
+          Round 3, N1 (R-F1-05 family). High means the framework source names the
+          record's assay and format; a generic_only coverage state is therefore
+          never high confidence. Fixture R-F1-05d.
+        preconditions:
+          slot_conditions:
+            coverage_state:
+              equals_string: generic_only
+        postconditions:
+          slot_conditions:
+            confidence:
+              any_of:
+                - equals_string: medium
+                - equals_string: low
+                - equals_string: provisional
+
+  QCApplicabilityCatalogue:
+    description: >-
+      The container for one build of frameworks, result shapes and
+      applicability records under one origin scope and instance base
+      (R_ORIGIN_01). Not a tree_root; validators name it explicitly.
+    annotations:
+      identity: One per build; id {base}qc/applicability-catalogue/{label}.
+    slots:
+      - origin_scope
+      - instance_base
+    attributes:
+      id:
+        identifier: true
+        range: uriorcurie
+      as_of:
+        range: datetime
+      frameworks:
+        range: QCFramework
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The frameworks of this build.
+      result_shapes:
+        range: QCResultShape
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The result shapes of this build.
+      applicability:
+        range: QCApplicability
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: One applicability record per landscape survey record.

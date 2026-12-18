@@ -1,0 +1,672 @@
+# R_ORIGIN_01 as hand-authored SHACL shapes over an RDF projection: the twin
+# of services/common/origin.py (API 2.1) for graph stores.
+#
+# REQUIRES THE REFERENCE RECORDS IN THE DATA GRAPH. Shape S4c, S6b and S7
+# compare against instances of nsh:ReferenceRecord (the exact registered
+# production IRIs a synthetic graph may cite). Load those typed IRIs into the
+# data graph beside the instance graph; without them a synthetic graph that
+# cites a registered reference record is refused (fail closed), and the
+# verdicts differ from the verb's. The reference records are carried in the
+# registry (origin__reference_records.yaml) and projected into the data graph
+# by the caller.
+#
+# Normalisation (same order as the verb's normalize_iri, every comparison):
+# trim; lower-case; percent-decode %25 (three levels) and then %3a %2f %5c %3f
+# %23 %2e and the escaped letters of the base host path (d a t n m h u b o r g
+# c), and %2e %2f %5c twice more (rdflib's REPLACE ignores its flags argument,
+# so the shapes lower-case first instead of using the "i" flag); fold a literal backslash
+# to a slash; lower-case; s3:/ and s3:// are one scheme; for http(s): the port
+# 80 (http) and 443 removed, http folded onto https (userinfo never reaches
+# this step: shape S8 refuses it first), a
+# trailing dot on the host removed, repeated slashes collapsed, single-dot
+# segments removed, double-dot segments removed by five rounds of (root
+# double-dot removal three times, then one general removal). The bound is
+# deliberate: SPARQL has no loop, so decoding stops at two levels and dot
+# segments at five levels of nesting. Inputs deeper than that are outside the
+# twin's contract and the verb is the authority for them.
+#
+# AUTHORITY FIRST (shape S8, cure C5 v1.3): before any of the above, the
+# authority of each IRI or literal is read from the RAW string, with no
+# decoding. An authority that carries userinfo ("@") or any percent escape (so
+# every encoded delimiter %2f %40 %3a %5c %3f %23, either case), or a scheme
+# written with an escape, is REFUSED OUTRIGHT and never normalised. The two
+# regular expressions are the verb's AUTHORITY_AMBIGUOUS_RE and
+# SCHEME_ESCAPED_RE, character for character, so verb and twin agree.
+#
+# QUERY AND FRAGMENT (shape S9, cure C5 v1.4): a string with a scheme whose
+# query or fragment, decoded, contains "://" or a base host path is refused
+# outright, as the verb's rule V6 does with the same pattern.
+#
+# STRICT PARSE (shape S10, cure C5 v1.5): before any normalisation, an
+# address-like string with a control or whitespace character, a non-ASCII
+# authority, a missing slash, a protocol-relative form or a non-canonical port
+# is refused outright, as the verb's rule V7 does.
+#
+# ALLOWLIST GRAMMAR (shape S11, cure C5 v1.6): the class-by-class refusals above
+# stop being the line of defence. An address-shaped string (it contains "://" or
+# begins with http:, https: or s3:) is admitted only when it matches the
+# allowlist grammar exactly (see S11); a backslash anywhere, an uppercase host,
+# userinfo, a trailing dot, a non-canonical port or an escaped delimiter in the
+# path refuses it. The verb's rule V8 is the same grammar plus a urlsplit
+# differential check.
+#
+# Verified with pyshacl over the round 4 fixtures and the round 5 probes
+# (tests/origin/test_origin_twin.py), and against the verb for parity.
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix ndhcc: <https://w3id.org/ndhcc/linkml/> .
+@prefix nsh:   <https://w3id.org/ndhcc/linkml/shacl/> .
+
+# S8. AUTHORITY FIRST (V5): userinfo, a percent-encoded delimiter or an escaped
+# scheme anywhere in a subject, predicate or object of a graph that declares a
+# scope. Refused outright; the raw string is tested, never a decoded form.
+nsh:AuthorityAmbiguousShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V5): a subject IRI has userinfo or a percent escape in its authority, or an escaped scheme; refused, not normalised" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?x WHERE {
+              $this ndhcc:origin_scope ?scope .
+              ?x ?p ?o .
+              BIND(STR(?x) AS ?t)
+              FILTER(CONTAINS(?t, "@") || CONTAINS(?t, "%"))
+              BIND(REPLACE(?t, "^\\\\s+|\\\\s+$", "") AS ?tt)
+              FILTER(
+                REGEX(?t, "(https?|s3):[/\\\\\\\\]+[^/\\\\\\\\?#\\\\s]*(@|%[0-9a-f]{2})", "i") ||
+                REGEX(?tt, "^((([a-z0-9+.-]|%[0-9a-f]{2})*%[0-9a-f]{2}([a-z0-9+.-]|%[0-9a-f]{2})*(:|%3a)([/\\\\\\\\]|%2f|%5c))|((https?|s3):[/\\\\\\\\]*(%2f|%5c))|((https?|s3)%3a))", "i")
+              )
+            }
+        """ ] ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V5): a predicate (a mapping key) has userinfo or a percent escape in its authority, or an escaped scheme; refused, not normalised" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?x WHERE {
+              $this ndhcc:origin_scope ?scope .
+              ?s ?x ?o .
+              BIND(STR(?x) AS ?t)
+              FILTER(CONTAINS(?t, "@") || CONTAINS(?t, "%"))
+              BIND(REPLACE(?t, "^\\\\s+|\\\\s+$", "") AS ?tt)
+              FILTER(
+                REGEX(?t, "(https?|s3):[/\\\\\\\\]+[^/\\\\\\\\?#\\\\s]*(@|%[0-9a-f]{2})", "i") ||
+                REGEX(?tt, "^((([a-z0-9+.-]|%[0-9a-f]{2})*%[0-9a-f]{2}([a-z0-9+.-]|%[0-9a-f]{2})*(:|%3a)([/\\\\\\\\]|%2f|%5c))|((https?|s3):[/\\\\\\\\]*(%2f|%5c))|((https?|s3)%3a))", "i")
+              )
+            }
+        """ ] ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V5): an object or literal has userinfo or a percent escape in its authority, or an escaped scheme; refused, not normalised" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?x WHERE {
+              $this ndhcc:origin_scope ?scope .
+              ?s ?p ?x .
+              BIND(STR(?x) AS ?t)
+              FILTER(CONTAINS(?t, "@") || CONTAINS(?t, "%"))
+              BIND(REPLACE(?t, "^\\\\s+|\\\\s+$", "") AS ?tt)
+              FILTER(
+                REGEX(?t, "(https?|s3):[/\\\\\\\\]+[^/\\\\\\\\?#\\\\s]*(@|%[0-9a-f]{2})", "i") ||
+                REGEX(?tt, "^((([a-z0-9+.-]|%[0-9a-f]{2})*%[0-9a-f]{2}([a-z0-9+.-]|%[0-9a-f]{2})*(:|%3a)([/\\\\\\\\]|%2f|%5c))|((https?|s3):[/\\\\\\\\]*(%2f|%5c))|((https?|s3)%3a))", "i")
+              )
+            }
+        """ ] .
+
+# S9. QUERY AND FRAGMENT (V6, cure C5 v1.4): a subject, predicate or object
+# that begins with a scheme and carries "://" or the host path of either base
+# in its query or fragment, after percent-decoding, is refused outright. The
+# string is trimmed, then decoded in five rounds of a fixed set of escapes (%25
+# %3a %2f %5c %3f %23 %2e and the letters of the host path), backslashes are
+# folded to slashes and the string is lower-cased; the pattern is the verb's
+# QUERY_FRAGMENT_RE. SPARQL has no loop: an address encoded more than five
+# levels deep, or through an escape outside that set, is outside the twin's
+# contract and the verb is the authority for it.
+nsh:QueryFragmentAddressShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V6): a subject, predicate or object carries '://' or a base host path in its query or fragment; refused, not normalised" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?x WHERE {
+              $this ndhcc:origin_scope ?scope .
+              { SELECT $this ?x WHERE {
+                  { ?x ?p1 ?o1 } UNION { ?s2 ?x ?o2 } UNION { ?s3 ?p3 ?x }
+                  FILTER(CONTAINS(STR(?x), "?") || CONTAINS(STR(?x), "#") || CONTAINS(STR(?x), "%"))
+              } }
+              BIND(REPLACE(STR(?x), "^\\\\s+|\\\\s+$", "") AS ?c0)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c0), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d"), "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1, "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d"), "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d"), "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c3)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c3, "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d"), "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c4)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c4, "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d"), "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c5)
+              BIND(LCASE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c5, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "\\\\x5c", "/")) AS ?d)
+              FILTER(REGEX(?d, "^[a-z][a-z0-9+.-]*:[^?#]*[?#]"))
+              BIND(REPLACE(?d, "^[a-z][a-z0-9+.-]*:[^?#]*[?#]", "") AS ?rest)
+              FILTER(CONTAINS(?rest, "://") || CONTAINS(?rest, "data.namhub.org/ndhcc"))
+            }
+        """ ] .
+
+# S10. STRICT PARSE (V7, cure C5 v1.5), the same checks as the verb's
+# strict_parse_refusal, applied to every subject, predicate and object of a
+# graph that declares a scope, before any base comparison. A string is
+# ADDRESS-LIKE when, with every control character (U+0000 to U+001F, U+007F)
+# and every whitespace character removed, it begins with http:, https:, s3: or
+# a protocol-relative double slash. An address-like string is refused outright
+# when it (a) contains any control or whitespace character (a string with
+# whitespace counts as address-like only when it reads as an address with its
+# slashes, so prose such as "https: is a scheme" is not refused);
+# (b) is protocol-relative; (c) has no slash after http:, https: or s3:; (d)
+# carries a non-ASCII character in its authority, or a non-ASCII character in a
+# short scheme token (the verb applies NFKC; SPARQL has none, so the twin
+# refuses the token outright, which is the safe side); or (e) has an http(s)
+# port that is present but not a canonical decimal: empty, signed, with a
+# leading zero or above 65535. A canonical default port (443, 80) is not
+# refused here; it is removed by the normalisation of shapes S1 to S7.
+nsh:StrictParseShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V7): a subject, predicate or object is an address with a control or whitespace character, a non-ASCII authority, a missing slash, a protocol-relative form or a non-canonical port; refused, not normalised" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?x WHERE {
+              $this ndhcc:origin_scope ?scope .
+              { SELECT $this ?x WHERE {
+                  { ?x ?p1 ?o1 } UNION { ?s2 ?x ?o2 } UNION { ?s3 ?p3 ?x }
+                  FILTER(CONTAINS(STR(?x), ":") || CONTAINS(STR(?x), "/"))
+              } }
+              BIND(STR(?x) AS ?t)
+              BIND(REPLACE(?t, "[\\\\x00-\\\\x1f\\\\x7f\\\\s]", "") AS ?c)
+              FILTER(
+                ( ?c != ?t && REGEX(?c, "^((https?|s3):[/\\\\\\\\]|[/\\\\\\\\]{2})", "i") ) ||
+                ( ?c = ?t && (
+                    REGEX(?c, "^[/\\\\\\\\]{2}") ||
+                    REGEX(?c, "^(https?|s3):([^/\\\\\\\\]|$)", "i") ||
+                    REGEX(?c, "^[^/:?#\\\\\\\\]{0,5}[^\\\\x00-\\\\x7f][^/:?#\\\\\\\\]{0,5}:[/\\\\\\\\]") ||
+                    REGEX(?c, "^(https?|s3):[/\\\\\\\\]*[^/\\\\\\\\?#]*[^\\\\x00-\\\\x7f]", "i") ||
+                    REGEX(?c, "^https?:[/\\\\\\\\]*[^/\\\\\\\\?#@\\\\[]*:(|[0-9]*[^0-9/\\\\\\\\?#:][^/\\\\\\\\?#:]*|0[0-9]+|[0-9]{6,}|[7-9][0-9]{4}|6[6-9][0-9]{3}|65[6-9][0-9]{2}|655[4-9][0-9]|6553[6-9])([/\\\\\\\\?#]|$)", "i")
+                ) )
+              )
+            }
+        """ ] .
+
+# S11. ALLOWLIST GRAMMAR (V8, cure C5 v1.6): the twin of the verb's
+# allowlist_refusal, applied to every subject, predicate and object of a graph
+# that declares a scope. A string is ADDRESS-SHAPED when it contains "://" or
+# begins with http:, https: or s3: (any case). An address-shaped string is
+# admitted only when it matches, whole and case-sensitively: scheme http or
+# https, then an LDH lower-case host (dot-separated labels, no trailing dot, no
+# userinfo), an optional canonical port, an optional path that begins with a
+# slash and holds unreserved characters, sub-delims, ":", "@", "/" and percent
+# escapes, an optional query and an optional fragment of the same characters
+# plus "?"; or scheme s3, a bucket of lower-case letters, digits, dots and
+# hyphens not beginning or ending with a dot, and an optional path. It is also
+# refused when it holds a backslash anywhere, or when a percent escape in its
+# path (before the first "?" or "#"), possibly behind further "%25" levels,
+# stands for / \ ? # @ : or a control character. The verb adds one check SPARQL
+# cannot make, that urllib.parse.urlsplit reads the same scheme, host and port;
+# it never admits what this shape refuses, and the grammar above leaves no
+# string on which urlsplit disagrees except a port above 65535, which shape S10
+# refuses. The query and fragment are held to shape S9.
+nsh:AllowlistGrammarShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V8): a subject, predicate or object is an address outside the allowlist grammar (scheme, host, port, path, backslash or escaped delimiter); refused, not normalised" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?x WHERE {
+              $this ndhcc:origin_scope ?scope .
+              { SELECT $this ?x WHERE {
+                  { ?x ?p1 ?o1 } UNION { ?s2 ?x ?o2 } UNION { ?s3 ?p3 ?x }
+                  FILTER(CONTAINS(STR(?x), ":") || CONTAINS(STR(?x), "/"))
+              } }
+              BIND(STR(?x) AS ?t)
+              FILTER(REGEX(?t, "^(https?|s3):", "i") || CONTAINS(?t, "://"))
+              BIND(REPLACE(?t, "[?#].*", "") AS ?pathpart)
+              FILTER(
+                CONTAINS(?t, "\\\\") ||
+                !REGEX(?t, "^(https?://[a-z0-9]+(-+[a-z0-9]+)*(\\\\.[a-z0-9]+(-+[a-z0-9]+)*)*(:(0|[1-9][0-9]{0,4}))?(/([A-Za-z0-9._~!$&'()*+,;=:@/-]|%[0-9A-Fa-f]{2})*)?(\\\\?([A-Za-z0-9._~!$&'()*+,;=:@/?-]|%[0-9A-Fa-f]{2})*)?(#([A-Za-z0-9._~!$&'()*+,;=:@/?-]|%[0-9A-Fa-f]{2})*)?|s3://[a-z0-9]([a-z0-9.-]*[a-z0-9])?(/([A-Za-z0-9._~!$&'()*+,;=:@/-]|%[0-9A-Fa-f]{2})*)?)$") ||
+                REGEX(?pathpart, "%(25)*(2[fF]|5[cC]|3[fF]|23|40|3[aA]|0[0-9a-fA-F]|1[0-9a-fA-F]|7[fF])")
+              )
+            }
+        """ ] .
+
+# S1. A record sits under the base its origin selects (normalised).
+nsh:RecordOriginBaseShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:record_origin ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (R2): record IRI base does not match its record_origin (synthetic under the synthetic base, submitted and derived under the production base)" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?origin ?v WHERE {
+              $this ndhcc:record_origin ?origin .
+              BIND(REPLACE(STR($this), "^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, "^(https?|s3):/+", "$1://") AS ?c10)
+              BIND(REPLACE(?c10, "^http://([^/?#]*):80([/?#]|$)", "https://$1$2") AS ?c11)
+              BIND(REPLACE(?c11, "^http://", "https://") AS ?c12)
+              BIND(REPLACE(?c12, "^(https://[^/?#]*):443([/?#]|$)", "$1$2") AS ?c13)
+              BIND(REPLACE(?c13, "^https://[^/?#]*@", "https://") AS ?c14)
+              BIND(REPLACE(?c14, "^(https://[^/?#]*)\\\\.([/?#]|$)", "$1$2") AS ?c15)
+              BIND(REPLACE(?c15, "([^:])/{2,}", "$1/") AS ?c16)
+              BIND(REPLACE(?c16, "/\\\\./", "/") AS ?c17)
+              BIND(REPLACE(?c17, "/\\\\.$", "/") AS ?c18)
+              BIND(REPLACE(?c18, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d1)
+              BIND(REPLACE(?d1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d2)
+              BIND(REPLACE(?d2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d3)
+              BIND(REPLACE(?d3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?e1)
+              BIND(REPLACE(?e1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f1)
+              BIND(REPLACE(?f1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f2)
+              BIND(REPLACE(?f2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f3)
+              BIND(REPLACE(?f3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?g1)
+              BIND(REPLACE(?g1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h1)
+              BIND(REPLACE(?h1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h2)
+              BIND(REPLACE(?h2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h3)
+              BIND(REPLACE(?h3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?i0)
+              BIND(REPLACE(?i0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i1)
+              BIND(REPLACE(?i1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i2)
+              BIND(REPLACE(?i2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i3)
+              BIND(REPLACE(?i3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?j0)
+              BIND(REPLACE(?j0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j1)
+              BIND(REPLACE(?j1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j2)
+              BIND(REPLACE(?j2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j3)
+              BIND(REPLACE(?j3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?v)
+              FILTER(
+                (?origin = "synthetic" && !STRSTARTS(?v, "https://data.namhub.org/ndhcc-synthetic/")) ||
+                (?origin IN ("submitted", "derived") && !STRSTARTS(?v, "https://data.namhub.org/ndhcc/"))
+              )
+            }
+        """ ] .
+
+# S2. A graph never holds a synthetic record beside a production one.
+nsh:NoMixedOriginShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:record_origin ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (R4): this graph holds synthetic and production (submitted or derived) records together" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this WHERE {
+              $this ndhcc:record_origin "synthetic" .
+              FILTER EXISTS { ?other ndhcc:record_origin ?o . FILTER(?o IN ("submitted", "derived")) }
+            }
+        """ ] .
+
+# S3. A record is an IRI node: a blank node carrying record_origin is a record
+# the write path cannot key (round 2 probe a4).
+nsh:RecordIsIriShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (R5): a record carrying record_origin is a blank node, not an IRI keyed id" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?rec WHERE {
+              $this ndhcc:origin_scope ?scope .
+              ?rec ndhcc:record_origin ?o .
+              FILTER(isBlank(?rec))
+            }
+        """ ] .
+
+# S4. OBJECTS AND PREDICATES, normalised. Four shapes so that a production
+# graph never pays for the reference-record lookup: (a) production objects,
+# (b) production predicates (a mapping key projected as a predicate),
+# (c) synthetic objects not registered as reference records, (d) synthetic
+# predicates.
+nsh:ProdNoSyntheticObjectShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V1): an object or literal sits under the synthetic base inside a production graph (after normalisation)" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?s ?p ?x WHERE {
+              $this ndhcc:origin_scope "production" .
+              { SELECT $this ?s ?p ?x WHERE { ?s ?p ?x . FILTER(CONTAINS(LCASE(STR(?x)), "data.namhub.org")) } }
+              BIND(REPLACE(STR(?x),"^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, "^(https?|s3):/+", "$1://") AS ?c10)
+              BIND(REPLACE(?c10, "^http://([^/?#]*):80([/?#]|$)", "https://$1$2") AS ?c11)
+              BIND(REPLACE(?c11, "^http://", "https://") AS ?c12)
+              BIND(REPLACE(?c12, "^(https://[^/?#]*):443([/?#]|$)", "$1$2") AS ?c13)
+              BIND(REPLACE(?c13, "^https://[^/?#]*@", "https://") AS ?c14)
+              BIND(REPLACE(?c14, "^(https://[^/?#]*)\\\\.([/?#]|$)", "$1$2") AS ?c15)
+              BIND(REPLACE(?c15, "([^:])/{2,}", "$1/") AS ?c16)
+              BIND(REPLACE(?c16, "/\\\\./", "/") AS ?c17)
+              BIND(REPLACE(?c17, "/\\\\.$", "/") AS ?c18)
+              BIND(REPLACE(?c18, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d1)
+              BIND(REPLACE(?d1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d2)
+              BIND(REPLACE(?d2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d3)
+              BIND(REPLACE(?d3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?e1)
+              BIND(REPLACE(?e1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f1)
+              BIND(REPLACE(?f1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f2)
+              BIND(REPLACE(?f2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f3)
+              BIND(REPLACE(?f3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?g1)
+              BIND(REPLACE(?g1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h1)
+              BIND(REPLACE(?h1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h2)
+              BIND(REPLACE(?h2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h3)
+              BIND(REPLACE(?h3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?i0)
+              BIND(REPLACE(?i0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i1)
+              BIND(REPLACE(?i1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i2)
+              BIND(REPLACE(?i2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i3)
+              BIND(REPLACE(?i3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?j0)
+              BIND(REPLACE(?j0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j1)
+              BIND(REPLACE(?j1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j2)
+              BIND(REPLACE(?j2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j3)
+              BIND(REPLACE(?j3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?v)
+              FILTER(STRSTARTS(?v, "https://data.namhub.org/ndhcc-synthetic/"))
+            }
+        """ ] .
+nsh:ProdNoSyntheticPredicateShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V1): a predicate (a mapping key) sits under the synthetic base inside a production graph" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?s ?x WHERE {
+              $this ndhcc:origin_scope "production" .
+              { SELECT $this ?s ?x ?o WHERE { ?s ?x ?o . FILTER(CONTAINS(LCASE(STR(?x)), "data.namhub.org")) } }
+              BIND(REPLACE(STR(?x),"^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, "^(https?|s3):/+", "$1://") AS ?c10)
+              BIND(REPLACE(?c10, "^http://([^/?#]*):80([/?#]|$)", "https://$1$2") AS ?c11)
+              BIND(REPLACE(?c11, "^http://", "https://") AS ?c12)
+              BIND(REPLACE(?c12, "^(https://[^/?#]*):443([/?#]|$)", "$1$2") AS ?c13)
+              BIND(REPLACE(?c13, "^https://[^/?#]*@", "https://") AS ?c14)
+              BIND(REPLACE(?c14, "^(https://[^/?#]*)\\\\.([/?#]|$)", "$1$2") AS ?c15)
+              BIND(REPLACE(?c15, "([^:])/{2,}", "$1/") AS ?c16)
+              BIND(REPLACE(?c16, "/\\\\./", "/") AS ?c17)
+              BIND(REPLACE(?c17, "/\\\\.$", "/") AS ?c18)
+              BIND(REPLACE(?c18, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d1)
+              BIND(REPLACE(?d1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d2)
+              BIND(REPLACE(?d2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d3)
+              BIND(REPLACE(?d3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?e1)
+              BIND(REPLACE(?e1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f1)
+              BIND(REPLACE(?f1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f2)
+              BIND(REPLACE(?f2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f3)
+              BIND(REPLACE(?f3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?g1)
+              BIND(REPLACE(?g1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h1)
+              BIND(REPLACE(?h1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h2)
+              BIND(REPLACE(?h2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h3)
+              BIND(REPLACE(?h3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?i0)
+              BIND(REPLACE(?i0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i1)
+              BIND(REPLACE(?i1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i2)
+              BIND(REPLACE(?i2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i3)
+              BIND(REPLACE(?i3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?j0)
+              BIND(REPLACE(?j0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j1)
+              BIND(REPLACE(?j1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j2)
+              BIND(REPLACE(?j2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j3)
+              BIND(REPLACE(?j3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?v)
+              FILTER(STRSTARTS(?v, "https://data.namhub.org/ndhcc-synthetic/"))
+            }
+        """ ] .
+nsh:SynNoProductionObjectShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V1): an object or literal sits under the production base inside a synthetic graph and is not an exact registered reference record" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            PREFIX nsh: <https://w3id.org/ndhcc/linkml/shacl/>
+            SELECT $this ?s ?p ?x WHERE {
+              $this ndhcc:origin_scope "synthetic" .
+              { SELECT $this ?s ?p ?x WHERE { ?s ?p ?x . FILTER(CONTAINS(LCASE(STR(?x)), "data.namhub.org")) } }
+              BIND(REPLACE(STR(?x),"^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, "^(https?|s3):/+", "$1://") AS ?c10)
+              BIND(REPLACE(?c10, "^http://([^/?#]*):80([/?#]|$)", "https://$1$2") AS ?c11)
+              BIND(REPLACE(?c11, "^http://", "https://") AS ?c12)
+              BIND(REPLACE(?c12, "^(https://[^/?#]*):443([/?#]|$)", "$1$2") AS ?c13)
+              BIND(REPLACE(?c13, "^https://[^/?#]*@", "https://") AS ?c14)
+              BIND(REPLACE(?c14, "^(https://[^/?#]*)\\\\.([/?#]|$)", "$1$2") AS ?c15)
+              BIND(REPLACE(?c15, "([^:])/{2,}", "$1/") AS ?c16)
+              BIND(REPLACE(?c16, "/\\\\./", "/") AS ?c17)
+              BIND(REPLACE(?c17, "/\\\\.$", "/") AS ?c18)
+              BIND(REPLACE(?c18, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d1)
+              BIND(REPLACE(?d1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d2)
+              BIND(REPLACE(?d2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d3)
+              BIND(REPLACE(?d3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?e1)
+              BIND(REPLACE(?e1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f1)
+              BIND(REPLACE(?f1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f2)
+              BIND(REPLACE(?f2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f3)
+              BIND(REPLACE(?f3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?g1)
+              BIND(REPLACE(?g1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h1)
+              BIND(REPLACE(?h1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h2)
+              BIND(REPLACE(?h2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h3)
+              BIND(REPLACE(?h3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?i0)
+              BIND(REPLACE(?i0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i1)
+              BIND(REPLACE(?i1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i2)
+              BIND(REPLACE(?i2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i3)
+              BIND(REPLACE(?i3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?j0)
+              BIND(REPLACE(?j0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j1)
+              BIND(REPLACE(?j1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j2)
+              BIND(REPLACE(?j2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j3)
+              BIND(REPLACE(?j3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?v)
+              FILTER(STRSTARTS(?v, "https://data.namhub.org/ndhcc/"))
+              FILTER NOT EXISTS { ?r a nsh:ReferenceRecord . FILTER(LCASE(STR(?r)) = ?v) }
+            }
+        """ ] .
+nsh:SynNoProductionPredicateShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V1): a predicate (a mapping key) sits under the production base inside a synthetic graph" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?s ?x WHERE {
+              $this ndhcc:origin_scope "synthetic" .
+              { SELECT $this ?s ?x ?o WHERE { ?s ?x ?o . FILTER(CONTAINS(LCASE(STR(?x)), "data.namhub.org")) } }
+              BIND(REPLACE(STR(?x),"^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, "^(https?|s3):/+", "$1://") AS ?c10)
+              BIND(REPLACE(?c10, "^http://([^/?#]*):80([/?#]|$)", "https://$1$2") AS ?c11)
+              BIND(REPLACE(?c11, "^http://", "https://") AS ?c12)
+              BIND(REPLACE(?c12, "^(https://[^/?#]*):443([/?#]|$)", "$1$2") AS ?c13)
+              BIND(REPLACE(?c13, "^https://[^/?#]*@", "https://") AS ?c14)
+              BIND(REPLACE(?c14, "^(https://[^/?#]*)\\\\.([/?#]|$)", "$1$2") AS ?c15)
+              BIND(REPLACE(?c15, "([^:])/{2,}", "$1/") AS ?c16)
+              BIND(REPLACE(?c16, "/\\\\./", "/") AS ?c17)
+              BIND(REPLACE(?c17, "/\\\\.$", "/") AS ?c18)
+              BIND(REPLACE(?c18, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d1)
+              BIND(REPLACE(?d1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d2)
+              BIND(REPLACE(?d2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?d3)
+              BIND(REPLACE(?d3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?e1)
+              BIND(REPLACE(?e1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f1)
+              BIND(REPLACE(?f1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f2)
+              BIND(REPLACE(?f2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?f3)
+              BIND(REPLACE(?f3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?g1)
+              BIND(REPLACE(?g1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h1)
+              BIND(REPLACE(?h1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h2)
+              BIND(REPLACE(?h2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?h3)
+              BIND(REPLACE(?h3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?i0)
+              BIND(REPLACE(?i0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i1)
+              BIND(REPLACE(?i1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i2)
+              BIND(REPLACE(?i2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?i3)
+              BIND(REPLACE(?i3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?j0)
+              BIND(REPLACE(?j0, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j1)
+              BIND(REPLACE(?j1, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j2)
+              BIND(REPLACE(?j2, "^(https://[^/?#]+)/\\\\.\\\\.([/?#]|$)", "$1/") AS ?j3)
+              BIND(REPLACE(?j3, "/([^/?#.][^/?#]*|\\\\.[^/?#.][^/?#]*|\\\\.\\\\.[^/?#]+)/\\\\.\\\\.([/?#]|$)", "/") AS ?v)
+              FILTER(STRSTARTS(?v, "https://data.namhub.org/ndhcc/"))
+            }
+        """ ] .
+
+# S5. LOCATORS: an s3 value (any case of scheme and bucket, s3:/ or s3://) in a
+# production graph must name a registered production bucket (none at round 4,
+# so every locator refuses); in a synthetic graph it must name a registered
+# synthetic bucket (the registry's three). Edit the VALUES list with the
+# registry.
+nsh:LocatorBucketShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V2): an s3 locator names a bucket not registered for this graph's scope" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?s ?p ?o WHERE {
+              $this ndhcc:origin_scope ?scope .
+              ?s ?p ?o .
+              BIND(REPLACE(STR(?o), "^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, "^s3:/+", "s3://") AS ?v)
+              FILTER(STRSTARTS(?v, "s3://"))
+              BIND(STRBEFORE(SUBSTR(?v, 6), "/") AS ?bucket)
+              FILTER(
+                (?scope = "production") ||
+                (?scope = "synthetic" && !(?bucket IN ("ndhcc-synthetic-demo", "ndhcc-synthetic-tdc", "fixture-ndhcc-synthetic")))
+              )
+            }
+        """ ] .
+
+# S6. PROSE: a literal that contains the other scope's base anywhere inside it
+# (scheme-agnostic, case-insensitive, port and trailing dot tolerant); two
+# shapes, the synthetic one allowing a literal that contains an exact registered
+# reference record (S6b, needs the reference records in the data graph).
+nsh:ProdNoSyntheticProseShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V4): a literal contains the synthetic base inside a production graph" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?s ?p ?o WHERE {
+              $this ndhcc:origin_scope "production" .
+              { SELECT $this ?s ?p ?o WHERE { ?s ?p ?o . FILTER(isLiteral(?o) && CONTAINS(LCASE(STR(?o)), "data.namhub.org")) } }
+              BIND(REPLACE(STR(?o), "^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, ":(443|80)([/?#]|$)", "$2") AS ?p1)
+              BIND(REPLACE(?p1, "\\\\.([/?#]|$)", "$1") AS ?p2)
+              BIND(REPLACE(?p2, "[^/ ]*@", "") AS ?v)
+              FILTER(CONTAINS(?v, "data.namhub.org/ndhcc-synthetic/"))
+            }
+        """ ] .
+nsh:SynNoProductionProseShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V4): a literal contains the production base inside a synthetic graph and names no registered reference record" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            PREFIX nsh: <https://w3id.org/ndhcc/linkml/shacl/>
+            SELECT $this ?s ?p ?o WHERE {
+              $this ndhcc:origin_scope "synthetic" .
+              { SELECT $this ?s ?p ?o WHERE { ?s ?p ?o . FILTER(isLiteral(?o) && CONTAINS(LCASE(STR(?o)), "data.namhub.org")) } }
+              BIND(REPLACE(STR(?o), "^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, ":(443|80)([/?#]|$)", "$2") AS ?p1)
+              BIND(REPLACE(?p1, "\\\\.([/?#]|$)", "$1") AS ?p2)
+              BIND(REPLACE(?p2, "[^/ ]*@", "") AS ?v)
+              FILTER(CONTAINS(?v, "data.namhub.org/ndhcc/"))
+              FILTER NOT EXISTS { ?r a nsh:ReferenceRecord . FILTER(CONTAINS(?v, LCASE(STR(?r)))) }
+            }
+        """ ] .
+
+# S7. A declared prefix (a JSON-LD context or prefixes map, projected as
+# ndhcc:declared_prefix_<name>) whose base is the other scope's base.
+nsh:NoOtherScopePrefixShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:origin_scope ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (V3): a declared prefix maps onto the other scope's base inside this graph" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?p ?o ?v WHERE {
+              $this ndhcc:origin_scope ?scope .
+              $this ?p ?o .
+              FILTER(STRSTARTS(STR(?p), "https://w3id.org/ndhcc/linkml/declared_prefix_"))
+              BIND(REPLACE(STR(?o), "^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, "^(https?|s3):/+", "$1://") AS ?c10)
+              BIND(REPLACE(?c10, "^http://", "https://") AS ?v)
+              FILTER(
+                (?scope = "production" && STRSTARTS(?v, "https://data.namhub.org/ndhcc-synthetic/")) ||
+                (?scope = "synthetic" && STRSTARTS(?v, "https://data.namhub.org/ndhcc/"))
+              )
+            }
+        """ ] .
+
+# A1. A synthetic record is never asserted by a production agent.
+nsh:SyntheticAsserterShape a sh:NodeShape ;
+    sh:targetSubjectsOf ndhcc:record_origin ;
+    sh:sparql [
+        sh:message "R_ORIGIN_01 (A1): a synthetic record is asserted by a production agent" ;
+        sh:select """
+            PREFIX ndhcc: <https://w3id.org/ndhcc/linkml/>
+            SELECT $this ?a ?v WHERE {
+              $this ndhcc:record_origin "synthetic" ; ndhcc:asserted_by ?a .
+              BIND(REPLACE(STR(?a), "^\\\\s+|\\\\s+$", "") AS ?c1)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(LCASE(?c1), "%25", "%"), "%25", "%"), "%25", "%"), "%3a", ":"), "%2f", "/"), "%5c", "/"), "%3f", "?"), "%23", "#"), "%2e", "."), "%64", "d") AS ?c1b)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c1b, "%61", "a"), "%74", "t"), "%6e", "n"), "%6d", "m"), "%68", "h"), "%75", "u"), "%62", "b"), "%6f", "o"), "%72", "r"), "%67", "g"), "%63", "c") AS ?c2)
+              BIND(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(REPLACE(?c2, "%44", "d"), "%41", "a"), "%54", "t"), "%4e", "n"), "%4d", "m"), "%48", "h"), "%55", "u"), "%42", "b"), "%4f", "o"), "%52", "r"), "%47", "g"), "%43", "c"), "%2f", "/") AS ?c3)
+              BIND(REPLACE(?c3, "%5c", "/") AS ?c4)
+              BIND(REPLACE(?c4, "%2e", ".") AS ?c5)
+              BIND(REPLACE(?c5, "%2f", "/") AS ?c6)
+              BIND(REPLACE(?c6, "%5c", "/") AS ?c7)
+              BIND(REPLACE(?c7, "\\\\x5c", "/") AS ?c8)
+              BIND(LCASE(?c8) AS ?c9)
+              BIND(REPLACE(?c9, "^(https?|s3):/+", "$1://") AS ?c10)
+              BIND(REPLACE(?c10, "^http://", "https://") AS ?v)
+              FILTER(STRSTARTS(?v, "https://data.namhub.org/ndhcc/"))
+            }
+        """ ] .

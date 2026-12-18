@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAMHub package for Sage</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#5b5a55;--line:#dcd9d0;--accent:#2f5d8a;--chip:#efe9dc;--code:#f1efe9}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#17181a;--fg:#e8e6e1;--muted:#a6a39b;--line:#34363a;--accent:#8fb6de;--chip:#2c2a24;--code:#222428}}
+:root[data-theme="dark"]{--bg:#17181a;--fg:#e8e6e1;--muted:#a6a39b;--line:#34363a;--accent:#8fb6de;--chip:#2c2a24;--code:#222428}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.9rem;margin:0 0 4px}
+h2{font-size:1.35rem;margin:40px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:1.08rem;margin:24px 0 6px}
+p{margin:8px 0}
+a{color:var(--accent)}
+code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.92em;word-break:break-word}
+pre{background:var(--code);padding:10px 12px;border-radius:6px;overflow-x:auto}
+pre code{padding:0;background:none}
+.sub{color:var(--muted);margin:0 0 16px}
+.note{background:var(--chip);padding:8px 12px;border-radius:6px}
+.fig{font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:.94rem}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+nav ol{margin:6px 0 0;padding-left:22px}
+</style>
+</head>
+<body>
+<main>
+<h1>NAMHub package for Sage, 1.0.0</h1>
+<p class="sub">Templates, records, model and analyses of the NAMHub data landscape, in one folder.</p>
+<nav><ol><li><a href="#s1">What this package is</a></li><li><a href="#s2">Templates for Synapse</a></li><li><a href="#s3">The landscape as NAMHub records</a></li><li><a href="#s4">Role-distinct descriptors</a></li><li><a href="#s5">Gap analysis and collection obligations</a></li><li><a href="#s6">Next release</a></li><li><a href="#s7">Sources</a></li><li><a href="#s8">Errata</a></li><li><a href="#s9">Index of files</a></li></ol></nav>
+<h2 id="s1">1. What this package is</h2>
+<p>This folder gathers what NAMHub offers Sage for the NAMHub portal. It holds the Synapse templates of release 0.2.0. It holds the NAMHub data landscape survey of <span class="fig" data-src="gap-analysis/COUNTS.json" data-key="release">2026-11-08</span> as records in NAMHub LinkML v2.0, with the model needed to read them. The records cover <span class="fig" data-src="records/COUNTS.json" data-key="tdcs">7</span> TDCs and <span class="fig" data-src="records/COUNTS.json" data-key="rows_current">281</span> current survey rows. The records are the master. The ISA-JSON documents, the ISA-to-NAMO view, the role-distinct descriptors and the gap analysis are read from them. The package holds <span class="fig" data-src="COUNTS.json" data-key="copied_files">233</span> files in <span class="fig" data-src="COUNTS.json" data-key="part_count">9</span> parts, beside this page, its figures and its manifests. Every file is listed with its checksum in <code>PACKAGE_MANIFEST.json</code> and <code>MANIFEST.sha256</code>.</p>
+<p>The full documentation is <a href="manifest/NFP-MVP1-MANIFEST.html">the NAMs Fusion Pipeline Manifest</a>. Its Parts VIII and IX and Appendices F to M explain this package.</p>
+<h2 id="s2">2. Templates for Synapse</h2>
+<p><a href="templates/docs/index.html">Open the template documentation</a>. Release 0.2.0 holds <span class="fig" data-src="templates/REGISTRATION_MANIFEST.json" data-key="len:register_order">16</span> templates and <span class="fig" data-src="templates/MANIFEST.sha256" data-key="lines^=mappings/Portal">7</span> portal mappings. The <span class="fig" data-src="templates/REGISTRATION_MANIFEST.json" data-key="len:register_order[name^=NAM]">2</span> NAM description templates describe the model behind a NAM. The <span class="fig" data-src="templates/REGISTRATION_MANIFEST.json" data-key="len:register_order[name^=AssayFile]">14</span> assay data file templates describe the files of one kind of assay; each is bound to the folder that receives the files. The portal mappings map Sage's portal tables to NAMHub fields.</p>
+<h2 id="s3">3. The landscape as NAMHub records</h2>
+<h3>3.1 The v2 records (the master)</h3>
+<p><a href="records/NAMHUB_RELEASE.yaml">records/NAMHUB_RELEASE.yaml</a> holds the records in YAML. It is valid against NAMHub LinkML v2.0 (<a href="model/namhub_v2/namhub.yaml">model/namhub_v2/namhub.yaml</a>). It holds <span class="fig" data-src="records/COUNTS.json" data-key="investigations">7</span> investigations (one per TDC), <span class="fig" data-src="records/COUNTS.json" data-key="nam_studies">36</span> NAM studies, <span class="fig" data-src="records/COUNTS.json" data-key="assays">196</span> assays and <span class="fig" data-src="records/COUNTS.json" data-key="datasets">278</span> datasets. They are read from <span class="fig" data-src="records/COUNTS.json" data-key="rows_admitted">278</span> of the <span class="fig" data-src="records/COUNTS.json" data-key="rows_current">281</span> current survey rows; <span class="fig" data-src="records/COUNTS.json" data-key="rows_refused">3</span> rows are not placed until their identifiers are corrected. The NAMs are <span class="fig" data-src="records/COUNTS.json" data-key="nam_kinds.in_vitro_cellular_system">25</span> in vitro cellular systems, <span class="fig" data-src="records/COUNTS.json" data-key="nam_kinds.composite_nam">8</span> composite NAMs and <span class="fig" data-src="records/COUNTS.json" data-key="nam_kinds.in_silico_model">3</span> in silico models.</p>
+<p><code>FINDINGS.json</code> lists what the reading noticed: <span class="fig" data-src="records/COUNTS.json" data-key="findings.spelling_crosswalk">188</span> spelling crosswalks, <span class="fig" data-src="records/COUNTS.json" data-key="findings.information_gap">16</span> information gaps, <span class="fig" data-src="records/COUNTS.json" data-key="findings.refused_unregistered_prefix">3</span> rows refused for an unregistered identifier prefix and <span class="fig" data-src="records/COUNTS.json" data-key="findings.source_fact">1</span> source fact. <code>CONTINUITY.json</code> says how each record relates to the previous release.</p>
+<p>To check the records against the model:</p>
+<pre><code>linkml-validate -s model/namhub_v2/namhub.yaml -C NAMHubRelease records/NAMHUB_RELEASE.yaml</code></pre>
+<h3>3.2 ISA-JSON documents</h3>
+<p><a href="isa-json/ISA_JSON.md">isa-json/</a> holds <span class="fig" data-src="isa-json/COUNTS.json" data-key="documents">7</span> ISA-JSON documents, one per TDC. Together they hold <span class="fig" data-src="isa-json/COUNTS.json" data-key="totals.studies">36</span> studies, <span class="fig" data-src="isa-json/COUNTS.json" data-key="totals.assays">196</span> assays and <span class="fig" data-src="isa-json/COUNTS.json" data-key="totals.data_files">278</span> data files. The NAMO classification of a study is written as a design descriptor: <span class="fig" data-src="isa-json/COUNTS.json" data-key="totals.namo_annotations">38</span> annotations on <span class="fig" data-src="isa-json/COUNTS.json" data-key="totals.studies_with_namo">32</span> studies. Every classification is machine-proposed and stands until a curator reviews it. Every survey fact is a plan the TDC declared, not an observation.</p>
+<h3>3.3 The ISA-to-NAMO view</h3>
+<p><a href="isa-namo-view/ISA_NAMO_VIEW.html">isa-namo-view/</a> reads each current survey row as ISA and proposes a NAMO class for it. Of <span class="fig" data-src="isa-namo-view/COUNTS.json" data-key="rows_current">281</span> rows, <span class="fig" data-src="isa-namo-view/COUNTS.json" data-key="rows_admitted">278</span> are placed. There are <span class="fig" data-src="isa-namo-view/COUNTS.json" data-key="proposals">216</span> proposals; <span class="fig" data-src="isa-namo-view/COUNTS.json" data-key="no_proposal">62</span> placed rows have no NAMO cue, and <span class="fig" data-src="isa-namo-view/COUNTS.json" data-key="abstract_branch">21</span> reach only an abstract NAMO class. The view makes <span class="fig" data-src="isa-namo-view/COUNTS.json" data-key="classification_assertions">38</span> classification assertions. Every proposal is machine-made and awaits curator review. The templates carry a copy of this view.</p>
+<h2 id="s4">4. Role-distinct descriptors</h2>
+<p><a href="descriptors/DESCRIPTORS.md">descriptors/</a> keeps apart values that name the same kind of thing in different roles. Where a model's cells came from is kept apart from what the model represents. A donor's diagnosis is kept apart from the disease a model represents. What is put into a model is kept apart from what an assay observes. What an assay measures is kept apart from the technology it uses. A dataset's data type is kept apart from its file format.</p>
+<p>It writes <span class="fig" data-src="descriptors/COUNTS.json" data-key="values_total">1135</span> values: <span class="fig" data-src="descriptors/COUNTS.json" data-key="values_from_columns">931</span> from controlled columns and <span class="fig" data-src="descriptors/COUNTS.json" data-key="values_from_text">204</span> from text. <span class="fig" data-src="descriptors/COUNTS.json" data-key="values_by_match.exact">679</span> match an ontology term exactly, <span class="fig" data-src="descriptors/COUNTS.json" data-key="values_by_match.close">213</span> closely, and <span class="fig" data-src="descriptors/COUNTS.json" data-key="values_by_match.unresolved">243</span> are unresolved. All <span class="fig" data-src="descriptors/COUNTS.json" data-key="values_by_planning_state.planned">1135</span> are plans; <span class="fig" data-src="descriptors/COUNTS.json" data-key="values_by_planning_state.observed">0</span> are observed. A role nobody stated is left missing, not guessed. The descriptors module is <code>model/namhub_v2/namhub_descriptors.yaml</code>; <code>model/namhub_v2/namhub_descriptors_entry.yaml</code> reads it with the model, which is unchanged.</p>
+<p>To check the descriptors against the model:</p>
+<pre><code>linkml-validate -s model/namhub_v2/namhub_descriptors_entry.yaml -C NAMHubDescriptorRelease descriptors/DESCRIPTORS.yaml</code></pre>
+<h2 id="s5">5. Gap analysis and collection obligations</h2>
+<p><a href="gap-analysis/GAP_ANALYSIS.html">The gap analysis</a> names, for each TDC, the information the hub cannot yet record from its survey plans. It is not a judgement of the TDC. It counts <span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.total">3555</span> collection obligations over <span class="fig" data-src="gap-analysis/COUNTS.json" data-key="rows.current">281</span> current rows. It measures the plans against the model as it stands; the role-distinct descriptors are not yet counted in it.</p>
+<div class="tw"><table>
+<thead><tr><th>Obligation</th><th>Count</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td><code>missing_field</code></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_type.missing_field">579</span></td><td>A landscape column is empty or holds a placeholder for this row.</td></tr>
+<tr><td><code>namo_field_not_stated</code></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_type.namo_field_not_stated">2694</span></td><td>A field that the NAMO class proposed for this row expects, which the landscape does not state.</td></tr>
+<tr><td><code>model_type_not_stated</code></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_type.model_type_not_stated">83</span></td><td>The row names no model type NAMO recognises, or only a general one.</td></tr>
+<tr><td><code>correction</code></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_type.correction">20</span></td><td>The row conflicts with the release's identity or date rules and needs the TDC to correct it.</td></tr>
+<tr><td><code>unresolved_value</code></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_type.unresolved_value">179</span></td><td>A value in a controlled column matches no ontology term.</td></tr>
+</tbody></table></div>
+<div class="tw"><table>
+<thead><tr><th>TDC</th><th><code>missing_field</code></th><th><code>namo_field_not_stated</code></th><th><code>model_type_not_stated</code></th><th><code>correction</code></th><th><code>unresolved_value</code></th><th>total</th></tr></thead>
+<tbody>
+<tr><td><a href="gap-analysis/docs/BWH-Musculoskeletal.md">BWH-Musculoskeletal</a></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.BWH-Musculoskeletal.missing_field">131</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.BWH-Musculoskeletal.namo_field_not_stated">584</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.BWH-Musculoskeletal.model_type_not_stated">18</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.BWH-Musculoskeletal.correction">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.BWH-Musculoskeletal.unresolved_value">19</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.BWH-Musculoskeletal.total">752</span></td></tr>
+<tr><td><a href="gap-analysis/docs/CCHMC-GIDiseases.md">CCHMC-GIDiseases</a></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.CCHMC-GIDiseases.missing_field">212</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.CCHMC-GIDiseases.namo_field_not_stated">569</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.CCHMC-GIDiseases.model_type_not_stated">59</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.CCHMC-GIDiseases.correction">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.CCHMC-GIDiseases.unresolved_value">123</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.CCHMC-GIDiseases.total">963</span></td></tr>
+<tr><td><a href="gap-analysis/docs/JHU-OrganoidIntelligence.md">JHU-OrganoidIntelligence</a></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.JHU-OrganoidIntelligence.missing_field">4</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.JHU-OrganoidIntelligence.namo_field_not_stated">112</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.JHU-OrganoidIntelligence.model_type_not_stated">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.JHU-OrganoidIntelligence.correction">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.JHU-OrganoidIntelligence.unresolved_value">7</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.JHU-OrganoidIntelligence.total">123</span></td></tr>
+<tr><td><a href="gap-analysis/docs/MIT-WomensHealth.md">MIT-WomensHealth</a></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.MIT-WomensHealth.missing_field">182</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.MIT-WomensHealth.namo_field_not_stated">984</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.MIT-WomensHealth.model_type_not_stated">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.MIT-WomensHealth.correction">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.MIT-WomensHealth.unresolved_value">27</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.MIT-WomensHealth.total">1193</span></td></tr>
+<tr><td><a href="gap-analysis/docs/NCATS-FibrosisPathologies.md">NCATS-FibrosisPathologies</a></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.NCATS-FibrosisPathologies.missing_field">15</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.NCATS-FibrosisPathologies.namo_field_not_stated">77</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.NCATS-FibrosisPathologies.model_type_not_stated">5</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.NCATS-FibrosisPathologies.correction">18</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.NCATS-FibrosisPathologies.unresolved_value">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.NCATS-FibrosisPathologies.total">115</span></td></tr>
+<tr><td><a href="gap-analysis/docs/Stanford-CardiacOrganoids.md">Stanford-CardiacOrganoids</a></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.Stanford-CardiacOrganoids.missing_field">19</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.Stanford-CardiacOrganoids.namo_field_not_stated">176</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.Stanford-CardiacOrganoids.model_type_not_stated">1</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.Stanford-CardiacOrganoids.correction">2</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.Stanford-CardiacOrganoids.unresolved_value">1</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.Stanford-CardiacOrganoids.total">199</span></td></tr>
+<tr><td><a href="gap-analysis/docs/TAMU-ChemicalToxicology.md">TAMU-ChemicalToxicology</a></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.TAMU-ChemicalToxicology.missing_field">16</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.TAMU-ChemicalToxicology.namo_field_not_stated">192</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.TAMU-ChemicalToxicology.model_type_not_stated">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.TAMU-ChemicalToxicology.correction">0</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.TAMU-ChemicalToxicology.unresolved_value">2</span></td><td><span class="fig" data-src="gap-analysis/COUNTS.json" data-key="obligations.by_tdc.TAMU-ChemicalToxicology.total">210</span></td></tr>
+</tbody></table></div>
+<h2 id="s6">6. Next release</h2>
+<p><a href="templates/docs/NEXT_RELEASE.md">templates/docs/NEXT_RELEASE.md</a> lists what the next templates release (0.3.0) carries. It makes NAMHub LinkML v2.0 the master of every template field and value.</p>
+<h2 id="s7">7. Sources</h2>
+<p>The <a href="sources/landscape-2026-11-08/manifest.csv">sources/</a> folder holds what everything else is read from. The records, the views, the analyses and the templates derive from these files.</p>
+<ul>
+<li><a href="sources/landscape-2026-11-08/manifest.csv">sources/landscape-2026-11-08/</a>: the data landscape survey files, <span class="fig" data-src="COUNTS.json" data-key="sources.landscape-2026-11-08">13</span> files, as downloaded from Synapse, with the Synapse listing <code>manifest.csv</code>.</li>
+<li><a href="sources/tdc-abstracts/TDC_Abstracts_NIH_Reporter.xlsx">sources/tdc-abstracts/</a>: the TDC grant abstracts workbook, <span class="fig" data-src="COUNTS.json" data-key="sources.tdc-abstracts">1</span> file.</li>
+<li><a href="sources/namo-ec7a5fe/MANIFEST.txt">sources/namo-ec7a5fe/</a>: NAMO, the upstream ontology of NAM types, at the pinned upstream version, <span class="fig" data-src="COUNTS.json" data-key="sources.namo-ec7a5fe">6</span> files.</li>
+</ul>
+<p>Each <code>INPUTS.json</code> names its inputs by their path in the NAMHub repository. This table gives the package folder for each path.</p>
+<div class="tw"><table>
+<thead><tr><th>Repository path</th><th>Package folder</th></tr></thead>
+<tbody>
+<tr><td><code>specs/ndhcc</code></td><td><code>model/ndhcc</code></td></tr>
+<tr><td><code>specs/ndhcc_v2</code></td><td><code>model/ndhcc_v2</code></td></tr>
+<tr><td><code>specs/namhub_v2</code></td><td><code>model/namhub_v2</code></td></tr>
+<tr><td><code>records/namhub_v2/landscape-2026-11-08</code></td><td><code>records</code></td></tr>
+<tr><td><code>releases/namhub-sage-templates/0.2.0</code></td><td><code>templates</code></td></tr>
+<tr><td><code>releases/namhub-v2-isa-namo-view/2026-11-08</code></td><td><code>isa-namo-view</code></td></tr>
+<tr><td><code>releases/namhub-v2-isa-json/2026-11-08</code></td><td><code>isa-json</code></td></tr>
+<tr><td><code>releases/namhub-v2-descriptors/2026-11-08</code></td><td><code>descriptors</code></td></tr>
+<tr><td><code>releases/namhub-v2-gap-analysis/2026-11-08</code></td><td><code>gap-analysis</code></td></tr>
+<tr><td><code>references/namhub-v2/*</code></td><td><code>sources/*</code></td></tr>
+<tr><td><code>docs/manifest</code></td><td><code>manifest</code></td></tr>
+</tbody></table></div>
+<h2 id="s8">8. Errata</h2>
+<p><code>templates/register/README.md</code> gives a validate example with the template name <code>NAMHubImagingAssay</code>, a name from release 0.1.0; use <code>AssayFileMicroscopy</code> (or any name in <code>REGISTRATION_MANIFEST.json</code>). Corrected in 0.3.0.</p>
+<h2 id="s9">9. Index of files</h2>
+<p>Every folder and file in this package, with one line on what it is.</p>
+<div class="tw"><table>
+<thead><tr><th>Path</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td><code>./</code></td><td>The package folder.</td></tr>
+<tr><td><a href="COUNTS.json">COUNTS.json</a></td><td>The package's own figures: files and bytes per part.</td></tr>
+<tr><td><a href="MANIFEST.sha256">MANIFEST.sha256</a></td><td>Checksum of every file in the package, for verification with sha256sum or shasum.</td></tr>
+<tr><td><a href="PACKAGE_MANIFEST.json">PACKAGE_MANIFEST.json</a></td><td>Every file with its size, checksum, the part it belongs to and where it came from.</td></tr>
+<tr><td><a href="README.md">README.md</a></td><td>This page as Markdown.</td></tr>
+<tr><td><code>descriptors/</code></td><td>Role-distinct descriptors of the records.</td></tr>
+<tr><td><a href="descriptors/COUNTS.json">descriptors/COUNTS.json</a></td><td>The figures of the descriptors.</td></tr>
+<tr><td><a href="descriptors/DESCRIPTORS.md">descriptors/DESCRIPTORS.md</a></td><td>The descriptors explained, slot by slot.</td></tr>
+<tr><td><a href="descriptors/DESCRIPTORS.yaml">descriptors/DESCRIPTORS.yaml</a></td><td>The role-distinct descriptors of the records, valid against the descriptors entry.</td></tr>
+<tr><td><a href="descriptors/INPUTS.json">descriptors/INPUTS.json</a></td><td>The files the descriptors were read from, with checksums.</td></tr>
+<tr><td><code>gap-analysis/</code></td><td>Gap analysis and collection obligations per TDC.</td></tr>
+<tr><td><a href="gap-analysis/COLLECTION_OBLIGATIONS.json">gap-analysis/COLLECTION_OBLIGATIONS.json</a></td><td>Every collection obligation, per TDC and row, with its type.</td></tr>
+<tr><td><a href="gap-analysis/COUNTS.json">gap-analysis/COUNTS.json</a></td><td>The figures of the gap analysis.</td></tr>
+<tr><td><a href="gap-analysis/GAP_ANALYSIS.html">gap-analysis/GAP_ANALYSIS.html</a></td><td>The gap analysis explained (web page).</td></tr>
+<tr><td><a href="gap-analysis/GAP_ANALYSIS.md">gap-analysis/GAP_ANALYSIS.md</a></td><td>The gap analysis explained (Markdown).</td></tr>
+<tr><td><a href="gap-analysis/INPUTS.json">gap-analysis/INPUTS.json</a></td><td>The files the gap analysis was read from, with checksums.</td></tr>
+<tr><td><a href="gap-analysis/UNRESOLVED_MAPPINGS.json">gap-analysis/UNRESOLVED_MAPPINGS.json</a></td><td>Survey values that match no ontology term yet.</td></tr>
+<tr><td><a href="gap-analysis/UNSUPPORTED_CONCEPTS.json">gap-analysis/UNSUPPORTED_CONCEPTS.json</a></td><td>Survey columns and NAMO fields the model cannot yet carry.</td></tr>
+<tr><td><code>gap-analysis/docs/</code></td><td>One page of collection obligations per TDC.</td></tr>
+<tr><td><a href="gap-analysis/docs/BWH-Musculoskeletal.md">gap-analysis/docs/BWH-Musculoskeletal.md</a></td><td>Collection obligations of BWH-Musculoskeletal, row by row.</td></tr>
+<tr><td><a href="gap-analysis/docs/CCHMC-GIDiseases.md">gap-analysis/docs/CCHMC-GIDiseases.md</a></td><td>Collection obligations of CCHMC-GIDiseases, row by row.</td></tr>
+<tr><td><a href="gap-analysis/docs/JHU-OrganoidIntelligence.md">gap-analysis/docs/JHU-OrganoidIntelligence.md</a></td><td>Collection obligations of JHU-OrganoidIntelligence, row by row.</td></tr>
+<tr><td><a href="gap-analysis/docs/MIT-WomensHealth.md">gap-analysis/docs/MIT-WomensHealth.md</a></td><td>Collection obligations of MIT-WomensHealth, row by row.</td></tr>
+<tr><td><a href="gap-analysis/docs/NCATS-FibrosisPathologies.md">gap-analysis/docs/NCATS-FibrosisPathologies.md</a></td><td>Collection obligations of NCATS-FibrosisPathologies, row by row.</td></tr>
+<tr><td><a href="gap-analysis/docs/Stanford-CardiacOrganoids.md">gap-analysis/docs/Stanford-CardiacOrganoids.md</a></td><td>Collection obligations of Stanford-CardiacOrganoids, row by row.</td></tr>
+<tr><td><a href="gap-analysis/docs/TAMU-ChemicalToxicology.md">gap-analysis/docs/TAMU-ChemicalToxicology.md</a></td><td>Collection obligations of TAMU-ChemicalToxicology, row by row.</td></tr>
+<tr><td><a href="index.html">index.html</a></td><td>This page.</td></tr>
+<tr><td><code>isa-json/</code></td><td>One ISA-JSON document per TDC.</td></tr>
+<tr><td><a href="isa-json/BWH-Musculoskeletal.isa.json">isa-json/BWH-Musculoskeletal.isa.json</a></td><td>ISA-JSON of the BWH-Musculoskeletal investigation.</td></tr>
+<tr><td><a href="isa-json/CCHMC-GIDiseases.isa.json">isa-json/CCHMC-GIDiseases.isa.json</a></td><td>ISA-JSON of the CCHMC-GIDiseases investigation.</td></tr>
+<tr><td><a href="isa-json/COUNTS.json">isa-json/COUNTS.json</a></td><td>The figures of the ISA-JSON documents.</td></tr>
+<tr><td><a href="isa-json/INPUTS.json">isa-json/INPUTS.json</a></td><td>The files the ISA-JSON documents were read from, with checksums.</td></tr>
+<tr><td><a href="isa-json/ISA_JSON.md">isa-json/ISA_JSON.md</a></td><td>How each ISA element is read from the records.</td></tr>
+<tr><td><a href="isa-json/JHU-OrganoidIntelligence.isa.json">isa-json/JHU-OrganoidIntelligence.isa.json</a></td><td>ISA-JSON of the JHU-OrganoidIntelligence investigation.</td></tr>
+<tr><td><a href="isa-json/MIT-WomensHealth.isa.json">isa-json/MIT-WomensHealth.isa.json</a></td><td>ISA-JSON of the MIT-WomensHealth investigation.</td></tr>
+<tr><td><a href="isa-json/NCATS-FibrosisPathologies.isa.json">isa-json/NCATS-FibrosisPathologies.isa.json</a></td><td>ISA-JSON of the NCATS-FibrosisPathologies investigation.</td></tr>
+<tr><td><a href="isa-json/Stanford-CardiacOrganoids.isa.json">isa-json/Stanford-CardiacOrganoids.isa.json</a></td><td>ISA-JSON of the Stanford-CardiacOrganoids investigation.</td></tr>
+<tr><td><a href="isa-json/TAMU-ChemicalToxicology.isa.json">isa-json/TAMU-ChemicalToxicology.isa.json</a></td><td>ISA-JSON of the TAMU-ChemicalToxicology investigation.</td></tr>
+<tr><td><code>isa-namo-view/</code></td><td>The records read as ISA, with a proposed NAMO class for each row.</td></tr>
+<tr><td><a href="isa-namo-view/COUNTS.json">isa-namo-view/COUNTS.json</a></td><td>The figures of the view.</td></tr>
+<tr><td><a href="isa-namo-view/INFORMATION_GAPS.json">isa-namo-view/INFORMATION_GAPS.json</a></td><td>Per NAMO class, the fields NAMO expects that the landscape does not state.</td></tr>
+<tr><td><a href="isa-namo-view/INPUTS.json">isa-namo-view/INPUTS.json</a></td><td>The files the view was read from, with checksums.</td></tr>
+<tr><td><a href="isa-namo-view/ISA_NAMO_VIEW.html">isa-namo-view/ISA_NAMO_VIEW.html</a></td><td>The view explained (web page).</td></tr>
+<tr><td><a href="isa-namo-view/ISA_NAMO_VIEW.json">isa-namo-view/ISA_NAMO_VIEW.json</a></td><td>One entry per current landscape row: where it sits in ISA and the NAMO class proposed for it, with the text that cued it.</td></tr>
+<tr><td><a href="isa-namo-view/ISA_NAMO_VIEW.md">isa-namo-view/ISA_NAMO_VIEW.md</a></td><td>The view explained (Markdown).</td></tr>
+<tr><td><a href="isa-namo-view/MAPPING_GAPS.json">isa-namo-view/MAPPING_GAPS.json</a></td><td>Where ISA, NAMHub and NAMO do not line up, by kind of gap.</td></tr>
+<tr><td><a href="isa-namo-view/NAMO_CLASSIFICATIONS.yaml">isa-namo-view/NAMO_CLASSIFICATIONS.yaml</a></td><td>Per NAM study, the NAMO classes proposed for its rows.</td></tr>
+<tr><td><code>manifest/</code></td><td>The NAMs Fusion Pipeline Manifest, the full documentation.</td></tr>
+<tr><td><a href="manifest/NFP-MVP1-MANIFEST.html">manifest/NFP-MVP1-MANIFEST.html</a></td><td>The NAMs Fusion Pipeline Manifest with its addendum of November 9, the full documentation of this package; it ends with Appendix N, a package index and dependency diagram.</td></tr>
+<tr><td><code>model/</code></td><td>NAMHub LinkML v2.0 and the core model it rests on, whole, as in the repository.</td></tr>
+<tr><td><code>model/namhub_v2/</code></td><td>NAMHub modules.</td></tr>
+<tr><td><code>model/namhub_v2/adr/</code></td><td>Architecture decision records.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-001-separate-compile.md">model/namhub_v2/adr/ADR-001-separate-compile.md</a></td><td>Architecture decision record 001: separate compile.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-002-frozen-namo-prefix.md">model/namhub_v2/adr/ADR-002-frozen-namo-prefix.md</a></td><td>Architecture decision record 002: frozen namo prefix.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-003-dataset-non-equivalence.md">model/namhub_v2/adr/ADR-003-dataset-non-equivalence.md</a></td><td>Architecture decision record 003: dataset non equivalence.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-004-modelsystem-non-equivalence.md">model/namhub_v2/adr/ADR-004-modelsystem-non-equivalence.md</a></td><td>Architecture decision record 004: modelsystem non equivalence.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-005-in-chemico-is-namhub-own.md">model/namhub_v2/adr/ADR-005-in-chemico-is-namhub-own.md</a></td><td>Architecture decision record 005: in chemico is namhub own.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-006-namobinding-superseded.md">model/namhub_v2/adr/ADR-006-namobinding-superseded.md</a></td><td>Architecture decision record 006: namobinding superseded.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-007-isa-rules-against-the-integration-package.md">model/namhub_v2/adr/ADR-007-isa-rules-against-the-integration-package.md</a></td><td>Architecture decision record 007: isa rules against the integration package.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-008-v2-subclasses-beside-frozen-classes.md">model/namhub_v2/adr/ADR-008-v2-subclasses-beside-frozen-classes.md</a></td><td>Architecture decision record 008: v2 subclasses beside frozen classes.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-009-validator-limits-and-the-check-verb.md">model/namhub_v2/adr/ADR-009-validator-limits-and-the-check-verb.md</a></td><td>Architecture decision record 009: validator limits and the check verb.</td></tr>
+<tr><td><a href="model/namhub_v2/adr/ADR-010-the-namo-layer.md">model/namhub_v2/adr/ADR-010-the-namo-layer.md</a></td><td>Architecture decision record 010: the namo layer.</td></tr>
+<tr><td><code>model/namhub_v2/application_profile/</code></td><td>The NAMHub LinkML Application Profile.</td></tr>
+<tr><td><a href="model/namhub_v2/application_profile/APPLICATION_PROFILE.yaml">model/namhub_v2/application_profile/APPLICATION_PROFILE.yaml</a></td><td>The NAMHub LinkML Application Profile V2.0, the catalogue of its comments.</td></tr>
+<tr><td><code>model/namhub_v2/inventory/</code></td><td>Inventory of the earlier model and records.</td></tr>
+<tr><td><a href="model/namhub_v2/inventory/FINDINGS.json">model/namhub_v2/inventory/FINDINGS.json</a></td><td>Findings of the inventory of the earlier model and records.</td></tr>
+<tr><td><a href="model/namhub_v2/inventory/IDENTITY_AUDIT.json">model/namhub_v2/inventory/IDENTITY_AUDIT.json</a></td><td>Audit of record identities in the earlier records.</td></tr>
+<tr><td><a href="model/namhub_v2/inventory/SOURCE_MANIFEST.json">model/namhub_v2/inventory/SOURCE_MANIFEST.json</a></td><td>The inputs of the inventory, with checksums.</td></tr>
+<tr><td><code>model/namhub_v2/landscape_release/</code></td><td>Which survey files make up the release, and their history.</td></tr>
+<tr><td><a href="model/namhub_v2/landscape_release/CURRENT.json">model/namhub_v2/landscape_release/CURRENT.json</a></td><td>Which survey file version is current for each TDC.</td></tr>
+<tr><td><a href="model/namhub_v2/landscape_release/FINDINGS.json">model/namhub_v2/landscape_release/FINDINGS.json</a></td><td>Findings on the survey files of the release.</td></tr>
+<tr><td><a href="model/namhub_v2/landscape_release/LINEAGE.json">model/namhub_v2/landscape_release/LINEAGE.json</a></td><td>Lineage of each survey file across versions.</td></tr>
+<tr><td><a href="model/namhub_v2/landscape_release/SOURCES.json">model/namhub_v2/landscape_release/SOURCES.json</a></td><td>The survey files of the release, with checksums and Synapse versions.</td></tr>
+<tr><td><a href="model/namhub_v2/landscape_release/VERSION_HISTORY.json">model/namhub_v2/landscape_release/VERSION_HISTORY.json</a></td><td>Version history of each survey file.</td></tr>
+<tr><td><code>model/namhub_v2/mappings/</code></td><td>NAMHub to NAMO mappings.</td></tr>
+<tr><td><a href="model/namhub_v2/mappings/namo_mappings.yaml">model/namhub_v2/mappings/namo_mappings.yaml</a></td><td>Registry of NAMHub to NAMO mappings.</td></tr>
+<tr><td><a href="model/namhub_v2/namhub.yaml">model/namhub_v2/namhub.yaml</a></td><td>Entry of NAMHub LinkML v2.0; it imports the NAMHub and core modules, not the descriptors module.</td></tr>
+<tr><td><a href="model/namhub_v2/namhub_descriptors.yaml">model/namhub_v2/namhub_descriptors.yaml</a></td><td>Role-distinct descriptors module.</td></tr>
+<tr><td><a href="model/namhub_v2/namhub_descriptors_entry.yaml">model/namhub_v2/namhub_descriptors_entry.yaml</a></td><td>Entry that reads NAMHub LinkML v2.0 together with the descriptors module.</td></tr>
+<tr><td><a href="model/namhub_v2/namhub_isa_v2.yaml">model/namhub_v2/namhub_isa_v2.yaml</a></td><td>ISA rules: an Investigation per TDC, every NAM a Study, assays and datasets from what the TDC declared.</td></tr>
+<tr><td><a href="model/namhub_v2/namhub_model_records.yaml">model/namhub_v2/namhub_model_records.yaml</a></td><td>Persistent model references: model records, versions, classifications and bindings.</td></tr>
+<tr><td><a href="model/namhub_v2/namhub_namo_bridge.yaml">model/namhub_v2/namhub_namo_bridge.yaml</a></td><td>Bridge from NAMHub classes and slots to NAMO.</td></tr>
+<tr><td><a href="model/namhub_v2/namhub_namo_layer.yaml">model/namhub_v2/namhub_namo_layer.yaml</a></td><td>NAMO classes, slots and value lists as NAMHub uses them.</td></tr>
+<tr><td><code>model/namhub_v2/namo_corrected/</code></td><td>NAMO with its schema defect corrected.</td></tr>
+<tr><td><a href="model/namhub_v2/namo_corrected/PATCHES.json">model/namhub_v2/namo_corrected/PATCHES.json</a></td><td>The corrections applied to the pinned NAMO schema, each with its reason.</td></tr>
+<tr><td><a href="model/namhub_v2/namo_corrected/UPSTREAM_ISSUE.md">model/namhub_v2/namo_corrected/UPSTREAM_ISSUE.md</a></td><td>The issue reported to NAMO for the corrected schema defect.</td></tr>
+<tr><td><a href="model/namhub_v2/namo_corrected/namo.owl.ttl">model/namhub_v2/namo_corrected/namo.owl.ttl</a></td><td>Corrected NAMO as OWL.</td></tr>
+<tr><td><a href="model/namhub_v2/namo_corrected/namo.schema.json">model/namhub_v2/namo_corrected/namo.schema.json</a></td><td>Corrected NAMO as JSON Schema.</td></tr>
+<tr><td><a href="model/namhub_v2/namo_corrected/namo.yaml">model/namhub_v2/namo_corrected/namo.yaml</a></td><td>Corrected NAMO LinkML schema.</td></tr>
+<tr><td><code>model/namhub_v2/namo_layer/</code></td><td>Catalogue of the NAMO layer.</td></tr>
+<tr><td><a href="model/namhub_v2/namo_layer/NAMO_LAYER_CATALOGUE.json">model/namhub_v2/namo_layer/NAMO_LAYER_CATALOGUE.json</a></td><td>Catalogue of the NAMO classes, slots and value lists the NAMO layer carries.</td></tr>
+<tr><td><code>model/namhub_v2/namo_mapping/</code></td><td>Rules that propose NAMO classes.</td></tr>
+<tr><td><a href="model/namhub_v2/namo_mapping/RULES.yaml">model/namhub_v2/namo_mapping/RULES.yaml</a></td><td>Rule table that proposes a NAMO class from survey text.</td></tr>
+<tr><td><code>model/namhub_v2/sage_templates/</code></td><td>Plan from which the templates are projected.</td></tr>
+<tr><td><a href="model/namhub_v2/sage_templates/ASSAY_FAMILIES.json">model/namhub_v2/sage_templates/ASSAY_FAMILIES.json</a></td><td>Which survey assays each assay data file template covers.</td></tr>
+<tr><td><a href="model/namhub_v2/sage_templates/NEAR_DUPLICATE_VALUES.md">model/namhub_v2/sage_templates/NEAR_DUPLICATE_VALUES.md</a></td><td>Sage value labels that differ only by case or punctuation.</td></tr>
+<tr><td><a href="model/namhub_v2/sage_templates/TEMPLATE_PLAN.yaml">model/namhub_v2/sage_templates/TEMPLATE_PLAN.yaml</a></td><td>Plan of the templates: each template's fields and their sources.</td></tr>
+<tr><td><code>model/namhub_v2/tdc_abstracts/</code></td><td>TDC grant abstracts as records.</td></tr>
+<tr><td><a href="model/namhub_v2/tdc_abstracts/CROSSWALK.json">model/namhub_v2/tdc_abstracts/CROSSWALK.json</a></td><td>Crosswalk from TDC grant abstracts to TDC names.</td></tr>
+<tr><td><a href="model/namhub_v2/tdc_abstracts/FINDINGS.json">model/namhub_v2/tdc_abstracts/FINDINGS.json</a></td><td>Findings on the TDC abstracts workbook.</td></tr>
+<tr><td><a href="model/namhub_v2/tdc_abstracts/TDC_ABSTRACTS.json">model/namhub_v2/tdc_abstracts/TDC_ABSTRACTS.json</a></td><td>The TDC grant abstracts as records.</td></tr>
+<tr><td><code>model/ndhcc/</code></td><td>Version 1 core modules the version 2 core imports.</td></tr>
+<tr><td><a href="model/ndhcc/RELEASE_RECORD.yaml">model/ndhcc/RELEASE_RECORD.yaml</a></td><td>Release record of the version 1 core: each file and its checksum.</td></tr>
+<tr><td><code>model/ndhcc/bindings/</code></td><td>Ontology bindings of the core model's slots and values.</td></tr>
+<tr><td><a href="model/ndhcc/bindings/KG_BINDING_REPORT.md">model/ndhcc/bindings/KG_BINDING_REPORT.md</a></td><td>Report of the machine-proposed slot mappings and value-set bindings.</td></tr>
+<tr><td><a href="model/ndhcc/bindings/kg_label_snapshot.manifest.json">model/ndhcc/bindings/kg_label_snapshot.manifest.json</a></td><td>Manifest of the ontology label snapshot the bindings were read against.</td></tr>
+<tr><td><a href="model/ndhcc/bindings/ndhcc_kg_bindings.sssom.tsv">model/ndhcc/bindings/ndhcc_kg_bindings.sssom.tsv</a></td><td>Slot and value bindings to ontology terms, in SSSOM.</td></tr>
+<tr><td><a href="model/ndhcc/bindings/ndhcc_kg_proposals.json">model/ndhcc/bindings/ndhcc_kg_proposals.json</a></td><td>Proposed ontology terms per value, with confidence.</td></tr>
+<tr><td><a href="model/ndhcc/bindings/routing.json">model/ndhcc/bindings/routing.json</a></td><td>Which ontology each model element is bound to.</td></tr>
+<tr><td><a href="model/ndhcc/credibility.yaml">model/ndhcc/credibility.yaml</a></td><td>Model credibility classes.</td></tr>
+<tr><td><a href="model/ndhcc/evidence.yaml">model/ndhcc/evidence.yaml</a></td><td>Evidence and claims classes.</td></tr>
+<tr><td><a href="model/ndhcc/landscape_value_map.yaml">model/ndhcc/landscape_value_map.yaml</a></td><td>Resolution table from survey values to ontology terms.</td></tr>
+<tr><td><a href="model/ndhcc/ndhcc.yaml">model/ndhcc/ndhcc.yaml</a></td><td>Version 1 core entry, imported by the version 2 core.</td></tr>
+<tr><td><a href="model/ndhcc/ndhcc_core.yaml">model/ndhcc/ndhcc_core.yaml</a></td><td>Core classes, slots and value lists shared by every module.</td></tr>
+<tr><td><a href="model/ndhcc/ndhcc_cou.yaml">model/ndhcc/ndhcc_cou.yaml</a></td><td>Context of Use and landscape survey classes.</td></tr>
+<tr><td><a href="model/ndhcc/ndhcc_isa.yaml">model/ndhcc/ndhcc_isa.yaml</a></td><td>ISA backbone: Investigation, Study, Assay, Dataset and the consortium's extensions.</td></tr>
+<tr><td><a href="model/ndhcc/ndhcc_qc.yaml">model/ndhcc/ndhcc_qc.yaml</a></td><td>Quality-control module, granular.</td></tr>
+<tr><td><a href="model/ndhcc/origin_shapes.ttl">model/ndhcc/origin_shapes.ttl</a></td><td>SHACL shapes for the origin rules over an RDF projection of the records.</td></tr>
+<tr><td><a href="model/ndhcc/projection.yaml">model/ndhcc/projection.yaml</a></td><td>Projection profile classes: how the model is projected into other shapes.</td></tr>
+<tr><td><a href="model/ndhcc/quality.yaml">model/ndhcc/quality.yaml</a></td><td>Quality assessment classes.</td></tr>
+<tr><td><a href="model/ndhcc/release.yaml">model/ndhcc/release.yaml</a></td><td>Release classes.</td></tr>
+<tr><td><a href="model/ndhcc/sage_machinery.yaml">model/ndhcc/sage_machinery.yaml</a></td><td>Classes describing the acts of Sage's CURATOR machinery.</td></tr>
+<tr><td><code>model/ndhcc_v2/</code></td><td>Version 2 core modules NAMHub rests on.</td></tr>
+<tr><td><a href="model/ndhcc_v2/RELEASE_RECORD.yaml">model/ndhcc_v2/RELEASE_RECORD.yaml</a></td><td>Release record of the version 2 quality-control and Context of Use modules.</td></tr>
+<tr><td><a href="model/ndhcc_v2/RELEASE_RECORD_projection_v2.yaml">model/ndhcc_v2/RELEASE_RECORD_projection_v2.yaml</a></td><td>Release record of the version 2 projection module.</td></tr>
+<tr><td><a href="model/ndhcc_v2/ndhcc_cou_v2.yaml">model/ndhcc_v2/ndhcc_cou_v2.yaml</a></td><td>Context of Use frameworks, governance and traceability.</td></tr>
+<tr><td><a href="model/ndhcc_v2/ndhcc_projection_v2.yaml">model/ndhcc_v2/ndhcc_projection_v2.yaml</a></td><td>Version 2 projection module (not imported by NAMHub LinkML v2.0).</td></tr>
+<tr><td><a href="model/ndhcc_v2/ndhcc_qc_v2.yaml">model/ndhcc_v2/ndhcc_qc_v2.yaml</a></td><td>Quality-control frameworks, result shapes and applicability.</td></tr>
+<tr><td><a href="model/ndhcc_v2/ndhcc_v2.yaml">model/ndhcc_v2/ndhcc_v2.yaml</a></td><td>Version 2 core entry that NAMHub LinkML v2.0 rests on.</td></tr>
+<tr><td><code>records/</code></td><td>The landscape as NAMHub LinkML v2.0 records (the master).</td></tr>
+<tr><td><a href="records/CONTINUITY.json">records/CONTINUITY.json</a></td><td>How each record relates to the previous release: continued, rekeyed, superseded or with no successor.</td></tr>
+<tr><td><a href="records/COUNTS.json">records/COUNTS.json</a></td><td>The figures of the records.</td></tr>
+<tr><td><a href="records/FINDINGS.json">records/FINDINGS.json</a></td><td>What the reading of the survey noticed: spelling crosswalks, information gaps, refused rows, source facts.</td></tr>
+<tr><td><a href="records/INPUTS.json">records/INPUTS.json</a></td><td>The files the records were read from, with checksums.</td></tr>
+<tr><td><a href="records/NAMHUB_RELEASE.yaml">records/NAMHUB_RELEASE.yaml</a></td><td>The v2 records, the master: investigations, NAM studies, assays, datasets and the survey files they were read from.</td></tr>
+<tr><td><code>sources/</code></td><td>The sources everything else is read from.</td></tr>
+<tr><td><code>sources/landscape-2026-11-08/</code></td><td>The data landscape survey files of the release, as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/104943507_push_data6230031045519666870.csv">sources/landscape-2026-11-08/104943507_push_data6230031045519666870.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/108558000_push_data3538764692067970742.csv">sources/landscape-2026-11-08/108558000_push_data3538764692067970742.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/113700849_push_data1510086858631699801.csv">sources/landscape-2026-11-08/113700849_push_data1510086858631699801.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/115748145_push_data2412730577936776254.csv">sources/landscape-2026-11-08/115748145_push_data2412730577936776254.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/119697450_push_data7447306111835574672.csv">sources/landscape-2026-11-08/119697450_push_data7447306111835574672.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/119950116_push_data1280733897573700794.csv">sources/landscape-2026-11-08/119950116_push_data1280733897573700794.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/120205530_push_data6799449111995216587.csv">sources/landscape-2026-11-08/120205530_push_data6799449111995216587.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/96488546_push_data12752989248743415391.csv">sources/landscape-2026-11-08/96488546_push_data12752989248743415391.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/97091843_push_data11648957121327967817.csv">sources/landscape-2026-11-08/97091843_push_data11648957121327967817.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/Job-950384439298347245596194048.csv">sources/landscape-2026-11-08/Job-950384439298347245596194048.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/Job-9503861912268750558379077882.csv">sources/landscape-2026-11-08/Job-9503861912268750558379077882.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/cchmc_landscape_v3.csv">sources/landscape-2026-11-08/cchmc_landscape_v3.csv</a></td><td>Survey file as downloaded from Synapse.</td></tr>
+<tr><td><a href="sources/landscape-2026-11-08/manifest.csv">sources/landscape-2026-11-08/manifest.csv</a></td><td>Synapse listing of the survey files: identifier, version, size and checksum.</td></tr>
+<tr><td><code>sources/namo-ec7a5fe/</code></td><td>NAMO, the upstream ontology of NAM types, pinned at one upstream version.</td></tr>
+<tr><td><a href="sources/namo-ec7a5fe/LICENSE">sources/namo-ec7a5fe/LICENSE</a></td><td>Licence of NAMO.</td></tr>
+<tr><td><a href="sources/namo-ec7a5fe/MANIFEST.txt">sources/namo-ec7a5fe/MANIFEST.txt</a></td><td>Where and when the pinned NAMO was collected.</td></tr>
+<tr><td><a href="sources/namo-ec7a5fe/SHA256SUMS.txt">sources/namo-ec7a5fe/SHA256SUMS.txt</a></td><td>Checksums of the pinned NAMO files.</td></tr>
+<tr><td><a href="sources/namo-ec7a5fe/namo.owl.ttl">sources/namo-ec7a5fe/namo.owl.ttl</a></td><td>NAMO as OWL at the pinned upstream version.</td></tr>
+<tr><td><a href="sources/namo-ec7a5fe/namo.shacl.ttl">sources/namo-ec7a5fe/namo.shacl.ttl</a></td><td>NAMO as SHACL at the pinned upstream version.</td></tr>
+<tr><td><a href="sources/namo-ec7a5fe/namo.yaml">sources/namo-ec7a5fe/namo.yaml</a></td><td>NAMO LinkML schema at the pinned upstream version.</td></tr>
+<tr><td><code>sources/tdc-abstracts/</code></td><td>The TDC grant abstracts workbook.</td></tr>
+<tr><td><a href="sources/tdc-abstracts/TDC_Abstracts_NIH_Reporter.xlsx">sources/tdc-abstracts/TDC_Abstracts_NIH_Reporter.xlsx</a></td><td>Workbook of TDC grant abstracts from NIH RePORTER.</td></tr>
+<tr><td><code>templates/</code></td><td>Synapse templates, release 0.2.0.</td></tr>
+<tr><td><a href="templates/CACHE_KEY.yaml">templates/CACHE_KEY.yaml</a></td><td>The inputs the templates were generated from, each with its checksum.</td></tr>
+<tr><td><a href="templates/CHANGELOG.md">templates/CHANGELOG.md</a></td><td>What each templates release changed.</td></tr>
+<tr><td><a href="templates/LOSS_REPORT.md">templates/LOSS_REPORT.md</a></td><td>What the templates could not carry from the model, counted.</td></tr>
+<tr><td><a href="templates/MANIFEST.sha256">templates/MANIFEST.sha256</a></td><td>Checksums of every file of the templates release.</td></tr>
+<tr><td><a href="templates/PROVENANCE_MATRIX.json">templates/PROVENANCE_MATRIX.json</a></td><td>Where every template field and value comes from (data).</td></tr>
+<tr><td><a href="templates/PROVENANCE_MATRIX.md">templates/PROVENANCE_MATRIX.md</a></td><td>Where every template field and value comes from (readable).</td></tr>
+<tr><td><a href="templates/REGISTRATION_MANIFEST.json">templates/REGISTRATION_MANIFEST.json</a></td><td>The order in which to register the templates in Synapse, with each schema's checksum.</td></tr>
+<tr><td><code>templates/docs/</code></td><td>Template documentation.</td></tr>
+<tr><td><a href="templates/docs/AssayFileCellBasedScreen.md">templates/docs/AssayFileCellBasedScreen.md</a></td><td>Field-by-field documentation of the AssayFileCellBasedScreen template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileClinicalData.md">templates/docs/AssayFileClinicalData.md</a></td><td>Field-by-field documentation of the AssayFileClinicalData template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileDigitalPathology.md">templates/docs/AssayFileDigitalPathology.md</a></td><td>Field-by-field documentation of the AssayFileDigitalPathology template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileElectrophysiology.md">templates/docs/AssayFileElectrophysiology.md</a></td><td>Field-by-field documentation of the AssayFileElectrophysiology template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileFlowCytometry.md">templates/docs/AssayFileFlowCytometry.md</a></td><td>Field-by-field documentation of the AssayFileFlowCytometry template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileImmunoMicroscopy.md">templates/docs/AssayFileImmunoMicroscopy.md</a></td><td>Field-by-field documentation of the AssayFileImmunoMicroscopy template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileMassSpectrometry.md">templates/docs/AssayFileMassSpectrometry.md</a></td><td>Field-by-field documentation of the AssayFileMassSpectrometry template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileMicroscopy.md">templates/docs/AssayFileMicroscopy.md</a></td><td>Field-by-field documentation of the AssayFileMicroscopy template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileOtherSequencing.md">templates/docs/AssayFileOtherSequencing.md</a></td><td>Field-by-field documentation of the AssayFileOtherSequencing template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileRNASeq.md">templates/docs/AssayFileRNASeq.md</a></td><td>Field-by-field documentation of the AssayFileRNASeq template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileSingleCellRNASeq.md">templates/docs/AssayFileSingleCellRNASeq.md</a></td><td>Field-by-field documentation of the AssayFileSingleCellRNASeq template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileSingleNucleusATACSeq.md">templates/docs/AssayFileSingleNucleusATACSeq.md</a></td><td>Field-by-field documentation of the AssayFileSingleNucleusATACSeq template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileSingleNucleusRNASeq.md">templates/docs/AssayFileSingleNucleusRNASeq.md</a></td><td>Field-by-field documentation of the AssayFileSingleNucleusRNASeq template.</td></tr>
+<tr><td><a href="templates/docs/AssayFileSpatialTranscriptomics.md">templates/docs/AssayFileSpatialTranscriptomics.md</a></td><td>Field-by-field documentation of the AssayFileSpatialTranscriptomics template.</td></tr>
+<tr><td><a href="templates/docs/INDEX.md">templates/docs/INDEX.md</a></td><td>Every component of the templates release against Sage's constructs in CURATOR and Synapse.</td></tr>
+<tr><td><a href="templates/docs/NAMInSilicoModel.md">templates/docs/NAMInSilicoModel.md</a></td><td>Field-by-field documentation of the NAMInSilicoModel template.</td></tr>
+<tr><td><a href="templates/docs/NAMModelSystem.md">templates/docs/NAMModelSystem.md</a></td><td>Field-by-field documentation of the NAMModelSystem template.</td></tr>
+<tr><td><a href="templates/docs/NEAR_DUPLICATE_VALUES.md">templates/docs/NEAR_DUPLICATE_VALUES.md</a></td><td>Sage value labels that differ only by case or punctuation, kept as Sage writes them.</td></tr>
+<tr><td><a href="templates/docs/NEXT_RELEASE.md">templates/docs/NEXT_RELEASE.md</a></td><td>What the next templates release (0.3.0) carries.</td></tr>
+<tr><td><a href="templates/docs/index.html">templates/docs/index.html</a></td><td>The template documentation; start here.</td></tr>
+<tr><td><code>templates/examples/</code></td><td>One example record per template, with where each value came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileCellBasedScreen.example.json">templates/examples/AssayFileCellBasedScreen.example.json</a></td><td>An example AssayFileCellBasedScreen record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileCellBasedScreen.example.provenance.json">templates/examples/AssayFileCellBasedScreen.example.provenance.json</a></td><td>Where each value of the AssayFileCellBasedScreen example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileClinicalData.example.json">templates/examples/AssayFileClinicalData.example.json</a></td><td>An example AssayFileClinicalData record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileClinicalData.example.provenance.json">templates/examples/AssayFileClinicalData.example.provenance.json</a></td><td>Where each value of the AssayFileClinicalData example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileDigitalPathology.example.json">templates/examples/AssayFileDigitalPathology.example.json</a></td><td>An example AssayFileDigitalPathology record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileDigitalPathology.example.provenance.json">templates/examples/AssayFileDigitalPathology.example.provenance.json</a></td><td>Where each value of the AssayFileDigitalPathology example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileElectrophysiology.example.json">templates/examples/AssayFileElectrophysiology.example.json</a></td><td>An example AssayFileElectrophysiology record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileElectrophysiology.example.provenance.json">templates/examples/AssayFileElectrophysiology.example.provenance.json</a></td><td>Where each value of the AssayFileElectrophysiology example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileFlowCytometry.example.json">templates/examples/AssayFileFlowCytometry.example.json</a></td><td>An example AssayFileFlowCytometry record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileFlowCytometry.example.provenance.json">templates/examples/AssayFileFlowCytometry.example.provenance.json</a></td><td>Where each value of the AssayFileFlowCytometry example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileImmunoMicroscopy.example.json">templates/examples/AssayFileImmunoMicroscopy.example.json</a></td><td>An example AssayFileImmunoMicroscopy record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileImmunoMicroscopy.example.provenance.json">templates/examples/AssayFileImmunoMicroscopy.example.provenance.json</a></td><td>Where each value of the AssayFileImmunoMicroscopy example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileMassSpectrometry.example.json">templates/examples/AssayFileMassSpectrometry.example.json</a></td><td>An example AssayFileMassSpectrometry record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileMassSpectrometry.example.provenance.json">templates/examples/AssayFileMassSpectrometry.example.provenance.json</a></td><td>Where each value of the AssayFileMassSpectrometry example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileMicroscopy.example.json">templates/examples/AssayFileMicroscopy.example.json</a></td><td>An example AssayFileMicroscopy record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileMicroscopy.example.provenance.json">templates/examples/AssayFileMicroscopy.example.provenance.json</a></td><td>Where each value of the AssayFileMicroscopy example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileOtherSequencing.example.json">templates/examples/AssayFileOtherSequencing.example.json</a></td><td>An example AssayFileOtherSequencing record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileOtherSequencing.example.provenance.json">templates/examples/AssayFileOtherSequencing.example.provenance.json</a></td><td>Where each value of the AssayFileOtherSequencing example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileRNASeq.example.json">templates/examples/AssayFileRNASeq.example.json</a></td><td>An example AssayFileRNASeq record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileRNASeq.example.provenance.json">templates/examples/AssayFileRNASeq.example.provenance.json</a></td><td>Where each value of the AssayFileRNASeq example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileSingleCellRNASeq.example.json">templates/examples/AssayFileSingleCellRNASeq.example.json</a></td><td>An example AssayFileSingleCellRNASeq record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileSingleCellRNASeq.example.provenance.json">templates/examples/AssayFileSingleCellRNASeq.example.provenance.json</a></td><td>Where each value of the AssayFileSingleCellRNASeq example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileSingleNucleusATACSeq.example.json">templates/examples/AssayFileSingleNucleusATACSeq.example.json</a></td><td>An example AssayFileSingleNucleusATACSeq record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileSingleNucleusATACSeq.example.provenance.json">templates/examples/AssayFileSingleNucleusATACSeq.example.provenance.json</a></td><td>Where each value of the AssayFileSingleNucleusATACSeq example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileSingleNucleusRNASeq.example.json">templates/examples/AssayFileSingleNucleusRNASeq.example.json</a></td><td>An example AssayFileSingleNucleusRNASeq record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileSingleNucleusRNASeq.example.provenance.json">templates/examples/AssayFileSingleNucleusRNASeq.example.provenance.json</a></td><td>Where each value of the AssayFileSingleNucleusRNASeq example came from.</td></tr>
+<tr><td><a href="templates/examples/AssayFileSpatialTranscriptomics.example.json">templates/examples/AssayFileSpatialTranscriptomics.example.json</a></td><td>An example AssayFileSpatialTranscriptomics record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/AssayFileSpatialTranscriptomics.example.provenance.json">templates/examples/AssayFileSpatialTranscriptomics.example.provenance.json</a></td><td>Where each value of the AssayFileSpatialTranscriptomics example came from.</td></tr>
+<tr><td><a href="templates/examples/NAMInSilicoModel.example.json">templates/examples/NAMInSilicoModel.example.json</a></td><td>An example NAMInSilicoModel record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/NAMInSilicoModel.example.provenance.json">templates/examples/NAMInSilicoModel.example.provenance.json</a></td><td>Where each value of the NAMInSilicoModel example came from.</td></tr>
+<tr><td><a href="templates/examples/NAMModelSystem.example.json">templates/examples/NAMModelSystem.example.json</a></td><td>An example NAMModelSystem record filled from a landscape row.</td></tr>
+<tr><td><a href="templates/examples/NAMModelSystem.example.provenance.json">templates/examples/NAMModelSystem.example.provenance.json</a></td><td>Where each value of the NAMModelSystem example came from.</td></tr>
+<tr><td><code>templates/isa-namo-view/</code></td><td>Copy of the ISA-to-NAMO view as shipped with the templates.</td></tr>
+<tr><td><a href="templates/isa-namo-view/INFORMATION_GAPS.json">templates/isa-namo-view/INFORMATION_GAPS.json</a></td><td>Copy shipped with the templates. Per NAMO class, the fields NAMO expects that the landscape does not state.</td></tr>
+<tr><td><a href="templates/isa-namo-view/ISA_NAMO_VIEW.html">templates/isa-namo-view/ISA_NAMO_VIEW.html</a></td><td>Copy shipped with the templates. The view explained (web page).</td></tr>
+<tr><td><a href="templates/isa-namo-view/ISA_NAMO_VIEW.json">templates/isa-namo-view/ISA_NAMO_VIEW.json</a></td><td>Copy shipped with the templates. One entry per current landscape row: where it sits in ISA and the NAMO class proposed for it, with the text that cued it.</td></tr>
+<tr><td><a href="templates/isa-namo-view/ISA_NAMO_VIEW.md">templates/isa-namo-view/ISA_NAMO_VIEW.md</a></td><td>Copy shipped with the templates. The view explained (Markdown).</td></tr>
+<tr><td><a href="templates/isa-namo-view/MAPPING_GAPS.json">templates/isa-namo-view/MAPPING_GAPS.json</a></td><td>Copy shipped with the templates. Where ISA, NAMHub and NAMO do not line up, by kind of gap.</td></tr>
+<tr><td><a href="templates/isa-namo-view/NAMO_CLASSIFICATIONS.yaml">templates/isa-namo-view/NAMO_CLASSIFICATIONS.yaml</a></td><td>Copy shipped with the templates. Per NAM study, the NAMO classes proposed for its rows.</td></tr>
+<tr><td><code>templates/mappings/</code></td><td>Field and value mappings of each template and of each portal table.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileCellBasedScreen.mapping.jsonld">templates/mappings/AssayFileCellBasedScreen.mapping.jsonld</a></td><td>Mapping of each AssayFileCellBasedScreen field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileClinicalData.mapping.jsonld">templates/mappings/AssayFileClinicalData.mapping.jsonld</a></td><td>Mapping of each AssayFileClinicalData field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileDigitalPathology.mapping.jsonld">templates/mappings/AssayFileDigitalPathology.mapping.jsonld</a></td><td>Mapping of each AssayFileDigitalPathology field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileElectrophysiology.mapping.jsonld">templates/mappings/AssayFileElectrophysiology.mapping.jsonld</a></td><td>Mapping of each AssayFileElectrophysiology field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileFlowCytometry.mapping.jsonld">templates/mappings/AssayFileFlowCytometry.mapping.jsonld</a></td><td>Mapping of each AssayFileFlowCytometry field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileImmunoMicroscopy.mapping.jsonld">templates/mappings/AssayFileImmunoMicroscopy.mapping.jsonld</a></td><td>Mapping of each AssayFileImmunoMicroscopy field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileMassSpectrometry.mapping.jsonld">templates/mappings/AssayFileMassSpectrometry.mapping.jsonld</a></td><td>Mapping of each AssayFileMassSpectrometry field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileMicroscopy.mapping.jsonld">templates/mappings/AssayFileMicroscopy.mapping.jsonld</a></td><td>Mapping of each AssayFileMicroscopy field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileOtherSequencing.mapping.jsonld">templates/mappings/AssayFileOtherSequencing.mapping.jsonld</a></td><td>Mapping of each AssayFileOtherSequencing field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileRNASeq.mapping.jsonld">templates/mappings/AssayFileRNASeq.mapping.jsonld</a></td><td>Mapping of each AssayFileRNASeq field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileSingleCellRNASeq.mapping.jsonld">templates/mappings/AssayFileSingleCellRNASeq.mapping.jsonld</a></td><td>Mapping of each AssayFileSingleCellRNASeq field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileSingleNucleusATACSeq.mapping.jsonld">templates/mappings/AssayFileSingleNucleusATACSeq.mapping.jsonld</a></td><td>Mapping of each AssayFileSingleNucleusATACSeq field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileSingleNucleusRNASeq.mapping.jsonld">templates/mappings/AssayFileSingleNucleusRNASeq.mapping.jsonld</a></td><td>Mapping of each AssayFileSingleNucleusRNASeq field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/AssayFileSpatialTranscriptomics.mapping.jsonld">templates/mappings/AssayFileSpatialTranscriptomics.mapping.jsonld</a></td><td>Mapping of each AssayFileSpatialTranscriptomics field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/NAMInSilicoModel.mapping.jsonld">templates/mappings/NAMInSilicoModel.mapping.jsonld</a></td><td>Mapping of each NAMInSilicoModel field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/NAMModelSystem.mapping.jsonld">templates/mappings/NAMModelSystem.mapping.jsonld</a></td><td>Mapping of each NAMModelSystem field and value to NAMHub LinkML v2.0 and to Sage's names.</td></tr>
+<tr><td><a href="templates/mappings/PortalDatasets.mapping.jsonld">templates/mappings/PortalDatasets.mapping.jsonld</a></td><td>Mapping of Sage's portal table Datasets to NAMHub fields.</td></tr>
+<tr><td><a href="templates/mappings/PortalGrants.mapping.jsonld">templates/mappings/PortalGrants.mapping.jsonld</a></td><td>Mapping of Sage's portal table Grants to NAMHub fields.</td></tr>
+<tr><td><a href="templates/mappings/PortalLandscape.mapping.jsonld">templates/mappings/PortalLandscape.mapping.jsonld</a></td><td>Mapping of Sage's portal table Landscape to NAMHub fields.</td></tr>
+<tr><td><a href="templates/mappings/PortalNAMs.mapping.jsonld">templates/mappings/PortalNAMs.mapping.jsonld</a></td><td>Mapping of Sage's portal table NAMs to NAMHub fields.</td></tr>
+<tr><td><a href="templates/mappings/PortalPeople.mapping.jsonld">templates/mappings/PortalPeople.mapping.jsonld</a></td><td>Mapping of Sage's portal table People to NAMHub fields.</td></tr>
+<tr><td><a href="templates/mappings/PortalPublications.mapping.jsonld">templates/mappings/PortalPublications.mapping.jsonld</a></td><td>Mapping of Sage's portal table Publications to NAMHub fields.</td></tr>
+<tr><td><a href="templates/mappings/PortalStudies.mapping.jsonld">templates/mappings/PortalStudies.mapping.jsonld</a></td><td>Mapping of Sage's portal table Studies to NAMHub fields.</td></tr>
+<tr><td><code>templates/register/</code></td><td>What Sage needs to register the templates.</td></tr>
+<tr><td><a href="templates/register/README.md">templates/register/README.md</a></td><td>How Sage registers the templates with its own Synapse account.</td></tr>
+<tr><td><a href="templates/register/register_namhub_templates.py">templates/register/register_namhub_templates.py</a></td><td>The registration script for Sage to run.</td></tr>
+<tr><td><code>templates/schemas/</code></td><td>One Synapse JSON schema per template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileCellBasedScreen.json">templates/schemas/AssayFileCellBasedScreen.json</a></td><td>Synapse JSON schema of the AssayFileCellBasedScreen template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileClinicalData.json">templates/schemas/AssayFileClinicalData.json</a></td><td>Synapse JSON schema of the AssayFileClinicalData template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileDigitalPathology.json">templates/schemas/AssayFileDigitalPathology.json</a></td><td>Synapse JSON schema of the AssayFileDigitalPathology template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileElectrophysiology.json">templates/schemas/AssayFileElectrophysiology.json</a></td><td>Synapse JSON schema of the AssayFileElectrophysiology template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileFlowCytometry.json">templates/schemas/AssayFileFlowCytometry.json</a></td><td>Synapse JSON schema of the AssayFileFlowCytometry template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileImmunoMicroscopy.json">templates/schemas/AssayFileImmunoMicroscopy.json</a></td><td>Synapse JSON schema of the AssayFileImmunoMicroscopy template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileMassSpectrometry.json">templates/schemas/AssayFileMassSpectrometry.json</a></td><td>Synapse JSON schema of the AssayFileMassSpectrometry template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileMicroscopy.json">templates/schemas/AssayFileMicroscopy.json</a></td><td>Synapse JSON schema of the AssayFileMicroscopy template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileOtherSequencing.json">templates/schemas/AssayFileOtherSequencing.json</a></td><td>Synapse JSON schema of the AssayFileOtherSequencing template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileRNASeq.json">templates/schemas/AssayFileRNASeq.json</a></td><td>Synapse JSON schema of the AssayFileRNASeq template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileSingleCellRNASeq.json">templates/schemas/AssayFileSingleCellRNASeq.json</a></td><td>Synapse JSON schema of the AssayFileSingleCellRNASeq template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileSingleNucleusATACSeq.json">templates/schemas/AssayFileSingleNucleusATACSeq.json</a></td><td>Synapse JSON schema of the AssayFileSingleNucleusATACSeq template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileSingleNucleusRNASeq.json">templates/schemas/AssayFileSingleNucleusRNASeq.json</a></td><td>Synapse JSON schema of the AssayFileSingleNucleusRNASeq template.</td></tr>
+<tr><td><a href="templates/schemas/AssayFileSpatialTranscriptomics.json">templates/schemas/AssayFileSpatialTranscriptomics.json</a></td><td>Synapse JSON schema of the AssayFileSpatialTranscriptomics template.</td></tr>
+<tr><td><a href="templates/schemas/NAMInSilicoModel.json">templates/schemas/NAMInSilicoModel.json</a></td><td>Synapse JSON schema of the NAMInSilicoModel template.</td></tr>
+<tr><td><a href="templates/schemas/NAMModelSystem.json">templates/schemas/NAMModelSystem.json</a></td><td>Synapse JSON schema of the NAMModelSystem template.</td></tr>
+</tbody></table></div>
+</main>
+</body>
+</html>

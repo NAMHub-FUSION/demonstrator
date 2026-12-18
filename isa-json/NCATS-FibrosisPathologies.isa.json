@@ -1,0 +1,2236 @@
+{
+  "@id": "https://data.namhub.org/ndhcc/investigation/NCATS-FibrosisPathologies",
+  "identifier": "https://data.namhub.org/ndhcc/investigation/NCATS-FibrosisPathologies",
+  "filename": "i_NCATS-FibrosisPathologies.txt",
+  "title": "An Integrated Multiorgan Platform of 3D Microtissues to Model and Understand Interindividual Drug Susceptibility in Fibrotic Pathologies (3D-MOFIB)",
+  "description": "We propose a comprehensive Technology Development Center (TDC) to generate and integrate functional\u00a0and transcriptomics multimodal data from a platform of 3D MultiOrgan models for FIBrosis (3D-MOFIB) with\u00a0computational methods to qualify combination in vitro/in silico New Approach Methodologies (NAMs) that predict safety\u00a0and efficacy of therapeutics for fibrotic pathologies. This TDC will address the critical need of generating large amounts of\u00a0high-quality data from validated in vitro NAMs to enable generation of reliable in silico NAMs. We will accomplish this by\u00a0leveraging: 1) existing multidisciplinary expertise in 3D microtissue models, assay development for drug discovery,\u00a0toxicology, computational pharmacology, drug screening, preclinical drug development in the NIEHS and NCATS\u00a0intramural labs, together with experts in fibrotic diseases in both NIH and academia; 2) infrastructure needed for\u00a0implementation including automation for high throughput screening (HTS) with 2D and 3D cell-based assays, numerous\u00a0compound libraries and automated compound management, automated cell culture and cell production scale-up,\u00a0laboratory information management system (LIMS) for HTS data collection and multi-modal data integration, analysis, and\u00a0sharing through existing Open Data Portals (ODP), and existing large data sets from toxicity and efficacy 2D HTS at NCATS,\u00a0and 3) long track record of collaborative research among the members of the team and the broader biomedical and patient\u00a0community, and open data sharing practices.\u00a0\u00a0",
+  "submissionDate": "",
+  "publicReleaseDate": "",
+  "ontologySourceReferences": [
+    {
+      "name": "NAMO",
+      "file": "https://github.com/monarch-initiative/namo",
+      "version": "ec7a5fe9e322240eb10f94f5f801976ee914902c",
+      "description": "NAMO is unversioned (view mapping gap f_namo_unversioned); pinned by commit and the corrected build's sha256",
+      "comments": [
+        {
+          "name": "corrected build sha256",
+          "value": "5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb"
+        }
+      ]
+    },
+    {
+      "name": "OBI",
+      "file": "http://purl.obolibrary.org/obo/obi.owl",
+      "version": "",
+      "description": "Ontology for Biomedical Investigations; the term comes from the model's NAMKindEnum meaning; the model pins no OBI release",
+      "comments": [
+        {
+          "name": "NAMHub source",
+          "value": "ndhcc_isa.yaml NAMKindEnum"
+        }
+      ]
+    }
+  ],
+  "publications": [],
+  "people": [
+    {
+      "@id": "https://data.namhub.org/ndhcc/person/0f5d11ed23",
+      "lastName": "FERRER-ALEGRE",
+      "firstName": "MARC",
+      "email": "ferrerm@mail.nih.gov",
+      "affiliation": "NCATS",
+      "roles": [
+        {
+          "annotationValue": "contact PI",
+          "termSource": "",
+          "termAccession": "",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "investigation.contact_pi"
+            }
+          ]
+        }
+      ],
+      "comments": [
+        {
+          "name": "NAMHub person name (verbatim)",
+          "value": "FERRER-ALEGRE, MARC"
+        },
+        {
+          "name": "NAMHub contact_pi_degree",
+          "value": "PhD"
+        },
+        {
+          "name": "NAMHub contact_pi_title",
+          "value": "Director of the\u00a03-D Tissue Bioprinting Laboratory\u00a0and Acting Branch Chief of the Early Translational Branch within the NCATS Division of Preclinical Innovation"
+        }
+      ]
+    }
+  ],
+  "studies": [
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0c90bbdd05",
+      "filename": "s_NCATS-FibrosisPathologies_0c90bbdd05.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0c90bbdd05",
+      "title": "3D-MOFIB",
+      "description": "Screen fibrosis relevant mechanism-based cell-based assays to generate in-silico prediction models of anti-fibrotic drugs",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-008/b19435089a",
+          "filename": "a_NCATS-FibrosisPathologies-008_b19435089a.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "small molecule library screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-008/b19435089a",
+              "name": "NCATS-FibrosisPathologies-008",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Transforming Growth Factor-beta (TGF-_) Pathway"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-008"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level3"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "5000 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0c90bbdd05"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-008"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-009/e1052069da",
+          "filename": "a_NCATS-FibrosisPathologies-009_e1052069da.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "small molecule library screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-009/e1052069da",
+              "name": "NCATS-FibrosisPathologies-009",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Wnt/_-Catenin Pathway"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-009"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "5000 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0c90bbdd05"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-009"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-010/d3d5c4f6cb",
+          "filename": "a_NCATS-FibrosisPathologies-010_d3d5c4f6cb.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "small molecule library screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-010/d3d5c4f6cb",
+              "name": "NCATS-FibrosisPathologies-010",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "NF-kB Pathway"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-010"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "5000 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0c90bbdd05"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-010"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-011/0089174a35",
+          "filename": "a_NCATS-FibrosisPathologies-011_0089174a35.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "small molecule library screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-011/0089174a35",
+              "name": "NCATS-FibrosisPathologies-011",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Hippo-YAP/TAZ Pathway"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-011"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "5000 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0c90bbdd05"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-011"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-012/cd792b8b07",
+          "filename": "a_NCATS-FibrosisPathologies-012_cd792b8b07.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "small molecule library screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-012/cd792b8b07",
+              "name": "NCATS-FibrosisPathologies-012",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "JAK-STAT Pathway"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-012"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "5000 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0c90bbdd05"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-012"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0c90bbdd05"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "3D-MOFIB"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classification",
+          "value": "none: no landscape row of this NAMStudy (5 rows in the view) carries a NAMO cue"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0d98b74740",
+      "filename": "s_NCATS-FibrosisPathologies_0d98b74740.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0d98b74740",
+      "title": "3D-MOFIB",
+      "description": "Establishment of the CoU of a combination NAM of biofabricated patient-derived skin 3D microtissues with in-silico ligand-based prediction of safe and efficacious drug treatments for scleroderma",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/64c5622978",
+          "annotationValue": "ThreeDCellCulture",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/64c5622978"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R05"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "3D microtissues (R05: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "NCATS-FibrosisPathologies-002"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-002/9cdc099460",
+          "filename": "a_NCATS-FibrosisPathologies-002_9cdc099460.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "high content screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-002/9cdc099460",
+              "name": "NCATS-FibrosisPathologies-002",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Skin 3D Microtissues for Scleroderma"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-002"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "400 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0d98b74740"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-002"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0d98b74740"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "3D-MOFIB"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/57d07400a0",
+      "filename": "s_NCATS-FibrosisPathologies_57d07400a0.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/57d07400a0",
+      "title": "3D-MOFIB",
+      "description": "Establishment of the CoU of a combination NAM of biofabricated patient-derived lung 3D microtissues with in-silico ligand-based prediction of safe and efficacious drug treatments for HPSPF",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/12c8b52246",
+          "annotationValue": "ThreeDCellCulture",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/12c8b52246"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R05"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "3D microtissues (R05: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "NCATS-FibrosisPathologies-004"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-004/5d7a33ed5e",
+          "filename": "a_NCATS-FibrosisPathologies-004_5d7a33ed5e.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "high content screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-004/5d7a33ed5e",
+              "name": "NCATS-FibrosisPathologies-004",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Lung 3D Microtissues for Hermansky-Pudlak Syndrome Pulmonary Fibrosis"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-004"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "400 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/57d07400a0"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-004"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/57d07400a0"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "3D-MOFIB"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/8fdb72fadf",
+      "filename": "s_NCATS-FibrosisPathologies_8fdb72fadf.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/8fdb72fadf",
+      "title": "3D-MOFIB",
+      "description": "Pilot project to model initiation, progression, and reversibility of substance-induced liver fibrosis with 3D microtissue models addressing interindividual susceptibility",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/665a357a16",
+          "annotationValue": "ThreeDCellCulture",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/665a357a16"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R05"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "3D microtissue (R05: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "NCATS-FibrosisPathologies-006"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-006/825e86b5c1",
+          "filename": "a_NCATS-FibrosisPathologies-006_825e86b5c1.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "high content screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-006/825e86b5c1",
+              "name": "NCATS-FibrosisPathologies-006",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Liver 3D Microtissues for Substance-Induced Fibrosis Progression - Pilot"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-006"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "20 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/8fdb72fadf"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-006"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/8fdb72fadf"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "3D-MOFIB"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/9b40007ca6",
+      "filename": "s_NCATS-FibrosisPathologies_9b40007ca6.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/9b40007ca6",
+      "title": "3D-MOFIB",
+      "description": "Pilot project for comparative study of human precision-cut lung slices and 3D lung microtissues fibrosis models using spatial biology technologies",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/a6eb15d111",
+          "annotationValue": "ThreeDCellCulture",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/a6eb15d111"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R05"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "microtissues (R05: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "NCATS-FibrosisPathologies-007"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-007/172282fa59",
+          "filename": "a_NCATS-FibrosisPathologies-007_172282fa59.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "spatial transcriptomics",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-007/172282fa59",
+              "name": "NCATS-FibrosisPathologies-007",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Comparative Study of Human PCLS vs 3D Lung Microtissues Using Spatial Biology - Pilot"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-007"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "20000 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/9b40007ca6"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-007"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/9b40007ca6"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "3D-MOFIB"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ac544ff376",
+      "filename": "s_NCATS-FibrosisPathologies_ac544ff376.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ac544ff376",
+      "title": "3D-MOFIB",
+      "description": "Establishment of the CoU of a combination NAM of biofabricated skin fibrosis 3D microtissues with in-silico ligand-based prediction of safe and efficacious drug treatments",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/2ab263f8ef",
+          "annotationValue": "ThreeDCellCulture",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/2ab263f8ef"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R05"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "3D microtissues (R05: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "NCATS-FibrosisPathologies-001"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-001/ace6208cdb",
+          "filename": "a_NCATS-FibrosisPathologies-001_ace6208cdb.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "high content screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-001/ace6208cdb",
+              "name": "NCATS-FibrosisPathologies-001",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Skin 3D Microtissues fibrosis"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-001"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "400 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/ac544ff376"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-001"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/ac544ff376"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "3D-MOFIB"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ad732d0025",
+      "filename": "s_NCATS-FibrosisPathologies_ad732d0025.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ad732d0025",
+      "title": "3D-MOFIB",
+      "description": "Pilot project: Development and validation of placenta tissue models of fibrosis for preeclampsia",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/4aefc13f57",
+          "annotationValue": "ThreeDCellCulture",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/4aefc13f57"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R05"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "3D Tissue (R05: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "NCATS-FibrosisPathologies-005"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-005/20cd087933",
+          "filename": "a_NCATS-FibrosisPathologies-005_20cd087933.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "high content screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-005/20cd087933",
+              "name": "NCATS-FibrosisPathologies-005",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Placenta 3D Tissue Models for Preeclampsia Fibrosis - Pilot"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-005"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "400 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/ad732d0025"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-005"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/ad732d0025"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "3D-MOFIB"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/bdf872c04b",
+      "filename": "s_NCATS-FibrosisPathologies_bdf872c04b.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/bdf872c04b",
+      "title": "3D-MOFIB",
+      "description": "Establishment of the CoU of a combination NAM of biofabricated lung fibrosis 3D microtissues with in-silico ligand-based prediction of safe and efficacious drug treatments",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/21b7b794b7",
+          "annotationValue": "ThreeDCellCulture",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/21b7b794b7"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R05"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "3D microtissues (R05: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "NCATS-FibrosisPathologies-003"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-003/1566b81be7",
+          "filename": "a_NCATS-FibrosisPathologies-003_1566b81be7.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "high content screen",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-003/1566b81be7",
+              "name": "NCATS-FibrosisPathologies-003",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Lung 3D Microtissues Fibrosis"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "NCATS-FibrosisPathologies-003"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub file ratio",
+                  "value": "400 Samples per file"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403828.10"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828.10"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/v1/be834a2170e0"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403828"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/bdf872c04b"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "NCATS-FibrosisPathologies-003"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homo sapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/bdf872c04b"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "3D-MOFIB"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "name": "NAMHub record",
+      "value": "NAMHubInvestigation"
+    },
+    {
+      "name": "NAMHub release",
+      "value": "https://data.namhub.org/ndhcc/release/namhub-v2-landscape-2026-11-08"
+    },
+    {
+      "name": "NAMHub TDC",
+      "value": "https://data.namhub.org/ndhcc/tdc/NCATS-FibrosisPathologies"
+    },
+    {
+      "name": "NAMHub TDC title",
+      "value": "NCATS Fibrosis Pathologies TDC"
+    },
+    {
+      "name": "NAMHub TDC short name",
+      "value": "3D-MOFIB"
+    },
+    {
+      "name": "NAMHub application title",
+      "value": "An Integrated Multiorgan Platform of 3D Microtissues to Model and Understand Interindividual Drug Susceptibility in Fibrotic Pathologies (3D-MOFIB)"
+    },
+    {
+      "name": "NAMHub generator",
+      "value": "isa_json_prototype.py (NAMHub v2.0 unit 6 prototype)"
+    },
+    {
+      "name": "NAMHub status",
+      "value": "PROTOTYPE: NAMO classifications are machine_proposed and provisional"
+    }
+  ]
+}

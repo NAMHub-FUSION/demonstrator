@@ -1,0 +1,57 @@
+# Release record for the NDHCC-LinkML v2 modules (unit nams-u-ndhcc-qc-cou-modules, design v1.0, Lane F1 U-F1-1).
+# The landed release in specs/ndhcc/ is untouched and stays pinned by its own record.
+# Each file below is a byte-identical copy of its source except the two modules,
+# whose only changes are the import lines listed under changed_lines.
+# tests/specs/test_ndhcc_v2_modules.py re-checks every sha256 below against the file.
+# This record does not list itself, the test file or the build report.
+version: 1.3.0-wave3f1.1
+hash_algorithm: sha256
+conditions:
+  - id: RC-F1-1
+    text: >-
+      Fold QCModalityProposedEnum into QCModalityEnum (Q-F1-1 to Q-F1-3), the four ADDED
+      CoUNeutralCategoryEnum values into UseTagEnum (Q-F1-4), and change the
+      BiomarkerCategoryEnum description from 94 to 66 with rule and as-of (Q-F1-9), in the
+      next pinned model release that rebuilds the projection profile. Until then the v2
+      modules carry the proposed enums as PROPOSED.
+files:
+  - file: specs/ndhcc_v2/ndhcc_v2.yaml
+    sha256: 28a30a015a5f2bcd767b71e15f2c5fcb4fbbcc2703f5e13070cedcb46f7bc069
+  - file: specs/ndhcc_v2/ndhcc_qc_v2.yaml
+    sha256: 6c83ef222d556c915e9d8b8293b0b7d79b3378b1b6aca3e1df8ae1e813475da0
+    source: nams-zone/architecture/wave3/lane-f1/schema/ndhcc_qc_v2.draft.yaml
+    source_sha256: e5bf53578a8fe993207635f21639fc737c09f25e37b45393d9f1560148697917
+    changed_lines:
+      - "37: ../../../../../NAMs/specs/ndhcc/ndhcc_core -> ../ndhcc/ndhcc_core"
+      - "38: ../../../../../NAMs/specs/ndhcc/ndhcc_isa -> ../ndhcc/ndhcc_isa"
+      - "39: ../../../../../NAMs/specs/ndhcc/ndhcc_cou -> ../ndhcc/ndhcc_cou"
+      - "40: ../../../../../NAMs/specs/ndhcc/quality -> ../ndhcc/quality"
+      - "41: ../../../../../NAMs/specs/ndhcc/ndhcc_qc -> ../ndhcc/ndhcc_qc"
+  - file: specs/ndhcc_v2/ndhcc_cou_v2.yaml
+    sha256: 7972cb71775a428328d962529b3eeaef08b823e31e6c6fcf66c1ad0b41f38b8b
+    source: nams-zone/architecture/wave3/lane-f1/schema/ndhcc_cou_v2.draft.yaml
+    source_sha256: 42f83aab3d774cb9b88cf934a16cfc9f6714389a9de6897f3fb7ddb5e1a3f953
+    changed_lines:
+      - "37: ../../../../../NAMs/specs/ndhcc/ndhcc_core -> ../ndhcc/ndhcc_core"
+      - "38: ../../../../../NAMs/specs/ndhcc/ndhcc_isa -> ../ndhcc/ndhcc_isa"
+      - "39: ../../../../../NAMs/specs/ndhcc/ndhcc_cou -> ../ndhcc/ndhcc_cou"
+      - "40: ../../../../../NAMs/specs/ndhcc/credibility -> ../ndhcc/credibility"
+      - "41: ndhcc_qc_v2.draft -> ndhcc_qc_v2"
+  - file: tests/specs/fixtures/v2/qc_v2_example.yaml
+    sha256: ef2ca32d0c578ce0102a221526269557c19adaf527b6538a2d1c8a63886bdcb9
+  - file: tests/specs/fixtures/v2/cou_v2_example.yaml
+    sha256: 1c7baaf3073038f71a3c11ebac5448993f859fbc331d63fb9bfa11448903e989
+  - file: tests/specs/fixtures/v2/qc_applicability_full.json
+    sha256: 177ce64775ab943cd3e147ee1e326659410553988f379a4f126ee3a20c0cdb91
+  - file: tests/specs/fixtures/v2/cou_mapping_full.json
+    sha256: 6f2cf80985cf02fce644d89d9c20395e9e462777a0906da9e096c066a8b581c6
+  - file: tests/specs/fixtures/v2/refusals/R-F1-05a_score0_confidence_high.json
+    sha256: 8d5d9b23622262bb8eb9312bb2be310cafd6cb5bdc29a4e57ccead99b2b6de94
+  - file: tests/specs/fixtures/v2/refusals/R-F1-05b_kind_regulator_score2.json
+    sha256: f16a8b31c0f590da7482a2b49e94a1a5af3708dfc2c7b19d527f6a30aa852cf7
+  - file: tests/specs/fixtures/v2/refusals/R-F1-05c_score_mismatch.json
+    sha256: 3e83a04e18b7b61f7d020dc42d0ca7e0972131dac1e4d0bd11d880409ceb929c
+  - file: tests/specs/fixtures/v2/refusals/R-F1-05d_generic_only_confidence_high.json
+    sha256: a9397711c0ce9d27c729351ced7231124cf82adcdffdf47d87c4be196c9de0cc
+  - file: tests/specs/fixtures/v2/refusals/R-F1-08_dangling_reference.json
+    sha256: 006cb100f2abe26cddd6d1f2b319904edcbbc899cf9045335274fb4cb17dde39

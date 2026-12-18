@@ -1,0 +1,11 @@
+{
+ "Component": "AssayFileSingleCellRNASeq",
+ "landscapeId": "BWH-Musculoskeletal-003-scrna-a",
+ "datasetGroup": "BWH-Musculoskeletal-003-scrna",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+ "assay": "single-cell RNA-seq",
+ "dataType": "gene expression",
+ "fileFormat": "fastq",
+ "processingLevel": "Level1",
+ "species": "Homo sapiens"
+}

@@ -1,0 +1,179 @@
+{
+  "by_node_type": {
+    "Assay": 118,
+    "CoUFramework": 11,
+    "CoUMapping": 134,
+    "CoUTraceabilityAssessment": 134,
+    "CollisionFinding": 10,
+    "ContextOfUse": 118,
+    "Dataset": 118,
+    "Finding": 1,
+    "GoverningAuthority": 134,
+    "Investigation": 7,
+    "LandscapeSourceFile": 9,
+    "LandscapeSurveyRecord": 134,
+    "NAM": 34,
+    "Person": 26,
+    "QCApplicability": 134,
+    "QCFramework": 14,
+    "QCResultShape": 8,
+    "Refusal": 1,
+    "SourceVariantFinding": 16,
+    "Study": 34,
+    "TechnologyDevelopmentCenter": 7
+  },
+  "by_tdc": {
+    "(unattributed)": {
+      "CoUFramework": 11,
+      "CoUMapping": 134,
+      "CoUTraceabilityAssessment": 134,
+      "Finding": 1,
+      "GoverningAuthority": 134,
+      "LandscapeSourceFile": 9,
+      "LandscapeSurveyRecord": 134,
+      "Person": 26,
+      "QCApplicability": 134,
+      "QCFramework": 14,
+      "QCResultShape": 8,
+      "Refusal": 1
+    },
+    "BWH-Musculoskeletal": {
+      "Assay": 21,
+      "CollisionFinding": 1,
+      "ContextOfUse": 21,
+      "Dataset": 21,
+      "Investigation": 1,
+      "NAM": 9,
+      "Study": 9,
+      "TechnologyDevelopmentCenter": 1
+    },
+    "CCHMC-GIDiseases": {
+      "Assay": 14,
+      "ContextOfUse": 14,
+      "Dataset": 14,
+      "Investigation": 1,
+      "NAM": 3,
+      "Study": 3,
+      "TechnologyDevelopmentCenter": 1
+    },
+    "JHU-OrganoidIntelligence": {
+      "Assay": 8,
+      "ContextOfUse": 8,
+      "Dataset": 8,
+      "Investigation": 1,
+      "NAM": 8,
+      "Study": 8,
+      "TechnologyDevelopmentCenter": 1
+    },
+    "MIT-WomensHealth": {
+      "Assay": 33,
+      "CollisionFinding": 8,
+      "ContextOfUse": 33,
+      "Dataset": 33,
+      "Investigation": 1,
+      "NAM": 1,
+      "SourceVariantFinding": 3,
+      "Study": 1,
+      "TechnologyDevelopmentCenter": 1
+    },
+    "NCATS-FibrosisPathologies": {
+      "Assay": 13,
+      "ContextOfUse": 13,
+      "Dataset": 13,
+      "Investigation": 1,
+      "NAM": 9,
+      "Study": 9,
+      "TechnologyDevelopmentCenter": 1
+    },
+    "Stanford-CardiacOrganoids": {
+      "Assay": 13,
+      "CollisionFinding": 1,
+      "ContextOfUse": 13,
+      "Dataset": 13,
+      "Investigation": 1,
+      "NAM": 3,
+      "SourceVariantFinding": 13,
+      "Study": 3,
+      "TechnologyDevelopmentCenter": 1
+    },
+    "TAMU-ChemicalToxicology": {
+      "Assay": 16,
+      "ContextOfUse": 16,
+      "Dataset": 16,
+      "Investigation": 1,
+      "NAM": 1,
+      "Study": 1,
+      "TechnologyDevelopmentCenter": 1
+    }
+  },
+  "canonical_tdcs": {
+    "BWH-Musculoskeletal": {
+      "Assay": 21,
+      "Dataset": 21,
+      "Study": 9
+    },
+    "JHU-OrganoidIntelligence": {
+      "Assay": 8,
+      "Dataset": 8,
+      "Study": 8
+    }
+  },
+  "denominators": {
+    "attributed": 462,
+    "isa_ids": "distinct string values of the two ISA drafts that are NAMHub ndhcc identifiers",
+    "lineage_pointers": "entries of the ISA source crosswalk",
+    "lineage_records": "records of the JHU and BWH lineage files",
+    "proposals": "every proposal in every batch of the source file",
+    "tdc_attribution": "by the key's landscape_prefix, else the landscape_id without its numeric suffix; node types whose key has neither are counted under (unattributed)",
+    "unattributed": 740
+  },
+  "isa_ids": {
+    "by_file": {
+      "bwh": {
+        "distinct_ids": 83,
+        "resolved": 83,
+        "unresolved": []
+      },
+      "jhu": {
+        "distinct_ids": 42,
+        "resolved": 42,
+        "unresolved": []
+      }
+    },
+    "distinct_total": 125,
+    "resolved_total": 125,
+    "unresolved_total": 0
+  },
+  "lineage": {
+    "crosswalk_failures": [],
+    "crosswalk_pointers": 29,
+    "crosswalk_pointers_resolved": 29,
+    "crosswalk_targets_in_isa_draft": 29,
+    "records_by_file": {
+      "bwh": {
+        "equal_to_source": 218,
+        "failures": [],
+        "pointer_unresolved": 0,
+        "pointers": 218,
+        "records": 218
+      },
+      "jhu": {
+        "equal_to_source": 97,
+        "failures": [],
+        "pointer_unresolved": 0,
+        "pointers": 97,
+        "records": 97
+      }
+    },
+    "records_equal_to_source": 315,
+    "records_total": 315
+  },
+  "schema": "namhub-v2-identity-audit/1",
+  "source": {
+    "bytes": 3957229,
+    "path": "records/ndhcc/landscape/proposals.json",
+    "sha256": "398f897067a9040359a1600cfc2faa3785c6a11c2c6fe3d9cff76ae31331932e"
+  },
+  "total_proposals": 1202,
+  "unit": "nams-u-namhub-v2-inventory"
+}

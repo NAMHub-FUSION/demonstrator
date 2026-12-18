@@ -1,0 +1,2563 @@
+{
+ "format": "namhub-v2-continuity/1",
+ "records": [
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/2b2464b4f8"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/2b2464b4f8"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/30d91e08a1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/30d91e08a1"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/4d113205e2"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/4d113205e2"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/780265c97a"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/780265c97a"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/8617bef0a3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/8617bef0a3"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/8b52a97783"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/8b52a97783"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/d39fb33020"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/d39fb33020"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/d3a135c52a"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/d3a135c52a"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/e0b5f2cc74"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/BWH-Musculoskeletal/e0b5f2cc74"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/CCHMC-GIDiseases/3fbd64870e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/CCHMC-GIDiseases/3fbd64870e"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/CCHMC-GIDiseases/721e0c4292"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/CCHMC-GIDiseases/721e0c4292"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/CCHMC-GIDiseases/8ce0c30433"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/CCHMC-GIDiseases/8ce0c30433"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/30106b0f3e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/30106b0f3e"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/32367dceb0"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/32367dceb0"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/57b310592d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/57b310592d"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/5d1dc6c167"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/5d1dc6c167"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/a7f1e5bf61"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/a7f1e5bf61"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/b7a8ba055f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/b7a8ba055f"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/b95f769d56"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/b95f769d56"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/d335dadc01"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/d335dadc01"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/MIT-WomensHealth/1ee57e0d0d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/MIT-WomensHealth/1ee57e0d0d"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0c90bbdd05"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0c90bbdd05"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0d98b74740"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/0d98b74740"
+  },
+  {
+   "class": "Study",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/57d07400a0"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/51765386f4"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/57d07400a0"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/57d07400a0"
+  },
+  {
+   "class": "Study",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/bdf872c04b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/6f9d19f047"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/8fdb72fadf"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/8fdb72fadf"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/9b40007ca6"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/9b40007ca6"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/ad732d0025"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/ad732d0025"
+  },
+  {
+   "class": "Study",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/ad732d0025"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/NCATS-FibrosisPathologies/da42298613"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/Stanford-CardiacOrganoids/0fba41f97f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/Stanford-CardiacOrganoids/0fba41f97f"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/Stanford-CardiacOrganoids/1e3201dc62"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/Stanford-CardiacOrganoids/1e3201dc62"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/Stanford-CardiacOrganoids/d49387daaa"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/Stanford-CardiacOrganoids/d49387daaa"
+  },
+  {
+   "class": "Study",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/2b2464b4f8"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/2b2464b4f8"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/4d113205e2"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/4d113205e2"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/780265c97a"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/780265c97a"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8617bef0a3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8617bef0a3"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8b52a97783"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8b52a97783"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d39fb33020"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d39fb33020"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d3a135c52a"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d3a135c52a"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/e0b5f2cc74"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/e0b5f2cc74"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/3fbd64870e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/3fbd64870e"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/721e0c4292"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/721e0c4292"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/30106b0f3e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/30106b0f3e"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/32367dceb0"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/32367dceb0"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/57b310592d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/57b310592d"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/5d1dc6c167"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/5d1dc6c167"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/a7f1e5bf61"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/a7f1e5bf61"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b7a8ba055f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b7a8ba055f"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b95f769d56"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b95f769d56"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/d335dadc01"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/d335dadc01"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/MIT-WomensHealth/1ee57e0d0d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/MIT-WomensHealth/1ee57e0d0d"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0c90bbdd05"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0c90bbdd05"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0d98b74740"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0d98b74740"
+  },
+  {
+   "class": "NAM",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/57d07400a0"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/51765386f4"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/57d07400a0"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/57d07400a0"
+  },
+  {
+   "class": "NAM",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/bdf872c04b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/6f9d19f047"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/8fdb72fadf"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/8fdb72fadf"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/9b40007ca6"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/9b40007ca6"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ad732d0025"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ad732d0025"
+  },
+  {
+   "class": "NAM",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ad732d0025"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/da42298613"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/0fba41f97f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/0fba41f97f"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/1e3201dc62"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/1e3201dc62"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/d49387daaa"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/d49387daaa"
+  },
+  {
+   "class": "NAM",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/nam/TAMU-ChemicalToxicology/564c01b9ca"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/nam/TAMU-ChemicalToxicology/564c01b9ca"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-001/d88f0681e1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-001/ba3a19572b"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-002-fluor/803ca1243d",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-002-histo/58dab0355c"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-002/cb680b6684"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-003-rnaseq/41741f2a92",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-003-scrna-h5ad/918e884222",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-003-scrna/03957e9e07"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-003/348ebc537f"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-004-if/7ad4e28b10",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-004-shg/335aa1a691"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-004/5ce0a1094e"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-005/7ed6169f41"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-005/92cb86193b"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-006/8919568ff5"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-006/c3a1f5a7b0"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007-articular-cartilage-organoids-viab/4207d5a3f7",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007-ivd-nams-viab/161e779890",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007-muscle-organoids-viab/3881f8fbd2",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007-tendon-ligament-models-viab/68b44e7937"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007/35f9d5952a"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-008-cell-packing-atlas-insilico/7c0457b406",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-008-tissue-dynamics-models-insilico/1f979e5953",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico/9c01498024"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-008/4330c1dac8"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-009-articular-cartilage-organoids-rnaseq/5a1d05a254",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-009-muscle-organoids-rnaseq/4b89f29c67",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-009-tendon-ligament-models-rnaseq/6157af6659"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-009/6dc16fbb2f"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-010-articular-cartilage-organoids-ms/0f2e8b7f9d",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-010-muscle-organoids-ms/6b9d1f95dc",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-010-tendon-ligament-models-ms/931f1dbed4"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-010/7cd28f57f9"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-011-ome-tiff/5696f56ba2",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-011/6708765d9a"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-011/2266d72da0"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-012/3349bd76fa"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-012/712736aaed"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-013-h5ad/fcf6df2f66",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-013/ccfe53fa4d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-013/0b100c4a13"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-014-histo/40ec125f5b",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-014-live/c2b088b998"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-014/fbf3be299f"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-015/f649148750"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-015/f99f179b66"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-016/1e6a21de4d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-016/7700ce6977"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017/387dab67c7"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017/4a2abed37c"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017/5d32a781be"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017/609aafb421"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017/a3d1fdb277"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001-snatac/e80bc8b070",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001-snrna-h5ad/fb4a185dff",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001-snrna/beace96e5d",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001-wes/6185382097"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001/c464776426"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-002-snatac/6386da7d25",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-002-snrna-h5ad/cd14dd3da7",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-002-snrna/b07f3872ba"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-002/4f18d06e0f"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-003-elisa/ca8d124887",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-003-flow-fcs/bb843773cf",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-003-flow/8efaaae7ea"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-003/1f8b0b9dab"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004-snatac/3c233bcf2e",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004-snrna-h5ad/a69a2516da",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004-snrna/09e391649c",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004-wes/33a5af46c1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004/07c51f09cc"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-005-snatac/cce4b8f7ee",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-005-snrna-h5ad/73d981897f",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-005-snrna/4ae0de6057"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-005/c013c35da7"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-006/889ca645cf"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-006/55a5499c3f"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007-snatac/cca00b72c4",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007-snrna-h5ad/835caf0eaa",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007-snrna/36b2f71e26",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007-wes/c96e77fc55"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007/c211cb2d9e"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008-histo/446ddb0cde",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008-snatac/00ba144d69",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008-snrna-h5ad/61cd7a9ff4",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008-snrna/fe56a62dee"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008/6a6a88cbc1"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-009/2f7c598272"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-009/adb2f33958"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-010-ibd-pmx-qsp-model-insilico/b9dc33d11d",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-010-masld-pmx-qsp-model-insilico/8e50036805"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-010/981cdb2e35"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-011/a67e1bcda4"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-011/52ef1bbbdc"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-012-h5ad/bc8e8860bc",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-012/56ed5fc02b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-012/00c925c0f2"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-013-flow/d41c4db13e",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-013-viab-csv/0b109d38cc",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-013-viab/182acd9cf7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-013/966d895e49"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-masld-hlo-mac-lines-flow/4c3236d9b1",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab-csv/a8c23491ab",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab/32111d4387",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-flow/9e85109508",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab-csv/00caac8b99",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab/09b28828d7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014/f604a0bf1d"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-001/bfbaa3f6e0"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-001/bfbaa3f6e0"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-002/3bfaf5d648"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-002/3bfaf5d648"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-008/2d17335132"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-008/2d17335132"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-009/0d0677793d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-009/0d0677793d"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-010/274994886c"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-010/274994886c"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-011/61d6cc9be1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-011/61d6cc9be1"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-012/b91ac73d9e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-012/b91ac73d9e"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-013/3eb8970486"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-013/3eb8970486"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-001-rnaseq/c8cc6b610c",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-001-spatial-h5ad/639f766ea4",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-001-spatial/63b511b83f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-001/6046c7bc72"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-002/0803f70356"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-002/18a4be61b8"
+  },
+  {
+   "class": "Assay",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-003/4040d3d861"
+  },
+  {
+   "class": "Assay",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-003/586284b313"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-004/a6524c6485"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-004/4676df54a3"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-005/d4d55e7ef4"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-005/3c08b39175"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-005/d4d55e7ef4"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-005/dbcb401f33"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-006/cc53b77c75"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-006/3adf566c8e"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-006/cc53b77c75"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-006/59444730ec"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-007/1401b42b92"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-007/ca2d2c2ced"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-007/1401b42b92"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-007/f6413c93e1"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-008/83ab793ef2"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-008/599eb63906"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-008/83ab793ef2"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-008/6afc369864"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-009/3e4efeb717"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-009/16c31debf9"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-009/3e4efeb717"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-009/af152668f5"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-010/d35ce713d7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-010/0a2b076edf"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-010/d35ce713d7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-010/76ada21f8c"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-011/5c849c0666"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-011/099e916a3e"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-011/5c849c0666"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-011/65bcec2b53"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-012/7daa0c6110"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-012/505fc96831"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-013/1f4b530d22"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-013/c39eee20d3"
+  },
+  {
+   "class": "Assay",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-014/11c3618ae9"
+  },
+  {
+   "class": "Assay",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-015/dcd0d7f526"
+  },
+  {
+   "class": "Assay",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-016/b7794ad6fd"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-017/f216145f0b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-017/c885537aa2"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-018/ed7ce48f0f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-018/2b6972c01d"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-019/6411799bfe"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-019/8674da6f28"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-020/4066b5bc78"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-020/3775ad68b9"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-021/2dc6f8af17"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-021/461f943ba9"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-022/f99d75a349"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-022/9bd90a5d5a"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-023-bf/2c6d6e463e",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-023-if/1c4a107114"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-023/1ae7980cf5"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-024-bf/87b4261708",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-024-if/862a0db3c2"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-024/f098afcb90"
+  },
+  {
+   "class": "Assay",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-025-bf/57939a39bd",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-025-if/256dfb7fca"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-025/6756f98af9"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-001/ace6208cdb",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-001/ace6208cdb"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-001/1ae5631864"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-002/9cdc099460",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-002/9cdc099460"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-002/d77bc1bf7c"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-003/1566b81be7",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-003/1566b81be7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-003/fe2cc02217"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-004/5d7a33ed5e",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-004/5d7a33ed5e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-004/c5345c506e"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-005/20cd087933",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-005/20cd087933"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-005/01d9e8e8a3"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-006/825e86b5c1",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-006/825e86b5c1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-006/121d6766f2"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-007/172282fa59",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-007/172282fa59"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-007/3c2480cb4b"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-008/b19435089a",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-008/b19435089a"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-008/8bab4305b0"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-009/e1052069da",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-009/e1052069da"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-009/4e092fe026"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-010/d3d5c4f6cb",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-010/d3d5c4f6cb"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-010/fe987c7ccd"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-011/0089174a35",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-011/0089174a35"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-011/91170953d0"
+  },
+  {
+   "class": "Assay",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-012/cd792b8b07",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-012/cd792b8b07"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-012/086be9be18"
+  },
+  {
+   "class": "Assay",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-013/3a068a8388"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-001/3a2d47f711"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-001/3a2d47f711"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-002/54044dc621"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-002/54044dc621"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-003/a76973cbd7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-003/a76973cbd7"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-004/98a440951c"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-004/98a440951c"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-005/16f8fac0fc"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-005/16f8fac0fc"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-006/487c1f102b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-006/487c1f102b"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-007/78658e1c72"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-007/78658e1c72"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-008/2c9bc79216"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-008/2c9bc79216"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-009/af5223625c"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-009/af5223625c"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-010/255be004b1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-010/255be004b1"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-011/26e739ee95"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-011/26e739ee95"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-012/3d3ebc8a01"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-012/3d3ebc8a01"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-012/f3935efb50"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/Stanford-CardiacOrganoids-012/f3935efb50"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-001/0729138719"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-001/0729138719"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-002/8486228a09"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-002/8486228a09"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-003/5b53242501"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-003/5b53242501"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-004/571f27f9e6"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-004/571f27f9e6"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-005/5d8864f40b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-005/5d8864f40b"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-006/0d7c565947"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-006/0d7c565947"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-007/453b423724"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-007/453b423724"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-008/30c921b83e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-008/30c921b83e"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-009/60caa4c358"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-009/60caa4c358"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-010/7739c4e388"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-010/7739c4e388"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-011/d4dedf454e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-011/d4dedf454e"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-012/96dd57dd78"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-012/96dd57dd78"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-013/6fcb195895"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-013/6fcb195895"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-014/a032e05733"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-014/a032e05733"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-015/0c1f5fb226"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-015/0c1f5fb226"
+  },
+  {
+   "class": "Assay",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-016/776a84262f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-016/776a84262f"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-001/d88f0681e1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-001/ba3a19572b"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-002-fluor/803ca1243d",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-002-histo/58dab0355c"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-002/cb680b6684"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-003-rnaseq/41741f2a92",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-003-scrna-h5ad/918e884222",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-003-scrna/03957e9e07"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-003/348ebc537f"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-004-if/7ad4e28b10",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-004-shg/335aa1a691"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-004/5ce0a1094e"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-005/7ed6169f41"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-005/92cb86193b"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-006/8919568ff5"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-006/c3a1f5a7b0"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007-articular-cartilage-organoids-viab/4207d5a3f7",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007-ivd-nams-viab/161e779890",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007-muscle-organoids-viab/3881f8fbd2",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-007-tendon-ligament-models-viab/68b44e7937"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-007/35f9d5952a"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-008-cell-packing-atlas-insilico/7c0457b406",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-008-tissue-dynamics-models-insilico/1f979e5953",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico/9c01498024"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-008/4330c1dac8"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-009-articular-cartilage-organoids-rnaseq/5a1d05a254",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-009-muscle-organoids-rnaseq/4b89f29c67",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-009-tendon-ligament-models-rnaseq/6157af6659"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-009/6dc16fbb2f"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-010-articular-cartilage-organoids-ms/0f2e8b7f9d",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-010-muscle-organoids-ms/6b9d1f95dc",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-010-tendon-ligament-models-ms/931f1dbed4"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-010/7cd28f57f9"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-011-ome-tiff/5696f56ba2",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-011/6708765d9a"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-011/2266d72da0"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-012/3349bd76fa"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-012/712736aaed"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-013-h5ad/fcf6df2f66",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-013/ccfe53fa4d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-013/0b100c4a13"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-014-histo/40ec125f5b",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-014-live/c2b088b998"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-014/fbf3be299f"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-015/f649148750"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-015/f99f179b66"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-016/1e6a21de4d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-016/7700ce6977"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-017/387dab67c7"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-017/4a2abed37c"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-017/5d32a781be"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-017/609aafb421"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-atac-homosapiens/33ef100a09",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-conf3d/f9a4b46404",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-rnaseq/dd26b4a512",
+    "https://data.namhub.org/ndhcc/assay/BWH-Musculoskeletal-017-scrna/ec996cbeb3"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/BWH-Musculoskeletal-017/a3d1fdb277"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001-snatac/e80bc8b070",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001-snrna-h5ad/fb4a185dff",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001-snrna/beace96e5d",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-001-wes/6185382097"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-001/c464776426"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-002-snatac/6386da7d25",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-002-snrna-h5ad/cd14dd3da7",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-002-snrna/b07f3872ba"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-002/4f18d06e0f"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-003-elisa/ca8d124887",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-003-flow-fcs/bb843773cf",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-003-flow/8efaaae7ea"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-003/1f8b0b9dab"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004-snatac/3c233bcf2e",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004-snrna-h5ad/a69a2516da",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004-snrna/09e391649c",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-004-wes/33a5af46c1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-004/07c51f09cc"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-005-snatac/cce4b8f7ee",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-005-snrna-h5ad/73d981897f",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-005-snrna/4ae0de6057"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-005/c013c35da7"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-006/889ca645cf"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-006/55a5499c3f"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007-snatac/cca00b72c4",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007-snrna-h5ad/835caf0eaa",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007-snrna/36b2f71e26",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-007-wes/c96e77fc55"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-007/c211cb2d9e"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008-histo/446ddb0cde",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008-snatac/00ba144d69",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008-snrna-h5ad/61cd7a9ff4",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-008-snrna/fe56a62dee"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-008/6a6a88cbc1"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-009/2f7c598272"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-009/adb2f33958"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-010-ibd-pmx-qsp-model-insilico/b9dc33d11d",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-010-masld-pmx-qsp-model-insilico/8e50036805"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-010/981cdb2e35"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-011/a67e1bcda4"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-011/52ef1bbbdc"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-012-h5ad/bc8e8860bc",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-012/56ed5fc02b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-012/00c925c0f2"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-013-flow/d41c4db13e",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-013-viab-csv/0b109d38cc",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-013-viab/182acd9cf7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-013/966d895e49"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-masld-hlo-mac-lines-flow/4c3236d9b1",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab-csv/a8c23491ab",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-masld-hlo-mac-lines-viab/32111d4387",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-flow/9e85109508",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab-csv/00caac8b99",
+    "https://data.namhub.org/ndhcc/assay/CCHMC-GIDiseases-014-pancreatitis-hpo-mac-lines-viab/09b28828d7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/CCHMC-GIDiseases-014/f604a0bf1d"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-001/bfbaa3f6e0"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-001/bfbaa3f6e0"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-002/3bfaf5d648"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-002/3bfaf5d648"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-008/2d17335132"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-008/2d17335132"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-009/0d0677793d"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-009/0d0677793d"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-010/274994886c"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-010/274994886c"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-011/61d6cc9be1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-011/61d6cc9be1"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-012/b91ac73d9e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-012/b91ac73d9e"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-013/3eb8970486"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-013/3eb8970486"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-001-rnaseq/c8cc6b610c",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-001-spatial-h5ad/639f766ea4",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-001-spatial/63b511b83f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-001/6046c7bc72"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-002/0803f70356"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-002/18a4be61b8"
+  },
+  {
+   "class": "Dataset",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-003/4040d3d861"
+  },
+  {
+   "class": "Dataset",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-003/586284b313"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-004/a6524c6485"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-004/4676df54a3"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-005/d4d55e7ef4"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-005/3c08b39175"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-005/d4d55e7ef4"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-005/dbcb401f33"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-006/cc53b77c75"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-006/3adf566c8e"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-006/cc53b77c75"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-006/59444730ec"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-007/1401b42b92"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-007/ca2d2c2ced"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-007/1401b42b92"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-007/f6413c93e1"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-008/83ab793ef2"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-008/599eb63906"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-008/83ab793ef2"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-008/6afc369864"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-009/3e4efeb717"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-009/16c31debf9"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-009/3e4efeb717"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-009/af152668f5"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-010/d35ce713d7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-010/0a2b076edf"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-010/d35ce713d7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-010/76ada21f8c"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-011/5c849c0666"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-011/099e916a3e"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-011/5c849c0666"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-011/65bcec2b53"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-012/7daa0c6110"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-012/505fc96831"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-013/1f4b530d22"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-013/c39eee20d3"
+  },
+  {
+   "class": "Dataset",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-014/11c3618ae9"
+  },
+  {
+   "class": "Dataset",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-015/dcd0d7f526"
+  },
+  {
+   "class": "Dataset",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-016/b7794ad6fd"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-017/f216145f0b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-017/c885537aa2"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-018/ed7ce48f0f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-018/2b6972c01d"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-019/6411799bfe"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-019/8674da6f28"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-020/4066b5bc78"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-020/3775ad68b9"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-021/2dc6f8af17"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-021/461f943ba9"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-022/f99d75a349"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-022/9bd90a5d5a"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-023-bf/2c6d6e463e",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-023-if/1c4a107114"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-023/1ae7980cf5"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-024-bf/87b4261708",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-024-if/862a0db3c2"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-024/f098afcb90"
+  },
+  {
+   "class": "Dataset",
+   "status": "superseded",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-025-bf/57939a39bd",
+    "https://data.namhub.org/ndhcc/assay/MIT-WomensHealth-025-if/256dfb7fca"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/MIT-WomensHealth-025/6756f98af9"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-001/ace6208cdb",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-001/ace6208cdb"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-001/1ae5631864"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-002/9cdc099460",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-002/9cdc099460"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-002/d77bc1bf7c"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-003/1566b81be7",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-003/1566b81be7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-003/fe2cc02217"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-004/5d7a33ed5e",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-004/5d7a33ed5e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-004/c5345c506e"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-005/20cd087933",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-005/20cd087933"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-005/01d9e8e8a3"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-006/825e86b5c1",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-006/825e86b5c1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-006/121d6766f2"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-007/172282fa59",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-007/172282fa59"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-007/3c2480cb4b"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-008/b19435089a",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-008/b19435089a"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-008/8bab4305b0"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-009/e1052069da",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-009/e1052069da"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-009/4e092fe026"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-010/d3d5c4f6cb",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-010/d3d5c4f6cb"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-010/fe987c7ccd"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-011/0089174a35",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-011/0089174a35"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-011/91170953d0"
+  },
+  {
+   "class": "Dataset",
+   "status": "rekeyed",
+   "successors": [
+    "https://data.namhub.org/ndhcc/assay/NCATS-FibrosisPathologies-012/cd792b8b07",
+    "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-012/cd792b8b07"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-012/086be9be18"
+  },
+  {
+   "class": "Dataset",
+   "status": "no_successor",
+   "successors": [],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/NCATS-FibrosisPathologies-013/3a068a8388"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-001/3a2d47f711"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-001/3a2d47f711"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-002/54044dc621"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-002/54044dc621"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-003/a76973cbd7"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-003/a76973cbd7"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-004/98a440951c"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-004/98a440951c"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-005/16f8fac0fc"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-005/16f8fac0fc"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-006/487c1f102b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-006/487c1f102b"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-007/78658e1c72"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-007/78658e1c72"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-008/2c9bc79216"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-008/2c9bc79216"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-009/af5223625c"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-009/af5223625c"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-010/255be004b1"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-010/255be004b1"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-011/26e739ee95"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-011/26e739ee95"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-012/3d3ebc8a01"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-012/3d3ebc8a01"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-012/f3935efb50"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/Stanford-CardiacOrganoids-012/f3935efb50"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-001/0729138719"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-001/0729138719"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-002/8486228a09"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-002/8486228a09"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-003/5b53242501"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-003/5b53242501"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-004/571f27f9e6"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-004/571f27f9e6"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-005/5d8864f40b"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-005/5d8864f40b"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-006/0d7c565947"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-006/0d7c565947"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-007/453b423724"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-007/453b423724"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-008/30c921b83e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-008/30c921b83e"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-009/60caa4c358"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-009/60caa4c358"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-010/7739c4e388"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-010/7739c4e388"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-011/d4dedf454e"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-011/d4dedf454e"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-012/96dd57dd78"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-012/96dd57dd78"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-013/6fcb195895"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-013/6fcb195895"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-014/a032e05733"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-014/a032e05733"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-015/0c1f5fb226"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-015/0c1f5fb226"
+  },
+  {
+   "class": "Dataset",
+   "status": "continued",
+   "successors": [
+    "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-016/776a84262f"
+   ],
+   "v1_iri": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-016/776a84262f"
+  }
+ ]
+}

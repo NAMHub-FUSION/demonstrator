@@ -1,0 +1,11 @@
+{
+ "Component": "AssayFileImmunoMicroscopy",
+ "landscapeId": "BWH-Musculoskeletal-004-if-a",
+ "datasetGroup": "BWH-Musculoskeletal-004-if",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+ "assay": "immunofluorescence",
+ "dataType": "image",
+ "fileFormat": "ome-tiff",
+ "processingLevel": "Level1",
+ "species": "Homo sapiens"
+}

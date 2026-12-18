@@ -1,0 +1,184 @@
+{
+ "template": "NAMhub-AssayFileSingleNucleusRNASeq-0.2.0",
+ "written": true,
+ "landscape_id": "CCHMC-GIDiseases-001-snrna-a",
+ "source_file": "cchmc_landscape_v3.csv",
+ "row_number": 29,
+ "assay_family": "AssayFileSingleNucleusRNASeq",
+ "selection": "the first current row, by LandscapeId, of the template's family",
+ "skipped_rows": [],
+ "fields": [
+  {
+   "field": "Component",
+   "value": "AssayFileSingleNucleusRNASeq",
+   "origin": {
+    "kind": "template constant"
+   }
+  },
+  {
+   "field": "landscapeId",
+   "value": "CCHMC-GIDiseases-001-snrna-a",
+   "origin": {
+    "kind": "landscape column",
+    "column": "LandscapeId",
+    "steps": [
+     {
+      "declared": "CCHMC-GIDiseases-001-snrna-a",
+      "rule": "verbatim",
+      "label": "CCHMC-GIDiseases-001-snrna-a"
+     }
+    ]
+   }
+  },
+  {
+   "field": "datasetGroup",
+   "value": "CCHMC-GIDiseases-001-snrna",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetGroup",
+    "steps": [
+     {
+      "declared": "CCHMC-GIDiseases-001-snrna",
+      "rule": "verbatim",
+      "label": "CCHMC-GIDiseases-001-snrna"
+     }
+    ]
+   }
+  },
+  {
+   "field": "namStudy",
+   "value": "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/3fbd64870e",
+   "origin": {
+    "kind": "unit 4b release",
+    "path": "dataset, assay, study, NAMStudy"
+   }
+  },
+  {
+   "field": "assay",
+   "value": "single-nucleus RNA-seq",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetAssay",
+    "steps": [
+     {
+      "declared": "single-nucleus RNA-seq",
+      "rule": "exact",
+      "label": "single-nucleus RNA-seq",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "dataType",
+   "value": "gene expression",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetCategory",
+    "steps": [
+     {
+      "declared": "gene expression",
+      "rule": "exact",
+      "label": "gene expression",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "fileFormat",
+   "value": "h5",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetFileFormat",
+    "steps": [
+     {
+      "declared": "h5",
+      "rule": "exact",
+      "label": "h5",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "processingLevel",
+   "value": "Level1",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetProcessingLevel",
+    "steps": [
+     {
+      "declared": "Level 1",
+      "rule": "letters and digits, case ignored",
+      "label": "Level1",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "species",
+   "value": "Homo sapiens",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetSpecies",
+    "steps": [
+     {
+      "declared": "Homo sapiens",
+      "rule": "exact",
+      "label": "Homo sapiens",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "comments",
+   "value": "This currently has all 36 patient samples snRNA-seq (72 fastq, 36 bam, 1 tsv, 36 h5) and snATACseq (72 fastq, 36 bam, 36 bam, 36 h5), Whole exome DNA sequencing (36 CRAM, 36 VCF)",
+   "origin": {
+    "kind": "landscape column",
+    "column": "Comments",
+    "steps": [
+     {
+      "declared": "This currently has all 36 patient samples snRNA-seq (72 fastq, 36 bam, 1 tsv, 36 h5) and snATACseq (72 fastq, 36 bam, 36 bam, 36 h5), Whole exome DNA sequencing (36 CRAM, 36 VCF)",
+      "rule": "verbatim",
+      "label": "This currently has all 36 patient samples snRNA-seq (72 fastq, 36 bam, 1 tsv, 36 h5) and snATACseq (72 fastq, 36 bam, 36 bam, 36 h5), Whole exome DNA sequencing (36 CRAM, 36 VCF)"
+     }
+    ]
+   }
+  }
+ ],
+ "information_gaps": [
+  {
+   "field": "derivedFrom",
+   "reason": "blank in the landscape row"
+  }
+ ],
+ "fields_not_declared_in_landscape": [
+  "resourceType",
+  "derivedFrom",
+  "dataSubtype",
+  "modelSystemName",
+  "specimenID",
+  "parentSpecimenID",
+  "platform",
+  "libraryPrepMethod",
+  "runType",
+  "nucleicAcidSource",
+  "singleCellIsolationMethod",
+  "dissociationMethod",
+  "readLength",
+  "libraryStrand",
+  "alignmentReference",
+  "compoundDose",
+  "cellType",
+  "genePerturbationTechnology",
+  "genePerturbationType",
+  "genePerturbed",
+  "specimenPreparationMethod",
+  "libraryPrep",
+  "compoundName",
+  "compoundDoseUnit"
+ ]
+}

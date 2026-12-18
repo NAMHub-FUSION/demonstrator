@@ -1,0 +1,933 @@
+{
+ "format": "namhub-v2-gap-analysis/1/unsupported-concepts",
+ "landscape_columns": [
+  {
+   "column": "ApplicableStandards",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubAssay",
+   "model_slot": "applicable_standards",
+   "records_carrying": 0,
+   "records_of_class": 196,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "ControlledValue",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "Comments",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubAssay",
+   "model_slot": "comments",
+   "records_carrying": 0,
+   "records_of_class": 196,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "ContextOfUse",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubAssay",
+   "model_slot": "context_of_use",
+   "records_carrying": 0,
+   "records_of_class": 196,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "ContextOfUse",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "DataContributionLead",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubAssay",
+   "model_slot": "contribution_leads",
+   "records_carrying": 0,
+   "records_of_class": 196,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "Person",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "DatasetAssay",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubAssay",
+   "model_slot": "technology_type",
+   "records_carrying": 196,
+   "records_of_class": 196,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "ControlledValue",
+   "status": "carried_unresolved",
+   "what_closes_it": "Resolve the carried label to a term (see UNRESOLVED_MAPPINGS.json)."
+  },
+  {
+   "column": "DatasetCategory",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "dataset_category",
+   "records_carrying": 0,
+   "records_of_class": 278,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "ControlledValue",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "DatasetDescription",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "description",
+   "records_carrying": 0,
+   "records_of_class": 278,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "DatasetFileFormat",
+   "files": [
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "file_formats",
+   "records_carrying": 0,
+   "records_of_class": 278,
+   "rows": 244,
+   "slot_in_model": true,
+   "slot_range": "ControlledValue",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "DatasetFileFormats",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "file_formats",
+   "records_carrying": 0,
+   "records_of_class": 278,
+   "rows": 52,
+   "slot_in_model": true,
+   "slot_range": "ControlledValue",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "DatasetGroup",
+   "files": [
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubAssay",
+   "model_slot": "dataset_group",
+   "records_carrying": 147,
+   "records_of_class": 196,
+   "rows": 244,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "DatasetName",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "title",
+   "records_carrying": 278,
+   "records_of_class": 278,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "DatasetProcessingLevel",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "processing_level",
+   "records_carrying": 262,
+   "records_of_class": 278,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "ProcessingLevelEnum",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "DatasetSpecies",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubAssay",
+   "model_slot": "species",
+   "records_carrying": 196,
+   "records_of_class": 196,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "ControlledValue",
+   "status": "carried_unresolved",
+   "what_closes_it": "Resolve the carried label to a term (see UNRESOLVED_MAPPINGS.json)."
+  },
+  {
+   "column": "DerivedFrom",
+   "files": [
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "derived_from_assay",
+   "records_carrying": 16,
+   "records_of_class": 278,
+   "rows": 244,
+   "slot_in_model": true,
+   "slot_range": "NAMHubAssay",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "ExpectedNumberOfFiles",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "expected_number_of_files",
+   "records_carrying": 0,
+   "records_of_class": 278,
+   "rows": 52,
+   "slot_in_model": true,
+   "slot_range": "CountAssertion",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "ExpectedNumberOfSamples",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "expected_number_of_samples",
+   "records_carrying": 0,
+   "records_of_class": 278,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "CountAssertion",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  },
+  {
+   "column": "FileRatio",
+   "files": [
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "file_ratio",
+   "records_carrying": 166,
+   "records_of_class": 278,
+   "rows": 244,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "FileRatioUnit",
+   "files": [
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "file_ratio_unit",
+   "records_carrying": 166,
+   "records_of_class": 278,
+   "rows": 244,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "LandscapeId",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "landscape_id",
+   "records_carrying": 278,
+   "records_of_class": 278,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "StudyAim",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMStudy",
+   "model_slot": "study_aim_original",
+   "records_carrying": 36,
+   "records_of_class": 36,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "StudyName",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMStudy",
+   "model_slot": "study_name_original",
+   "records_carrying": 36,
+   "records_of_class": 36,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "string",
+   "status": "carried",
+   "what_closes_it": ""
+  },
+  {
+   "column": "UploadByDate",
+   "files": [
+    "108558000_push_data3538764692067970742.csv",
+    "115748145_push_data2412730577936776254.csv",
+    "119950116_push_data1280733897573700794.csv",
+    "120205530_push_data6799449111995216587.csv",
+    "96488546_push_data12752989248743415391.csv",
+    "97091843_push_data11648957121327967817.csv",
+    "cchmc_landscape_v3.csv"
+   ],
+   "model_class": "NAMHubDataset",
+   "model_slot": "upload_by_date",
+   "records_carrying": 0,
+   "records_of_class": 278,
+   "rows": 281,
+   "slot_in_model": true,
+   "slot_range": "DateAssertion",
+   "status": "slot_not_populated",
+   "what_closes_it": "Fill the model's existing slot from this column when the records are produced."
+  }
+ ],
+ "mapping_gap_kinds": [
+  {
+   "kind": "a_isa_without_namo",
+   "members": [
+    "Investigation",
+    "Assay technology and measurement",
+    "Dataset (assay-produced)"
+   ],
+   "rows": null,
+   "size": 3,
+   "size_in_view_counts": 3,
+   "what_closes_it": "Keep these as ISA classes with no NAMO counterpart, or map them when NAMO gains a counterpart."
+  },
+  {
+   "kind": "b_namhub_without_namo",
+   "members": [
+    "in chemico",
+    "composite NAM"
+   ],
+   "rows": null,
+   "size": 2,
+   "size_in_view_counts": 2,
+   "what_closes_it": "Keep them as NAMHub's own kinds (in chemico, composite NAM), or propose them to NAMO."
+  },
+  {
+   "kind": "c_namo_study_dataset_vs_isa",
+   "members": [
+    "NAMO Study is related, not equivalent, to ISA Study and NAMStudy",
+    "NAMO Dataset is an aggregate, not NAMHubDataset"
+   ],
+   "rows": null,
+   "size": 2,
+   "size_in_view_counts": 2,
+   "what_closes_it": "Record the relation as related, not equivalent, so no record is merged across the two."
+  },
+  {
+   "kind": "d_biolink_standins",
+   "members": [
+    "Cell",
+    "EnvironmentalExposure",
+    "GrossAnatomicalStructure",
+    "LifeStage",
+    "OrganismTaxon",
+    "PhenotypicFeature"
+   ],
+   "rows": null,
+   "size": 6,
+   "size_in_view_counts": 6,
+   "what_closes_it": "Bind each stand-in to its ontology (NCBITaxon, UBERON, CL, HP and the like) once the role-distinct descriptors are in the model."
+  },
+  {
+   "kind": "e_unused_obi_enums",
+   "members": [
+    "StudyDesignEnum",
+    "InvestigativeProtocolEnum",
+    "SampleProcessingEnum"
+   ],
+   "rows": null,
+   "size": 3,
+   "size_in_view_counts": 3,
+   "what_closes_it": "Bind them when a model field uses them; until then they are available, not bound."
+  },
+  {
+   "kind": "f_namo_unversioned",
+   "members": [
+    "pinned by commit ec7a5fe and the corrected build's sha256"
+   ],
+   "rows": null,
+   "size": 1,
+   "size_in_view_counts": 1,
+   "what_closes_it": "Pin a NAMO release version once NAMO publishes one; until then the source revision and build digest pin it."
+  },
+  {
+   "kind": "g_closure_roots_unenforced",
+   "members": [
+    "recorded on the layer, not checked until the decision 724 ontologies are in the KG"
+   ],
+   "rows": null,
+   "size": 1,
+   "size_in_view_counts": 1,
+   "what_closes_it": "Check every value against its closure root once the ontologies are loaded in the knowledge graph."
+  },
+  {
+   "kind": "h_abstract_branch_only",
+   "members": [
+    "BWH-Musculoskeletal-008-cell-packing-atlas-insilico-a",
+    "BWH-Musculoskeletal-008-cell-packing-atlas-insilico-b",
+    "BWH-Musculoskeletal-008-tissue-dynamics-models-insilico-a",
+    "BWH-Musculoskeletal-008-tissue-dynamics-models-insilico-b",
+    "BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico-a",
+    "BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico-b",
+    "BWH-Musculoskeletal-012-a",
+    "BWH-Musculoskeletal-016-a",
+    "BWH-Musculoskeletal-open-source-software-insilico-a",
+    "BWH-Musculoskeletal-open-source-software-insilico-b",
+    "BWH-Musculoskeletal-open-source-software-insilico-c",
+    "CCHMC-GIDiseases-009-a",
+    "CCHMC-GIDiseases-009-b",
+    "CCHMC-GIDiseases-012-a",
+    "CCHMC-GIDiseases-012-b",
+    "CCHMC-GIDiseases-012-h5ad-a",
+    "CCHMC-GIDiseases-combinatorial-prs-insilico-a",
+    "CCHMC-GIDiseases-data-processing-pipelines-insilico-a",
+    "CCHMC-GIDiseases-data-processing-pipelines-insilico-b",
+    "CCHMC-GIDiseases-masld-digital-pathology-pipeline-insilico-a",
+    "Stanford-CardiacOrganoids-012"
+   ],
+   "rows": null,
+   "size": 21,
+   "size_in_view_counts": 21,
+   "what_closes_it": "The TDC states which specific model type applies (model_type_not_stated obligations)."
+  },
+  {
+   "kind": "i_no_namo_cue",
+   "members": [
+    {
+     "assay": "ATAC-seq",
+     "rows": 2,
+     "tdc": "BWH-Musculoskeletal"
+    },
+    {
+     "assay": "RNA-seq",
+     "rows": 2,
+     "tdc": "BWH-Musculoskeletal"
+    },
+    {
+     "assay": "single-cell RNA-seq",
+     "rows": 3,
+     "tdc": "BWH-Musculoskeletal"
+    },
+    {
+     "assay": "ELISA",
+     "rows": 2,
+     "tdc": "CCHMC-GIDiseases"
+    },
+    {
+     "assay": "cell viability assay",
+     "rows": 6,
+     "tdc": "CCHMC-GIDiseases"
+    },
+    {
+     "assay": "clinical data",
+     "rows": 4,
+     "tdc": "CCHMC-GIDiseases"
+    },
+    {
+     "assay": "flow cytometry",
+     "rows": 5,
+     "tdc": "CCHMC-GIDiseases"
+    },
+    {
+     "assay": "histology",
+     "rows": 3,
+     "tdc": "CCHMC-GIDiseases"
+    },
+    {
+     "assay": "single-nucleus ATAC-seq",
+     "rows": 9,
+     "tdc": "CCHMC-GIDiseases"
+    },
+    {
+     "assay": "single-nucleus RNA-seq",
+     "rows": 12,
+     "tdc": "CCHMC-GIDiseases"
+    },
+    {
+     "assay": "whole exome sequencing",
+     "rows": 9,
+     "tdc": "CCHMC-GIDiseases"
+    },
+    {
+     "assay": "small molecule library screen",
+     "rows": 5,
+     "tdc": "NCATS-FibrosisPathologies"
+    }
+   ],
+   "rows": 62,
+   "size": 12,
+   "size_in_view_counts": 12,
+   "what_closes_it": "The TDC states the model type (model_type_not_stated obligations)."
+  },
+  {
+   "kind": "j_unregistered_prefix",
+   "members": [
+    "NCATS-Toxicology-001",
+    "NCATS-Toxicology-002",
+    "NCATS-Toxicology-003"
+   ],
+   "rows": null,
+   "size": 3,
+   "size_in_view_counts": 3,
+   "what_closes_it": "The TDC corrects the identifier prefix (correction obligations)."
+  }
+ ],
+ "namo_fields_without_landscape_column": [
+  {
+   "classes": [
+    "CellularSystem",
+    "CoCulture",
+    "InSilicoModel",
+    "MLModel",
+    "OrganOnChip",
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 216,
+   "slot": "biological_organization_level",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CoCulture"
+   ],
+   "rows": 1,
+   "slot": "cell_ratios",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CellularSystem",
+    "CoCulture",
+    "OrganOnChip",
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 194,
+   "slot": "cell_source",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CellularSystem",
+    "CoCulture",
+    "OrganOnChip",
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 194,
+   "slot": "cell_types",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CoCulture"
+   ],
+   "rows": 1,
+   "slot": "coculture_configuration",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CellularSystem",
+    "CoCulture",
+    "InSilicoModel",
+    "MLModel",
+    "OrganOnChip",
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 216,
+   "slot": "complexity_level",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "InSilicoModel",
+    "MLModel"
+   ],
+   "rows": 22,
+   "slot": "computational_method",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "MLModel"
+   ],
+   "rows": 2,
+   "slot": "cross_validation",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CellularSystem",
+    "CoCulture",
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 94,
+   "slot": "culture_conditions",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "Organoid"
+   ],
+   "rows": 85,
+   "slot": "culture_system",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "Organoid"
+   ],
+   "rows": 85,
+   "slot": "differentiation_method",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "MLModel"
+   ],
+   "rows": 2,
+   "slot": "feature_types",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CoCulture"
+   ],
+   "rows": 1,
+   "slot": "interaction_mechanisms",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 92,
+   "slot": "matrix_composition",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "OrganOnChip"
+   ],
+   "rows": 100,
+   "slot": "mechanical_forces",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "OrganOnChip"
+   ],
+   "rows": 100,
+   "slot": "microfluidic_design",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "MLModel"
+   ],
+   "rows": 2,
+   "slot": "ml_algorithm",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "MLModel"
+   ],
+   "rows": 2,
+   "slot": "model_interpretability",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CellularSystem",
+    "CoCulture",
+    "InSilicoModel",
+    "MLModel",
+    "OrganOnChip",
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 216,
+   "slot": "models",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "OrganOnChip",
+    "Organoid"
+   ],
+   "rows": 185,
+   "slot": "organ_modeled",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "OrganOnChip"
+   ],
+   "rows": 100,
+   "slot": "perfusion_system",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "InSilicoModel",
+    "MLModel"
+   ],
+   "rows": 22,
+   "slot": "prediction_scope",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CellularSystem",
+    "CoCulture",
+    "InSilicoModel",
+    "MLModel",
+    "OrganOnChip",
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 216,
+   "slot": "references",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "OrganOnChip"
+   ],
+   "rows": 100,
+   "slot": "sensor_integration",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 92,
+   "slot": "size_range",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "InSilicoModel",
+    "MLModel"
+   ],
+   "rows": 22,
+   "slot": "software_platform",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "CellularSystem",
+    "CoCulture",
+    "InSilicoModel",
+    "MLModel",
+    "OrganOnChip",
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 216,
+   "slot": "spatial_context",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "Organoid",
+    "ThreeDCellCulture"
+   ],
+   "rows": 92,
+   "slot": "three_d_architecture",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "MLModel"
+   ],
+   "rows": 2,
+   "slot": "training_data_size",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  },
+  {
+   "classes": [
+    "InSilicoModel",
+    "MLModel"
+   ],
+   "rows": 22,
+   "slot": "validation_datasets",
+   "what_closes_it": "A landscape or submission field that states it, or a NAMHub descriptor crosswalked to it."
+  }
+ ],
+ "provisional": true,
+ "release": "2026-11-08"
+}

@@ -1,0 +1,757 @@
+{
+ "@context": {
+  "namhub": "https://w3id.org/ndhcc/linkml/",
+  "namo": "https://w3id.org/monarch-initiative/namo/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "fusionLabel": {
+   "@id": "skos:altLabel"
+  }
+ },
+ "template": "NAMhub-NAMInSilicoModel-0.2.0",
+ "layer": "resource",
+ "role": "nam_native",
+ "kind": "in silico model (resource) template with NAMO conditionals",
+ "category": "C",
+ "use_for": "a computational NAM",
+ "sage_assigned": "replaces NF GenericDataResourceTemplate (Sage's stand-in for Insilicosynthesis)",
+ "lineage": "NAMHubInSilicoModel",
+ "fields": [
+  {
+   "field": "Component",
+   "value_source": "const",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "constant",
+   "values": []
+  },
+  {
+   "field": "resourceType",
+   "value_source": "sage",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": {
+    "schema": "org.synapse.nf-affinityproteomicstemplate",
+    "property": "resourceType",
+    "values": 9
+   },
+   "list_state": "Sage list",
+   "values": [
+    {
+     "label": "experimentalData",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "manifest",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "metadata",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "protocol",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "report",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "result",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "tool",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "weblink",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "workflow report",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-affinityproteomicstemplate",
+     "sage_property": "resourceType",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "Not assigned",
+     "source": "sage",
+     "sage_schema": "sage.schemas.elite-ComputationalToolsTemplate",
+     "sage_property": "resourceType",
+     "dcc": "ELITE",
+     "term": null
+    },
+    {
+     "label": "analysis",
+     "source": "sage",
+     "sage_schema": "sage.schemas.elite-ComputationalToolsTemplate",
+     "sage_property": "resourceType",
+     "dcc": "ELITE",
+     "term": null
+    },
+    {
+     "label": "computationalNotebook",
+     "source": "sage",
+     "sage_schema": "sage.schemas.elite-ComputationalToolsTemplate",
+     "sage_property": "resourceType",
+     "dcc": "ELITE",
+     "term": null
+    },
+    {
+     "label": "softwareTool",
+     "source": "sage",
+     "sage_schema": "sage.schemas.elite-ComputationalToolsTemplate",
+     "sage_property": "resourceType",
+     "dcc": "ELITE",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "namoModelClass",
+   "value_source": "namo",
+   "linkml_slot": {
+    "class": "ModelConfiguration",
+    "slot": "namo_model",
+    "iri": "https://w3id.org/ndhcc/linkml/namo_model"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "NAMO classes",
+   "values": [
+    {
+     "label": "DigitalTwin",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/DigitalTwin",
+     "branch_only": false
+    },
+    {
+     "label": "InSilicoModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/InSilicoModel",
+     "branch_only": true
+    },
+    {
+     "label": "MLModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/MLModel",
+     "branch_only": false
+    },
+    {
+     "label": "MetabolicModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/MetabolicModel",
+     "branch_only": false
+    },
+    {
+     "label": "PBPKModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/PBPKModel",
+     "branch_only": false
+    },
+    {
+     "label": "QSARModel",
+     "source": "namo",
+     "term": "https://w3id.org/monarch-initiative/namo/QSARModel",
+     "branch_only": false
+    }
+   ]
+  },
+  {
+   "field": "namStudy",
+   "value_source": "free",
+   "linkml_slot": {
+    "class": "ModelConfiguration",
+    "slot": "configuration_of",
+    "iri": "https://w3id.org/ndhcc/linkml/configuration_of"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "toolType",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": {
+    "schema": "sage.schemas.elite-ComputationalToolsTemplate",
+    "property": "toolType",
+    "values": 0
+   },
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "softwareType",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": {
+    "schema": "sage.schemas.elite-ComputationalToolsTemplate",
+    "property": "softwareType",
+    "values": 0
+   },
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "programmingLanguage",
+   "value_source": "sage",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": {
+    "schema": "org.synapse.nf-sourcecodetemplate",
+    "property": "programmingLanguage",
+    "values": 9
+   },
+   "list_state": "Sage list",
+   "values": [
+    {
+     "label": "Python",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "R",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "MATLAB",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "Java",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "C",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null,
+     "near_duplicates": [
+      "C++",
+      "C#"
+     ]
+    },
+    {
+     "label": "C++",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null,
+     "near_duplicates": [
+      "C",
+      "C#"
+     ]
+    },
+    {
+     "label": "C#",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null,
+     "near_duplicates": [
+      "C",
+      "C++"
+     ]
+    },
+    {
+     "label": "Javascript",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null
+    },
+    {
+     "label": "bash",
+     "source": "sage",
+     "sage_schema": "org.synapse.nf-sourcecodetemplate",
+     "sage_property": "programmingLanguage",
+     "dcc": "NF",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "toolLicense",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": {
+    "schema": "sage.schemas.elite-ComputationalToolsTemplate",
+    "property": "toolLicense",
+    "values": 0
+   },
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "toolVersion",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": {
+    "schema": "sage.schemas.elite-ComputationalToolsTemplate",
+    "property": "toolVersion",
+    "values": 0
+   },
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "toolDoi",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": {
+    "schema": "sage.schemas.elite-ComputationalToolsTemplate",
+    "property": "toolDoi",
+    "values": 0
+   },
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "toolHomepage",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": null,
+   "sage_source": {
+    "schema": "sage.schemas.elite-ComputationalToolsTemplate",
+    "property": "toolHomepage",
+    "values": 0
+   },
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "computationalMethod",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMOInSilicoModel",
+    "slot": "computational_method",
+    "iri": "https://w3id.org/ndhcc/linkml/computational_method",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/computational_method"
+   },
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "softwarePlatform",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMOInSilicoModel",
+    "slot": "software_platform",
+    "iri": "https://w3id.org/ndhcc/linkml/software_platform",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/software_platform"
+   },
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "predictionScope",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMOInSilicoModel",
+    "slot": "prediction_scope",
+    "iri": "https://w3id.org/ndhcc/linkml/prediction_scope",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/prediction_scope"
+   },
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "mlAlgorithm",
+   "value_source": "namo",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMOMLModel",
+    "slot": "ml_algorithm",
+    "iri": "https://w3id.org/ndhcc/linkml/ml_algorithm",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/ml_algorithm"
+   },
+   "sage_source": null,
+   "list_state": "NAMO enum",
+   "values": [
+    {
+     "label": "RANDOM_FOREST",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": null
+    },
+    {
+     "label": "SUPPORT_VECTOR_MACHINE",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": "OBI:0000700"
+    },
+    {
+     "label": "NEURAL_NETWORK",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": null
+    },
+    {
+     "label": "DEEP_LEARNING",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": null
+    },
+    {
+     "label": "GRADIENT_BOOSTING",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": "MESH:D000098404"
+    },
+    {
+     "label": "LINEAR_REGRESSION",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": "OBI:0200103"
+    },
+    {
+     "label": "LOGISTIC_REGRESSION",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": "OBI:0200002"
+    },
+    {
+     "label": "NAIVE_BAYES",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": null
+    },
+    {
+     "label": "K_MEANS",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": "OBI:0200041"
+    },
+    {
+     "label": "REINFORCEMENT_LEARNING",
+     "source": "namo",
+     "namo_enum": "MLAlgorithmEnum",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "featureTypes",
+   "value_source": "namo",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMOMLModel",
+    "slot": "feature_types",
+    "iri": "https://w3id.org/ndhcc/linkml/feature_types",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/feature_types"
+   },
+   "sage_source": null,
+   "list_state": "NAMO enum",
+   "values": [
+    {
+     "label": "MOLECULAR",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": null
+    },
+    {
+     "label": "PHENOTYPIC",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": null
+    },
+    {
+     "label": "GENOMIC",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": null
+    },
+    {
+     "label": "TRANSCRIPTOMIC",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": "EDAM:3308"
+    },
+    {
+     "label": "PROTEOMIC",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": "EDAM:0121"
+    },
+    {
+     "label": "METABOLOMIC",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": "EDAM:3172"
+    },
+    {
+     "label": "IMAGING",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": "EDAM:3382"
+    },
+    {
+     "label": "CLINICAL",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": null
+    },
+    {
+     "label": "TEMPORAL",
+     "source": "namo",
+     "namo_enum": "FeatureTypeEnum",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "modelInterpretability",
+   "value_source": "namo",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMOMLModel",
+    "slot": "model_interpretability",
+    "iri": "https://w3id.org/ndhcc/linkml/model_interpretability",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/model_interpretability"
+   },
+   "sage_source": null,
+   "list_state": "NAMO enum",
+   "values": [
+    {
+     "label": "BLACK_BOX",
+     "source": "namo",
+     "namo_enum": "InterpretabilityLevelEnum",
+     "term": null
+    },
+    {
+     "label": "INTERPRETABLE",
+     "source": "namo",
+     "namo_enum": "InterpretabilityLevelEnum",
+     "term": null
+    },
+    {
+     "label": "EXPLAINABLE",
+     "source": "namo",
+     "namo_enum": "InterpretabilityLevelEnum",
+     "term": null
+    },
+    {
+     "label": "CAUSAL",
+     "source": "namo",
+     "namo_enum": "InterpretabilityLevelEnum",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "twinScope",
+   "value_source": "namo",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMODigitalTwin",
+    "slot": "twin_scope",
+    "iri": "https://w3id.org/ndhcc/linkml/twin_scope",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/twin_scope"
+   },
+   "sage_source": null,
+   "list_state": "NAMO enum",
+   "values": [
+    {
+     "label": "ORGAN",
+     "source": "namo",
+     "namo_enum": "DigitalTwinScopeEnum",
+     "term": null
+    },
+    {
+     "label": "PATIENT",
+     "source": "namo",
+     "namo_enum": "DigitalTwinScopeEnum",
+     "term": null
+    },
+    {
+     "label": "POPULATION",
+     "source": "namo",
+     "namo_enum": "DigitalTwinScopeEnum",
+     "term": "MAMO:0000028"
+    },
+    {
+     "label": "PATHWAY",
+     "source": "namo",
+     "namo_enum": "DigitalTwinScopeEnum",
+     "term": null
+    },
+    {
+     "label": "DISEASE",
+     "source": "namo",
+     "namo_enum": "DigitalTwinScopeEnum",
+     "term": null
+    }
+   ]
+  },
+  {
+   "field": "activityEndpoint",
+   "value_source": "free",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMOQSARModel",
+    "slot": "activity_endpoint",
+    "iri": "https://w3id.org/ndhcc/linkml/activity_endpoint",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/activity_endpoint"
+   },
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "compartmentTypes",
+   "value_source": "namo",
+   "linkml_slot": null,
+   "namo_slot": {
+    "class": "NAMOPBPKCompartment",
+    "slot": "compartment_type",
+    "iri": "https://w3id.org/ndhcc/linkml/compartment_type",
+    "namo_iri": "https://w3id.org/monarch-initiative/namo/compartment_type"
+   },
+   "sage_source": null,
+   "list_state": "NAMO enum",
+   "values": [
+    {
+     "label": "LIVER",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": "UBERON:0002107"
+    },
+    {
+     "label": "KIDNEY",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": "UBERON:0002113"
+    },
+    {
+     "label": "LUNG",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": "UBERON:0002048"
+    },
+    {
+     "label": "BRAIN",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": "UBERON:0000955"
+    },
+    {
+     "label": "HEART",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": "UBERON:0000948"
+    },
+    {
+     "label": "MUSCLE",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": "UBERON:0001134"
+    },
+    {
+     "label": "FAT",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": null
+    },
+    {
+     "label": "SKIN",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": null
+    },
+    {
+     "label": "BONE",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": null
+    },
+    {
+     "label": "GI_TRACT",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": null
+    },
+    {
+     "label": "PLASMA",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": "UBERON:0001969"
+    },
+    {
+     "label": "BLOOD",
+     "source": "namo",
+     "namo_enum": "PBPKCompartmentEnum",
+     "term": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "format": "namhub-mapping-gaps/1",
+ "kinds": {
+  "a_isa_without_namo": [
+   "Investigation",
+   "Assay technology and measurement",
+   "Dataset (assay-produced)"
+  ],
+  "b_namhub_without_namo": [
+   "in chemico",
+   "composite NAM"
+  ],
+  "c_namo_study_dataset_vs_isa": [
+   "NAMO Study is related, not equivalent, to ISA Study and NAMStudy",
+   "NAMO Dataset is an aggregate, not NAMHubDataset"
+  ],
+  "d_biolink_standins": [
+   "Cell",
+   "EnvironmentalExposure",
+   "GrossAnatomicalStructure",
+   "LifeStage",
+   "OrganismTaxon",
+   "PhenotypicFeature"
+  ],
+  "e_unused_obi_enums": [
+   "StudyDesignEnum",
+   "InvestigativeProtocolEnum",
+   "SampleProcessingEnum"
+  ],
+  "f_namo_unversioned": [
+   "pinned by commit ec7a5fe and the corrected build's sha256"
+  ],
+  "g_closure_roots_unenforced": [
+   "recorded on the layer, not checked until the decision 724 ontologies are in the KG"
+  ],
+  "h_abstract_branch_only": [
+   "BWH-Musculoskeletal-008-cell-packing-atlas-insilico-a",
+   "BWH-Musculoskeletal-008-cell-packing-atlas-insilico-b",
+   "BWH-Musculoskeletal-008-tissue-dynamics-models-insilico-a",
+   "BWH-Musculoskeletal-008-tissue-dynamics-models-insilico-b",
+   "BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico-a",
+   "BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico-b",
+   "BWH-Musculoskeletal-012-a",
+   "BWH-Musculoskeletal-016-a",
+   "BWH-Musculoskeletal-open-source-software-insilico-a",
+   "BWH-Musculoskeletal-open-source-software-insilico-b",
+   "BWH-Musculoskeletal-open-source-software-insilico-c",
+   "CCHMC-GIDiseases-009-a",
+   "CCHMC-GIDiseases-009-b",
+   "CCHMC-GIDiseases-012-a",
+   "CCHMC-GIDiseases-012-b",
+   "CCHMC-GIDiseases-012-h5ad-a",
+   "CCHMC-GIDiseases-combinatorial-prs-insilico-a",
+   "CCHMC-GIDiseases-data-processing-pipelines-insilico-a",
+   "CCHMC-GIDiseases-data-processing-pipelines-insilico-b",
+   "CCHMC-GIDiseases-masld-digital-pathology-pipeline-insilico-a",
+   "Stanford-CardiacOrganoids-012"
+  ],
+  "i_no_namo_cue": [
+   {
+    "assay": "ATAC-seq",
+    "rows": 2,
+    "tdc": "BWH-Musculoskeletal"
+   },
+   {
+    "assay": "RNA-seq",
+    "rows": 2,
+    "tdc": "BWH-Musculoskeletal"
+   },
+   {
+    "assay": "single-cell RNA-seq",
+    "rows": 3,
+    "tdc": "BWH-Musculoskeletal"
+   },
+   {
+    "assay": "ELISA",
+    "rows": 2,
+    "tdc": "CCHMC-GIDiseases"
+   },
+   {
+    "assay": "cell viability assay",
+    "rows": 6,
+    "tdc": "CCHMC-GIDiseases"
+   },
+   {
+    "assay": "clinical data",
+    "rows": 4,
+    "tdc": "CCHMC-GIDiseases"
+   },
+   {
+    "assay": "flow cytometry",
+    "rows": 5,
+    "tdc": "CCHMC-GIDiseases"
+   },
+   {
+    "assay": "histology",
+    "rows": 3,
+    "tdc": "CCHMC-GIDiseases"
+   },
+   {
+    "assay": "single-nucleus ATAC-seq",
+    "rows": 9,
+    "tdc": "CCHMC-GIDiseases"
+   },
+   {
+    "assay": "single-nucleus RNA-seq",
+    "rows": 12,
+    "tdc": "CCHMC-GIDiseases"
+   },
+   {
+    "assay": "whole exome sequencing",
+    "rows": 9,
+    "tdc": "CCHMC-GIDiseases"
+   },
+   {
+    "assay": "small molecule library screen",
+    "rows": 5,
+    "tdc": "NCATS-FibrosisPathologies"
+   }
+  ],
+  "j_unregistered_prefix": [
+   "NCATS-Toxicology-001",
+   "NCATS-Toxicology-002",
+   "NCATS-Toxicology-003"
+  ]
+ }
+}

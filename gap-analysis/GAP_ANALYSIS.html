@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAMHub gap analysis</title>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:1100px;margin:24px auto;padding:0 16px;line-height:1.5;color:#1d1d1f;background:#fff}h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.6em;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;margin:8px 0;font-size:.92em;display:block;overflow-x:auto}th,td{border:1px solid #ccc;padding:4px 8px;text-align:left;vertical-align:top}th{background:#f3f3f3}@media (prefers-color-scheme:dark){body{background:#161618;color:#e8e8ea}th{background:#26262a}th,td{border-color:#3a3a3f}h2{border-color:#3a3a3f}}</style>
+</head>
+<body>
+<h1>NAMHub v2.0 gap analysis, landscape release of 2026-11-08</h1>
+<h2>Read this first</h2>
+<p>Preliminary. These obligations are derived from the plans each TDC submitted in the data landscape survey (release of 2026-11-08), measured against the fields of the NAMHub v2.0 model as it stands today. Descriptors that keep roles apart (for example the species a sample came from versus the species a model represents, or a data type versus a file format) are not yet in the model; when they are, these obligations will be restated against them. Nothing here is a judgement of the TDC: an obligation names information the hub cannot yet record, not a fault in the plan.</p>
+<p>It covers 281 current landscape rows from 7 TDCs: 278 placed in a NAM study and 3 not placed until corrected.</p>
+<h2>Obligations by TDC</h2>
+<table>
+<thead><tr><th>TDC</th><th>missing_field</th><th>namo_field_not_stated</th><th>model_type_not_stated</th><th>correction</th><th>unresolved_value</th><th>total</th></tr></thead>
+<tbody>
+<tr><td>BWH-Musculoskeletal</td><td>131</td><td>584</td><td>18</td><td>0</td><td>19</td><td>752</td></tr>
+<tr><td>CCHMC-GIDiseases</td><td>212</td><td>569</td><td>59</td><td>0</td><td>123</td><td>963</td></tr>
+<tr><td>JHU-OrganoidIntelligence</td><td>4</td><td>112</td><td>0</td><td>0</td><td>7</td><td>123</td></tr>
+<tr><td>MIT-WomensHealth</td><td>182</td><td>984</td><td>0</td><td>0</td><td>27</td><td>1193</td></tr>
+<tr><td>NCATS-FibrosisPathologies</td><td>15</td><td>77</td><td>5</td><td>18</td><td>0</td><td>115</td></tr>
+<tr><td>Stanford-CardiacOrganoids</td><td>19</td><td>176</td><td>1</td><td>2</td><td>1</td><td>199</td></tr>
+<tr><td>TAMU-ChemicalToxicology</td><td>16</td><td>192</td><td>0</td><td>0</td><td>2</td><td>210</td></tr>
+<tr><td>all</td><td>579</td><td>2694</td><td>83</td><td>20</td><td>179</td><td>3555</td></tr>
+</tbody></table>
+<p>What each type means:</p>
+<ul>
+<li>missing_field: A landscape column is empty or holds a placeholder for this row.</li>
+<li>namo_field_not_stated: A field that the NAMO class proposed for this row expects, which the landscape does not state.</li>
+<li>model_type_not_stated: The row names no model type NAMO recognises, or only a general one.</li>
+<li>correction: The row conflicts with the release's identity or date rules and needs the TDC to correct it.</li>
+<li>unresolved_value: A value in a controlled column matches no ontology term.</li>
+</ul>
+<h2>Values that match no ontology term</h2>
+<p>The most used values in controlled columns that resolve to no term. Placeholders such as Unknown are counted as missing fields instead.</p>
+<table>
+<thead><tr><th>Column</th><th>Value</th><th>Rows</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>ApplicableStandards</td><td>Data QCd and analyzed according to community standards from Single Cell Best Practices Consortium (PMID: 37002403)</td><td>52</td><td>only a locally minted provisional concept exists; no ontology term</td></tr>
+<tr><td>DatasetAssay</td><td>single-nucleus ATAC-seq</td><td>18</td><td>no entry in the resolution table</td></tr>
+<tr><td>DatasetAssay</td><td>whole exome sequencing</td><td>15</td><td>no entry in the resolution table</td></tr>
+<tr><td>DatasetCategory</td><td>genomic variants</td><td>15</td><td>no entry in the resolution table</td></tr>
+<tr><td>DatasetFileFormats</td><td>Github Repo</td><td>13</td><td>only a locally minted provisional concept exists; no ontology term</td></tr>
+<tr><td>DatasetFileFormats</td><td>h5ad</td><td>13</td><td>no entry in the resolution table</td></tr>
+<tr><td>DatasetAssay</td><td>brightfield microscopy</td><td>12</td><td>no entry in the resolution table</td></tr>
+<tr><td>DatasetFileFormats</td><td>fcs</td><td>9</td><td>only a locally minted provisional concept exists; no ontology term</td></tr>
+<tr><td>DatasetFileFormats</td><td>docker image</td><td>7</td><td>only a locally minted provisional concept exists; no ontology term</td></tr>
+<tr><td>ApplicableStandards</td><td>NWB</td><td>4</td><td>only a locally minted provisional concept exists; no ontology term</td></tr>
+<tr><td>ApplicableStandards</td><td>PCORnet Common Data Model (CDM)</td><td>3</td><td>no entry in the resolution table</td></tr>
+<tr><td>ApplicableStandards</td><td>PSI-compliant formats; HUPO PSI standards</td><td>3</td><td>only a locally minted provisional concept exists; no ontology term</td></tr>
+<tr><td>DatasetAssay</td><td>electron microscopy</td><td>3</td><td>no entry in the resolution table</td></tr>
+<tr><td>DatasetFileFormats</td><td>Dockerimage</td><td>3</td><td>only a locally minted provisional concept exists; no ontology term</td></tr>
+<tr><td>ApplicableStandards</td><td>OME</td><td>2</td><td>only a locally minted provisional concept exists; no ontology term</td></tr>
+</tbody></table>
+<p>Resolution of every distinct value, by column:</p>
+<table>
+<thead><tr><th>Column</th><th>Distinct values</th><th>exact</th><th>close</th><th>model_value</th><th>machine_proposed</th><th>unresolved</th></tr></thead>
+<tbody>
+<tr><td>DatasetAssay</td><td>39</td><td>24</td><td>8</td><td>0</td><td>0</td><td>7</td></tr>
+<tr><td>DatasetSpecies</td><td>3</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>DatasetFileFormats</td><td>32</td><td>23</td><td>2</td><td>0</td><td>0</td><td>7</td></tr>
+<tr><td>DatasetProcessingLevel</td><td>11</td><td>0</td><td>0</td><td>11</td><td>0</td><td>0</td></tr>
+<tr><td>DatasetCategory</td><td>29</td><td>15</td><td>12</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>ApplicableStandards</td><td>11</td><td>0</td><td>1</td><td>0</td><td>0</td><td>10</td></tr>
+</tbody></table>
+<h2>What the model cannot yet hold</h2>
+<p>Every landscape column has a slot in the v2.0 model (0 columns without one). 11 columns have a slot that the v2 records do not yet fill, and 2 are carried as labels not yet resolved to terms.</p>
+<table>
+<thead><tr><th>Column</th><th>Model slot</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>ApplicableStandards</td><td>NAMHubAssay.applicable_standards</td><td>slot_not_populated</td></tr>
+<tr><td>Comments</td><td>NAMHubAssay.comments</td><td>slot_not_populated</td></tr>
+<tr><td>ContextOfUse</td><td>NAMHubAssay.context_of_use</td><td>slot_not_populated</td></tr>
+<tr><td>DataContributionLead</td><td>NAMHubAssay.contribution_leads</td><td>slot_not_populated</td></tr>
+<tr><td>DatasetAssay</td><td>NAMHubAssay.technology_type</td><td>carried_unresolved</td></tr>
+<tr><td>DatasetCategory</td><td>NAMHubDataset.dataset_category</td><td>slot_not_populated</td></tr>
+<tr><td>DatasetDescription</td><td>NAMHubDataset.description</td><td>slot_not_populated</td></tr>
+<tr><td>DatasetFileFormat</td><td>NAMHubDataset.file_formats</td><td>slot_not_populated</td></tr>
+<tr><td>DatasetFileFormats</td><td>NAMHubDataset.file_formats</td><td>slot_not_populated</td></tr>
+<tr><td>DatasetSpecies</td><td>NAMHubAssay.species</td><td>carried_unresolved</td></tr>
+<tr><td>ExpectedNumberOfFiles</td><td>NAMHubDataset.expected_number_of_files</td><td>slot_not_populated</td></tr>
+<tr><td>ExpectedNumberOfSamples</td><td>NAMHubDataset.expected_number_of_samples</td><td>slot_not_populated</td></tr>
+<tr><td>UploadByDate</td><td>NAMHubDataset.upload_by_date</td><td>slot_not_populated</td></tr>
+</tbody></table>
+<p>The NAMO side adds 30 fields that the landscape form has no column for, and ten kinds of mapping gap between ISA, NAMHub and NAMO; UNSUPPORTED_CONCEPTS.json lists each with what would close it.</p>
+<h2>How to read each file</h2>
+<ul>
+<li>COLLECTION_OBLIGATIONS.json: per TDC, per NAM study, per row, each obligation with its file, row number, landscape id, field, why it matters, and its state (open). Rows not placed are listed under not_placed.</li>
+<li>docs/&lt;TDC&gt;.md: the same obligations for one TDC, as a page to read or send.</li>
+<li>UNRESOLVED_MAPPINGS.json: every distinct value of DatasetAssay, DatasetSpecies, DatasetFileFormat(s), DatasetProcessingLevel, DatasetCategory and ApplicableStandards, the rows using it, how it resolves (exact, close, model_value, machine_proposed or unresolved) and any spelling crosswalk.</li>
+<li>UNSUPPORTED_CONCEPTS.json: the ten kinds of ISA-to-NAMO mapping gap with their sizes, each landscape column against the model, and the NAMO fields the landscape has no column for.</li>
+<li>COUNTS.json: every figure in this summary, and the checks against figures published with the records and the ISA-to-NAMO view.</li>
+<li>INPUTS.json: the sha256 of every file read.</li>
+</ul>
+</body>
+</html>

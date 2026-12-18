@@ -1,0 +1,11 @@
+{
+ "Component": "AssayFileSpatialTranscriptomics",
+ "landscapeId": "CCHMC-GIDiseases-012-a",
+ "datasetGroup": "CCHMC-GIDiseases-012",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433",
+ "assay": "spatial transcriptomics",
+ "dataType": "gene expression",
+ "fileFormat": "h5",
+ "processingLevel": "Level1",
+ "species": "Homo sapiens"
+}

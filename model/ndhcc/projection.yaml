@@ -1,0 +1,773 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_stubs_projection
+name: projection
+title: NDHCC-LinkML projection profile and Wave 3 stubs (Wave 2, round 2b)
+description: >-
+  The stubs the Wave 2 charge asks Lane A for (section 9), extended in round
+  2b with the elements Lane C requested (STUB_REQUESTS.md S-1, S-10, S-12,
+  S-19 to S-22). (1) ProjectionProfile, a LinkML-described artifact that
+  makes a projection data rather than code: target, source and target pins,
+  output layout, element mappings, value-set projections, orphan elements,
+  extension policy. (2) ValueSetProjection, one named value set of the
+  target (a CURATOR enum) with its ordered members as ControlledValues that
+  keep the target's key, title and description. (3) SageExtensionRecord, the
+  annotation block a projected element carries. (4) GroundingCitation, the
+  Assistant's retrieval-addressable citation, now also of a Synapse table
+  row or a portal URL, with the tool call that fetched it. (5)
+  AssistantToolContract, the allowlist discipline of the b2ai chatbot stated
+  over NDHCC-KB verbs. (6) CurationTask and AssaySchemaMapping, the two
+  records namhub-dcc's operations produce. Each is a class with a definition
+  and a few slots; none is a complete limb.
+version: 1.2.0-wave2r4
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+  - ndhcc_isa
+
+enums:
+  ProjectedShapeKindEnum:
+    permissible_values:
+      sage_json_schema:
+      sage_lens_linkml:
+      curator_linkml:
+  ProjectedFormEnum:
+    permissible_values:
+      plain:
+        description: Sage-exact, verifiable against the Sage $id with Sage's own tools.
+      extended:
+        description: With the x-ndhcc extension; a record valid under it is still valid under plain.
+  ConformanceResultEnum:
+    permissible_values:
+      passed:
+      failed:
+      not_run:
+        description: The check did not run; the reason is in result_verbatim.
+
+  TargetOnlyFactKindEnum:
+    permissible_values:
+      loss:
+        description: The target needs the fact and NDHCC has no element for it; a gap to close or to accept.
+      target_annotation:
+        description: Presentation or dialect only; carrying it changes nothing NDHCC states.
+
+
+  ProjectionProfileTargetEnum:
+    description: The projection targets NDHCC-LinkML emits through one mechanism (Wave 2 charge section 6.1).
+    permissible_values:
+      sage_json_schema:
+        description: The 50 Sage JSON Schema (draft-07) templates, regenerated so each validates and rejects exactly what the original does.
+      curator_linkml:
+        description: The Sage CURATOR LinkML, measured by Lane C as the pair (nam-hub-models namhub.yaml and enums.yaml at a pinned commit, linkml-curator generator at a pinned tag).
+      isa_json:
+        description: ISA-JSON 1.0 validated by isatools default configurations (ndhcc_isa, reports/ISA_LOSS_REPORT.md).
+      isa_tab:
+        description: ISA-Tab converted from the ISA-JSON projection and validated by isatools.
+      c2m2_datapackage:
+        description: The CFDE C2M2 frictionless datapackage (reports/C2M2_CROSSWALK.md).
+      ro_crate:
+        description: RO-Crate 1.2 (release stub, placeholder).
+
+  ExtensionPlacementEnum:
+    description: Where a projection places the Fusion extensions so that the target's own validator ignores them.
+    permissible_values:
+      x_keyword:
+        description: Namespaced keywords inside the target document (for example x-ndhcc in a JSON Schema), which draft-07 validators ignore.
+      jsonld_context_sidecar:
+        description: A JSON-LD context file beside the target document that binds the target's property names to NDHCC IRIs.
+      annotations_block:
+        description: LinkML annotations on the projected element (for CURATOR LinkML), which LinkML generators carry and linkml-curator ignores because it reads only title, description, range, multivalued, required, pattern, minimum_value and maximum_value.
+      comments:
+        description: ISA comments (name, value) on the projected object (for ISA-JSON and ISA-Tab).
+      not_carried:
+        description: The target has no lawful place for extensions; the loss is recorded.
+
+  MappingDirectionEnum:
+    permissible_values:
+      ndhcc_to_target:
+      target_to_ndhcc:
+      bidirectional:
+
+  ElementKindEnum:
+    description: What kind of target element a mapping or an output module holds.
+    permissible_values:
+      schema:
+      class:
+      slot:
+      enum:
+      permissible_value:
+      prefix:
+      import:
+
+  CitationKindEnum:
+    description: What a grounding citation points at.
+    permissible_values:
+      kb_record:
+        description: One NDHCC-KB record fetched by its IRI through a read verb.
+      kg_concept:
+        description: One Fusion KG concept or label (SKOS or SKOS-XL) fetched through the KG API or a pinned release file.
+      projected_artifact:
+        description: One projected document (ISA, C2M2, Sage, CURATOR) or a part of it, identified by the projection run and a path inside it.
+      schema_element:
+        description: One NDHCC-LinkML class, slot or enum value at a pinned schema release.
+      cml_rule:
+        description: One CML DisplayRule or navigation scaffold node in the real CML namespace.
+      synapse_table_row:
+        description: One row of a Synapse table pinned by synId.version and row id, as the b2ai chatbot cites (round 2b, S-21).
+      portal_url:
+        description: A portal page URL the Assistant verified resolves (round 2b, S-21).
+
+  CurationTaskStatusEnum:
+    permissible_values:
+      created:
+      open:
+      filled:
+      ingested:
+      closed:
+
+classes:
+
+  ProjectionProfile:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      A projection described as data: which target, from which pinned NDHCC
+      release, into which output modules, through which element mappings and
+      value-set projections, with which extension policy and which orphan
+      elements kept. Genus: a plan specification (IAO_0000104) for a data
+      transformation. Differentia: its executing process is a projector that
+      reads this record and emits the target artifact; two runs over the same
+      profile and the same source release are byte-identical. Competency
+      questions: what did this CURATOR slot come from; which NDHCC slot
+      carries this Sage property; what was lost; which release was projected.
+    class_uri: ndhcc:ProjectionProfile
+    broad_mappings:
+      - obo:IAO_0000104
+    annotations:
+      identity: Keyed by (target, source_pin.schema_version, target_pin.git_commit or sha256); path projection-profile/{target}/{source_version}.
+    attributes:
+      target:
+        range: ProjectionProfileTargetEnum
+        required: true
+      source_pin:
+        range: SourcePin
+        inlined: true
+        required: true
+        description: The NDHCC-LinkML release projected from.
+      target_pin:
+        range: SourcePin
+        inlined: true
+        description: The target's own source at a pinned version (nam-hub-models commit with the sha256 of its two files; the 50 Sage files by their aggregate sha256; the C2M2 datapackage sha256; the isatools version).
+      generator_pin:
+        range: SourcePin
+        inlined: true
+        description: The target's own generator when one exists (linkml-curator dd9282e, tag v0.3.0), wrapped, never re-implemented (Lane C decision C-1).
+      output_layout:
+        range: OutputModule
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The modules the projection emits, their ids, what each holds and the import order (round 2b, S-1).
+      element_mappings:
+        range: ElementMapping
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      value_sets:
+        range: ValueSetProjection
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: One per target enum (round 2b, S-12).
+      target_only_facts:
+        range: TargetOnlyFact
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: >-
+          Schema-level target facts no NDHCC element generates (a dialect string, a title, an ordering), each declared as a loss or a target annotation (round 3).
+      target_only_fact_count:
+        range: integer
+        description: The number of target-only facts over the whole profile (element-level and schema-level), so the replayed residue is a measured figure.
+      orphan_elements:
+        multivalued: true
+        description: Target elements nothing ranges or uses that the projection keeps verbatim so the structural diff has zero unexplained differences (NamContextEnum, dataset_id_list in nam-hub-models 3.0.0).
+      extension_policy:
+        range: ExtensionPolicy
+        inlined: true
+      conformance_check:
+        range: string
+        multivalued: true
+        description: The target's own conformance commands the projection must pass, named (curator-lint, gen-curator, curator-register --dry-run, the Sage differential test, isatools, frictionless); each run is recorded as a ValidationRun.
+      projector:
+        range: Software
+        description: The projector implementation that executes this profile (Lane B's project_profile.py), by repository and version.
+
+  OutputModule:
+    description: "One emitted module of a projection (round 2b, S-1): its file name, its schema id and name, the element kinds it holds, and what it imports, in order."
+    attributes:
+      module_name:
+        required: true
+      schema_id:
+        range: uri
+      file_name:
+      holds:
+        range: ElementKindEnum
+        multivalued: true
+      imports:
+        multivalued: true
+        description: Module names imported, in order.
+      one_file_per_class:
+        range: boolean
+        description: True for the generator's JSON layout (one <Class>.json per template class). A layout fact, not an assessment.
+      dialect:
+        range: uri
+        description: The JSON Schema dialect ($schema) the module is written in, one naming fact for the whole target (round 4, Lane B RA3-5).
+
+  SourcePin:
+    description: A pinned source, by version label, content hash and commit, so a projection names exactly what it read.
+    attributes:
+      schema_version:
+        description: The version label (for NDHCC-LinkML the module version; for nam-hub-models the model version 3.0.0).
+      sha256:
+        pattern: "^[0-9a-f]{64}$"
+        description: The sha256 of the one file pinned, or of the newline-joined sorted list of per-file sha256 values when several files are pinned (stated in file_hashes).
+      file_hashes:
+        multivalued: true
+        description: Rows of the form sha256 followed by two spaces and the path, when several files are pinned, so the aggregate sha256 is reproducible.
+      git_commit:
+        pattern: "^[0-9a-f]{7,40}$"
+      git_tag:
+      retrieved_at:
+        range: datetime
+      source_uri:
+        range: uri
+      lens_profile_sha256:
+        pattern: "^[0-9a-f]{64}$"
+        description: The sha256 of the lens projection profile the generation read, beside the module hashes (round 4, RA3-5).
+      module_hashes:
+        range: ModuleHash
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The sha256 of every NDHCC-LinkML module SchemaView loaded for the generation, computed at run time (round 4, charge section 3); a cached output whose module hashes differ is stale and refused.
+
+  ElementMapping:
+    description: >-
+      One mapping between an NDHCC-LinkML element and a target element: the
+      source element IRI, the target element path, the element kind, the
+      transform applied, the direction, and the justification. Rule-derived
+      rows say so with the rule id; curated rows name the curator (verdict
+      defect 10).
+    attributes:
+      ndhcc_element:
+        range: uriorcurie
+        required: true
+        description: The NDHCC class, slot or enum value IRI; ndhcc:NONE when the target element has no NDHCC source (an orphan).
+      target_element:
+        required: true
+        description: The target's own path or name (Class.slot for CURATOR, a JSON pointer in a Sage schema, a C2M2 table.field, an ISA object.field).
+      element_kind:
+        range: ElementKindEnum
+      target_title:
+        description: The target's own display title for the element (CURATOR slot title), verbatim, so the projection reproduces it.
+      target_range:
+        description: The target's declared range (string, integer, boolean, date, uri or an enum name) for the structural diff.
+      target_required:
+        range: boolean
+        description: Whether the target requires the element in that class (slot_usage); a structural fact.
+      target_multivalued:
+        range: boolean
+      target_pattern:
+      target_only_facts:
+        range: TargetOnlyFact
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: >-
+          The counted residue of target keywords for this element that no NDHCC element generates (round 3, verdict round 2 defect 1), each declared as a loss or a target annotation with its reason. A projector reads these last, after every keyword it derives from NDHCC elements.
+      transform:
+        description: The deterministic transform (verbatim, rename, enum relabel, type cast, join, split, concatenation, truncation, derived presence), stated so the loss is visible.
+      direction:
+        range: MappingDirectionEnum
+      justification:
+        range: uriorcurie
+        description: A SEMAPV justification IRI (semapv:MappingChaining for rule-derived rows, semapv:ManualMappingCuration for rows reviewed one by one).
+      rule_id:
+        description: The id of the rule that produced the row, when rule-derived.
+      curator:
+        range: uriorcurie
+      loss_note:
+        description: What the target cannot carry for this element, or what NDHCC loses on the way back, if anything.
+
+  ValueSetProjection:
+    description: >-
+      One named value set of the target (a CURATOR enum) as a projection of
+      an NDHCC enum or of a named ControlledValue set from the value map
+      (round 2b, S-12): the ordered members, each a ControlledValue carrying
+      the target's key (source_key), stored string (original_label),
+      description (source_description) and position (sort_key), with its
+      ontology binding and resolution state where the value map has one; the
+      sort rule the generator applies; whether the set is an orphan nothing
+      ranges.
+    attributes:
+      target_enum_name:
+        required: true
+      target_description:
+      source:
+        required: true
+        description: The NDHCC enum name or the value-map vocabulary (DatasetAssay, DatasetFileFormats, DatasetCategory, DatasetSpecies) the set projects from; NONE for an orphan.
+      members:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      member_count:
+        range: integer
+      members_resolved:
+        range: integer
+        description: How many members the value map binds to an ontology term (maps_to, broader or close_to); the rest are not_attempted.
+      sort_rule:
+        description: The order the generator emits (sorted by stored string, generator.py enum_values).
+      orphan:
+        range: boolean
+        description: True when nothing in the target ranges the set (NamContextEnum). A structural fact.
+      ranged_by:
+        multivalued: true
+        description: The target slots that range the set (Class.slot), for the structural diff.
+
+  ExtensionPolicy:
+    description: Where and how the Fusion extensions travel inside a projected artifact without breaking the target's own conformance.
+    attributes:
+      placement:
+        range: ExtensionPlacementEnum
+        required: true
+      extension_keyword:
+        description: The namespaced keyword or prefix used (for example x-ndhcc, or the annotations tag ndhcc).
+      extension_context_uri:
+        range: uri
+        description: The JSON-LD context or LinkML annotation namespace the extension values resolve under.
+      must_validate_under_unmodified_target:
+        range: ControlledValue
+        inlined: true
+        description: The conformance requirement as a controlled statement (the extended record validates under the unmodified original; the extended LinkML gives byte-identical gen-curator output), recorded as a ValidationRun result, never a Boolean.
+
+  SageExtensionRecord:
+    description: >-
+      The Fusion extension carried by one projected Sage or CURATOR element
+      (Wave 2 charge section 6.2c): the NDHCC slot it projects, the ontology
+      binding of each enum value with its relation, the harmonised label, the
+      ISA and C2M2 element, and the Context of Use and QC links where they
+      apply.
+    class_uri: ndhcc:SageExtensionRecord
+    attributes:
+      ndhcc_slot:
+        range: uriorcurie
+        required: true
+      harmonised_label:
+      enum_bindings:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: One ControlledValue per Sage or CURATOR enum value, with maps_to, broader or close_to, its resolution state and its source_key.
+      isa_element:
+        description: The ISA object.field the slot projects to, if any.
+      c2m2_element:
+        description: The C2M2 table.field the slot projects to, if any.
+      context_of_use_link:
+        range: ContextOfUse
+      qc_test_link:
+        range: uriorcurie
+        multivalued: true
+        description: QCTestDefinition IRIs (ndhcc_qc) the element's values select.
+      sage_template_id:
+        range: uriorcurie
+        description: The Sage registered $id of the template the element belongs to.
+
+  GroundingCitation:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      A retrieval-addressable citation the NAMs Assistant attaches to a
+      statement: what it read, through which API verb or tool call, at which
+      path, from which release, with a content hash so the reader can fetch
+      the same bytes. Genus: an information content entity (IAO_0000030).
+      Differentia: it is about one addressable artifact reached through an
+      API and it is sufficient to re-fetch and verify that artifact.
+    class_uri: ndhcc:GroundingCitation
+    broad_mappings:
+      - obo:IAO_0000030
+    annotations:
+      identity: Keyed by (cited_iri, release_or_run, content_sha256); path citation/{cited_key}.
+    attributes:
+      citation_kind:
+        range: CitationKindEnum
+        required: true
+      cited_iri:
+        range: uriorcurie
+        required: true
+        description: The IRI of the record, concept, artifact, schema element, CML rule, table row or portal page cited.
+      api_verb:
+        required: true
+        description: The verb that fetched it (for example GET /api/v1/resolve, the KG SKOS route, the projection run), never a file read.
+      api_path:
+        description: The path or query parameters of the call, so the fetch is replayable.
+      tool_call:
+        range: ToolCall
+        inlined: true
+        description: The operation and arguments as the Assistant's action group recorded them (round 2b, S-21).
+      synapse_binding:
+        range: SynapseBinding
+        inlined: true
+        description: For a synapse_table_row citation, the table id and version; the row id is in api_path.
+      release_or_run:
+        range: uriorcurie
+        description: The NDHCC-KB release, the KG graph release or the projection run the bytes came from.
+      content_sha256:
+        pattern: "^[0-9a-f]{64}$"
+      excerpt:
+        description: The exact span quoted, verbatim, when the statement rests on a span rather than a whole record.
+      retrieved_at:
+        range: datetime
+
+  ToolCall:
+    description: One operation the Assistant invoked, by operation id, with its arguments as key and value rows; round 2b, S-21.
+    attributes:
+      operation_id:
+        required: true
+      arguments:
+        range: QCSettingLike
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      contract:
+        range: AssistantToolContract
+
+  QCSettingLike:
+    description: A key and value pair (the same shape as ndhcc_qc QCSetting, kept here so this module does not import the QC module).
+    attributes:
+      key:
+        required: true
+      value:
+        required: true
+
+  AssistantToolContract:
+    is_a: NamedThing
+    description: >-
+      The contract of one Assistant operation over NDHCC-KB or the Fusion KG
+      (round 2b, S-22): the operation id, the API verb it is allowed to call,
+      the allowlist of record types, graphs or tables it may read, and the
+      pinned release it reads. The b2ai chatbot's security property (a table
+      allowlist checked against the SQL text, lambda_function.py
+      _check_sql_tables) stated as data over verbs: a call outside the
+      allowlist is refused (R-AST-01, a Wave 3 fixture).
+    class_uri: ndhcc:AssistantToolContract
+    annotations:
+      identity: Keyed by (operation_id, pinned_release); path assistant/contract/{operation_id}/{release}.
+    attributes:
+      operation_id:
+        required: true
+      verb:
+        required: true
+        description: The NDHCC-KB or KG API verb (GET /api/v1/resolve, browse_with_edges, inbound_refs, the SKOS routes).
+      allowlist:
+        range: uriorcurie
+        multivalued: true
+        description: The record class IRIs, named graphs or Synapse tables the operation may read; anything else is refused.
+      pinned_release:
+        range: uriorcurie
+      result_limit:
+        range: integer
+        description: The clamp on result size the chatbot applies, carried over.
+
+  CurationTask:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      One curation task opened for submitters or curators (round 2b, S-19):
+      what namhub-dcc's create-landscape-task creates (a RecordSet bound to a
+      registered schema, a CurationTask, a Grid, an upsert key) and what the
+      crawler's pending annotations need. Genus: a plan specification
+      (IAO_0000104) directed at a curator. Differentia: it names the schema
+      the task is bound to, the record set to fill and the upsert key.
+    class_uri: ndhcc:CurationTask
+    broad_mappings:
+      - obo:IAO_0000104
+    close_mappings:
+      - obo:NCIT_C48292
+    annotations:
+      identity: Keyed by (project binding, task_name); path curation-task/{project}/{task_key}.
+    attributes:
+      task_name:
+        required: true
+      instructions:
+      bound_schema:
+        range: SynapseBinding
+        inlined: true
+        description: The registered schema the task binds to (entity_kind registered_schema, registered_schema_name NAMhub-Landscape-<version>).
+      upsert_key:
+      record_set:
+        range: SynapseBinding
+        inlined: true
+      grid:
+        range: SynapseBinding
+        inlined: true
+      principal:
+        range: uriorcurie
+        description: Who created it (the service principal or the curator), P4.
+      status:
+        range: CurationTaskStatusEnum
+      pending_fields:
+        multivalued: true
+        description: Record fields awaiting a curator (the crawler's nam, study, data type and assay annotations), as slot IRIs.
+
+  AssaySchemaMapping:
+    is_a: NamedThing
+    description: >-
+      One choice of a Sage template for one landscape assay (round 2b,
+      S-20), as namhub-dcc's 24-row landscape_assay_schema_mapping.csv
+      makes it: the assay as a ControlledValue, the DCC whose template is
+      chosen, the schema (a SynapseBinding to the registered schema or its
+      $id), whether the choice is a fallback, the rationale, and who or
+      which rule made it. Consulted by Lane B's Sage-lens projection.
+    class_uri: ndhcc:AssaySchemaMapping
+    annotations:
+      identity: Keyed by (assay label normalised, schema id); path assay-schema-mapping/{assay_key}/{schema_key}.
+    attributes:
+      assay:
+        range: ControlledValue
+        inlined: true
+        required: true
+      dcc:
+        description: The Sage DCC the template comes from (NF, HTAN2, AD, ELITE, MC2).
+      schema_id:
+        range: uriorcurie
+        description: The registered Sage $id of the template.
+      schema_binding:
+        range: SynapseBinding
+        inlined: true
+      is_fallback:
+        range: boolean
+        description: True when no template fits the assay and a generic one is chosen. A structural fact of the mapping, not an assessment.
+      rationale:
+      justification:
+        range: uriorcurie
+      rule_id:
+      curator:
+        range: uriorcurie
+
+  ProjectionCatalogue:
+    description: The container for projection profiles and the records projections consult (assay-to-schema mappings, curation tasks, tool contracts), under one origin scope and one instance base (R_ORIGIN_01).
+    slots:
+      - origin_scope
+      - instance_base
+    attributes:
+      id:
+        identifier: true
+        range: uriorcurie
+      as_of:
+        range: datetime
+      profiles:
+        range: ProjectionProfile
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      assay_schema_mappings:
+        range: AssaySchemaMapping
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      curation_tasks:
+        range: CurationTask
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      tool_contracts:
+        range: AssistantToolContract
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  TargetOnlyFact:
+    description: >-
+      One target keyword or fact a projection must emit that is not generated
+      from any NDHCC-LinkML element (round 3, verdict round 2 defect 1 and
+      Lane B Q-B14). A projector derives types, formats, enums, required
+      lists, conditionals, classes and slots from NDHCC elements, and carries
+      only this counted residue verbatim; every fact here says which keyword
+      it is, where it sits, what it holds, why NDHCC does not generate it,
+      and whether it is a loss (the target needs it and NDHCC has no element)
+      or a target annotation (presentation only). The verbatim target-fact
+      subclasses Lane B proposed in round 2 (SageSchemaFacts, SageConditional,
+      SageElementMapping target_* fields) are rejected as the primary carrier:
+      they replay the target.
+    attributes:
+      keyword:
+        required: true
+        description: The target keyword or construct (for example $schema, title, propertyOrder, a JSON pointer of an if/then block).
+      pointer:
+        description: Where it sits in the target document (a JSON pointer or a LinkML path).
+      value_json:
+        required: true
+        description: The value verbatim as JSON text with sorted keys.
+      declared_as:
+        range: TargetOnlyFactKindEnum
+        required: true
+      reason:
+        required: true
+        description: Why no NDHCC element generates it.
+      ndhcc_fact:
+        description: >-
+          For a loss row, the NDHCC-LinkML fact the generation would have produced, verbatim (for example "range: string; multivalued: True"), so that a change in NDHCC-LinkML makes the row stale and the projector refuses it (round 4, RA3-5, Lane B's R-PROJ-07).
+      template:
+        description: The Sage template (registered local name) the fact belongs to; absent for CURATOR facts (RA3-5).
+      element:
+        description: The CURATOR element the fact belongs to; absent for Sage facts (RA3-5).
+
+  TemplateNaming:
+    description: >-
+      The naming of one projected template, nothing more (round 4, adopted
+      from Lane B's SageTemplateNaming, RA3-5): which lens template class and
+      lens class it projects from, the attach, ISA and C2M2 elements the
+      extension names, the pinned source hash and its own counted residue.
+    attributes:
+      template:
+        required: true
+        identifier: true
+      origin:
+        required: true
+        description: The Sage origin key (htan2, nf, ad, elite, mc2) or the CURATOR module name.
+      lens_template_class:
+        required: true
+        description: The class in the Sage-lens projection whose class_uri is the registered $id.
+      lens_class:
+        description: The lens class (is_a an NDHCC class) a record of this template is typed as.
+      attach_class:
+        range: uriorcurie
+      isa_element:
+      c2m2_element:
+      source_sha256:
+        pattern: "^[0-9a-f]{64}$"
+      target_only_fact_count:
+        range: integer
+        description: The number of target-only facts of this template; the projector refuses a count that does not match.
+
+  ModuleHash:
+    description: One NDHCC-LinkML module a generation loaded, with its sha256, computed at run time.
+    attributes:
+      module_name:
+        required: true
+      module_id:
+        range: uri
+      sha256:
+        required: true
+        pattern: "^[0-9a-f]{64}$"
+
+  ConformanceCheckRun:
+    description: >-
+      One run of a conformance check a projected shape passed or failed
+      (round 4, charge section 5 item 5): the check (curator-lint, gen-curator,
+      linkml-curator tests, linkml-lint, SchemaView load, the Sage differential
+      test, JSON Schema validation of records), the tool and version, the
+      result as the tool reported it, counts, and the run record that holds
+      the verbatim output. Never a Boolean alone: the result text travels.
+    attributes:
+      check_name:
+        required: true
+      tool:
+      tool_version:
+      result:
+        range: ConformanceResultEnum
+        required: true
+      result_verbatim:
+        description: The tool's own summary line, verbatim.
+      error_count:
+        range: integer
+      warning_count:
+        range: integer
+      run_record:
+        range: uriorcurie
+        description: The ProjectionRun or run-record IRI holding inputs, outputs, principal and the full output.
+      run_at:
+        range: datetime
+
+  ProjectedShape:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      The description every shape IRI of the projection API resolves to
+      (round 4, charge section 5 item 5; IRI pattern
+      https://w3id.org/ndhcc/projection/sage/{template}/{sage-version}). It
+      states, in its own terms, that it is a Sage-verifiable construct and a
+      projection of NDHCC-LinkML: the Sage $id it is verifiable against; the
+      NDHCC-LinkML version and the hash of every module it was generated from;
+      the projection profile that generated it; the conformance checks it
+      passed, each with its run record; and its loss and target-only fact
+      counts. A ProjectedShape is derived (record_origin derived), asserted by
+      the projection service, and stale when any module hash differs from the
+      current checkpoint.
+    class_uri: ndhcc:ProjectedShape
+    annotations:
+      identity: Keyed by (template, sage_version); IRI https://w3id.org/ndhcc/projection/sage/{template}/{sage_version}.
+    attributes:
+      shape_kind:
+        range: ProjectedShapeKindEnum
+        required: true
+      template:
+        required: true
+        description: The registered local name of the Sage template, or the CURATOR module.
+      sage_version:
+        required: true
+        description: The Sage schema version the shape is verifiable against (the registered schema's version segment).
+      verifiable_against:
+        range: uri
+        required: true
+        description: The Sage $id (or the CURATOR schema id) this shape is verifiable against with Sage's own tools.
+      ndhcc_version:
+        required: true
+        description: The NDHCC-LinkML version label the shape was generated from.
+      module_hashes:
+        range: ModuleHash
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The sha256 of every module SchemaView loaded, computed at generation time.
+      projection_profile:
+        range: ProjectionProfile
+        required: true
+      lens_profile_sha256:
+        pattern: "^[0-9a-f]{64}$"
+      conformance_checks:
+        range: ConformanceCheckRun
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      loss_count:
+        range: integer
+        description: Target-only facts declared as loss for this shape.
+      target_annotation_count:
+        range: integer
+        description: Target-only facts declared as target annotation for this shape.
+      target_only_fact_count:
+        range: integer
+        description: loss_count plus target_annotation_count; the projector refuses a count that does not match the profile.
+      forms:
+        range: ProjectedFormEnum
+        multivalued: true
+        description: The forms the API serves for this shape (plain, extended, or both).
+      statement:
+        description: The shape's own statement that it is a Sage-verifiable construct and a projection of NDHCC-LinkML, with the projection run that generated it.
+      generated_at:
+        range: datetime

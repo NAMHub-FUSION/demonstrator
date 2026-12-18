@@ -1,0 +1,19 @@
+{
+ "format": "namhub-v2-isa-json-inputs/1",
+ "source_commit": "6bf6cd26bded77afa4ee3fd65629a591378c852e",
+ "files": {
+  "records/namhub_v2/landscape-2026-11-08/CONTINUITY.json": "10fa79a811ffd8c335ac6060a41ad1824ae574770bd1f866f75c574dbd98b270",
+  "records/namhub_v2/landscape-2026-11-08/FINDINGS.json": "d055e4b9bc251d300f083bfeae175ee83fb5f032c4eb4058691890fb3182aaa5",
+  "records/namhub_v2/landscape-2026-11-08/NAMHUB_RELEASE.yaml": "08304b0abca3f45e932408a5e8b7c0c2bb7cb5167cc2b5226f345a2e6cf0a5f3",
+  "releases/namhub-v2-isa-namo-view/2026-11-08/ISA_NAMO_VIEW.json": "89f8c9965136e0ca03acd179d69c73c59a83ce3198e959d9e222b2f5e2672e3a",
+  "releases/namhub-v2-isa-namo-view/2026-11-08/NAMO_CLASSIFICATIONS.yaml": "4d26d828386db65bc4a6c5c6a638f4b7cc43f0fcdb3761b73b466cc0b3ce50ed",
+  "specs/namhub_v2/namhub.yaml": "ac416a6f4e576c97653a99a042cf0ca97da8ad73e0c441b100d1e9a9c4f85184",
+  "specs/namhub_v2/namhub_isa_v2.yaml": "da1416aecb8124158c3198dbdf2b95214643b26c26fd6766cba010ead8cc103a",
+  "specs/ndhcc/ndhcc_isa.yaml": "998894986cf662ecaca74c441fbc53fe795173816b45b4b9958f4dbaa9cb3242"
+ },
+ "references_read_for_shape": {
+  "references/namhub-v2/package/examples/bwh.isa.json": "1e3384c327a943bda0e50090ae8545fbce296cbe14b89e4d89d18e71e4c3d58b",
+  "references/namhub-v2/package/examples/jhu.isa.json": "7ab513cc9a723a0d8380f1160c203e666cb5446bbd82cfb697b095dc007bd90d",
+  "references/namhub-v2/package/lineage/isa-source-crosswalk.json": "50a499c498af7df19a0b6893538a2aa855ba0c3a4bc437450734345f349d7673"
+ }
+}

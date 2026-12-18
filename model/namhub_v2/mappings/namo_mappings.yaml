@@ -1,0 +1,258 @@
+# NAMHub to NAMO mapping registry, first entries (NAMHub LinkML v2.0, bridge unit).
+#
+# Each entry is a NAMHubNAMOMapping (specs/namhub_v2/namhub_namo_bridge.yaml). The ten entries
+# below are the whole first registry. Every entry is machine_proposed until the NAMO expert
+# reviews it at the v2.0 freeze. No entry is an equivalence between classes (owl:equivalentClass
+# is never used); a NAMO class is named by its full IRI and nothing else.
+#
+# The fixtures section holds the positive and negative test each entry points to. A fixture is
+# one assertion "this source element, this target, this relation" and states whether the
+# registry must admit it or refuse it. tools/namhub_bridge_check.py (BR-06) runs them.
+
+registry_id: https://w3id.org/ndhcc/linkml/namhub_namo_mappings
+registry_version: 0.1.0
+
+namo_pin:
+  namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+  corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+
+mappings:
+
+  - mapping_id: NM-001
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: NAMKindEnum.organoid
+    target: https://w3id.org/monarch-initiative/namo/Organoid
+    relation: "skos:exactMatch"
+    applicability: A NAM whose tested system is a self-organising 3D tissue construct derived from stem or progenitor cells.
+    loss_note: None known. NAMO's Organoid also records the organ modelled and the differentiation method, which NAMHub keeps on the model system.
+    rationale: Same kind. Both define the organoid as a self-organising 3D construct that recapitulates an organ or tissue.
+    review_state: machine_proposed
+    positive_test: FX-NM-001-positive
+    negative_test: FX-NM-001-negative
+
+  - mapping_id: NM-002
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: NAMKindEnum.microphysiological_system
+    target: https://w3id.org/monarch-initiative/namo/MicrophysiologicalSystem
+    relation: "skos:exactMatch"
+    applicability: A NAM whose tested system is an engineered device-hosted tissue system with a controlled microenvironment.
+    loss_note: NAMO's class is abstract; its concrete subclasses (organ on chip, tissue on chip) are finer than NAMHub's single kind.
+    rationale: Same kind. Both define it as a device-hosted tissue system with microfluidic control.
+    review_state: machine_proposed
+    positive_test: FX-NM-002-positive
+    negative_test: FX-NM-002-negative
+
+  - mapping_id: NM-003
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: NAMKindEnum.in_silico_model
+    target: https://w3id.org/monarch-initiative/namo/InSilicoModel
+    relation: "skos:exactMatch"
+    applicability: A NAM that is a computational model.
+    loss_note: NAMO's class is abstract; its concrete subclasses (QSAR, PBPK, digital twin, machine learning, metabolic) are finer than NAMHub's single kind.
+    rationale: Same kind. Both define it as a computational model of a biological process.
+    review_state: machine_proposed
+    positive_test: FX-NM-003-positive
+    negative_test: FX-NM-003-negative
+
+  - mapping_id: NM-004
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: NAMKindEnum.in_vitro_cellular_system
+    target: https://w3id.org/monarch-initiative/namo/CellularSystem
+    relation: "skos:closeMatch"
+    applicability: A NAM whose tested system is a 2D or 3D cell culture that is not an organoid.
+    loss_note: NAMO's CellularSystem includes organoids and co-cultures, so a NAMHub organoid is also under it; NAMHub's value excludes organoids and keeps them as a separate value.
+    rationale: NAMHub's in vitro cellular value excludes organoids, which are a separate value; NAMO's cellular system includes them. The extensions differ, so the match is close, not exact.
+    review_state: machine_proposed
+    positive_test: FX-NM-004-positive
+    negative_test: FX-NM-004-negative
+
+  - mapping_id: NM-005
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: NAMKindEnum.in_vivo_system
+    target: https://w3id.org/monarch-initiative/namo/AnimalModel
+    relation: "skos:closeMatch"
+    applicability: A NAM whose tested system is a whole organism (a placeholder value with one mouse dataset in the landscape).
+    loss_note: NAMO's AnimalModel records species, strain, life stage and age; NAMHub's value says only that the system is a whole organism.
+    rationale: Whole-organism system against NAMO's animal model. Close and not exact, because NAMHub's placeholder does not say the organism is an animal.
+    review_state: machine_proposed
+    positive_test: FX-NM-005-positive
+    negative_test: FX-NM-005-negative
+
+  - mapping_id: NM-006
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: NAMKindEnum.in_chemico_system
+    relation: no_mapping
+    applicability: A NAM whose tested system is a cell-free chemical or biomaterial measurement system.
+    loss_note: A NAMHub in chemico NAM has no NAMO class to be bound to; a binding to NAMO would have to leave the kind out.
+    rationale: NAMO has no in chemico branch (a project decision, ADR-005). The kind is NAMHub's own.
+    review_state: machine_proposed
+    positive_test: FX-NM-006-positive
+    negative_test: FX-NM-006-negative
+
+  - mapping_id: NM-007
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: NAMKindEnum.composite_nam
+    relation: no_mapping
+    applicability: A NAM made of other NAMs used together under one context of use.
+    loss_note: The members of a composite NAM are mapped by their own kinds; the composite itself has no NAMO class.
+    rationale: NAMO has no class for a composite of NAMs.
+    review_state: machine_proposed
+    positive_test: FX-NM-007-positive
+    negative_test: FX-NM-007-negative
+
+  - mapping_id: NM-008
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: ModelSystem
+    target: https://w3id.org/monarch-initiative/namo/ModelSystem
+    relation: "skos:relatedMatch"
+    applicability: Pairing the two classes of the same name for navigation and review only; it licenses no inference from one to the other.
+    loss_note: NAMHub's ModelSystem is a biological system under NAMSystem (cell line, primary cells, organoid, tissue slice); NAMO's ModelSystem is the abstract root of all model kinds, in vitro, in silico and animal. The extensions overlap and neither contains the other.
+    rationale: Not equivalent (ADR-004). NAMHub's is a biological system under NAMSystem; NAMO's is the abstract root of all model kinds.
+    review_state: machine_proposed
+    positive_test: FX-NM-008-positive
+    negative_test: FX-NM-008-negative
+
+  - mapping_id: NM-009
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: Dataset
+    relation: no_mapping
+    applicability: Every NAMHub Dataset.
+    loss_note: The two classes share a name and no extension. A NAMHub Dataset is not a NAMO Dataset and the reverse.
+    rationale: NAMHub's Dataset is an assay-produced aggregate; NAMO's is a container of model records (ADR-003). The NAMO class of the same name is deliberately not the target.
+    review_state: machine_proposed
+    positive_test: FX-NM-009-positive
+    negative_test: FX-NM-009-negative
+
+  - mapping_id: NM-010
+    version: 0.1.0
+    source_schema: https://w3id.org/ndhcc/linkml/ndhcc_isa
+    source_element: Study
+    target: https://w3id.org/monarch-initiative/namo/Study
+    relation: "skos:relatedMatch"
+    applicability: Pairing the two classes of the same name for navigation and review only; it licenses no inference from one to the other.
+    loss_note: NAMHub's Study is an aim-based ISA study; NAMO's groups models and carries a context of use, endpoints and comparators. A NAMHub study does not have the same members as a NAMO study.
+    rationale: NAMHub's is an aim-based ISA study; NAMO's groups models. The two are bridged by explicit links in the model-records unit, not by this entry.
+    review_state: machine_proposed
+    positive_test: FX-NM-010-positive
+    negative_test: FX-NM-010-negative
+
+fixtures:
+
+  FX-NM-001-positive:
+    source_element: NAMKindEnum.organoid
+    target: https://w3id.org/monarch-initiative/namo/Organoid
+    relation: "skos:exactMatch"
+    expect: admitted
+  FX-NM-001-negative:
+    source_element: NAMKindEnum.organoid
+    target: https://w3id.org/monarch-initiative/namo/CellularSystem
+    relation: "skos:exactMatch"
+    expect: refused
+
+  FX-NM-002-positive:
+    source_element: NAMKindEnum.microphysiological_system
+    target: https://w3id.org/monarch-initiative/namo/MicrophysiologicalSystem
+    relation: "skos:exactMatch"
+    expect: admitted
+  FX-NM-002-negative:
+    source_element: NAMKindEnum.microphysiological_system
+    target: https://w3id.org/monarch-initiative/namo/OrganOnChip
+    relation: "skos:exactMatch"
+    expect: refused
+
+  FX-NM-003-positive:
+    source_element: NAMKindEnum.in_silico_model
+    target: https://w3id.org/monarch-initiative/namo/InSilicoModel
+    relation: "skos:exactMatch"
+    expect: admitted
+  FX-NM-003-negative:
+    source_element: NAMKindEnum.in_silico_model
+    target: https://w3id.org/monarch-initiative/namo/QSARModel
+    relation: "skos:exactMatch"
+    expect: refused
+
+  FX-NM-004-positive:
+    source_element: NAMKindEnum.in_vitro_cellular_system
+    target: https://w3id.org/monarch-initiative/namo/CellularSystem
+    relation: "skos:closeMatch"
+    expect: admitted
+  FX-NM-004-negative:
+    source_element: NAMKindEnum.in_vitro_cellular_system
+    target: https://w3id.org/monarch-initiative/namo/CellularSystem
+    relation: "skos:exactMatch"
+    expect: refused
+
+  FX-NM-005-positive:
+    source_element: NAMKindEnum.in_vivo_system
+    target: https://w3id.org/monarch-initiative/namo/AnimalModel
+    relation: "skos:closeMatch"
+    expect: admitted
+  FX-NM-005-negative:
+    source_element: NAMKindEnum.in_vivo_system
+    target: https://w3id.org/monarch-initiative/namo/AnimalModel
+    relation: "skos:exactMatch"
+    expect: refused
+
+  FX-NM-006-positive:
+    source_element: NAMKindEnum.in_chemico_system
+    target: null
+    relation: no_mapping
+    expect: admitted
+  FX-NM-006-negative:
+    source_element: NAMKindEnum.in_chemico_system
+    target: https://w3id.org/monarch-initiative/namo/NAMModel
+    relation: "skos:closeMatch"
+    expect: refused
+
+  FX-NM-007-positive:
+    source_element: NAMKindEnum.composite_nam
+    target: null
+    relation: no_mapping
+    expect: admitted
+  FX-NM-007-negative:
+    source_element: NAMKindEnum.composite_nam
+    target: https://w3id.org/monarch-initiative/namo/NAMModel
+    relation: "skos:broadMatch"
+    expect: refused
+
+  FX-NM-008-positive:
+    source_element: ModelSystem
+    target: https://w3id.org/monarch-initiative/namo/ModelSystem
+    relation: "skos:relatedMatch"
+    expect: admitted
+  FX-NM-008-negative:
+    source_element: ModelSystem
+    target: https://w3id.org/monarch-initiative/namo/ModelSystem
+    relation: "skos:exactMatch"
+    expect: refused
+
+  FX-NM-009-positive:
+    source_element: Dataset
+    target: null
+    relation: no_mapping
+    expect: admitted
+  FX-NM-009-negative:
+    source_element: Dataset
+    target: https://w3id.org/monarch-initiative/namo/Dataset
+    relation: "skos:exactMatch"
+    expect: refused
+
+  FX-NM-010-positive:
+    source_element: Study
+    target: https://w3id.org/monarch-initiative/namo/Study
+    relation: "skos:relatedMatch"
+    expect: admitted
+  FX-NM-010-negative:
+    source_element: Study
+    target: https://w3id.org/monarch-initiative/namo/Study
+    relation: "skos:exactMatch"
+    expect: refused

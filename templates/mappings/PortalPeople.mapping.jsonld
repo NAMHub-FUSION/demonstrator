@@ -1,0 +1,221 @@
+{
+ "@context": {
+  "namhub": "https://w3id.org/ndhcc/linkml/",
+  "namo": "https://w3id.org/monarch-initiative/namo/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "fusionLabel": {
+   "@id": "skos:altLabel"
+  }
+ },
+ "sage_model": {
+  "model": "nam-hub-models",
+  "version": "3.2.0",
+  "class": "People"
+ },
+ "layer": "catalogue",
+ "curator_class": "People",
+ "fields": [
+  {
+   "field": "investigator_id",
+   "value_source": "curator",
+   "curator_slot": "investigator_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/source_identifier",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "first_name",
+   "value_source": "curator",
+   "curator_slot": "first_name",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/given_name",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "last_name",
+   "value_source": "curator",
+   "curator_slot": "last_name",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/family_name",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "institution",
+   "value_source": "curator",
+   "curator_slot": "institution",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/institution",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "role",
+   "value_source": "curator",
+   "curator_slot": "role",
+   "curator_range": "RoleEnum",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/investigator_role",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "CURATOR enum",
+   "values": [
+    {
+     "label": "Principal Investigator",
+     "source": "curator",
+     "curator_key": "principal_investigator",
+     "term": "http://purl.obolibrary.org/obo/OBI_0000103"
+    },
+    {
+     "label": "Co-Investigator",
+     "source": "curator",
+     "curator_key": "co_investigator",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C51812"
+    },
+    {
+     "label": "Collaborator",
+     "source": "curator",
+     "curator_key": "collaborator",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C84336"
+    },
+    {
+     "label": "Coordinating Center",
+     "source": "curator",
+     "curator_key": "coordinating_center",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C48359"
+    },
+    {
+     "label": "Trainee",
+     "source": "curator",
+     "curator_key": "trainee",
+     "term": null
+    },
+    {
+     "label": "Other",
+     "source": "curator",
+     "curator_key": "other",
+     "term": "http://purl.obolibrary.org/obo/NCIT_C17649"
+    }
+   ]
+  },
+  {
+   "field": "study_id",
+   "value_source": "curator",
+   "curator_slot": "study_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/Study",
+    "relation": "skos:exactMatch",
+    "level": "element"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "grant_id",
+   "value_source": "curator",
+   "curator_slot": "grant_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/funded_by",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "orcid_id",
+   "value_source": "curator",
+   "curator_slot": "orcid_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/orcid_id",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "synapse_id",
+   "value_source": "curator",
+   "curator_slot": "synapse_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/synapse_bindings",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "email",
+   "value_source": "curator",
+   "curator_slot": "email",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/email",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "portal_display",
+   "value_source": "curator",
+   "curator_slot": "portal_display",
+   "curator_range": "boolean",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/ReleaseMember",
+    "relation": "skos:exactMatch",
+    "level": "element"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  }
+ ]
+}

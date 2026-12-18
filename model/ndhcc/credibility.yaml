@@ -1,0 +1,299 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_stubs_credibility
+name: credibility
+title: NDHCC-LinkML model credibility plane stub (Wave 1, round 1)
+description: >-
+  Modality-neutral credibility in the logic of ASME V&V 40-2018 (Assessing
+  Credibility of Computational Modeling through Verification and Validation,
+  application to medical devices; ASME, licensed standard, not redistributed)
+  and the FDA guidance "Assessing the Credibility of Computational Modeling
+  and Simulation in Medical Device Submissions" (final guidance, November
+  2023, public domain): question of interest, context of use, model
+  influence, decision consequence, model risk, credibility goals per
+  activity, credibility evidence, and the credibility assessment as a
+  versioned result. Attachment points: CredibilityAssessment.target is a
+  NAM; CredibilityAssessment.context_of_use is the ContextOfUse record of
+  ndhcc_cou. Modality extensions: in silico (OECD (Q)SAR principles and the
+  (Q)SAR Assessment Framework, AI model cards), in vitro and MPS (OECD GIVIMP,
+  OECD GD 211, ToxTemp, ICCVAM criteria), in chemico (OECD test guidelines
+  and GLP), in vivo (ARRIVE 2.0, CDISC SEND). Items marked "added by this
+  wave" are not in the Blueprint's credibility module.
+version: 1.0.0-wave1r1
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+  - ndhcc_isa
+  - ndhcc_cou
+
+enums:
+
+  CredibilityFrameworkEnum:
+    description: The authorities a credibility assessment may be made under, pinned by edition. Licence noted per value.
+    permissible_values:
+      asme_vv40_2018:
+        description: ASME V&V 40-2018. In the Blueprint. Licensed standard (ASME), cited not redistributed.
+      fda_cmst_guidance_2023_11:
+        description: FDA, Assessing the Credibility of Computational Modeling and Simulation in Medical Device Submissions, final guidance November 2023. In the Blueprint. Public domain.
+      oecd_qsar_validation_principles_2004:
+        description: OECD Principles for the Validation of (Q)SARs (2004, ENV/JM/MONO(2007)2 guidance). Added by this wave. OECD terms of use.
+      oecd_qsar_assessment_framework_2023:
+        description: OECD (Q)SAR Assessment Framework, Series on Testing and Assessment No. 386 (2023). Added by this wave. OECD terms of use.
+      model_cards_2019:
+        description: Model Cards for Model Reporting (Mitchell et al., FAT* 2019, arXiv 1810.03993). In the Blueprint (computational and AI profile). CC-BY.
+      oecd_givimp_2018:
+        description: OECD Guidance Document on Good In Vitro Method Practices, Series on Testing and Assessment No. 286 (2018). In the Blueprint. OECD terms of use.
+      oecd_gd211_2014:
+        description: OECD Guidance Document 211 for Describing Non-Guideline In Vitro Test Methods (2014). Added by this wave. OECD terms of use.
+      toxtemp_2019:
+        description: ToxTemp, a template for the description of in vitro toxicity test methods (Krebs et al., ALTEX 2019). Added by this wave. CC-BY.
+      iccvam_validation_2018:
+        description: ICCVAM, A Strategic Roadmap for Establishing New Approaches to Evaluate the Safety of Chemicals and Medical Products (2018) and its validation criteria. Added by this wave. Public domain.
+      oecd_test_guidelines_current:
+        description: OECD Test Guidelines for the Testing of Chemicals (section 4, pinned per guideline number and adoption date on the instance). Added by this wave. OECD terms of use.
+      oecd_glp_1998:
+        description: OECD Principles of Good Laboratory Practice, ENV/MC/CHEM(98)17. Added by this wave. OECD terms of use.
+      arrive_2_0_2020:
+        description: ARRIVE guidelines 2.0 (Percie du Sert et al., PLOS Biology 2020). Added by this wave. CC-BY.
+      cdisc_send_3_1_1:
+        description: CDISC Standard for Exchange of Nonclinical Data, SENDIG 3.1.1. In the Blueprint (toxicology profile). CDISC licence.
+
+  RiskLevelEnum:
+    description: ASME V&V 40 model risk, the combination of model influence and decision consequence.
+    permissible_values:
+      low:
+      medium:
+      high:
+      not_assessed:
+
+  CredibilityActivityEnum:
+    description: The V&V 40 credibility factors and the activities that produce evidence for them.
+    permissible_values:
+      verification_code:
+      verification_calculation:
+      validation_comparator:
+      validation_assessment:
+      applicability:
+      calibration:
+      sensitivity:
+      uncertainty_quantification:
+      reproducibility:
+      transferability:
+      external_validation:
+
+  QSARPrincipleEnum:
+    description: The five OECD (Q)SAR validation principles. Added by this wave.
+    permissible_values:
+      defined_endpoint:
+      unambiguous_algorithm:
+      defined_applicability_domain:
+      goodness_of_fit_robustness_predictivity:
+      mechanistic_interpretation:
+
+classes:
+
+  CredibilityAssessment:
+    is_a: AssessmentResult
+    description: >-
+      The credibility of a NAM for one Context of Use, under one framework,
+      from stated goals and the evidence met. Never a Boolean; it carries
+      the risk, the goals, the evidence and the reviewer.
+    class_uri: ndhcc:CredibilityAssessment
+    attributes:
+      framework:
+        range: CredibilityFrameworkEnum
+        required: true
+      context_of_use:
+        range: ContextOfUse
+        required: true
+      model_risk:
+        range: ModelRisk
+        inlined: true
+      goals:
+        range: CredibilityGoal
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      evidence:
+        range: CredibilityEvidence
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      limitations:
+        range: Limitation
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      review_state:
+        range: ReviewStateEnum
+
+  ModelRisk:
+    description: V&V 40 model risk, derived from the DecisionSupported record's model influence and decision consequence.
+    class_uri: ndhcc:ModelRisk
+    attributes:
+      model_influence:
+        range: ModelInfluenceEnum
+        required: true
+      decision_consequence:
+        range: DecisionConsequenceEnum
+        required: true
+      risk_level:
+        range: RiskLevelEnum
+        required: true
+      rationale:
+
+  CredibilityGoal:
+    description: The gradation of rigour set for one credibility activity before evidence is gathered.
+    class_uri: ndhcc:CredibilityGoal
+    attributes:
+      activity:
+        range: CredibilityActivityEnum
+        required: true
+      goal_text:
+        required: true
+      gradation:
+        description: The framework's gradation label (for example V&V 40 levels per factor), as a string on the framework's scale.
+      prespecified_at:
+        range: datetime
+
+  CredibilityEvidence:
+    description: Evidence gathered for one activity, with its result and its comparator.
+    class_uri: ndhcc:CredibilityEvidence
+    attributes:
+      activity:
+        range: CredibilityActivityEnum
+        required: true
+      evidence_record:
+        range: uriorcurie
+        description: The EvidenceRecord (evidence stub) that holds the artifact and its ECO type.
+      result:
+        range: QuantityValue
+        inlined: true
+      comparator:
+        range: ReferenceOrComparator
+        inlined: true
+      meets_goal:
+        range: ControlledValue
+        inlined: true
+        description: The judgement against the goal as a controlled value with method, never a Boolean.
+
+  Limitation:
+    description: A stated limitation or failure mode of the NAM in this Context of Use.
+    class_uri: ndhcc:Limitation
+    attributes:
+      limitation_text:
+        required: true
+      affects_activity:
+        range: CredibilityActivityEnum
+
+  # ----- modality extension stubs ------------------------------------------
+
+  InSilicoCredibility:
+    is_a: CredibilityAssessment
+    description: In silico (22 rows). V&V 40 and the FDA guidance, the OECD (Q)SAR principles and the QAF, and an AI model card.
+    class_uri: ndhcc:InSilicoCredibility
+    attributes:
+      qsar_principles:
+        range: QSARPrincipleAssessment
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      model_card:
+        range: ModelCard
+        inlined: true
+      training_data_lineage:
+        range: uriorcurie
+        multivalued: true
+        description: Datasets the model was trained or calibrated on; must be disjoint from validation comparators.
+      software:
+        range: Software
+
+  QSARPrincipleAssessment:
+    description: One OECD principle assessed, with the QAF checklist items met. Added by this wave.
+    class_uri: ndhcc:QSARPrincipleAssessment
+    attributes:
+      principle:
+        range: QSARPrincipleEnum
+        required: true
+      assessment_text:
+      qaf_items_met:
+        multivalued: true
+
+  ModelCard:
+    description: The AI model card fields that bear on credibility (intended use, out-of-scope use, metrics, evaluation data, ethical considerations).
+    class_uri: ndhcc:ModelCard
+    attributes:
+      intended_use:
+      out_of_scope_use:
+      evaluation_data:
+        range: uriorcurie
+        multivalued: true
+      metrics:
+        range: QuantityValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      card_uri:
+        range: uri
+
+  InVitroMPSCredibility:
+    is_a: CredibilityAssessment
+    description: In vitro and MPS (the largest family). GIVIMP sections, a GD 211 description, a ToxTemp record, ICCVAM reliability and relevance.
+    class_uri: ndhcc:InVitroMPSCredibility
+    attributes:
+      givimp_sections_addressed:
+        multivalued: true
+        description: GIVIMP section numbers addressed (1 roles, 2 quality, 3 facilities, 4 apparatus, 5 test systems, 6 materials, 7 SOPs, 8 performance, 9 reporting, 10 storage).
+      gd211_description:
+        range: uriorcurie
+        description: The GD 211 method description document.
+      toxtemp_record:
+        range: uriorcurie
+      intra_laboratory_reproducibility:
+        range: QuantityValue
+        inlined: true
+      inter_laboratory_reproducibility:
+        range: QuantityValue
+        inlined: true
+      relevance_to_reference:
+        range: QuantityValue
+        inlined: true
+        description: Predictive capacity against the reference method (ICCVAM relevance).
+      model_system:
+        range: ModelSystem
+      device:
+        range: Device
+
+  InChemicoCredibility:
+    is_a: CredibilityAssessment
+    description: In chemico (2 atomic force microscopy rows). The OECD test guideline followed and the GLP statement.
+    class_uri: ndhcc:InChemicoCredibility
+    attributes:
+      oecd_test_guideline:
+        range: ControlledValue
+        inlined: true
+        description: The guideline number and adoption date, as a controlled value.
+      glp_statement:
+        range: ControlledValue
+        inlined: true
+        description: GLP compliance claim with the study director and the facility, never a Boolean.
+
+  InVivoCredibility:
+    is_a: CredibilityAssessment
+    description: In vivo placeholder (one Mus musculus dataset). ARRIVE 2.0 essential-ten checklist and a SEND dataset reference.
+    class_uri: ndhcc:InVivoCredibility
+    attributes:
+      arrive_essential_ten:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      send_dataset:
+        range: uriorcurie

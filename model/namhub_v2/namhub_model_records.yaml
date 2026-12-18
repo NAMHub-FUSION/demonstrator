@@ -1,0 +1,381 @@
+id: https://w3id.org/ndhcc/linkml/namhub_model_records
+name: namhub_model_records
+title: NAMHub v2.0 Level 1 persistent model references (model records, versions, classifications, bindings, application profile)
+description: >-
+  Companion module of NAMHub LinkML v2.0 (unit nams-u-namhub-model-records5),
+  Level 1 of the integration prompt. It keeps distinct what a model is
+  planned to be (ModelConfiguration), the document that describes it
+  (ModelDescriptorRecord with immutable ModelDescriptorVersions), what class it
+  is said to belong to (ModelClassificationAssertion), the evidence-backed
+  physical realization of a configuration (ModelRealizationBinding), the
+  binding of a material to a model record version in a role
+  (MaterialModelBinding, grouped by an identified ModelBindingSet), and a
+  configuration's components (ModelComponentBinding). No physical instance is
+  inferred from a plan or a class; software attaches to Software or a Process,
+  never to an invented material. The application profile names the
+  material-scoped and other scoped comments ISA carries, with their
+  cardinality, attachment, missingness, conflict, version and round-trip rules.
+version: 2.0.0-dev
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  prov: http://www.w3.org/ns/prov#
+  obo: http://purl.obolibrary.org/obo/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - namhub_isa_v2
+
+enums:
+
+  ModelBindingRoleEnum:
+    description: The role a material plays toward a model record version (the integration prompt's eight roles).
+    permissible_values:
+      realization:
+        description: The material is a physical realization of the configuration.
+      component:
+        description: The material is a component of a realization.
+      derived_sample:
+        description: The material was derived from a realization.
+      comparator:
+        description: The material is a comparator for the model.
+      calibration:
+        description: The material calibrates a measurement on the model.
+      reference:
+        description: The material is a reference standard.
+      pool:
+        description: The material is a pool of realizations or samples.
+      endpoint_specimen:
+        description: The material is the specimen an endpoint is measured on.
+
+  ModelComponentRoleEnum:
+    description: The role of a component in a model configuration.
+    permissible_values:
+      cell_component:
+      tissue_component:
+      matrix_component:
+      device_component:
+      medium_component:
+      software_component:
+        description: A computational component; the target is a Software record, never a material.
+      sub_configuration:
+        description: The component is itself a model configuration.
+
+  RealizationEvidenceStateEnum:
+    description: Whether a realization binding is backed by evidence of a physical instance.
+    permissible_values:
+      evidenced:
+        description: A cited record (material identity, batch, process) shows the physical instance.
+      declared_only:
+        description: Only a plan or a survey declaration exists; no realization may be asserted from it.
+
+  ProfileAttachmentEnum:
+    description: The ISA node a profile comment attaches to.
+    permissible_values:
+      source:
+      sample:
+      other_material:
+      extract:
+      study:
+      assay:
+      data_file:
+      process:
+      protocol:
+      investigation:
+
+  ProfileCardinalityEnum:
+    description: How many values a profile comment may carry on one node.
+    permissible_values:
+      zero_or_one:
+      exactly_one:
+      zero_or_more_via_binding_set:
+        description: Several values are carried by one ModelBindingSet URI, never by a delimiter.
+
+  ProfileMissingPolicyEnum:
+    description: What an absent comment means.
+    permissible_values:
+      absent_means_unknown:
+        description: Absence is unknown, never not_applicable.
+      absent_refused:
+        description: The node is refused without the comment.
+
+  ProfileConflictPolicyEnum:
+    description: What happens when two values disagree for one node.
+    permissible_values:
+      refuse_and_report:
+        description: The projection refuses the node and reports the conflict; neither value wins.
+      keep_both_flagged:
+        description: Both values are kept, flagged for review.
+
+  ProfileVersionPolicyEnum:
+    description: How a comment's URI behaves across versions.
+    permissible_values:
+      version_pinned:
+        description: The URI names one immutable version; a later version is a new URI.
+      stable_record:
+        description: The URI names the stable record; the version is carried by a separate comment.
+
+classes:
+
+  ModelConfiguration:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      The planned composition of a model system: its components, design and
+      intended use, as specified. Genus: a plan specification (IAO_0000104).
+      Differentia: it specifies a model system's composition for a NAMStudy;
+      it is not the physical system, and no realization is inferred from it.
+      A native NAMO payload describes a configuration.
+    class_uri: ndhcc:ModelConfiguration
+    broad_mappings:
+      - obo:IAO_0000104
+    attributes:
+      configuration_of:
+        range: NAMStudy
+        multivalued: true
+        required: true
+        description: The NAMStudies (NAMs) whose model this configuration specifies.
+      components:
+        range: ModelComponentBinding
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      classifications:
+        range: ModelClassificationAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      descriptor_records:
+        range: ModelDescriptorRecord
+        multivalued: true
+        description: The descriptor records that describe this configuration.
+      namo_model:
+        range: NAMOModelSystem
+        inlined: true
+        description: >-
+          The configuration described in NAMO's terms: one object of a concrete
+          generated NAMO model class (namo_type names it, for example
+          NAMOOrganoid or NAMOPBPKModel), with NAMO's slots for that class.
+          Absent when only NAMO's branch is known; then a classification
+          assertion names the branch's NAMO IRI and the missing slots are
+          information gaps.
+
+  ModelDescriptorRecord:
+    is_a: NamedThing
+    description: >-
+      The stable record of a document that describes a model configuration
+      (the NAMHub Model Record URI). Its content lives in immutable versions;
+      the record itself never changes content.
+    class_uri: ndhcc:ModelDescriptorRecord
+    attributes:
+      describes:
+        range: ModelConfiguration
+        required: true
+      versions:
+        range: ModelDescriptorVersion
+        multivalued: true
+        required: true
+        inlined: true
+        inlined_as_list: true
+      current_version:
+        range: ModelDescriptorVersion
+        description: The version a new reference uses; a frozen release names its version exactly.
+
+  ModelDescriptorVersion:
+    is_a: NamedThing
+    description: >-
+      One immutable version of a model descriptor (the NAMHub Model Record
+      Version URI): its content is fixed by sha256; a change makes a new
+      version that names this one as superseded.
+    class_uri: ndhcc:ModelDescriptorVersion
+    attributes:
+      version_label:
+        required: true
+      content_sha256:
+        required: true
+        pattern: "^[0-9a-f]{64}$"
+      supersedes:
+        range: ModelDescriptorVersion
+        slot_uri: prov:wasRevisionOf
+      native_schema:
+        description: The schema the native payload conforms to (for example the corrected NAMO build), with its pin.
+      native_payload_id:
+        range: uriorcurie
+        description: The native payload's own id, which denotes the described configuration, not this document.
+
+  ModelClassificationAssertion:
+    is_a: NamedThing
+    description: >-
+      The assertion that a model configuration (or a NAMStudy) belongs to a
+      class, with its method and review. A classification is not a
+      realization: an organoid class says nothing about a physical organoid.
+    class_uri: ndhcc:ModelClassificationAssertion
+    attributes:
+      classified:
+        range: uriorcurie
+        required: true
+        description: The ModelConfiguration or NAMStudy classified.
+      namo_binding:
+        range: NAMOClassBinding
+        inlined: true
+        description: The NAMO class, by full IRI and pin (the bridge's class).
+      other_class:
+        range: uriorcurie
+        description: A non-NAMO class IRI, when the classification is to another ontology.
+      does_not_assert:
+        description: What the assertion explicitly does not claim (for example any physical realization).
+    annotations:
+      one_class_required: Exactly one of namo_binding and other_class is present. linkml-validate does not enforce a class-level any_of (measured 2026-11-08), so the check verb refuses it (MR-05).
+
+  ModelRealizationBinding:
+    is_a: NamedThing
+    description: >-
+      The binding of a model configuration version to a physical material that
+      realizes it. Only evidence-backed: a declared_only state carries no
+      material and asserts no realization.
+    class_uri: ndhcc:ModelRealizationBinding
+    attributes:
+      configuration:
+        range: ModelConfiguration
+        required: true
+      descriptor_version:
+        range: ModelDescriptorVersion
+      material:
+        range: Material
+        description: The realizing material; required when evidenced, absent when declared_only.
+      evidence_state:
+        range: RealizationEvidenceStateEnum
+        required: true
+      evidence:
+        range: uriorcurie
+        multivalued: true
+        description: The records that show the physical instance (material identity, batch, process).
+    rules:
+      - preconditions:
+          slot_conditions:
+            evidence_state:
+              equals_string: evidenced
+        postconditions:
+          slot_conditions:
+            material:
+              required: true
+            evidence:
+              required: true
+
+  MaterialModelBinding:
+    is_a: NamedThing
+    description: >-
+      The binding of a material to a model record version in a role (the
+      NAMHub Model Binding URI). Several bindings of one material are grouped
+      by a ModelBindingSet, never joined by a delimiter.
+    class_uri: ndhcc:MaterialModelBinding
+    attributes:
+      material:
+        range: Material
+        required: true
+      model_record_version:
+        range: ModelDescriptorVersion
+        required: true
+      role:
+        range: ModelBindingRoleEnum
+        required: true
+
+  ModelBindingSet:
+    is_a: NamedThing
+    description: An identified set of MaterialModelBindings for one material (the NAMHub Model Binding Set URI).
+    class_uri: ndhcc:ModelBindingSet
+    attributes:
+      material:
+        range: Material
+        required: true
+      bindings:
+        range: MaterialModelBinding
+        multivalued: true
+        required: true
+
+  ModelComponentBinding:
+    is_a: NamedThing
+    description: >-
+      One component of a model configuration in its role: a NAMSystem, a
+      Software record (for a software component, never a material) or a
+      sub-configuration.
+    class_uri: ndhcc:ModelComponentBinding
+    attributes:
+      role:
+        range: ModelComponentRoleEnum
+        required: true
+      component_system:
+        range: NAMSystem
+      component_software:
+        range: Software
+      component_configuration:
+        range: ModelConfiguration
+    rules:
+      - preconditions:
+          slot_conditions:
+            role:
+              equals_string: software_component
+        postconditions:
+          slot_conditions:
+            component_software:
+              required: true
+            component_system:
+              value_presence: ABSENT
+
+  ApplicationProfileComment:
+    description: >-
+      One comment of the NAMHub LinkML Application Profile V2.0: its exact
+      name as it appears in ISA-JSON comment objects and in ISA-Tab
+      Comment[<name>] columns after the named node, the node it attaches to,
+      the class its URI must resolve to, and its cardinality, missingness,
+      conflict, version and round-trip rules.
+    class_uri: ndhcc:ApplicationProfileComment
+    attributes:
+      comment_name:
+        identifier: true
+        required: true
+      scope:
+        required: true
+        description: material_scoped or other_scoped, as the integration prompt groups them.
+      attaches_to:
+        range: ProfileAttachmentEnum
+        multivalued: true
+        required: true
+      resolves_to_class:
+        required: true
+        description: The NAMHub class the URI must resolve to.
+      cardinality:
+        range: ProfileCardinalityEnum
+        required: true
+      missing_policy:
+        range: ProfileMissingPolicyEnum
+        required: true
+      conflict_policy:
+        range: ProfileConflictPolicyEnum
+        required: true
+      version_policy:
+        range: ProfileVersionPolicyEnum
+        required: true
+      round_trip:
+        required: true
+        description: What a projection to ISA and back must preserve for this comment.
+
+  ApplicationProfile:
+    tree_root: true
+    description: The NAMHub LinkML Application Profile V2.0, the catalogue of its comments.
+    class_uri: ndhcc:ApplicationProfile
+    attributes:
+      profile_version:
+        required: true
+      comments:
+        range: ApplicationProfileComment
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        required: true

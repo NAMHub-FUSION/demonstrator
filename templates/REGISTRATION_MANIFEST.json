@@ -1,0 +1,131 @@
+{
+ "format": "namhub-sage-templates-registration/1",
+ "organization": "NAMhub",
+ "release_version": "0.2.0",
+ "register_order": [
+  {
+   "name": "NAMModelSystem",
+   "id": "NAMhub-NAMModelSystem-0.2.0",
+   "file": "schemas/NAMModelSystem.json",
+   "sha256": "09b273a30e9172b590bd2e89d38aa70133703eeedcd7cc2b274c59e7114dc1bf",
+   "bytes": 37550
+  },
+  {
+   "name": "NAMInSilicoModel",
+   "id": "NAMhub-NAMInSilicoModel-0.2.0",
+   "file": "schemas/NAMInSilicoModel.json",
+   "sha256": "be41bbfee515262dd07fcbfb03105625d5e2e8bf4316118053cd581c70d11333",
+   "bytes": 8170
+  },
+  {
+   "name": "AssayFileRNASeq",
+   "id": "NAMhub-AssayFileRNASeq-0.2.0",
+   "file": "schemas/AssayFileRNASeq.json",
+   "sha256": "c917bf6157e3701f3cfb205420849694896ca5a66f66c95926b02419271f96dd",
+   "bytes": 54994
+  },
+  {
+   "name": "AssayFileSingleCellRNASeq",
+   "id": "NAMhub-AssayFileSingleCellRNASeq-0.2.0",
+   "file": "schemas/AssayFileSingleCellRNASeq.json",
+   "sha256": "7d7cea55adfb8d73602dae48a3b4e7a524ac4a00475ed9ab2ffb8965393ef7fe",
+   "bytes": 55025
+  },
+  {
+   "name": "AssayFileSingleNucleusRNASeq",
+   "id": "NAMhub-AssayFileSingleNucleusRNASeq-0.2.0",
+   "file": "schemas/AssayFileSingleNucleusRNASeq.json",
+   "sha256": "e6ca737b3170d3287fe239d86cc5178d9bd0b09f55df738591dfe52d0a938ea2",
+   "bytes": 56023
+  },
+  {
+   "name": "AssayFileSingleNucleusATACSeq",
+   "id": "NAMhub-AssayFileSingleNucleusATACSeq-0.2.0",
+   "file": "schemas/AssayFileSingleNucleusATACSeq.json",
+   "sha256": "f9723f06bd82561fedce3589615d416ce084c76cea70edfa219f4ad5ce22deb2",
+   "bytes": 56078
+  },
+  {
+   "name": "AssayFileSpatialTranscriptomics",
+   "id": "NAMhub-AssayFileSpatialTranscriptomics-0.2.0",
+   "file": "schemas/AssayFileSpatialTranscriptomics.json",
+   "sha256": "24e4d74ac3f77d9485d577390fb8620a9d34438c9ad51e2d8726201c45dd114b",
+   "bytes": 55047
+  },
+  {
+   "name": "AssayFileOtherSequencing",
+   "id": "NAMhub-AssayFileOtherSequencing-0.2.0",
+   "file": "schemas/AssayFileOtherSequencing.json",
+   "sha256": "4f7279eb1f40a11c18f26af3a31ee410931eeb61f0ff07dfb31ec2f998abcbed",
+   "bytes": 54287
+  },
+  {
+   "name": "AssayFileMicroscopy",
+   "id": "NAMhub-AssayFileMicroscopy-0.2.0",
+   "file": "schemas/AssayFileMicroscopy.json",
+   "sha256": "d0ad54efe4916a57b3ada872a0022d0ddb10873563bd7f9400624e2a9f732e53",
+   "bytes": 52043
+  },
+  {
+   "name": "AssayFileImmunoMicroscopy",
+   "id": "NAMhub-AssayFileImmunoMicroscopy-0.2.0",
+   "file": "schemas/AssayFileImmunoMicroscopy.json",
+   "sha256": "a487b8ff69bc299c816f9268414e717eb7573d08fcd1bda76930c448c5ee6558",
+   "bytes": 51906
+  },
+  {
+   "name": "AssayFileDigitalPathology",
+   "id": "NAMhub-AssayFileDigitalPathology-0.2.0",
+   "file": "schemas/AssayFileDigitalPathology.json",
+   "sha256": "e969a04198a4bb8561d75fb4cccf59f78885661fce3db9cb627a0de087f7f87f",
+   "bytes": 51853
+  },
+  {
+   "name": "AssayFileMassSpectrometry",
+   "id": "NAMhub-AssayFileMassSpectrometry-0.2.0",
+   "file": "schemas/AssayFileMassSpectrometry.json",
+   "sha256": "ba1469e8efd0cbcb6423792816defaf5aab4eba05a4f9719b6787e1b9a758b3a",
+   "bytes": 49245
+  },
+  {
+   "name": "AssayFileFlowCytometry",
+   "id": "NAMhub-AssayFileFlowCytometry-0.2.0",
+   "file": "schemas/AssayFileFlowCytometry.json",
+   "sha256": "f322e419dfbd1209297796681dbd4aa5f2d1d0dce434cda360e47c7179728c92",
+   "bytes": 50749
+  },
+  {
+   "name": "AssayFileElectrophysiology",
+   "id": "NAMhub-AssayFileElectrophysiology-0.2.0",
+   "file": "schemas/AssayFileElectrophysiology.json",
+   "sha256": "dab0edb897baa35684d5aea2ed70563278241a48f6e76ff2220c60d2d8690691",
+   "bytes": 48566
+  },
+  {
+   "name": "AssayFileCellBasedScreen",
+   "id": "NAMhub-AssayFileCellBasedScreen-0.2.0",
+   "file": "schemas/AssayFileCellBasedScreen.json",
+   "sha256": "6f5461bcc82ca31f89545ce2b4c43745c405b1c1d1437cfbcfd6b448d7cd0efb",
+   "bytes": 50809
+  },
+  {
+   "name": "AssayFileClinicalData",
+   "id": "NAMhub-AssayFileClinicalData-0.2.0",
+   "file": "schemas/AssayFileClinicalData.json",
+   "sha256": "ae282e80bb693a275a8189be17271a083a0da28988362f42144bed36b229b66a",
+   "bytes": 47446
+  }
+ ],
+ "synapse": {
+  "keywords_read_on": "2026-11-09",
+  "verified_by_this_build": false,
+  "calls": [
+   "POST /schema/organization",
+   "POST /schema/type/create/async/start",
+   "GET /schema/type/create/async/get/{token}",
+   "PUT /entity/{id}/schema/binding",
+   "GET /entity/{id}/schema/validation"
+  ]
+ },
+ "script": "register/register_namhub_templates.py"
+}

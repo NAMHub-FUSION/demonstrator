@@ -1,0 +1,196 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_stubs_sage_machinery
+name: sage_machinery
+title: NDHCC-LinkML stubs for the Sage-mastered CURATOR machinery layer (Wave 2 round 4, decision-596)
+description: >-
+  The CURATOR machinery layer, STUBS ONLY. Decision-596 splits CURATOR into a
+  data and NAMs projection layer, mastered by NDHCC-LinkML (classes, slots,
+  value sets, ontology bindings, Context of Use, QC, ISA and C2M2, all in the
+  other NDHCC modules), and a machinery layer, mastered and operated by Sage:
+  folder creation, dataset indices, schema registration, RecordSet and Grid
+  curation and Synapse entity operations. This module holds one class per
+  machinery act with a definition and the minimum slots that let a data-layer
+  record point at the act and the act name the data-layer record it touched.
+  Nothing here is operated by NDHCC: a MachineryAct is the record of something
+  Sage's tooling (namhub-dcc, linkml-curator, curator-register, the Synapse
+  client) did or will do; the dummy registry of Wave 3 demonstration 1
+  emulates the acts and issues dummy tokens. Identity of every act is Sage's
+  (the Synapse id, the registered schema name and version), never minted by
+  NDHCC. The data-layer side of the pointer is core SynapseBinding.machinery_acts.
+version: 1.2.0-wave2r4
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  sagemach: https://w3id.org/ndhcc/linkml/sage-machinery/
+  schema: http://schema.org/
+
+default_prefix: sagemach
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+
+enums:
+  MachineryActKindEnum:
+    description: The kinds of act the CURATOR machinery performs (nam-hub-models and namhub-dcc at the pinned commits, classified in reports/CURATOR_LAYER_CLASSIFICATION.md).
+    permissible_values:
+      folder_creation:
+        description: Create a Synapse folder for a study or dataset.
+      dataset_entity_creation:
+        description: Create a Synapse Dataset entity and return its syn id.
+      dataset_index:
+        description: Build or refresh an index of datasets (a table row per dataset entity).
+      schema_registration:
+        description: Register a JSON Schema as <org>-<Class>-<version>; re-registration of an existing version is refused (Sage's R-CUR-03).
+      schema_binding:
+        description: Bind a registered schema to an entity.
+      recordset_curation:
+        description: Create or upsert a RecordSet (a curation table keyed by upsert_key).
+      grid_curation:
+        description: Open or update a curation Grid session over a RecordSet.
+      curation_task:
+        description: Create a curation task that a curator completes.
+      record_submission:
+        description: Submit records against a bound schema and validate them.
+      entity_operation:
+        description: Any other Synapse entity operation (move, annotate, set permissions).
+  MachineryActStateEnum:
+    permissible_values:
+      planned:
+      performed:
+      refused:
+        description: Sage's tooling refused the act (for example re-registration of an existing version).
+      failed:
+
+classes:
+  MachineryAct:
+    description: >-
+      STUB. One act of the Sage-mastered CURATOR machinery, as a record: its
+      kind, state, the Sage identity it produced or used (a syn id, a registered
+      schema name and version), the principal and token that drove it, when,
+      and the data-layer NDHCC records it touched (by IRI). Mastered by Sage;
+      NDHCC holds the record only so a data-layer record can point at the act
+      and a run can be reconstructed.
+    class_uri: sagemach:MachineryAct
+    attributes:
+      act_id:
+        identifier: true
+        range: uriorcurie
+        description: Sage's identity of the act (or the dummy registry's, in demonstration 1).
+      act_kind:
+        range: MachineryActKindEnum
+        required: true
+      state:
+        range: MachineryActStateEnum
+        required: true
+      performed_by:
+        range: uriorcurie
+        description: The principal that drove the act (the workflow runner's principal in demonstration 1).
+      registration_token_ref:
+        description: A reference to the token the registry checked (never the token itself).
+      performed_at:
+        range: datetime
+      touches:
+        range: uriorcurie
+        multivalued: true
+        description: The data-layer NDHCC record IRIs the act created, bound, indexed or submitted.
+      result_note:
+        description: The registry's or client's verbatim result or refusal message.
+
+  SynapseFolderStub:
+    is_a: MachineryAct
+    description: >-
+      STUB. A folder_creation act: the syn id of the folder and its parent project.
+    attributes:
+      syn_id:
+        pattern: "^syn[0-9]+$"
+      parent_syn_id:
+        pattern: "^syn[0-9]+$"
+
+  SynapseDatasetEntityStub:
+    is_a: MachineryAct
+    description: >-
+      STUB. A dataset_entity_creation or dataset_index act: the syn id of the Dataset entity and the NDHCC Dataset it stands for.
+    attributes:
+      syn_id:
+        pattern: "^syn[0-9]+$"
+      ndhcc_dataset:
+        range: uriorcurie
+
+  SchemaRegistrationStub:
+    is_a: MachineryAct
+    description: >-
+      STUB. A schema_registration act: the registered name <org>-<Class>-<version>,
+      the JSON Schema $id registered, and the ProjectedShape (projection module)
+      the schema was generated from, so a registration always points back at
+      the NDHCC-LinkML projection it registered.
+    attributes:
+      registered_schema_name:
+        pattern: "^[A-Za-z0-9]+-[A-Za-z0-9]+-[0-9]+(\\.[0-9]+)*$"
+      schema_id:
+        range: uri
+      projected_shape:
+        range: uriorcurie
+        description: The ProjectedShape IRI (https://w3id.org/ndhcc/projection/sage/{template}/{sage-version}).
+
+  SchemaBindingStub:
+    is_a: MachineryAct
+    description: >-
+      STUB. A schema_binding act: which registered schema was bound to which entity.
+    attributes:
+      registered_schema_name:
+      bound_syn_id:
+        pattern: "^syn[0-9]+$"
+
+  RecordSetStub:
+    is_a: MachineryAct
+    description: >-
+      STUB. A recordset_curation act: the RecordSet's syn id, its upsert key and the bound class.
+    attributes:
+      syn_id:
+        pattern: "^syn[0-9]+$"
+      upsert_key:
+      bound_class:
+        range: uriorcurie
+
+  CurationGridStub:
+    is_a: MachineryAct
+    description: STUB. A grid_curation act over a RecordSet.
+    attributes:
+      recordset_syn_id:
+        pattern: "^syn[0-9]+$"
+      grid_session_ref:
+
+  RecordSubmissionStub:
+    is_a: MachineryAct
+    description: >-
+      STUB. A record_submission act: how many records were submitted against which registered schema, and how many the registry accepted or refused.
+    attributes:
+      registered_schema_name:
+      records_submitted:
+        range: integer
+      records_accepted:
+        range: integer
+      records_refused:
+        range: integer
+
+  DummyRegistrationToken:
+    description: >-
+      STUB (demonstration 1 only). The dummy registry's registration token as a
+      record: who it was issued to, when, until when, and its reference. The
+      token value itself is never stored in NDHCC; a real Synapse token never
+      appears anywhere in the regime.
+    attributes:
+      token_ref:
+        identifier: true
+      issued_to:
+        range: uriorcurie
+      issued_at:
+        range: datetime
+      expires_at:
+        range: datetime
+      registry:
+        range: uri
+        description: The dummy registry's base URL (127.0.0.1 only in demonstration 1).

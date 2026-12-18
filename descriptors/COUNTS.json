@@ -1,0 +1,577 @@
+{
+ "format": "namhub-v2-descriptors/1",
+ "release_label": "2026-11-08",
+ "rows_current": 281,
+ "rows_placed": 278,
+ "rows_not_placed": 3,
+ "population": {
+  "nam_studies": 36,
+  "assays": 196,
+  "datasets": 278
+ },
+ "overlay_records": {
+  "assays": 196,
+  "datasets": 278,
+  "nam_study_descriptors": 34,
+  "assay_descriptors": 27
+ },
+ "values_total": 1135,
+ "values_by_match": {
+  "exact": 679,
+  "close": 213,
+  "unresolved": 243
+ },
+ "values_by_planning_state": {
+  "planned": 1135,
+  "observed": 0,
+  "cannot_tell": 0
+ },
+ "values_from_columns": 931,
+ "values_from_text": 204,
+ "single_valued_conflicts": 0,
+ "rule_hits": {
+  "C-CATEGORY": 278,
+  "C-FORMAT": 278,
+  "C-SPECIES": 272,
+  "C-TECH": 278,
+  "T-IC-1": 4,
+  "T-IC-2": 4,
+  "T-IC-3": 3,
+  "T-IC-4": 4,
+  "T-IX-1": 15,
+  "T-IX-2": 3,
+  "T-MA-1": 266,
+  "T-MA-2": 1,
+  "T-MA-3": 53,
+  "T-MD-1": 365,
+  "T-MD-2": 98,
+  "T-MD-3": 31,
+  "T-MD-4": 7,
+  "T-MP-1": 3,
+  "T-MS-1": 54,
+  "T-OA-1": 48,
+  "T-OA-2": 2,
+  "T-OA-3": 5,
+  "T-OC-1": 16,
+  "T-OC-2": 14,
+  "T-OC-3": 8,
+  "T-OD-1": 113,
+  "T-OD-3": 21,
+  "T-OD-4": 28,
+  "T-OS-1": 48,
+  "T-OX-1": 8,
+  "T-OX-2": 22
+ },
+ "slots": {
+  "origin_species": {
+   "target_class": "NAMStudyDescriptors",
+   "overlay_list": "nam_study_descriptors",
+   "describes": "NAMStudy",
+   "ontology_closure_roots": "NCBITaxon:1",
+   "population": 36,
+   "records_stating": 11,
+   "records_missing": 25,
+   "rows_stating": 37,
+   "values": 11,
+   "values_by_match": {
+    "exact": 0,
+    "close": 11,
+    "unresolved": 0
+   },
+   "distinct_labels": 1,
+   "distinct_labels_by_match": {
+    "exact": 0,
+    "close": 1,
+    "unresolved": 0
+   }
+  },
+  "modelled_species": {
+   "target_class": "NAMStudyDescriptors",
+   "overlay_list": "nam_study_descriptors",
+   "describes": "NAMStudy",
+   "ontology_closure_roots": "NCBITaxon:1",
+   "population": 36,
+   "records_stating": 10,
+   "records_missing": 26,
+   "rows_stating": 53,
+   "values": 10,
+   "values_by_match": {
+    "exact": 0,
+    "close": 10,
+    "unresolved": 0
+   },
+   "distinct_labels": 1,
+   "distinct_labels_by_match": {
+    "exact": 0,
+    "close": 1,
+    "unresolved": 0
+   }
+  },
+  "species": {
+   "target_class": "NAMHubAssay",
+   "overlay_list": "assays",
+   "describes": "NAMHubAssay",
+   "ontology_closure_roots": "NCBITaxon:1",
+   "population": 196,
+   "records_stating": 191,
+   "records_missing": 5,
+   "rows_stating": 272,
+   "values": 191,
+   "values_by_match": {
+    "exact": 190,
+    "close": 0,
+    "unresolved": 1
+   },
+   "distinct_labels": 3,
+   "distinct_labels_by_match": {
+    "exact": 2,
+    "close": 0,
+    "unresolved": 1
+   }
+  },
+  "origin_anatomy": {
+   "target_class": "NAMStudyDescriptors",
+   "overlay_list": "nam_study_descriptors",
+   "describes": "NAMStudy",
+   "ontology_closure_roots": "UBERON:0001062",
+   "population": 36,
+   "records_stating": 4,
+   "records_missing": 32,
+   "rows_stating": 42,
+   "values": 9,
+   "values_by_match": {
+    "exact": 4,
+    "close": 0,
+    "unresolved": 5
+   },
+   "distinct_labels": 7,
+   "distinct_labels_by_match": {
+    "exact": 3,
+    "close": 0,
+    "unresolved": 4
+   }
+  },
+  "modelled_anatomy": {
+   "target_class": "NAMStudyDescriptors",
+   "overlay_list": "nam_study_descriptors",
+   "describes": "NAMStudy",
+   "ontology_closure_roots": "UBERON:0010000",
+   "population": 36,
+   "records_stating": 31,
+   "records_missing": 5,
+   "rows_stating": 142,
+   "values": 68,
+   "values_by_match": {
+    "exact": 10,
+    "close": 0,
+    "unresolved": 58
+   },
+   "distinct_labels": 26,
+   "distinct_labels_by_match": {
+    "exact": 4,
+    "close": 0,
+    "unresolved": 22
+   }
+  },
+  "origin_diagnosis": {
+   "target_class": "NAMStudyDescriptors",
+   "overlay_list": "nam_study_descriptors",
+   "describes": "NAMStudy",
+   "ontology_closure_roots": "MONDO:0000001",
+   "population": 36,
+   "records_stating": 8,
+   "records_missing": 28,
+   "rows_stating": 77,
+   "values": 17,
+   "values_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 17
+   },
+   "distinct_labels": 9,
+   "distinct_labels_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 9
+   }
+  },
+  "modelled_disease": {
+   "target_class": "NAMStudyDescriptors",
+   "overlay_list": "nam_study_descriptors",
+   "describes": "NAMStudy",
+   "ontology_closure_roots": "MONDO:0000001",
+   "population": 36,
+   "records_stating": 15,
+   "records_missing": 21,
+   "rows_stating": 180,
+   "values": 28,
+   "values_by_match": {
+    "exact": 2,
+    "close": 0,
+    "unresolved": 26
+   },
+   "distinct_labels": 15,
+   "distinct_labels_by_match": {
+    "exact": 1,
+    "close": 0,
+    "unresolved": 14
+   }
+  },
+  "modelled_phenotypes": {
+   "target_class": "NAMStudyDescriptors",
+   "overlay_list": "nam_study_descriptors",
+   "describes": "NAMStudy",
+   "ontology_closure_roots": "HP:0000118 MP:0000001",
+   "population": 36,
+   "records_stating": 2,
+   "records_missing": 34,
+   "rows_stating": 3,
+   "values": 2,
+   "values_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 2
+   },
+   "distinct_labels": 2,
+   "distinct_labels_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 2
+   }
+  },
+  "input_cell_types": {
+   "target_class": "NAMStudyDescriptors",
+   "overlay_list": "nam_study_descriptors",
+   "describes": "NAMStudy",
+   "ontology_closure_roots": "CL:0000000",
+   "population": 36,
+   "records_stating": 6,
+   "records_missing": 30,
+   "rows_stating": 13,
+   "values": 8,
+   "values_by_match": {
+    "exact": 4,
+    "close": 0,
+    "unresolved": 4
+   },
+   "distinct_labels": 5,
+   "distinct_labels_by_match": {
+    "exact": 1,
+    "close": 0,
+    "unresolved": 4
+   }
+  },
+  "observed_cell_types": {
+   "target_class": "AssayDescriptors",
+   "overlay_list": "assay_descriptors",
+   "describes": "NAMHubAssay",
+   "ontology_closure_roots": "CL:0000000",
+   "population": 196,
+   "records_stating": 11,
+   "records_missing": 185,
+   "rows_stating": 15,
+   "values": 20,
+   "values_by_match": {
+    "exact": 8,
+    "close": 0,
+    "unresolved": 12
+   },
+   "distinct_labels": 7,
+   "distinct_labels_by_match": {
+    "exact": 2,
+    "close": 0,
+    "unresolved": 5
+   }
+  },
+  "input_chemical_entities": {
+   "target_class": "AssayDescriptors",
+   "overlay_list": "assay_descriptors",
+   "describes": "NAMHubAssay",
+   "ontology_closure_roots": "CHEBI:24431",
+   "population": 196,
+   "records_stating": 5,
+   "records_missing": 191,
+   "rows_stating": 5,
+   "values": 17,
+   "values_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 17
+   },
+   "distinct_labels": 7,
+   "distinct_labels_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 7
+   }
+  },
+  "observed_chemical_entities": {
+   "target_class": "AssayDescriptors",
+   "overlay_list": "assay_descriptors",
+   "describes": "NAMHubAssay",
+   "ontology_closure_roots": "CHEBI:24431",
+   "population": 196,
+   "records_stating": 11,
+   "records_missing": 185,
+   "rows_stating": 23,
+   "values": 14,
+   "values_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 14
+   },
+   "distinct_labels": 8,
+   "distinct_labels_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 8
+   }
+  },
+  "measurement_type": {
+   "target_class": "NAMHubAssay",
+   "overlay_list": "assays",
+   "describes": "NAMHubAssay",
+   "ontology_closure_roots": "OBI:0000070 EFO:0000001",
+   "population": 196,
+   "records_stating": 0,
+   "records_missing": 196,
+   "rows_stating": 0,
+   "values": 0,
+   "values_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 0
+   },
+   "distinct_labels": 0,
+   "distinct_labels_by_match": {
+    "exact": 0,
+    "close": 0,
+    "unresolved": 0
+   }
+  },
+  "technology_type": {
+   "target_class": "NAMHubAssay",
+   "overlay_list": "assays",
+   "describes": "NAMHubAssay",
+   "ontology_closure_roots": "OBI:0000070 EFO:0000001",
+   "population": 196,
+   "records_stating": 196,
+   "records_missing": 0,
+   "rows_stating": 278,
+   "values": 196,
+   "values_by_match": {
+    "exact": 110,
+    "close": 63,
+    "unresolved": 23
+   },
+   "distinct_labels": 38,
+   "distinct_labels_by_match": {
+    "exact": 23,
+    "close": 8,
+    "unresolved": 7
+   }
+  },
+  "dataset_category": {
+   "target_class": "NAMHubDataset",
+   "overlay_list": "datasets",
+   "describes": "NAMHubDataset",
+   "ontology_closure_roots": "edam:topic_0003 edam:data_0006",
+   "population": 278,
+   "records_stating": 278,
+   "records_missing": 0,
+   "rows_stating": 278,
+   "values": 278,
+   "values_by_match": {
+    "exact": 144,
+    "close": 118,
+    "unresolved": 16
+   },
+   "distinct_labels": 25,
+   "distinct_labels_by_match": {
+    "exact": 11,
+    "close": 12,
+    "unresolved": 2
+   }
+  },
+  "file_formats": {
+   "target_class": "NAMHubDataset",
+   "overlay_list": "datasets",
+   "describes": "NAMHubDataset",
+   "ontology_closure_roots": "edam:format_1915",
+   "population": 278,
+   "records_stating": 256,
+   "records_missing": 22,
+   "rows_stating": 256,
+   "values": 266,
+   "values_by_match": {
+    "exact": 207,
+    "close": 11,
+    "unresolved": 48
+   },
+   "distinct_labels": 27,
+   "distinct_labels_by_match": {
+    "exact": 18,
+    "close": 2,
+    "unresolved": 7
+   }
+  }
+ },
+ "by_tdc": {
+  "BWH-Musculoskeletal": {
+   "origin_species": 7,
+   "modelled_species": 10,
+   "species": 43,
+   "origin_anatomy": 0,
+   "modelled_anatomy": 10,
+   "origin_diagnosis": 1,
+   "modelled_disease": 1,
+   "modelled_phenotypes": 0,
+   "input_cell_types": 1,
+   "observed_cell_types": 0,
+   "input_chemical_entities": 4,
+   "observed_chemical_entities": 0,
+   "measurement_type": 0,
+   "technology_type": 43,
+   "dataset_category": 53,
+   "file_formats": 49
+  },
+  "CCHMC-GIDiseases": {
+   "origin_species": 0,
+   "modelled_species": 0,
+   "species": 51,
+   "origin_anatomy": 2,
+   "modelled_anatomy": 2,
+   "origin_diagnosis": 4,
+   "modelled_disease": 5,
+   "modelled_phenotypes": 2,
+   "input_cell_types": 0,
+   "observed_cell_types": 5,
+   "input_chemical_entities": 1,
+   "observed_chemical_entities": 1,
+   "measurement_type": 0,
+   "technology_type": 55,
+   "dataset_category": 94,
+   "file_formats": 84
+  },
+  "JHU-OrganoidIntelligence": {
+   "origin_species": 0,
+   "modelled_species": 0,
+   "species": 8,
+   "origin_anatomy": 0,
+   "modelled_anatomy": 8,
+   "origin_diagnosis": 0,
+   "modelled_disease": 0,
+   "modelled_phenotypes": 0,
+   "input_cell_types": 0,
+   "observed_cell_types": 0,
+   "input_chemical_entities": 0,
+   "observed_chemical_entities": 0,
+   "measurement_type": 0,
+   "technology_type": 8,
+   "dataset_category": 8,
+   "file_formats": 8
+  },
+  "MIT-WomensHealth": {
+   "origin_species": 1,
+   "modelled_species": 0,
+   "species": 48,
+   "origin_anatomy": 1,
+   "modelled_anatomy": 1,
+   "origin_diagnosis": 1,
+   "modelled_disease": 1,
+   "modelled_phenotypes": 0,
+   "input_cell_types": 1,
+   "observed_cell_types": 6,
+   "input_chemical_entities": 0,
+   "observed_chemical_entities": 10,
+   "measurement_type": 0,
+   "technology_type": 49,
+   "dataset_category": 82,
+   "file_formats": 74
+  },
+  "NCATS-FibrosisPathologies": {
+   "origin_species": 1,
+   "modelled_species": 0,
+   "species": 12,
+   "origin_anatomy": 1,
+   "modelled_anatomy": 7,
+   "origin_diagnosis": 2,
+   "modelled_disease": 6,
+   "modelled_phenotypes": 0,
+   "input_cell_types": 4,
+   "observed_cell_types": 0,
+   "input_chemical_entities": 0,
+   "observed_chemical_entities": 0,
+   "measurement_type": 0,
+   "technology_type": 12,
+   "dataset_category": 12,
+   "file_formats": 12
+  },
+  "Stanford-CardiacOrganoids": {
+   "origin_species": 2,
+   "modelled_species": 0,
+   "species": 13,
+   "origin_anatomy": 0,
+   "modelled_anatomy": 2,
+   "origin_diagnosis": 0,
+   "modelled_disease": 2,
+   "modelled_phenotypes": 0,
+   "input_cell_types": 0,
+   "observed_cell_types": 0,
+   "input_chemical_entities": 0,
+   "observed_chemical_entities": 0,
+   "measurement_type": 0,
+   "technology_type": 13,
+   "dataset_category": 13,
+   "file_formats": 13
+  },
+  "TAMU-ChemicalToxicology": {
+   "origin_species": 0,
+   "modelled_species": 0,
+   "species": 16,
+   "origin_anatomy": 0,
+   "modelled_anatomy": 1,
+   "origin_diagnosis": 0,
+   "modelled_disease": 0,
+   "modelled_phenotypes": 0,
+   "input_cell_types": 0,
+   "observed_cell_types": 0,
+   "input_chemical_entities": 0,
+   "observed_chemical_entities": 0,
+   "measurement_type": 0,
+   "technology_type": 16,
+   "dataset_category": 16,
+   "file_formats": 16
+  }
+ },
+ "sssom_rows_read": 8539,
+ "sssom_labels_indexed": {
+  "CHEBI": 2243,
+  "CL": 8,
+  "MONDO": 68,
+  "UBERON": 90
+ },
+ "model": {
+  "classes": 221,
+  "slots": 1097,
+  "enums": 117
+ },
+ "not_placed": [
+  {
+   "file": "115748145_push_data2412730577936776254.csv",
+   "row": 4,
+   "landscape_id": "NCATS-Toxicology-001"
+  },
+  {
+   "file": "115748145_push_data2412730577936776254.csv",
+   "row": 5,
+   "landscape_id": "NCATS-Toxicology-002"
+  },
+  {
+   "file": "115748145_push_data2412730577936776254.csv",
+   "row": 6,
+   "landscape_id": "NCATS-Toxicology-003"
+  }
+ ],
+ "conflicts": []
+}

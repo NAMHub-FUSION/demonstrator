@@ -1,0 +1,179 @@
+{
+ "template": "NAMhub-AssayFileMicroscopy-0.2.0",
+ "written": true,
+ "landscape_id": "BWH-Musculoskeletal-001-a",
+ "source_file": "120205530_push_data6799449111995216587.csv",
+ "row_number": 2,
+ "assay_family": "AssayFileMicroscopy",
+ "selection": "the first current row, by LandscapeId, of the template's family",
+ "skipped_rows": [],
+ "fields": [
+  {
+   "field": "Component",
+   "value": "AssayFileMicroscopy",
+   "origin": {
+    "kind": "template constant"
+   }
+  },
+  {
+   "field": "landscapeId",
+   "value": "BWH-Musculoskeletal-001-a",
+   "origin": {
+    "kind": "landscape column",
+    "column": "LandscapeId",
+    "steps": [
+     {
+      "declared": "BWH-Musculoskeletal-001-a",
+      "rule": "verbatim",
+      "label": "BWH-Musculoskeletal-001-a"
+     }
+    ]
+   }
+  },
+  {
+   "field": "datasetGroup",
+   "value": "BWH-Musculoskeletal-001",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetGroup",
+    "steps": [
+     {
+      "declared": "BWH-Musculoskeletal-001",
+      "rule": "verbatim",
+      "label": "BWH-Musculoskeletal-001"
+     }
+    ]
+   }
+  },
+  {
+   "field": "namStudy",
+   "value": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+   "origin": {
+    "kind": "unit 4b release",
+    "path": "dataset, assay, study, NAMStudy"
+   }
+  },
+  {
+   "field": "assay",
+   "value": "confocal microscopy",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetAssay",
+    "steps": [
+     {
+      "declared": "confocal microscopy",
+      "rule": "exact",
+      "label": "confocal microscopy",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "dataType",
+   "value": "image",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetCategory",
+    "steps": [
+     {
+      "declared": "image",
+      "rule": "exact",
+      "label": "image",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "fileFormat",
+   "value": "tif",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetFileFormat",
+    "steps": [
+     {
+      "declared": "tif",
+      "rule": "exact",
+      "label": "tif",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "processingLevel",
+   "value": "Level1",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetProcessingLevel",
+    "steps": [
+     {
+      "declared": "Level 1",
+      "rule": "letters and digits, case ignored",
+      "label": "Level1",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "species",
+   "value": "Homo sapiens",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetSpecies",
+    "steps": [
+     {
+      "declared": "Homo sapiens",
+      "rule": "exact",
+      "label": "Homo sapiens",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "comments",
+   "value": "Potential overlap with BWH-Musculoskeletal-011 (Aging MSK Organoid Functional\u00a0 Characterization), both are confocal/immunofluorescence imaging of\u00a0iPSC-derived MSK organoids measuring myofiber morphometry and   contractile\u00a0\u00a0 force. Confirm these are   distinct experimental runs and not sub-studies that\u00a0\u00a0 should be merged.",
+   "origin": {
+    "kind": "landscape column",
+    "column": "Comments",
+    "steps": [
+     {
+      "declared": "Potential overlap with BWH-Musculoskeletal-011 (Aging MSK Organoid Functional\u00a0 Characterization), both are confocal/immunofluorescence imaging of\u00a0iPSC-derived MSK organoids measuring myofiber morphometry and   contractile\u00a0\u00a0 force. Confirm these are   distinct experimental runs and not sub-studies that\u00a0\u00a0 should be merged.",
+      "rule": "verbatim",
+      "label": "Potential overlap with BWH-Musculoskeletal-011 (Aging MSK Organoid Functional\u00a0 Characterization), both are confocal/immunofluorescence imaging of\u00a0iPSC-derived MSK organoids measuring myofiber morphometry and   contractile\u00a0\u00a0 force. Confirm these are   distinct experimental runs and not sub-studies that\u00a0\u00a0 should be merged."
+     }
+    ]
+   }
+  }
+ ],
+ "information_gaps": [
+  {
+   "field": "derivedFrom",
+   "reason": "blank in the landscape row"
+  }
+ ],
+ "fields_not_declared_in_landscape": [
+  "resourceType",
+  "derivedFrom",
+  "dataSubtype",
+  "modelSystemName",
+  "specimenID",
+  "parentSpecimenID",
+  "platform",
+  "imagingAssayType",
+  "objective",
+  "microscope",
+  "channel",
+  "nominalMagnification",
+  "stain",
+  "compoundDose",
+  "cellType",
+  "specimenPreparationMethod",
+  "immersion",
+  "compoundName",
+  "compoundDoseUnit"
+ ]
+}

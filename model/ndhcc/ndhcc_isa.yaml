@@ -1,0 +1,1286 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_isa
+name: ndhcc_isa
+title: NDHCC-LinkML ISA backbone and Complement-ARIE extensions (Wave 2, round 2)
+description: >-
+  The scientific scaffold: the ISA Abstract Model (Investigation, Study,
+  Assay, Protocol, Source, Sample, Process, Data) adopted with the IRIs of the
+  ISA-JSON-LD OBO contexts bundled with isatools 0.14.3, plus the
+  Complement-ARIE extensions in the ndhcc namespace: TDC, NAM, NAMSystem,
+  ModelSystem, Device, ProtocolVersion, Exposure, Intervention,
+  DataAcquisition, DataProcessing, Dataset, DataFile with an S3 locator,
+  Software and Container. Each extension names its nearest ISA or OBI parent,
+  verified by label at OLS4 (MEASUREMENTS.md section 5). Every formal
+  definition is genus and differentia only; identity and keying rules sit in
+  the class's identity annotation and in IDENTITY_DECISION.md. Source and
+  Sample are modelled and left empty until specimen-level data arrives
+  (decision-570).
+version: 1.2.0-wave2r4
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+
+enums:
+
+  ConsortiumRoleEnum:
+    description: The role an organisation plays in Complement-ARIE.
+    permissible_values:
+      technology_development_center:
+        description: A TDC, one of seven funded centers.
+      data_hub:
+        description: The NAMs Data Hub (NDHCC).
+      coordinating_center:
+      validation_partner:
+
+  NAMKindEnum:
+    description: >-
+      The kind of tested system a NAM is. One value per NAM; a composite NAM
+      is a NAM whose components are themselves NAMs.
+    permissible_values:
+      in_vitro_cellular_system:
+        description: A 2D or 3D cell culture system. OBI parent cell culture (OBI_0001876, label verified at OLS4 2026-10-30 00:42 ET); the earlier OBI_0001046 is bioreactor and was wrong.
+        meaning: obo:OBI_0001876
+      organoid:
+        description: A self-organising 3D tissue construct derived from stem or progenitor cells.
+      microphysiological_system:
+        description: An engineered device-hosted tissue system (organ chip, MPS) with controlled microenvironment.
+      in_chemico_system:
+        description: A cell-free chemical or biomaterial measurement system.
+      in_silico_model:
+        description: A computational model. Nearest verified parent is edam:data_0950 (Mathematical model) for the artifact and IAO_0000010 (software) for its implementation.
+      in_vivo_system:
+        description: A whole-organism system (placeholder; one mouse dataset in the landscape).
+      composite_nam:
+        description: A NAM made of other NAMs used together under one context of use.
+
+  ProcessKindEnum:
+    permissible_values:
+      data_acquisition:
+      data_processing:
+      material_processing:
+      exposure:
+      intervention:
+
+  ClinicalObservationKindEnum:
+    description: Which kind of clinical record a ClinicalObservation was born from (round 3, Lane B Q-B1; the values are the HTAN clinical template kinds as Lane B measured them).
+    permissible_values:
+      diagnosis:
+      therapy:
+      follow_up:
+      molecular_test:
+      vital_status:
+      exposure:
+      family_history:
+      demographics:
+
+  FileRatioUnitEnum:
+    description: How to read Dataset.file_ratio (round 2b, S-3; the three values and descriptions verbatim from nam-hub-models enums.yaml FileRatioUnitEnum at commit 97bc15b).
+    permissible_values:
+      files_per_sample:
+        title: Files per sample
+        description: The File Ratio is the number of files for each sample, such as 2 for paired-end FASTQs.
+      samples_per_file:
+        title: Samples per file
+        description: The File Ratio is the number of samples each file holds, for files that combine several samples.
+      total_files:
+        title: Total files
+        description: The File Ratio is the total number of files, for data that isn't organized by sample, such as a reference file set.
+
+  DevelopmentStatusEnum:
+    description: The development stage of a NAM, a lifecycle state stated by the submitter, not an assessment (round 2b, S-8; values and descriptions verbatim from nam-hub-models DevelopmentStatusEnum).
+    permissible_values:
+      validated:
+        title: Validated
+        description: Method has been formally validated.
+      in_development:
+        title: In Development
+        description: Method is being actively developed.
+      prototype:
+        title: Prototype
+        description: Early-stage implementation.
+      deprecated:
+        title: Deprecated
+        description: Method is no longer actively maintained.
+
+  FileRoleEnum:
+    permissible_values:
+      raw_data:
+      processed_data:
+      derived_data:
+      metadata:
+      code:
+      container_image:
+      report:
+      auxiliary:
+
+slots:
+
+  investigation:
+    range: Investigation
+    description: The Investigation (TDC) this record belongs to.
+    slot_uri: obo:BFO_0000050
+  study:
+    range: Study
+    description: The Study (survey study group) this record belongs to.
+    slot_uri: obo:BFO_0000050
+  nam:
+    range: NAM
+    description: >-
+      The NAM this assay realises: the assay is the planned process that
+      concretises and executes the NAM's plan specification on its system.
+      RDF rendering obo:BFO_0000055 (realizes), the BFO relation between a
+      process and the realisable entity it realises.
+    slot_uri: obo:BFO_0000055
+  assays:
+    range: Assay
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+    slot_uri: obo:RO_0002012
+  studies:
+    range: Study
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+    slot_uri: obo:BFO_0000051
+  datasets:
+    range: Dataset
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+    slot_uri: dcterms:hasPart
+  files:
+    range: DataFile
+    multivalued: true
+    inlined: true
+    inlined_as_list: true
+    slot_uri: dcat:distribution
+
+classes:
+
+  # ----- ISA backbone ------------------------------------------------------
+
+  Investigation:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      ISA Investigation. In Complement-ARIE one Investigation is one
+      Technology Development Center's programme of studies (decision-584).
+      Genus: a planned process (OBI investigation, OBI_0000066) of
+      coordinated studies with a shared objective. Differentia: it is the
+      unit a funding programme recognises and reports on, and it is carried
+      out by exactly one TDC. Competency questions: which TDC produced this
+      asset; which studies does this TDC run; who leads its data
+      contribution.
+    class_uri: obo:OBI_0000066
+    exact_mappings:
+      - isa:investigation
+    annotations:
+      identity: One per TDC; keyed by the TDC's landscape_prefix (path investigation/{landscape_prefix}).
+    slots:
+      - studies
+    attributes:
+      tdc:
+        range: TechnologyDevelopmentCenter
+        description: The TDC this Investigation is the programme of. One to one in Wave 1.
+      submission_date:
+        range: DateAssertion
+        inlined: true
+      public_release_date:
+        range: DateAssertion
+        inlined: true
+      people:
+        range: Person
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      funded_by:
+        range: uriorcurie
+        multivalued: true
+        description: Grant IRIs (evidence plane Grant) that fund the Investigation; round 2b, S-6.
+
+  Study:
+    is_a: NamedThing
+    slot_usage:
+      title:
+        required: true
+    mixins:
+      - Provenanced
+    description: >-
+      ISA Study. In Complement-ARIE a Study is the survey's study group
+      (decision-584). Genus: a planned process (OBI investigation,
+      OBI_0000066, the IRI ISA-JSON-LD binds to both Investigation and
+      Study) with a stated aim that organises assays. Differentia: it is part
+      of exactly one Investigation and it is the submitter's own grouping
+      with its own aim, which may be a milestone, an aim or a programme, kept
+      as submitted. Competency questions: what aim was this asset reported
+      under; which NAMs does this aim develop; which assays serve it. The
+      Study keeps the OBI_0000066 IRI and is told apart from the
+      Investigation by its part-of relation.
+    class_uri: obo:OBI_0000066
+    exact_mappings:
+      - isa:study
+    annotations:
+      identity: Keyed by (landscape_prefix, StudyName normalised, StudyAim normalised); 34 in the landscape; path study/{landscape_prefix}/{study_key}.
+    slots:
+      - investigation
+      - assays
+    attributes:
+      study_name_original:
+        description: StudyName byte for byte (whitespace variants are a finding, not a merge).
+      study_aim_original:
+        description: StudyAim byte for byte.
+      develops_nams:
+        range: NAM
+        multivalued: true
+        description: The NAMs this study develops or characterises.
+      study_leads:
+        range: Person
+        multivalued: true
+        description: Principal investigators or study leads, as submitted (CURATOR Studies.study_leads); round 2b, S-4.
+      study_doi:
+        range: uri
+        description: A DOI for the study, when one exists (CURATOR Studies.study_doi).
+      disease_focus:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Disease areas the study addresses, each a ControlledValue bound to MONDO (MONDO_0000001 disease is the root).
+      alternate_name:
+        multivalued: true
+        description: Acronym or short name of the study (CURATOR Studies.alternate_name), verbatim.
+      nams_tech_focus:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: NAM technology focus areas, each a ControlledValue (NAMO-bound where NAMO carries the class; CANNOT_TELL until NAMO is served by a terminology service).
+      funded_by:
+        range: uriorcurie
+        multivalued: true
+        description: Grant IRIs (evidence plane Grant) that fund the Study (CURATOR Studies.grant_id); round 2b, S-6.
+      design_descriptors:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      protocols:
+        range: Protocol
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      sources:
+        range: Source
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Modelled, empty until specimen-level data arrives (decision-570).
+      samples:
+        range: Sample
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Modelled, empty until specimen-level data arrives (decision-570).
+      processes:
+        range: Process
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  Assay:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      ISA Assay. Genus: a planned process (OBI assay, OBI_0000070) that
+      applies a measurement technology to material or to a computational
+      input and produces data. Differentia (Complement-ARIE): it realises a
+      NAM's plan specification on that NAM's system and is one planned data
+      contribution of one Study. Competency questions: what technology
+      produces this data; on which NAM; at which processing level; what
+      files are expected and when.
+    class_uri: obo:OBI_0000070
+    exact_mappings:
+      - isa:assay
+    annotations:
+      identity: The Landscape Report's canonical asset key (LandscapeId, StudyName, StudyAim, DatasetName, DatasetAssay, DatasetProcessingLevel, DatasetSpecies, normalised); 118 in the landscape; a LandscapeId reused across keys is a CollisionFinding, never a merge; path assay/{landscape_id}/{asset_key}.
+    slots:
+      - study
+      - nam
+      - datasets
+    attributes:
+      landscape_id:
+        description: The submitted LandscapeId, preserved verbatim, not assumed unique.
+      measurement_type:
+        range: ControlledValue
+        inlined: true
+        description: What is measured (ISA measurement type), bound to OBI or EFO.
+      technology_type:
+        range: ControlledValue
+        inlined: true
+        description: The DatasetAssay label resolved to a technology concept.
+      technology_platform:
+        range: string
+      species:
+        range: ControlledValue
+        inlined: true
+        description: DatasetSpecies resolved to NCBITaxon.
+      context_of_use:
+        range: ContextOfUse
+        inlined: true
+        description: The first-class Context of Use resource for this assay (ndhcc_cou).
+      applicable_standards:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: ApplicableStandards, verbatim and resolved where a standard is named.
+      contribution_leads:
+        range: Person
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      runs_on:
+        range: NAMSystem
+        multivalued: true
+        description: The concrete system instances the assay runs on.
+      protocol_version:
+        range: ProtocolVersion
+      processes:
+        range: Process
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  Protocol:
+    is_a: NamedThing
+    description: ISA Protocol, a plan specification. Versions are distinct ProtocolVersion records.
+    class_uri: obo:OBI_0000272
+    exact_mappings:
+      - isa:protocol
+    attributes:
+      protocol_type:
+        range: ControlledValue
+        inlined: true
+      versions:
+        range: ProtocolVersion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  ProtocolVersion:
+    is_a: NamedThing
+    description: >-
+      An immutable version of a Protocol (Blueprint experimental module).
+      Nearest ISA parent is Protocol (OBI_0000272); the version is the
+      ndhcc extension.
+    class_uri: ndhcc:ProtocolVersion
+    broad_mappings:
+      - obo:OBI_0000272
+    attributes:
+      protocol:
+        range: Protocol
+      version_label:
+        required: true
+      issued:
+        range: date
+      protocol_uri:
+        range: uri
+        description: A protocols.io DOI or equivalent, when one exists.
+      parameters:
+        range: ProtocolParameter
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  ProtocolParameter:
+    description: >-
+      A named parameter of a protocol, bound to a concept (ISA protocol
+      parameter). The ISA-JSON-LD context binds it to OBI_0000785, whose
+      label at OLS4 is "study design controlled variable" (verified
+      2026-10-30 00:50 ET), so that IRI is kept as ISA's choice under
+      close_mappings and the class IRI is NDHCC's own.
+    class_uri: ndhcc:ProtocolParameter
+    exact_mappings:
+      - isa:protocol_parameter
+    close_mappings:
+      - obo:OBI_0000785
+    attributes:
+      parameter_name:
+        range: ControlledValue
+        inlined: true
+
+  Material:
+    is_a: NamedThing
+    abstract: true
+    description: ISA material (Source, Sample or other material).
+    class_uri: obo:BFO_0000040
+    attributes:
+      characteristics:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      sampling_age:
+        range: QuantityValue
+        inlined: true
+        description: Age of the subject at sampling as a quantity (value and UO unit), so a query selects by age without a Sage name (round 3, Lane B Q-B16).
+      planning_state:
+        range: PlanningStateEnum
+        description: planned when the material is projected from a survey's planned counts (decision A-16), observed when a specimen record arrived; never absent on a projected material.
+
+  Source:
+    is_a: Material
+    description: >-
+      ISA Source (ISA-JSON-LD binds it to BFO material entity), the donor or origin material. Never fabricated
+      from the surveys: an observed Source arrives only with specimen-level data (decision-570). The ISA projection
+      emits one PLANNED Source per dataset (species from DatasetSpecies, planning_state planned, derivation recorded)
+      so that isatools' configuration check runs (round 3, decision A-16).
+    class_uri: obo:BFO_0000040
+    exact_mappings:
+      - isa:source
+
+  Sample:
+    is_a: Material
+    description: >-
+      ISA Sample (ISA-JSON-LD binds it to OBI specimen, OBI_0100051), derived from a Source or from another Sample
+      (round 3, Lane B Q-B2). Never fabricated: the ISA projection emits one PLANNED Sample per dataset standing for
+      its planned specimen set, with the survey's planned count as data on it, never one record per planned specimen
+      (decision A-16); an observed Sample arrives only with specimen-level data (decision-570).
+    class_uri: obo:OBI_0100051
+    exact_mappings:
+      - isa:sample
+    attributes:
+      derives_from:
+        range: Material
+        multivalued: true
+      planned_sample_count:
+        range: CountAssertion
+        inlined: true
+        description: The survey's planned specimen count this planned Sample stands for (original string, normalised value, planning state).
+
+  Process:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      ISA Process, a planned process executing a protocol with inputs and
+      outputs. The ISA-JSON-LD context binds it to OBI_0000011, which the
+      current OBI release at OLS4 marks obsolete and replaced by the COB
+      planned process (OBI's annotation names COB_0000035; the COB label
+      search returns COB_0000082 "planned process"; both recorded in
+      MEASUREMENTS.md). The ISA IRI is kept as the class IRI because it is
+      what ISA consumers read; the COB term is the current meaning.
+    class_uri: obo:OBI_0000011
+    exact_mappings:
+      - isa:process
+    close_mappings:
+      - obo:COB_0000082
+      - obo:COB_0000035
+    attributes:
+      process_kind:
+        range: ProcessKindEnum
+      reagents:
+        range: ReagentFacts
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The reagents a process used, each with catalogue, lot, clone, concentration and dilution (round 4; the HTAN reagent fields are ISA parameter values).
+      executes_protocol:
+        range: ProtocolVersion
+      inputs:
+        range: uriorcurie
+        multivalued: true
+      outputs:
+        range: uriorcurie
+        multivalued: true
+      performer:
+        range: uriorcurie
+      performed_at:
+        range: DateAssertion
+        inlined: true
+      software:
+        range: Software
+        multivalued: true
+
+  DataAcquisition:
+    is_a: Process
+    description: >-
+      The process that produces Level1 data from a NAM system on an
+      instrument. ndhcc extension; nearest OBI parent is assay (OBI_0000070)
+      as a process, and the ISA Process carries it in projection.
+    class_uri: ndhcc:DataAcquisition
+    broad_mappings:
+      - obo:OBI_0000070
+    attributes:
+      instrument:
+        range: Device
+      acquisition_settings:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  DataProcessing:
+    is_a: Process
+    description: >-
+      The process that turns data at one processing level into data at
+      another. ndhcc extension; nearest OBI parent is data transformation
+      (OBI_0200000).
+    class_uri: ndhcc:DataProcessing
+    broad_mappings:
+      - obo:OBI_0200000
+    attributes:
+      input_level:
+        range: ProcessingLevelEnum
+      output_level:
+        range: ProcessingLevelEnum
+      container:
+        range: Container
+
+  Dataset:
+    is_a: NamedThing
+    slot_usage:
+      title:
+        required: true
+    mixins:
+      - Provenanced
+    description: >-
+      The data output of an Assay, as a unit a submitter names and plans to
+      deliver. Genus: a data set (IAO_0000100, whose label in the current
+      IAO at OLS4 is "homogenous data collection", 2026-10-30 00:50 ET), a
+      collection of data items.
+      Differentia: it is produced by exactly one Assay at one processing
+      level and is the unit the submitter names, plans and delivers (the unit
+      that becomes a C2M2 collection and a DCAT dataset). ISA-JSON carries
+      only the files, so Dataset is an ndhcc extension. Competency questions:
+      what formats, how many files and samples, by when, at which level,
+      under which standard.
+    class_uri: ndhcc:Dataset
+    broad_mappings:
+      - obo:IAO_0000100
+    exact_mappings:
+      - dcat:Dataset
+    annotations:
+      identity: Same key as its Assay (one Dataset per Assay in the landscape); path dataset/{landscape_id}/{asset_key}.
+    slots:
+      - files
+    attributes:
+      assay:
+        range: Assay
+      dataset_category:
+        range: ControlledValue
+        inlined: true
+        description: DatasetCategory resolved to an EDAM topic or data concept.
+      processing_level:
+        range: ProcessingLevelEnum
+      processing_level_original:
+        description: The DatasetProcessingLevel label byte for byte.
+      file_formats:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: DatasetFileFormats, one ControlledValue per array member, bound to EDAM format.
+      expected_number_of_files:
+        range: CountAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: One assertion per source variant; alternatives stay visible.
+      expected_number_of_samples:
+        range: CountAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      upload_by_date:
+        range: DateAssertion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      species:
+        range: ControlledValue
+        inlined: true
+      data_use_conditions:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: GA4GH DUO terms selected by the Context of Use and the access statement in Comments.
+      access_statement:
+        description: The submitter's own access words (for example "Restricted access; consent required."), verbatim.
+      dataset_group:
+        description: >-
+          The identifier shared by every landscape row that describes the same
+          dataset when the 3.0.0 form splits a dataset into one row per file
+          type (CURATOR Landscape.dataset_group); round 2b, S-3. Absent for
+          1.x rows, where one row carries the whole format list.
+      derived_from_dataset:
+        range: Dataset
+        description: The Dataset this dataset's files were processed from (CURATOR Landscape.derived_from names its dataset_group); lineage, beside DataProcessing.
+      file_ratio:
+        range: integer
+        minimum_value: 1
+        description: Number of files of this dataset's file type relative to its samples, read according to file_ratio_unit (CURATOR Landscape.file_ratio, minimum 1); replaces expected_number_of_files in the 3.0.0 form, which stays for 1.x rows.
+      file_ratio_unit:
+        range: FileRatioUnitEnum
+      repository:
+        range: ControlledValue
+        inlined: true
+        description: Where the dataset is hosted when not in the Hub's S3 (CURATOR RepositoryEnum Synapse, GEO, SRA, Zenodo, Other), a ControlledValue so a registry IRI can be bound later (re3data is not an ontology; resolution_state gap until then); round 2b, S-5.
+      external_locator:
+        range: uri
+        description: The URL of an externally hosted dataset (CURATOR Datasets.external_link), beside the S3 locators of its files.
+      doi:
+        range: uri
+        description: The dataset's DOI as an IRI (NCIT_C71462 Digital Object Identifier).
+      release_date:
+        range: DateAssertion
+        inlined: true
+        description: The date the dataset was made publicly available (CURATOR Datasets.release_date), as submitted and normalised.
+      dataset_item_count:
+        range: CountAssertion
+        inlined: true
+        description: Number of files or items in the dataset, with its planning state.
+      dataset_size_in_bytes:
+        range: CountAssertion
+        inlined: true
+        description: Total size of the dataset in bytes, with its planning state.
+      croissant_metadata_url:
+        range: uri
+        description: URL of the dataset's Croissant metadata file; CURATOR's has_croissant_metadata is derived from its presence and never stored.
+
+  DataFile:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      ISA Data file. Carries the S3 locator (a link, never the bytes),
+      fixity and media type. Planned files (none observed in the landscape)
+      carry planning_state planned and no checksum. QC records (ndhcc_qc)
+      point at a DataFile by its IRI through QCRun.target and
+      QCMetricResult.target.
+    class_uri: obo:IAO_0000100
+    exact_mappings:
+      - isa:data
+      - dcat:Distribution
+    annotations:
+      identity: Keyed by (bucket, key, version_id) of its S3Locator; path file/{bucket}/{key_slug}. The locator's uri is a typed literal (xsd:anyURI) in every projection, never an IRI node, so a file is joined on bucket and key, or on the uri literal, and never appears twice.
+    attributes:
+      file_role:
+        range: FileRoleEnum
+      sequencing_library:
+        range: SequencingLibraryFacts
+        inlined: true
+        description: Library and read-level facts of a sequencing data file (round 4, charge section 2 item 4; the HTAN sequencing fields).
+      imaging_acquisition:
+        range: ImagingAcquisitionFacts
+        inlined: true
+        description: Acquisition and segmentation facts of an imaging data file (round 4; the HTAN imaging fields).
+      file_format:
+        range: ControlledValue
+        inlined: true
+      media_type:
+        range: string
+      s3_locator:
+        range: S3Locator
+        inlined: true
+      size_in_bytes:
+        range: integer
+      sha256:
+        range: string
+        pattern: "^[0-9a-f]{64}$"
+      planning_state:
+        range: PlanningStateEnum
+      produced_by:
+        range: Process
+
+  S3Locator:
+    description: >-
+      The location of bytes in AWS S3 that NDHCC-KB links and never copies
+      (decision-572). The bucket and key are the identity; the version id
+      pins immutability.
+    attributes:
+      bucket:
+        required: true
+      key:
+        required: true
+      version_id:
+      region:
+      uri:
+        range: uri
+        description: >-
+          The s3:// rendering, derived from bucket and key. Typed as a URI
+          literal (xsd:anyURI) in RDF projections on purpose: the identity of
+          the file is its DataFile IRI, and the locator is a property value.
+      content_type:
+        range: string
+        description: The S3 object's Content-Type as the inventory reports it (beside the DataFile's media_type, which is the Hub's resolved value).
+      etag:
+        range: string
+        description: The S3 ETag as the inventory reports it; not a sha256.
+
+  # ----- Complement-ARIE extensions --------------------------------------
+
+  TechnologyDevelopmentCenter:
+    is_a: Organization
+    description: >-
+      A TDC. Genus: an organization (OBI organization, OBI_0000245, a
+      material entity of people with a shared purpose and a decision-making
+      structure). Differentia: it is funded under Complement-ARIE to develop
+      NAMs and it carries out exactly one Investigation that reports them.
+      Competency questions: which institution and programme; which
+      Investigation; which NAM kinds.
+    class_uri: ndhcc:TechnologyDevelopmentCenter
+    broad_mappings:
+      - obo:OBI_0000245
+    exact_mappings:
+      - schema:Organization
+    annotations:
+      identity: Keyed by landscape_prefix (the Institution-Program prefix of its LandscapeIds); seven in the landscape; path tdc/{landscape_prefix}.
+    attributes:
+      landscape_prefix:
+        required: true
+        description: The <Institution>-<Program> prefix of the TDC's LandscapeIds.
+      short_name:
+        description: The name the Landscape Report uses (3D-MOFIB, CANDOR, COIN, DROIDp, MSK, NAMs-WH, NDC).
+      consortium_role:
+        range: ConsortiumRoleEnum
+      institution:
+        range: Organization
+
+  NAM:
+    is_a: NamedThing
+    slot_usage:
+      title:
+        required: true
+    mixins:
+      - Provenanced
+    description: >-
+      A New Approach Methodology. Genus: a plan specification (IAO plan
+      specification, IAO_0000104, an information content entity that
+      specifies a system, the actions to perform on it and the objective to
+      achieve). Differentia: it specifies a NAMSystem or a Software model and
+      the way it is used to answer a question in a stated Context of Use, and
+      it replaces, reduces or refines animal use. Being a specification, it
+      is a continuant: a Study develops it, and an Assay (a planned process)
+      realises it, which a process could not be said of. The NAM is first
+      class and shaped so that a future NAMs ontology can author it: its id
+      is a Hub IRI, its nam_concept slot holds the concept IRI the ontology
+      will mint, and no instance key depends on the class IRI. Competency
+      questions: what kind is it; which TDC and study develop it; which
+      assays realise it; what is its context of use; what evidence supports
+      its credibility.
+    class_uri: ndhcc:NAM
+    broad_mappings:
+      - obo:IAO_0000104
+    annotations:
+      identity: One per Study in the landscape (inferred, flagged, Q-A5), keyed as its Study is; path nam/{landscape_prefix}/{study_key}. The NAM concept IRI (nam_concept, under ndhccc) is the thing a future ontology adopts; re-keying nothing.
+    attributes:
+      nam_kind:
+        range: NAMKindEnum
+        required: true
+      nam_concept:
+        range: uriorcurie
+        description: The concept IRI for this NAM in the Fusion KG (provisional until a NAMs ontology endorses it).
+      developed_by_study:
+        range: Study
+      developed_by_tdc:
+        range: TechnologyDevelopmentCenter
+      uses_system:
+        range: NAMSystem
+        multivalued: true
+        description: The material systems (model systems, devices) the NAM specifies.
+      uses_software:
+        range: Software
+        multivalued: true
+        description: The computational models or pipelines the NAM specifies (in silico NAMs); kept apart from uses_system so that NAMSystem keeps one genus.
+      components:
+        range: NAM
+        multivalued: true
+        description: For a composite NAM, its member NAMs.
+      context_of_use:
+        range: ContextOfUse
+        multivalued: true
+      modality:
+        range: ControlledValue
+        inlined: true
+        description: In vitro, MPS, in chemico, in silico, in vivo, resolved to a concept.
+      namo_binding:
+        range: NAMOBinding
+        inlined: true
+        description: The NAM's classification in the New Approach Methods Ontology (NAMO); round 2b, S-2.
+      development_status:
+        range: DevelopmentStatusEnum
+        description: The submitter's stated development stage (CURATOR NAMs.development_status); a lifecycle state, not a credibility assessment, which stays a CredibilityAssessment.
+      endpoints_measured:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Biological or chemical endpoints the NAM measures, each a ControlledValue (no exact OBI or NCIT endpoint term found at OLS4 2026-10-30 01:47 ET; resolution by curation).
+      related_publications:
+        range: uriorcurie
+        multivalued: true
+        description: Publication IRIs (evidence plane) describing or using this NAM; round 2b, S-8 and S-9.
+      external_link:
+        range: uri
+        description: External URL for the NAM (CURATOR NAMs.external_link).
+      acknowledgement_statements:
+        description: Required attribution or acknowledgement text for reuse, verbatim (CURATOR NAMs.acknowledgement_statements).
+      access_condition:
+        range: uriorcurie
+        description: The release plane AccessCondition (DUO terms, licence, access URL, embargo) governing the NAM's data; CURATOR access_type, access_requirements, duo_code and license project from it.
+
+  NAMOBinding:
+    description: >-
+      The binding of a NAM to the New Approach Methods Ontology (NAMO,
+      monarch-initiative/namo, prefix namo): the term id with CURATOR's
+      pattern NAMO:digits, the class and the top-level category, each a
+      ControlledValue so the resolution state is kept. NAMO is not served by
+      OLS4 (HTTP 404 on 2026-10-30 01:47 ET), so no label was verified; the
+      release file of NAMO loaded into the Fusion KG would settle it.
+    class_uri: ndhcc:NAMOBinding
+    attributes:
+      namo_term:
+        range: uriorcurie
+        pattern: "^NAMO:\\d+$"
+        description: The NAMO term identifier, CURIE form.
+      namo_class:
+        range: ControlledValue
+        inlined: true
+        description: The specific NAMO class (Organoid, OrganOnChip, QSARModel).
+      namo_category:
+        range: ControlledValue
+        inlined: true
+        description: The top-level NAMO branch (InVitroBiological, InSilico, InChemico).
+      namo_release:
+        description: The NAMO release the binding was made against.
+
+  NAMSystem:
+    is_a: NamedThing
+    description: >-
+      The material system a NAM specifies and an Assay acts on: a
+      ModelSystem (biological) or a Device (engineered). Genus: a material
+      entity (BFO_0000040), one genus. Differentia: it is the physical
+      substrate on which a NAM's measurement is made, specified by its type
+      and composition rather than by the question asked of it. Computational
+      systems are not NAMSystems; they are Software, reached from a NAM
+      through uses_software (the split that gives this class one genus).
+    class_uri: ndhcc:NAMSystem
+    broad_mappings:
+      - obo:BFO_0000040
+    annotations:
+      identity: Keyed by (nam_key, system_kind, title); path system/{nam_key}/{system_key}.
+    attributes:
+      system_kind:
+        range: ControlledValue
+        inlined: true
+
+  ModelSystem:
+    is_a: NAMSystem
+    description: >-
+      A biological model system: cell line, primary cells, organoid, tissue
+      slice, assembloid or multi-tissue construct. Genus: NAMSystem (a
+      material entity). Differentia: it is living cellular material of a
+      specified composition and origin, maintained outside an organism.
+      Nearest OBI parent: cell culture (OBI_0001876, label verified at OLS4
+      2026-10-30 00:42 ET; the Wave 1 text named OBI_0001046, which is
+      bioreactor, and was wrong).
+    class_uri: ndhcc:ModelSystem
+    broad_mappings:
+      - obo:OBI_0001876
+    attributes:
+      cell_types:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: CL terms.
+      tissue:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: UBERON terms; a model system may combine tissues (round 4, RA3-3).
+      origin_species:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: NCBITaxon terms; a model system may combine species (round 4, RA3-3).
+      derivation:
+        description: iPSC-derived, primary, immortalised, patient-derived, as submitted.
+      geometry:
+        description: 2D, 3D, spheroid, organoid, slice.
+      matrix_or_scaffold:
+
+  Device:
+    is_a: NAMSystem
+    description: >-
+      An engineered device that hosts or reads a model system: an MPS chip,
+      a plate, an electrode array, a bioreactor. Genus: NAMSystem (a
+      material entity). Differentia: it is a manufactured artifact designed
+      to host, perfuse, stimulate or read a model system. Nearest parent:
+      device, which OBI (OBI_0000968) obsoleted in favour of COB device
+      COB_0001300 (OLS4 2026-10-30 00:50 ET).
+    class_uri: ndhcc:Device
+    broad_mappings:
+      - obo:COB_0001300
+    close_mappings:
+      - obo:OBI_0000968
+    attributes:
+      device_type:
+        range: ControlledValue
+        inlined: true
+      vendor:
+      model_label:
+      chamber_count:
+        range: integer
+      flow:
+        description: Static, perfused, recirculating, as submitted.
+
+  Software:
+    is_a: NamedThing
+    description: >-
+      Software that a NAM specifies as its computational system or that a
+      process uses as a tool: an in silico model, a pipeline, a script, a QC
+      tool. Genus: software (IAO_0000010, an information content entity).
+      Differentia: it is executable and versioned. Not a NAMSystem (which is
+      material); a NAM reaches it through uses_software.
+    class_uri: ndhcc:Software
+    annotations:
+      identity: Keyed by (repository_url, version_label); path software/{software_key}.
+    broad_mappings:
+      - obo:IAO_0000010
+    exact_mappings:
+      - schema:SoftwareSourceCode
+    attributes:
+      catalogue_entry:
+        range: SoftwareCatalogueEntry
+        inlined: true
+        description: The tool-catalogue facts a software registry carries (round 3, Lane B Q-B3, the 24 ELITE tool properties).
+      repository_url:
+        range: uri
+      version_label:
+      swhid:
+        description: Software Heritage identifier of the released source.
+      language:
+        range: ControlledValue
+        inlined: true
+      model_card:
+        range: uriorcurie
+        description: Link to the AI model card record (credibility stub) when the software is a learned model.
+
+  Container:
+    is_a: NamedThing
+    description: A container image that packages Software (Docker images delivered by TDCs).
+    class_uri: ndhcc:Container
+    broad_mappings:
+      - obo:IAO_0000010
+    attributes:
+      image_reference:
+        description: registry/repository:tag
+      image_digest:
+        description: The sha256 digest that pins the image.
+      packages:
+        range: Software
+        multivalued: true
+
+  Exposure:
+    is_a: Process
+    description: >-
+      Exposure of a model system to a chemical or physical agent. Carries
+      the agent identity (ChEBI, DSSTox), dose, route and duration as
+      quantities with units. Nearest parent: material processing, which
+      OBI (OBI_0000094) obsoleted in favour of COB_0000110 (OLS4 2026-10-30
+      00:50 ET); ISA carries it as a Process with factor values.
+    class_uri: ndhcc:Exposure
+    broad_mappings:
+      - obo:COB_0000110
+    close_mappings:
+      - obo:OBI_0000094
+    attributes:
+      agent:
+        range: ControlledValue
+        inlined: true
+        description: The chemical, bound to CHEBI and carrying the DSSTox id in close_to or maps_to.
+      dsstox_id:
+        range: uriorcurie
+      dose:
+        range: QuantityValue
+        inlined: true
+      duration:
+        range: QuantityValue
+        inlined: true
+      route:
+        range: ControlledValue
+        inlined: true
+      vehicle:
+        range: ControlledValue
+        inlined: true
+
+  Intervention:
+    is_a: Process
+    description: >-
+      A deliberate manipulation other than chemical exposure: genetic
+      perturbation, mechanical or electrical stimulation, a drug given with
+      therapeutic intent, a training stimulus in a closed loop. Same
+      parent as Exposure.
+    class_uri: ndhcc:Intervention
+    broad_mappings:
+      - obo:COB_0000110
+    close_mappings:
+      - obo:OBI_0000094
+    attributes:
+      intervention_type:
+        range: ControlledValue
+        inlined: true
+      agent:
+        range: ControlledValue
+        inlined: true
+      dose:
+        range: QuantityValue
+        inlined: true
+      duration:
+        range: QuantityValue
+        inlined: true
+      schedule:
+
+  ClinicalObservation:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      A clinical event or finding about a Source (the participant a specimen
+      came from), anchored on the subject's age at the event and carried as
+      controlled values (round 3, adopted from Lane B's proposal Q-B1). ISA has
+      no clinical event object; the nearest OBI parent is assay (a clinical
+      test is an assay on the person), recorded as a broad mapping. Diagnosis,
+      therapy, follow-up, molecular test, vital status, exposure, family history
+      and demographics records attach here, so the ISA lens answers clinical
+      questions by MONDO and NCIt terms and ages as quantities, without a
+      Sage name.
+    class_uri: ndhcc:ClinicalObservation
+    broad_mappings:
+      - obo:OBI_0000070
+    annotations:
+      identity: Keyed by (subject key, observation_kind, age_at_event value, first observed_value); path clinical-observation/{subject_key}/{key}.
+    attributes:
+      subject:
+        range: Source
+        description: The participant (ISA Source) the observation is about.
+      observation_kind:
+        range: ClinicalObservationKindEnum
+        required: true
+      observed_value:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The coded finding, bound to NCIT, UBERON, HGNC or MONDO through the value map; a CDE id named at source stays on the ControlledValue's resolution_method.
+      anatomic_site:
+        range: ControlledValue
+        inlined: true
+        description: UBERON term.
+      age_at_event:
+        range: QuantityValue
+        inlined: true
+        description: Age of the subject at the event as a quantity (value and UO unit, days at source).
+      age_at_death:
+        range: QuantityValue
+        inlined: true
+      age_at_last_known_status:
+        range: QuantityValue
+        inlined: true
+        description: Age at the last known survival or disease status (censoring anchor).
+      age_at_progression:
+        range: QuantityValue
+        inlined: true
+      treatment_line:
+        description: Line of therapy as reported (first line is 1), kept as a string because sources report it as a code.
+      metastatic_status:
+        range: ControlledValue
+        inlined: true
+        description: Metastasis status at diagnosis as a controlled value.
+
+  SoftwareCatalogueEntry:
+    description: >-
+      The facts a software tool catalogue carries about a Software record
+      beyond its repository and version (round 3, Lane B Q-B3: the 24 ELITE
+      tool-catalogue properties, each mapped onto one slot here; the original
+      property name is kept in the projection profile's element mapping).
+      None of these is an assessment: cost, accessibility and dependencies
+      present are facts the catalogue states.
+    attributes:
+      accessibility:
+        range: ControlledValue
+        inlined: true
+      command:
+        description: The command line that invokes the tool.
+      cost:
+        range: ControlledValue
+        inlined: true
+      documentation_url:
+        range: uri
+      documentation_type:
+        range: ControlledValue
+        inlined: true
+      documentation_note:
+      download_type:
+        range: ControlledValue
+        inlined: true
+      download_version:
+      download_note:
+      link_url:
+        range: uri
+      link_type:
+        range: ControlledValue
+        inlined: true
+      link_note:
+      operating_system:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      input_data:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      output_data:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      package_dependencies_present:
+        range: boolean
+        description: Whether the catalogue lists package dependencies; a catalogue fact, not an assessment.
+      pubmed_id:
+        pattern: "^[0-9]+$"
+      release_date:
+        range: DateAssertion
+        inlined: true
+      last_modified:
+        range: DateAssertion
+        inlined: true
+      entity_role:
+        range: ControlledValue
+        inlined: true
+      entity_type:
+        range: ControlledValue
+        inlined: true
+      function_note:
+
+  SequencingLibraryFacts:
+    description: >-
+      Library and read-level facts of a sequencing data file, each an ISA
+      parameter value in substance (round 4, charge section 2 item 4): the
+      NAMs and ISA relevant HTAN sequencing fields that had no core element
+      (TARGET_DEPTH, FRAGMENT_MINIMUM/MEAN/MAXIMUM/STANDARD_DEVIATION_LENGTH,
+      UMI_TAG, CELL_BARCODE_TAG, WHITELIST_CELL_BARCODE_FILE_LINK,
+      TOTAL_UNMAPPED_READS, SHORT_READS). Quantities keep value and unit.
+    attributes:
+      target_depth:
+        range: QuantityValue
+        inlined: true
+      fragment_minimum_length:
+        range: QuantityValue
+        inlined: true
+      fragment_mean_length:
+        range: QuantityValue
+        inlined: true
+      fragment_maximum_length:
+        range: QuantityValue
+        inlined: true
+      fragment_length_standard_deviation:
+        range: QuantityValue
+        inlined: true
+      umi_tag:
+      cell_barcode_tag:
+      cell_barcode_whitelist:
+        range: uri
+      total_unmapped_reads:
+        range: integer
+      short_reads:
+        range: boolean
+        description: Whether the library is short-read; a library fact, not an assessment.
+
+  ImagingAcquisitionFacts:
+    description: >-
+      Acquisition and segmentation facts of an imaging data file (round 4):
+      the NAMs relevant HTAN imaging fields that had no core element
+      (CYCLE_NUMBER, SUB_CYCLE_NUMBER, WORKING_DISTANCE, REGION_AREA, PYRAMID,
+      NUMBER_OF_SEGMENTED_CELLS, NUMBER_OF_OBJECTS, NUMBER_OF_FEATURES,
+      NUMBER_OF_CLUSTERS, SEGMENTATION_PARAMETERS, SEGMENTATION_ANNOTATION_TYPE,
+      FEATURE_EXTRACTION_PARAMETERS, SAME_SECTION_IMAGING_CHANNELS,
+      SLIDE_SERIAL_NUMBER, CYTASSIST_USED).
+    attributes:
+      cycle_number:
+        range: integer
+      sub_cycle_number:
+        range: integer
+      working_distance:
+        range: QuantityValue
+        inlined: true
+      region_area:
+        range: QuantityValue
+        inlined: true
+      pyramid:
+        range: boolean
+        description: Whether the image is stored as a pyramid; a format fact.
+      number_of_segmented_cells:
+        range: integer
+      number_of_objects:
+        range: integer
+      number_of_features:
+        range: integer
+      number_of_clusters:
+        range: integer
+      segmentation_parameters:
+      segmentation_annotation_type:
+        range: ControlledValue
+        inlined: true
+      feature_extraction_parameters:
+      same_section_imaging_channels:
+        multivalued: true
+      slide_serial_number:
+      cytassist_used:
+        range: boolean
+        description: Whether a CytAssist instrument was used; an acquisition fact.
+
+  ReagentFacts:
+    description: >-
+      One reagent a process used (round 4): the HTAN reagent fields that had
+      no core element (CATALOG_NUMBER, LOT, CLONE, CONCENTRATION, DILUTION,
+      PROTEIN_MEASURED, RNA_MEASURED, OLIGO_BARCODE_UPPER_STRAND,
+      OLIGO_BARCODE_LOWER_STRAND, MULTIPLEX_BARCODE, OTHER_TARGET_DESCRIPTION),
+      each an ISA parameter value in substance.
+    attributes:
+      catalog_number:
+      lot:
+      clone:
+      concentration:
+        range: QuantityValue
+        inlined: true
+      dilution:
+      protein_measured:
+        range: ControlledValue
+        inlined: true
+      rna_measured:
+        range: ControlledValue
+        inlined: true
+      oligo_barcode_upper_strand:
+      oligo_barcode_lower_strand:
+      multiplex_barcode:
+      other_target_description:

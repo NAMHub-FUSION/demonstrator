@@ -1,0 +1,731 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_qc
+name: ndhcc_qc
+title: NDHCC-LinkML QC module, granular (Wave 2, round 2)
+description: >-
+  The granular QC metadata framework (Wave 2 charge section 8), layered on
+  the Wave 1 quality stub without duplicating it. A QCTestDefinition says
+  what one test is (name, description, tool and version, the pipeline that
+  provides it, the py-dcqc tier and implementation class where one exists,
+  the required metadata, the thresholds as data, the failure mode and the
+  output columns), bound to the assays it applies to (OBI and EFO), the
+  formats it reads (EDAM format), the operation it performs (EDAM operation),
+  the statistic it reports (STATO) and the unit (UO). A QCTestSelectionRule
+  says which tests a (assay type, file format) pair selects. A
+  QCModalityTemplate gathers the rules and tests of one modality (bulk
+  RNA-seq and bulk ATAC-seq populated from the workbook; single-cell RNA-seq,
+  single-cell ATAC-seq, ELISA and Luminex as named placeholders, because
+  their workbook sheets are empty). A QCRun is a ValidationRun (quality stub)
+  that executed selected tests on a DataFile; a QCMetricResult is a
+  QualityAssessment (quality stub) holding one metric value against its
+  threshold with an outcome. Thresholds reuse QCThreshold (quality stub) via
+  QCTestThreshold. Sources: NAMHub QC Metrics by data type.xlsx (sha256
+  200a15bc..., 7 sheets, 38 populated rows) and py-dcqc at commit b8c697f
+  (12 test classes, 12 suites), both read 2026-10-30; every ontology
+  meaning below was verified by label at OLS4 (MEASUREMENTS.md section 5).
+version: 1.2.0-wave2r4
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  obo: http://purl.obolibrary.org/obo/
+  EFO: http://www.ebi.ac.uk/efo/EFO_
+  edam: http://edamontology.org/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+  - ndhcc_isa
+  - ndhcc_cou
+  - quality
+
+enums:
+
+  QCTierEnum:
+    description: >-
+      py-dcqc's TestTier (src/dcqc/tests/base_test.py at commit b8c697f) with
+      one added value for workbook tests that a pipeline computes rather
+      than py-dcqc.
+    permissible_values:
+      file_integrity:
+        description: py-dcqc tier 1 FILE_INTEGRITY (checksum, extension).
+      internal_conformance:
+        description: py-dcqc tier 2 INTERNAL_CONFORMANCE (the file parses as its format).
+      external_conformance:
+        description: py-dcqc tier 3 EXTERNAL_CONFORMANCE (declared by py-dcqc; no test class carries it at commit b8c697f).
+      subjective_conformance:
+        description: py-dcqc tier 4 SUBJECTIVE_CONFORMANCE (heuristics such as date strings in TIFF tags).
+      pipeline_metric:
+        description: A metric a processing pipeline (nf-core/rnaseq, nf-core/atacseq, namhub_qc_scripts) computes and the Hub reads from its output; not a py-dcqc tier.
+
+  QCOutcomeEnum:
+    description: >-
+      The outcome of one test on one target. The first five are py-dcqc's
+      TestStatus values verbatim (pending, failed, passed, skipped, error);
+      flagged is the workbook's "Flag" failure mode (reported, not failing);
+      not_applicable records that the selection rule did not select the test.
+    permissible_values:
+      pending:
+      failed:
+      passed:
+      skipped:
+      error:
+      flagged:
+      not_applicable:
+
+  QCFailureModeEnum:
+    description: The workbook's Failure Mode column as an enumeration.
+    permissible_values:
+      fail:
+        description: The test failing blocks the file (py-dcqc required test, or the workbook's "Fail").
+      flag:
+        description: The test reports a flag for review; the file is not blocked (the workbook's "Flag").
+      report_only:
+        description: The metric is reported with no threshold (the workbook's blank Failure Mode).
+
+  ThresholdConditionEnum:
+    description: The condition under which a threshold rule yields its outcome.
+    permissible_values:
+      status_not_pass:
+        description: The tool's own status is not PASS (the workbook's "PASS" threshold).
+      metadata_mismatch:
+        description: The measured value disagrees with the metadata-supplied value.
+      below_threshold:
+      above_threshold:
+      outside_range:
+      tool_builtin:
+        description: The tool's built-in thresholds apply (FastQC module statuses).
+      external_reference:
+        description: Thresholds published by a named external body apply (ENCODE), with the reference recorded and the numbers to be pinned by curation.
+
+  QCTemplateStatusEnum:
+    permissible_values:
+      populated:
+        description: Tests and rules instantiated from a populated workbook sheet.
+      populated_from_scripts:
+        description: The workbook sheet is empty or header-only, and the tests were read from namhub_qc_scripts at a recorded commit (charge section 8 names the scripts as a source); the sheet state is recorded beside.
+      placeholder:
+        description: Named only; the workbook sheet is empty or header-only and nothing was invented.
+
+  QCRowTypeEnum:
+    description: The unit a QC output row is about (round 2b, S-15; read from namhub_qc_scripts docstrings and qc_common.py).
+    permissible_values:
+      sample:
+        description: One samplesheet sample (bulk RNA-seq rows; replicate rows collapse).
+      run:
+        description: One sequencing run <library>_T<n> (ATAC-seq pre-merge sections).
+      library:
+        description: One library <sample>_REP<n> (ATAC-seq post-merge sections, ENCODE metrics).
+      group:
+        description: One replicate group <sample> (IDR concordance).
+      finding:
+        description: One scRNA-seq finding row (sample, check, metric, status, entity_id).
+      file:
+        description: One file or file pair (py-dcqc targets).
+
+  QCFindingStatusEnum:
+    description: The scRNA pipeline's four-state status, verbatim from qc_common.py _VALID_STATUSES; INFO is a number with no verdict, distinct from PASS.
+    permissible_values:
+      FAIL:
+      WARN:
+      PASS:
+      INFO:
+
+  QCColumnScaleEnum:
+    description: The scale of a QC output column (round 2b, S-13), read from the data dictionaries' conventions.
+    permissible_values:
+      percent_0_100:
+      fraction_0_1:
+      count:
+      base_pairs:
+      label:
+      list:
+      ratio:
+      nan_allowed_fraction:
+        description: A 0 to 1 fraction written nan when its denominator is 0 (ENCODE script).
+
+  QCStageEnum:
+    permissible_values:
+      raw:
+      trimmed:
+      run:
+      library:
+      group:
+      sample:
+      not_staged:
+
+  QCReadEnum:
+    permissible_values:
+      r1:
+      r2:
+      both:
+      not_per_read:
+
+  QCSuiteStatusEnum:
+    description: py-dcqc SuiteStatus verbatim (src/dcqc/suites/suite_abc.py).
+    permissible_values:
+      NONE:
+      GREEN:
+      RED:
+      AMBER:
+      GREY:
+
+classes:
+
+  QCTestDefinition:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      One QC test as data. Genus: a plan specification (IAO_0000104).
+      Differentia: it specifies a check or a measurement over a data file of
+      a named format produced by a named assay, the tool that performs it,
+      the thresholds that turn its value into an outcome, and the columns it
+      writes. Competency questions: which tests apply to this file; what
+      tool and version; what threshold and who set it; what metadata must
+      the submission carry for the test to run; what does a failure mean.
+    class_uri: ndhcc:QCTestDefinition
+    broad_mappings:
+      - obo:IAO_0000104
+    annotations:
+      identity: Keyed by (modality_template key, test_name normalised, file_format labels); path qc/test/{template_key}/{test_key}.
+    attributes:
+      test_name:
+        required: true
+        description: The workbook's Test column verbatim, or the py-dcqc class name.
+      tool:
+        range: ControlledValue
+        inlined: true
+        description: The Tool column verbatim as original_label, resolved to a Software record where one exists.
+      tool_version:
+        description: The version the Coverage column pins (for example nfcore/rnaseq 3.27.0), verbatim.
+      coverage:
+        multivalued: true
+        description: The Coverage column, one value per pipeline or script named, verbatim.
+      provided_by:
+        range: Software
+        multivalued: true
+        description: The Software records (pipelines, scripts, py-dcqc) that compute the test.
+      tier:
+        range: QCTierEnum
+      implementation_class:
+        description: The py-dcqc test class name (for example Md5ChecksumTest) when the test is implemented there.
+      implementation_source:
+        range: uriorcurie
+        description: The source the implementation was read from, pinned by commit (py-dcqc b8c697f).
+      is_external_test:
+        range: boolean
+        description: py-dcqc's is_external_test flag (the test runs in a container as an external process). A mechanism flag, not an assessment.
+      container_image:
+        description: The container image py-dcqc runs the external test in, verbatim from the source.
+      applies_to_assays:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The assay types (OBI, EFO) the test applies to; the workbook's Assay Type(s) column resolved.
+      applies_to_formats:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The file formats (EDAM format) the test reads; the workbook's File Type column resolved, one value per format.
+      edam_operation:
+        range: ControlledValue
+        inlined: true
+        description: The EDAM operation the test performs.
+      statistic:
+        range: ControlledValue
+        inlined: true
+        description: The STATO statistic the test reports, when it reports a number.
+      unit:
+        range: ControlledValue
+        inlined: true
+        description: The UO unit of the reported value.
+      required_metadata:
+        range: QCRequiredMetadata
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The workbook's Metadata needed column, one entry per item, bound to the NDHCC slot that carries it.
+      threshold_rules:
+        range: QCTestThreshold
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The Threshold(s) and Failure Mode columns as data, one rule per condition.
+      failure_mode:
+        range: QCFailureModeEnum
+        description: The dominant failure mode (the worst outcome any rule yields).
+      output_columns:
+        multivalued: true
+        description: The Columns in QC output table column, one entry per column name, verbatim (the workbook's names; the scripts' names are on the QCMetricColumn records).
+      output_column_records:
+        range: QCMetricColumn
+        multivalued: true
+        description: "The QCMetricColumn records (from the scripts' data dictionaries) this test writes; round 2b, S-13. Both lists are kept: the workbook's strings verbatim, the dictionary's records with definitions."
+      check_category:
+        range: ControlledValue
+        inlined: true
+        description: For script-defined checks, the README's category (metadata cross-check, file-content check, existence or resolution check), verbatim as original_label.
+      compared_against:
+        description: For a cross-check, the external record it compares against (GEO's record, ENA's record), verbatim from the README.
+      full_file_needed:
+        description: The README's "Full file needed?" cell verbatim (Yes, No, No file at all, with its qualifier).
+      interpreting_note:
+        description: The README's "Interpreting this" cell verbatim, when not a dash.
+      notes:
+        description: The Notes column verbatim.
+      modality_template:
+        range: QCModalityTemplate
+      workbook_row:
+        range: QCWorkbookRow
+        inlined: true
+        description: The populated workbook row this definition was born from, all eleven columns verbatim.
+
+  QCMetricColumn:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      One output column of a QC tool as data (round 2b, S-13): its name as
+      the script writes it, the data dictionary's definition verbatim, the
+      stage, the read, the scale, the unit (UO) and statistic (STATO), the
+      source file pattern the script reads and the dictionary section it
+      belongs to. Genus: a data item specification (IAO_0000104 plan
+      specification of a datum). Read from the four data dictionaries of
+      namhub_qc_scripts at commit b7f2227.
+    class_uri: ndhcc:QCMetricColumn
+    broad_mappings:
+      - obo:IAO_0000104
+    annotations:
+      identity: Keyed by (dictionary file, column_name); path qc/column/{dictionary_key}/{column_name}.
+    attributes:
+      column_name:
+        required: true
+      definition:
+        required: true
+        description: The data dictionary's Definition cell, verbatim.
+      stage:
+        range: QCStageEnum
+      read:
+        range: QCReadEnum
+      scale:
+        range: QCColumnScaleEnum
+      unit:
+        range: ControlledValue
+        inlined: true
+      statistic:
+        range: ControlledValue
+        inlined: true
+      source_file_pattern:
+        description: The path pattern under the pipeline output tree the column is read from, from the dictionary section heading.
+      section:
+        description: The dictionary section heading, verbatim.
+      dictionary_file:
+        description: The data dictionary file (repo-relative) and the script it documents.
+      row_type:
+        range: QCRowTypeEnum
+
+  QCSetting:
+    description: "One key and value of a run's settings (the IDR script's RESULT_SETTINGS: min_mapq, chroms, seed, gensz, pval_thresh, smooth_win, cap_num_peak, idr_thresh, blacklist, keep_chr_regex), verbatim; round 2b, S-14."
+    attributes:
+      key:
+        required: true
+      value:
+        required: true
+
+  QCInvocation:
+    description: "How a run was invoked (round 2b, S-14): the software, the command line and its arguments as data, so the run is reproducible."
+    attributes:
+      software:
+        range: Software
+      command_line:
+        description: The full command verbatim.
+      arguments:
+        range: QCSetting
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  QCFinding:
+    is_a: Finding
+    description: >-
+      A QC finding rather than a metric (round 2b, S-16): the scRNA pipeline
+      emits one row per (sample, check, metric, status, entity_id) with the
+      four-state status FAIL, WARN, PASS, INFO, comparing external data
+      against its own external record (ENA, GEO) or Synapse annotations.
+      Genus: a Finding. Differentia: it carries a check name, a four-state
+      status and the comparison source.
+    class_uri: ndhcc:QCFinding
+    annotations:
+      identity: Keyed by (run key, sample_label, check, entity); path qc/finding/{run_key}/{sample}/{check}.
+    attributes:
+      check:
+        required: true
+        description: The check name as the script writes it (platform_vs_geo, fq_lint, fastqc_module:<module>).
+      status:
+        range: QCFindingStatusEnum
+        required: true
+      metric:
+        description: The reported number or fact, verbatim (the script's metric column).
+      sample_label:
+      entity:
+        range: SynapseBinding
+        inlined: true
+        description: The Synapse entity the finding is about (entity_id column).
+      comparison_source:
+        range: ControlledValue
+        inlined: true
+        description: What the value was compared against (ENA's record, GEO's record, Synapse annotation), verbatim as original_label.
+      test_definition:
+        range: QCTestDefinition
+      run:
+        range: QCRun
+
+  QCTestThreshold:
+    is_a: QCThreshold
+    description: >-
+      A threshold rule of a QCTestDefinition: a QCThreshold (quality stub, an
+      AcceptanceCriterion as data) with the condition it tests and the
+      outcome it yields. Reuses criterion_text, metric, comparator_operator,
+      threshold and source_statement from the stub.
+    class_uri: ndhcc:QCTestThreshold
+    attributes:
+      condition:
+        range: ThresholdConditionEnum
+        required: true
+      outcome_when_unmet:
+        range: QCFailureModeEnum
+        required: true
+      threshold_reference:
+        description: The external body or document the number comes from (for example ENCODE), verbatim.
+      applies_to_output_column:
+        description: The output column the rule reads.
+      scope_note:
+        description: The qualifier in the workbook cell (isogenic, anisogenic, single-end, paired-end, raw data).
+
+  QCRequiredMetadata:
+    description: One metadata item a test needs from the submission, and the NDHCC slot that carries it.
+    attributes:
+      metadata_name:
+        required: true
+        description: The workbook text verbatim (for example "(Read length)", "Species", "Replicate group").
+      ndhcc_slot:
+        range: uriorcurie
+        description: The NDHCC-LinkML slot IRI that carries the value (for example ndhcc:species on Assay).
+
+  QCWorkbookRow:
+    description: >-
+      One populated row of NAMHub QC Metrics by data type.xlsx, its eleven
+      columns verbatim, with the sheet, the row number and the file sha256.
+      The evidence record a QCTestDefinition is born from.
+    attributes:
+      file_sha256:
+        required: true
+        pattern: "^[0-9a-f]{64}$"
+      sheet_name:
+        required: true
+      row_number:
+        range: integer
+        required: true
+        description: 1-based row in the sheet, the header being row 1.
+      assay_types:
+      file_type:
+      test:
+      description:
+      tool:
+      coverage:
+      metadata_needed:
+      thresholds:
+      failure_mode:
+      columns_in_qc_output_table:
+      notes:
+
+  QCTestSelectionRule:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      Which tests an (assay type, file format) pair selects. Genus: a
+      directive information entity (IAO_0000033). Differentia: it maps one
+      assay type and one file format onto the set of QCTestDefinitions a
+      QCRun must execute, naming the ones that must pass. py-dcqc's suites
+      are format-only rules (assay type any); the workbook's sheets are
+      assay-and-format rules.
+    class_uri: ndhcc:QCTestSelectionRule
+    broad_mappings:
+      - obo:IAO_0000033
+    annotations:
+      identity: Keyed by (assay_type IRI or any, file_format IRI); path qc/rule/{assay_key}/{format_key}.
+    attributes:
+      assay_type:
+        range: ControlledValue
+        inlined: true
+        description: The assay type (OBI or EFO); absent means any assay (py-dcqc suites).
+      file_format:
+        range: ControlledValue
+        inlined: true
+        required: true
+        description: The EDAM format.
+      selects_tests:
+        range: QCTestDefinition
+        multivalued: true
+        required: true
+      required_tests:
+        range: QCTestDefinition
+        multivalued: true
+        description: The subset whose failure fails the run (py-dcqc default is tier 1 and tier 2; the workbook's Fail rows).
+      modality_template:
+        range: QCModalityTemplate
+      rule_source:
+        description: The workbook sheet or the py-dcqc suite class the rule was read from.
+      inherits_from:
+        range: QCTestSelectionRule
+        description: The py-dcqc parent suite (OmeTiffSuite inherits TiffSuite inherits FileSuite).
+      processing_pipeline:
+        range: Software
+        description: The pipeline whose output tree the selected tests read (nf-core/rnaseq 3.27.0, nf-core/atacseq 2.1.2); round 2b, S-17.
+      requires_pipeline_output:
+        multivalued: true
+        description: The file patterns under the output tree the tests read (from the data dictionaries' section headings), one per pattern.
+      requires_external_tool:
+        range: Software
+        multivalued: true
+        description: Tools that must be on PATH or in the container (fq, kraken2, bracken, samtools, bedtools, bedClip, idr, MACS2).
+      replicate_design_required:
+        range: boolean
+        description: True when the tests need a replicate sheet or 2 or more replicates per group (IDR, Spearman). A precondition flag, not an assessment.
+
+  QCModalityTemplate:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      The QC template of one modality: its assay types, its selection rules
+      and tests, and whether it is populated or a placeholder. Genus: a plan
+      specification (IAO_0000104). Differentia: it is the complete QC plan
+      for one data modality at one processing stage.
+    class_uri: ndhcc:QCModalityTemplate
+    broad_mappings:
+      - obo:IAO_0000104
+    annotations:
+      identity: Keyed by the workbook sheet name normalised; path qc/template/{template_key}.
+    attributes:
+      modality:
+        range: QCModalityEnum
+      assay_types:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      status:
+        range: QCTemplateStatusEnum
+        required: true
+      selection_rules:
+        range: QCTestSelectionRule
+        multivalued: true
+      tests:
+        range: QCTestDefinition
+        multivalued: true
+      pipeline:
+        description: The processing pipeline the template reads metrics from (for example nf-core/rnaseq 3.27.0), verbatim.
+      workbook_sheet:
+        description: The workbook sheet the template was read from, and whether it was populated.
+      placeholder_note:
+        description: For a placeholder, what the sheet held (empty or header-only) and what would populate it.
+
+  QCRun:
+    is_a: ValidationRun
+    description: >-
+      One execution of the selected QC tests on one DataFile (or paired
+      files): a ValidationRun (quality stub) at level L4 domain and
+      scientific (or L0 transport for integrity tests), with the rule that
+      selected the tests, the tool versions, the container, the suite status
+      py-dcqc reports and one QCMetricResult per test and metric. Genus: a
+      data transformation (OBI_0200000). Differentia: its inputs are data
+      files and its outputs are quality assessments.
+    class_uri: ndhcc:QCRun
+    broad_mappings:
+      - obo:OBI_0200000
+    annotations:
+      identity: Keyed by (input, selection_rule, validator, validator_version, executed_at); path qc/run/{run_key}.
+    attributes:
+      selection_rule:
+        range: QCTestSelectionRule
+      modality_template:
+        range: QCModalityTemplate
+      tests_run:
+        range: QCTestDefinition
+        multivalued: true
+      container_image:
+      tool_versions:
+        multivalued: true
+        description: Every tool and version the run used, verbatim.
+      suite_status:
+        range: QCSuiteStatusEnum
+        description: py-dcqc's suite status when py-dcqc ran the suite.
+      started_at:
+        range: datetime
+      ended_at:
+        range: datetime
+      results:
+        range: QCMetricResult
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      qc_findings:
+        range: QCFinding
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The finding rows of a run (scRNA pipeline), beside the metric results.
+      invocation:
+        range: QCInvocation
+        inlined: true
+      input_tree:
+        range: SourceLocator
+        inlined: true
+        description: The pipeline output directory the run read (the nf-core output tree), as a locator with its sha256 where one exists.
+      samplesheet:
+        range: SourceLocator
+        inlined: true
+      replicate_sheet:
+        range: SourceLocator
+        inlined: true
+      expected_species:
+        range: ControlledValue
+        inlined: true
+      reference_build:
+        range: ControlledValue
+        inlined: true
+      compute_environment:
+        description: The conda environment name and the environment.yml sha256, the Slurm job ids, verbatim.
+      settings:
+        range: QCSetting
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      blanked_sections:
+        range: Finding
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Sections the runner blanked on a missing input, with the warning text verbatim (the scripts warn and continue rather than fail).
+
+  QCMetricResult:
+    is_a: QualityAssessment
+    description: >-
+      One metric of one test on one target: the value (measured, from the
+      quality stub) against the threshold (against_threshold), the outcome,
+      the tool version and the run. Genus: a QualityAssessment (an
+      AssessmentResult, never a Boolean). Differentia: it is the result of
+      exactly one QCTestDefinition for one output column.
+    class_uri: ndhcc:QCMetricResult
+    annotations:
+      identity: Keyed by (run key, test key, metric_name); path qc/result/{run_key}/{test_key}/{metric_name}.
+    attributes:
+      test_definition:
+        range: QCTestDefinition
+        required: true
+      metric_name:
+        required: true
+        description: The output column name the value belongs to.
+      value_text:
+        description: The value when it is not a number (for example the top five species string).
+      outcome:
+        range: QCOutcomeEnum
+        required: true
+      status_reason:
+        description: py-dcqc's status_reason or the pipeline's message, verbatim.
+      tool_version:
+      run:
+        range: QCRun
+      row_type:
+        range: QCRowTypeEnum
+        description: The unit the row is about; round 2b, S-15.
+      sample_label:
+        description: The samplesheet sample.
+      library_label:
+        description: <sample>_REP<n>.
+      run_label:
+        description: <library>_T<n>.
+      group_label:
+      subject:
+        range: uriorcurie
+        description: The DataFile or Sample record the metric is about (beside target, which is the record assessed).
+      value_list:
+        multivalued: true
+        description: A list value (contam_top5_species), one entry per item.
+      metric_column:
+        range: QCMetricColumn
+        description: The QCMetricColumn the value belongs to.
+
+  QCCatalogue:
+    description: >-
+      The container for a QC catalogue: the source documents, the test
+      definitions, the selection rules and the modality templates, under one
+      origin scope and one instance base (R_ORIGIN_01). Not a tree_root (the
+      landscape container is the model's one tree root); validators and
+      converters name it as the target class explicitly.
+    annotations:
+      identity: One per catalogue build; id {base}qc/catalogue/{label}.
+    slots:
+      - origin_scope
+      - instance_base
+    attributes:
+      id:
+        identifier: true
+        range: uriorcurie
+      as_of:
+        range: datetime
+      sources:
+        range: QCSourceDocument
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      software:
+        range: Software
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      templates:
+        range: QCModalityTemplate
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      selection_rules:
+        range: QCTestSelectionRule
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      test_definitions:
+        range: QCTestDefinition
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      metric_columns:
+        range: QCMetricColumn
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  QCSourceDocument:
+    is_a: NamedThing
+    description: A source the catalogue was read from (the workbook by sha256, the py-dcqc repository by commit), with what was populated and what was empty.
+    attributes:
+      file_sha256:
+        pattern: "^[0-9a-f]{64}$"
+      git_commit:
+        pattern: "^[0-9a-f]{7,40}$"
+      size_in_bytes:
+        range: integer
+      sheets_populated:
+        multivalued: true
+      sheets_empty:
+        multivalued: true
+      read_at:
+        range: datetime

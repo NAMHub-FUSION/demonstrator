@@ -1,0 +1,271 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_stubs_release
+name: release
+title: NDHCC-LinkML release plane stub (Wave 1, round 1)
+description: >-
+  The native Release Object (Blueprint Appendix C: immutable manifest,
+  temporal cut, profiles, terminology, policy, members, checksums, access,
+  validators, projections, supersession and withdrawal), RO-Crate 1.2 as a
+  projection target (RO-Crate 1.2 specification, CC-BY 4.0), DataCite
+  Metadata Schema 4.6 (CC0) for the citation record, GA4GH DUO for access
+  conditions, and FAIR as a measured FAIRAssessment, never a Boolean.
+  Attachment points: ReleaseMember.target is an Assay, Dataset or DataFile;
+  ReleaseObject.context_of_use_scope is the ContextOfUse set the release
+  serves. Modality extension: per-modality product bundle members.
+version: 1.0.0-wave1r1
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+  - ndhcc_isa
+  - ndhcc_cou
+  - quality
+
+enums:
+
+  ReleaseStateEnum:
+    permissible_values:
+      draft:
+      frozen:
+      published:
+      superseded:
+      withdrawn:
+
+  ProjectionTargetEnum:
+    description: The projection contracts a release may emit; each is generated, never a second system of record.
+    permissible_values:
+      isa_json_1_0:
+        description: ISA-JSON v1.0 as validated by isatools 0.14.3 (isatools, CPAL licence).
+      c2m2_datapackage:
+        description: The C2M2 frictionless datapackage pinned by sha256 1406bc56f7986bbbf26b49aa17b40db03b99d5715c969c1562b709aef582cca7 (osf.io/3sra4, fetched 2026-10-29).
+      ro_crate_1_2:
+        description: RO-Crate 1.2 JSON-LD packaging.
+      datacite_4_6:
+      sage_lens:
+        description: Lane B's Sage-shaped projection (section 8.3).
+
+  FAIRFacetEnum:
+    description: The FAIR principles as facets measured one at a time.
+    permissible_values:
+      F1:
+        description: "Globally unique persistent identifier."
+      F2:
+        description: "Rich metadata."
+      F3:
+        description: "Metadata includes the data identifier."
+      F4:
+        description: "Registered or indexed in a searchable resource."
+      A1:
+        description: "Retrievable by identifier using a standard protocol."
+      A2:
+        description: "Metadata accessible after the data are no longer available."
+      I1:
+        description: "Formal, accessible, shared, broadly applicable language for knowledge representation."
+      I2:
+        description: "Vocabularies that follow FAIR principles."
+      I3:
+        description: "Qualified references to other data."
+      R1:
+        description: "Plurality of accurate and relevant attributes."
+      R1_1:
+        description: "Clear and accessible data usage licence."
+      R1_2:
+        description: "Detailed provenance."
+      R1_3:
+        description: "Community standards."
+
+  ProductBundleModalityEnum:
+    permissible_values:
+      transcriptomics:
+      imaging:
+      mass_spectrometry:
+      electrophysiology:
+      in_silico:
+      immunoassay:
+      clinical_comparator:
+
+classes:
+
+  ReleaseObject:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: "An immutable, citable release: its members, temporal cut, pinned profiles and terminology, policy, validators and projections."
+    class_uri: ndhcc:ReleaseObject
+    attributes:
+      state:
+        range: ReleaseStateEnum
+        required: true
+      temporal_cut:
+        range: datetime
+        required: true
+        description: The valid-time and observed-time cut the release was materialised at.
+      profile_versions:
+        range: uriorcurie
+        multivalued: true
+        description: NDHCC-LinkML module version IRIs the release conforms to.
+      terminology_release_set:
+        range: uriorcurie
+        multivalued: true
+        description: Fusion KG named graphs (ontology releases) the release's bindings resolve against.
+      policy_overlay:
+        range: uriorcurie
+      members:
+        range: ReleaseMember
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      manifest_sha256:
+        pattern: "^[0-9a-f]{64}$"
+      access:
+        range: AccessCondition
+        inlined: true
+      validation_runs:
+        range: ValidationRun
+        multivalued: true
+      projections:
+        range: ProjectionRun
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      citation:
+        range: DataCiteRecord
+        inlined: true
+      fair_assessments:
+        range: FAIRAssessment
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      context_of_use_scope:
+        range: ContextOfUse
+        multivalued: true
+      supersedes:
+        range: ReleaseObject
+      withdrawn_at:
+        range: datetime
+      withdrawal_reason:
+
+  ReleaseMember:
+    description: One object in the release, with its role, fixity and location. Bytes stay in S3.
+    class_uri: ndhcc:ReleaseMember
+    attributes:
+      target:
+        range: uriorcurie
+        required: true
+      member_role:
+        range: FileRoleEnum
+      sha256:
+        pattern: "^[0-9a-f]{64}$"
+      size_in_bytes:
+        range: integer
+      media_type:
+      locator:
+        range: S3Locator
+        inlined: true
+
+  ProjectionRun:
+    is_a: NamedThing
+    description: One deterministic execution of a projection contract, with its coverage and loss report and the official target validation.
+    class_uri: ndhcc:ProjectionRun
+    attributes:
+      target:
+        range: ProjectionTargetEnum
+        required: true
+      contract_version:
+        required: true
+      output_sha256:
+        pattern: "^[0-9a-f]{64}$"
+      coverage:
+        range: CoverageRecord
+        inlined: true
+      loss_report:
+        range: LossRecord
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      target_validation:
+        range: ValidationRun
+
+  LossRecord:
+    description: One thing the target could not carry, with where it went instead.
+    class_uri: ndhcc:LossRecord
+    attributes:
+      source_element:
+        required: true
+        description: The NDHCC-LinkML class.slot lost.
+      reason:
+        required: true
+      carried_as:
+        description: Where the value was placed if anywhere (a comment, a description, dropped).
+
+  AccessCondition:
+    description: Access and use conditions as DUO terms plus embargo and access URL.
+    class_uri: ndhcc:AccessCondition
+    attributes:
+      duo_terms:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      embargo_until:
+        range: date
+      access_url:
+        range: uri
+      licence:
+        range: uriorcurie
+
+  DataCiteRecord:
+    description: The DataCite 4.6 mandatory properties for the citable release.
+    class_uri: ndhcc:DataCiteRecord
+    attributes:
+      doi:
+        range: uriorcurie
+      creators:
+        range: Person
+        multivalued: true
+      title:
+      publisher:
+      publication_year:
+        range: integer
+      resource_type_general:
+        range: ControlledValue
+        inlined: true
+
+  FAIRAssessment:
+    is_a: AssessmentResult
+    description: One FAIR facet measured by a named tool (F-UJI, FAIR-Checker) at a version; the result is a maturity indicator, not a Boolean.
+    class_uri: ndhcc:FAIRAssessment
+    attributes:
+      facet:
+        range: FAIRFacetEnum
+        required: true
+      maturity_indicator:
+        description: The tool's indicator identifier and level.
+
+  # ----- modality extension stub -------------------------------------------
+
+  ProductBundle:
+    is_a: NamedThing
+    description: The expected member set of a release for one modality, as a checklist of roles; which members are present is a CoverageRecord.
+    class_uri: ndhcc:ProductBundle
+    attributes:
+      modality:
+        range: ProductBundleModalityEnum
+        required: true
+      expected_member_roles:
+        range: FileRoleEnum
+        multivalued: true
+      minimum_information_standard:
+        range: ControlledValue
+        inlined: true
+        description: MINSEQE for sequencing, HUPO PSI MIAPE for mass spectrometry, OME for imaging, NWB for electrophysiology, a model card and a container digest for in silico.
+      coverage:
+        range: CoverageRecord
+        inlined: true

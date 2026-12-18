@@ -1,0 +1,1766 @@
+{
+  "@id": "https://data.namhub.org/ndhcc/investigation/JHU-OrganoidIntelligence",
+  "identifier": "https://data.namhub.org/ndhcc/investigation/JHU-OrganoidIntelligence",
+  "filename": "i_JHU-OrganoidIntelligence.txt",
+  "title": "DROIDp \u2013 Drug Research Organoid-Integrated Development Platform: a Combinatorial NAM for Assessment of in vitro Learning and Memory in Drug and Chemical Testing",
+  "description": "The rates of neurodevelopmental disorders and Alzheimer\u2019s disease are rising, yet success in drug development and public health interventions remains limited. Developmental neurotoxicity testing is hindered by reliance on animal models, creating a backlog of untested chemicals. The proposal outlines a Drug Research Organoid-Integrated Development platform (DROIDp) \u2013 an in vitro neural system that combines human iPSCderived 3D brain organoids with advanced sensors in form of 2D and 3D microelectrode arrays, and AI-driven analytics \u2013 to develop a combinatorial New Approach Methodologies (NAMs) of learning and memory. This approach is a novel combinatorial NAMs, serving as a human-based alternative to traditional animal behavior studies in neuropharmacology and (developmental) neurotoxicology. In DROIDp, organoids will be stimulated using open- and closed-loop paradigms, measuring neural activity, synaptic plasticity, and network dynamics in response to stimuli to develop a set of neural learning metrics, which can assess neural function in disease settings or in response to neuroactive compounds. The study will evaluate organoids derived from both healthy individuals and patients with SYNGAP1-related disorders and Alzheimer\u2019s disease, testing their neural responses and sensitivity to pharmacological interventions. Data from electrophysiology, transcriptomics, and extracellular vesicle (EV) profiling will be analyzed using self-supervised learning and explainable AI (xAI) to correlate the in vitro data to clinical data to develop robust biomarkers for function. By enabling measurement of learning and memory processes in human neural tissue, the platform addresses a critical gap: current in vitro assays cannot capture higher-order neural responses, and evaluations of neurotoxicity or drug efficacy still rely on animal behavioral tests. This interdisciplinary project led by a team with a well-established history of collaboration, fostering a cohesive and productive working environment. The team\u2019s expertise spans neuroscience, toxicology, engineering, data science and neuroethics to drive a paradigm shift in drug development and chemical safety testing. DROIDp will advance neuroscience by enabling human-based models of neurodevelopmental and neurodegenerative disorders for studying disease mechanisms and evaluating candidate therapeutics. It will offer a more predictive tool for developmental neurotoxicity testing, capturing complex neural functions to improve risk assessment. Expected outcomes include a fully developed, standardized organoid platform demonstrating reliable readouts of learning and memory on the cellular level, reproducibility across batches and cell lines across many individuals, and responsiveness to known neuroactive compounds, yielding performance benchmarks ready for formal validation by the NIH Complement-ARIE network or regulatory agencies. Successful completion will deliver a combinatorial NAMs in neuroscience \u2013 a critical need identified by the Complement-ARIE program\u2019s consortium. This outcome is expected to significantly improve the predictive accuracy, efficiency, and ethical standards of preclinical drug discovery and toxicity screening.",
+  "submissionDate": "",
+  "publicReleaseDate": "",
+  "ontologySourceReferences": [
+    {
+      "name": "NAMO",
+      "file": "https://github.com/monarch-initiative/namo",
+      "version": "ec7a5fe9e322240eb10f94f5f801976ee914902c",
+      "description": "NAMO is unversioned (view mapping gap f_namo_unversioned); pinned by commit and the corrected build's sha256",
+      "comments": [
+        {
+          "name": "corrected build sha256",
+          "value": "5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb"
+        }
+      ]
+    },
+    {
+      "name": "OBI",
+      "file": "http://purl.obolibrary.org/obo/obi.owl",
+      "version": "",
+      "description": "Ontology for Biomedical Investigations; the term comes from the model's NAMKindEnum meaning; the model pins no OBI release",
+      "comments": [
+        {
+          "name": "NAMHub source",
+          "value": "ndhcc_isa.yaml NAMKindEnum"
+        }
+      ]
+    }
+  ],
+  "publications": [],
+  "people": [
+    {
+      "@id": "https://data.namhub.org/ndhcc/person/37673a8e07",
+      "lastName": "SMIRNOVA",
+      "firstName": "LENA",
+      "email": "lsmirno1@jhu.edu",
+      "affiliation": "JOHNS HOPKINS UNIVERSITY Center for Alternatives to Animal Testing (CAAT)",
+      "roles": [
+        {
+          "annotationValue": "contact PI",
+          "termSource": "",
+          "termAccession": "",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "investigation.contact_pi"
+            }
+          ]
+        }
+      ],
+      "comments": [
+        {
+          "name": "NAMHub person name (verbatim)",
+          "value": "SMIRNOVA, LENA "
+        },
+        {
+          "name": "NAMHub contact_pi_degree",
+          "value": "PhD"
+        },
+        {
+          "name": "NAMHub contact_pi_title",
+          "value": "Assistant Professor Environmental Health and Engineering Bloomberg School of Public Health"
+        },
+        {
+          "name": "NAMHub contact_pi_website",
+          "value": "https://www.lenasmirnovalab.com"
+        }
+      ]
+    }
+  ],
+  "studies": [
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/30106b0f3e",
+      "filename": "s_JHU-OrganoidIntelligence_30106b0f3e.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/30106b0f3e",
+      "title": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing",
+      "description": "Milestone 4.3 - Design and validate multi-chamber bioreactor for assembloid co-culture",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/365adf5aa2",
+          "annotationValue": "Organoid",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/Organoid",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/365adf5aa2"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R03"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "Organoid (R03: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "JHU-OrganoidIntelligence-012"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-012/b91ac73d9e",
+          "filename": "a_JHU-OrganoidIntelligence-012_b91ac73d9e.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Unknown",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-012/b91ac73d9e",
+              "name": "JHU-OrganoidIntelligence-012",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Bioreactor Design and Validation Files"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "JHU-OrganoidIntelligence-012"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "NotApplicable"
+                },
+                {
+                  "name": "NAMHub data file type",
+                  "value": "not mapped: processing level NotApplicable has no ISA data type"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403829.11"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403829.11"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/30106b0f3e"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "JHU-OrganoidIntelligence-012"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/30106b0f3e"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/32367dceb0",
+      "filename": "s_JHU-OrganoidIntelligence_32367dceb0.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/32367dceb0",
+      "title": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing",
+      "description": "Milestone 4.4 - Develop self-supervised learning and xAI for in vivo/in vitro neural comparisons",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_silico_model",
+          "termSource": "",
+          "termAccession": "",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            },
+            {
+              "name": "NAMHub term resolution",
+              "value": "unresolved"
+            },
+            {
+              "name": "NAMHub note",
+              "value": "NAMKindEnum value carries no meaning in the model"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/6f94e68791",
+          "annotationValue": "Organoid",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/Organoid",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/6f94e68791"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R03"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "Organoid (R03: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "JHU-OrganoidIntelligence-013"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-013/3eb8970486",
+          "filename": "a_JHU-OrganoidIntelligence-013_3eb8970486.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Insilicosynthesis",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-013/3eb8970486",
+              "name": "JHU-OrganoidIntelligence-013",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Self-Supervised Learning and Explainable AI Software"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "JHU-OrganoidIntelligence-013"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "NotApplicable"
+                },
+                {
+                  "name": "NAMHub data file type",
+                  "value": "not mapped: processing level NotApplicable has no ISA data type"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403829.11"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403829.11"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/32367dceb0"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "JHU-OrganoidIntelligence-013"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/32367dceb0"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/57b310592d",
+      "filename": "s_JHU-OrganoidIntelligence_57b310592d.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/57b310592d",
+      "title": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing",
+      "description": "Milestone 1.1 - Develop robust synaptic plasticity in brain organoids derived from iPSC lines",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/ee94204075",
+          "annotationValue": "Organoid",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/Organoid",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/ee94204075"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R03"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "Organoid (R03: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "JHU-OrganoidIntelligence-008"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-008/2d17335132",
+          "filename": "a_JHU-OrganoidIntelligence-008_2d17335132.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Multi-electrodearray",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-008/2d17335132",
+              "name": "JHU-OrganoidIntelligence-008",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Synaptic Plasticity and Functional Connectivity Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "JHU-OrganoidIntelligence-008"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403829.11"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403829.11"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/57b310592d"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "JHU-OrganoidIntelligence-008"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/57b310592d"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/5d1dc6c167",
+      "filename": "s_JHU-OrganoidIntelligence_5d1dc6c167.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/5d1dc6c167",
+      "title": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing",
+      "description": "Milestone 4.3 - Create multiregional vascularized assembloids (cortex-hippocampus-striatum-midbrain)",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/232f3dc180",
+          "annotationValue": "Organoid",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/Organoid",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/232f3dc180"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R03"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "Organoid (R03: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "JHU-OrganoidIntelligence-011"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-011/61d6cc9be1",
+          "filename": "a_JHU-OrganoidIntelligence-011_61d6cc9be1.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Immunohistochemistry",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-011/61d6cc9be1",
+              "name": "JHU-OrganoidIntelligence-011",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Multi-Regional Assembloid Characterization"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "JHU-OrganoidIntelligence-011"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403829.11"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403829.11"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/5d1dc6c167"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "JHU-OrganoidIntelligence-011"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/5d1dc6c167"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/a7f1e5bf61",
+      "filename": "s_JHU-OrganoidIntelligence_a7f1e5bf61.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/a7f1e5bf61",
+      "title": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing",
+      "description": "Establish baseline brain activity recordings for computational modeling",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/db8ba93577",
+          "annotationValue": "Organoid",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/Organoid",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/db8ba93577"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R03"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "Organoid (R03: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "JHU-OrganoidIntelligence-001"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-001/bfbaa3f6e0",
+          "filename": "a_JHU-OrganoidIntelligence-001_bfbaa3f6e0.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Multi-electrodearray",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-001/bfbaa3f6e0",
+              "name": "JHU-OrganoidIntelligence-001",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Brain Organoid Electrophysiology Recording"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "JHU-OrganoidIntelligence-001"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403829.11"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403829.11"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/a7f1e5bf61"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "JHU-OrganoidIntelligence-001"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/a7f1e5bf61"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "DROIDp\u201a AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b7a8ba055f",
+      "filename": "s_JHU-OrganoidIntelligence_b7a8ba055f.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b7a8ba055f",
+      "title": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing",
+      "description": "Milestone 1.2 - Demonstrate open-loop experiments with reproducible learning metrics",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/868a09b06f",
+          "annotationValue": "Organoid",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/Organoid",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/868a09b06f"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R03"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "Organoid (R03: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "JHU-OrganoidIntelligence-009"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-009/0d0677793d",
+          "filename": "a_JHU-OrganoidIntelligence-009_0d0677793d.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Multi-electrodearray",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-009/0d0677793d",
+              "name": "JHU-OrganoidIntelligence-009",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Open-Loop Stimulation Learning Experiments"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "JHU-OrganoidIntelligence-009"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403829.11"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403829.11"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/b7a8ba055f"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "JHU-OrganoidIntelligence-009"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/b7a8ba055f"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b95f769d56",
+      "filename": "s_JHU-OrganoidIntelligence_b95f769d56.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b95f769d56",
+      "title": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing",
+      "description": "Develop organoid imaging methods for disease research",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/6eff78ba5b",
+          "annotationValue": "Organoid",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/Organoid",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/6eff78ba5b"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R03"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "Organoid (R03: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "JHU-OrganoidIntelligence-002"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-002/3bfaf5d648",
+          "filename": "a_JHU-OrganoidIntelligence-002_3bfaf5d648.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "3Dconfocalimaging",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-002/3bfaf5d648",
+              "name": "JHU-OrganoidIntelligence-002",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Brain Organoid High-Resolution Imaging"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "JHU-OrganoidIntelligence-002"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403829.11"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403829.11"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/b95f769d56"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "JHU-OrganoidIntelligence-002"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/b95f769d56"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "DROIDp\u201a AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for   Assessment of Cognitive Functions in Drug and Chemical Testing"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/d335dadc01",
+      "filename": "s_JHU-OrganoidIntelligence_d335dadc01.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/d335dadc01",
+      "title": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing",
+      "description": "Milestone 1.3 - Demonstrate closed-loop experiments with reproducible metrics",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "in_vitro_cellular_system",
+          "termSource": "OBI",
+          "termAccession": "http://purl.obolibrary.org/obo/OBI_0001876",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/1aaa39d94a",
+          "annotationValue": "Organoid",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/Organoid",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/1aaa39d94a"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R03"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "Organoid (R03: 1 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "JHU-OrganoidIntelligence-010"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/JHU-OrganoidIntelligence-010/274994886c",
+          "filename": "a_JHU-OrganoidIntelligence-010_274994886c.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Multi-electrodearray",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/JHU-OrganoidIntelligence-010/274994886c",
+              "name": "JHU-OrganoidIntelligence-010",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Closed-Loop Task Performance Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "JHU-OrganoidIntelligence-010"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403829.11"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403829.11"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/d335dadc01"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "JHU-OrganoidIntelligence-010"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/JHU-OrganoidIntelligence/d335dadc01"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "DROIDp, AI Drug Research Organoid Intelligence (OI) Development Platform: a Combinatorial NAM for Assessment of Cognitive Functions in Drug and Chemical Testing"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "name": "NAMHub record",
+      "value": "NAMHubInvestigation"
+    },
+    {
+      "name": "NAMHub release",
+      "value": "https://data.namhub.org/ndhcc/release/namhub-v2-landscape-2026-11-08"
+    },
+    {
+      "name": "NAMHub TDC",
+      "value": "https://data.namhub.org/ndhcc/tdc/JHU-OrganoidIntelligence"
+    },
+    {
+      "name": "NAMHub TDC title",
+      "value": "JHU Organoid Intelligence TDC"
+    },
+    {
+      "name": "NAMHub TDC short name",
+      "value": "DROIDp"
+    },
+    {
+      "name": "NAMHub application title",
+      "value": "DROIDp \u2013 Drug Research Organoid-Integrated Development Platform: a Combinatorial NAM for Assessment of in vitro Learning and Memory in Drug and Chemical Testing"
+    },
+    {
+      "name": "NIH application id",
+      "value": "11304971"
+    },
+    {
+      "name": "NIH RePORTER URL",
+      "value": "https://reporter.nih.gov/search/CRFWUlrG8E2pEVVpd3KIPg/project-details/11304971"
+    },
+    {
+      "name": "NAMHub generator",
+      "value": "isa_json_prototype.py (NAMHub v2.0 unit 6 prototype)"
+    },
+    {
+      "name": "NAMHub status",
+      "value": "PROTOTYPE: NAMO classifications are machine_proposed and provisional"
+    }
+  ]
+}

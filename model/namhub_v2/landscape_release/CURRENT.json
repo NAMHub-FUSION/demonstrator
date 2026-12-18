@@ -1,0 +1,149 @@
+{
+  "format": "namhub-v2-landscape-current/1",
+  "source": {
+    "folder": "references/namhub-v2/landscape-2026-11-08",
+    "manifest": "manifest.csv",
+    "manifest_sha256": "cca2e003acb3cb7abfddc83116a8d26bfa74e453ef3901c09c80de7583585ad0",
+    "manifest_bytes": 2933
+  },
+  "rule": "decision 722 row 1: the T3 file of a TDC where one exists, else its latest T2 file (else its latest T1 file); every other file is a superseded source version, kept",
+  "current_rows_total": 281,
+  "tdcs": [
+    {
+      "tdc": "JHU-OrganoidIntelligence",
+      "current": {
+        "synapse_id": "syn76403829",
+        "version": 11,
+        "file": "97091843_push_data11648957121327967817.csv",
+        "template": "T2",
+        "rows": 8
+      },
+      "superseded": []
+    },
+    {
+      "tdc": "Stanford-CardiacOrganoids",
+      "current": {
+        "synapse_id": "syn76403831",
+        "version": 7,
+        "file": "108558000_push_data3538764692067970742.csv",
+        "template": "T2",
+        "rows": 13
+      },
+      "superseded": [
+        {
+          "synapse_id": "syn76392155",
+          "version": 3,
+          "file": "Job-950384439298347245596194048.csv",
+          "template": "T1",
+          "rows": 13,
+          "superseded_by": "syn76403831.7",
+          "relation": "older_template",
+          "lineage_in": null,
+          "v1_status": "unchanged"
+        }
+      ]
+    },
+    {
+      "tdc": "MIT-WomensHealth",
+      "current": {
+        "synapse_id": "syn78495639",
+        "version": 3,
+        "file": "119950116_push_data1280733897573700794.csv",
+        "template": "T3",
+        "rows": 82
+      },
+      "superseded": [
+        {
+          "synapse_id": "syn76392157",
+          "version": 3,
+          "file": "Job-9503861912268750558379077882.csv",
+          "template": "T1",
+          "rows": 11,
+          "superseded_by": "syn78495639.3",
+          "relation": "older_template",
+          "lineage_in": null,
+          "v1_status": "unchanged"
+        },
+        {
+          "synapse_id": "syn76403833",
+          "version": 23,
+          "file": "119697450_push_data7447306111835574672.csv",
+          "template": "T2",
+          "rows": 27,
+          "superseded_by": "syn78495639.3",
+          "relation": "older_template",
+          "lineage_in": "LINEAGE.json",
+          "v1_status": "revision"
+        }
+      ]
+    },
+    {
+      "tdc": "NCATS-FibrosisPathologies",
+      "current": {
+        "synapse_id": "syn76403828",
+        "version": 10,
+        "file": "115748145_push_data2412730577936776254.csv",
+        "template": "T2",
+        "rows": 15
+      },
+      "superseded": []
+    },
+    {
+      "tdc": "TAMU-ChemicalToxicology",
+      "current": {
+        "synapse_id": "syn76403834",
+        "version": 7,
+        "file": "96488546_push_data12752989248743415391.csv",
+        "template": "T2",
+        "rows": 16
+      },
+      "superseded": []
+    },
+    {
+      "tdc": "CCHMC-GIDiseases",
+      "current": {
+        "synapse_id": "syn77978838",
+        "version": 2,
+        "file": "cchmc_landscape_v3.csv",
+        "template": "T3",
+        "rows": 94
+      },
+      "superseded": [
+        {
+          "synapse_id": "syn76403830",
+          "version": 12,
+          "file": "104943507_push_data6230031045519666870.csv",
+          "template": "T2",
+          "rows": 14,
+          "superseded_by": "syn77978838.2",
+          "relation": "older_template",
+          "lineage_in": "LINEAGE.json",
+          "v1_status": "unchanged"
+        }
+      ]
+    },
+    {
+      "tdc": "BWH-Musculoskeletal",
+      "current": {
+        "synapse_id": "syn78509347",
+        "version": 2,
+        "file": "120205530_push_data6799449111995216587.csv",
+        "template": "T3",
+        "rows": 53
+      },
+      "superseded": [
+        {
+          "synapse_id": "syn76403832",
+          "version": 16,
+          "file": "113700849_push_data1510086858631699801.csv",
+          "template": "T2",
+          "rows": 21,
+          "superseded_by": "syn78509347.2",
+          "relation": "older_template",
+          "lineage_in": "LINEAGE.json",
+          "v1_status": "revision"
+        }
+      ]
+    }
+  ]
+}

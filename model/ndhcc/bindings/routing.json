@@ -1,0 +1,2856 @@
+{
+ "catalogue_sha256": "730835268df7349f00981afe69e9ed9af3785c20c9afd27524dae22104e347bd",
+ "elements": {
+  "ndhcc:accessibility": {
+   "basis": [
+    "accessibility"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "accessibility"
+  },
+  "ndhcc:acquisition_settings": {
+   "basis": [
+    "acquisition_settings"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "acquisition settings"
+  },
+  "ndhcc:age_at_event": {
+   "basis": [
+    "age_at_event"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "age at event"
+  },
+  "ndhcc:agent": {
+   "basis": [
+    "agent"
+   ],
+   "concept_bearing": true,
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "term": "agent"
+  },
+  "ndhcc:anatomic_site": {
+   "basis": [
+    "anatomic_site"
+   ],
+   "concept_bearing": true,
+   "domain": "anatomy",
+   "graphs": [
+    "fusionKG:UBERON"
+   ],
+   "term": "anatomic site"
+  },
+  "ndhcc:catalog_number": {
+   "basis": [
+    "catalog_number"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "catalog number"
+  },
+  "ndhcc:cell_barcode_tag": {
+   "basis": [
+    "cell_barcode_tag"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "cell barcode tag"
+  },
+  "ndhcc:cell_types": {
+   "basis": [
+    "cell_types"
+   ],
+   "concept_bearing": true,
+   "domain": "cell-type",
+   "graphs": [
+    "fusionKG:CL"
+   ],
+   "term": "cell types"
+  },
+  "ndhcc:cells_passing_filter": {
+   "basis": [
+    "cells_passing_filter"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "cells passing filter"
+  },
+  "ndhcc:channel_count": {
+   "basis": [
+    "channel_count"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "channel count"
+  },
+  "ndhcc:characteristics": {
+   "basis": [
+    "characteristics"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "characteristics"
+  },
+  "ndhcc:clone": {
+   "basis": [
+    "clone"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "clone"
+  },
+  "ndhcc:command": {
+   "basis": [
+    "command"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "command"
+  },
+  "ndhcc:comments": {
+   "basis": [
+    "comments"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "comments"
+  },
+  "ndhcc:concentration": {
+   "basis": [
+    "concentration"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "concentration"
+  },
+  "ndhcc:control_kind": {
+   "basis": [
+    "control_kind"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "control kind"
+  },
+  "ndhcc:cost": {
+   "basis": [
+    "cost"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "cost"
+  },
+  "ndhcc:cycle_number": {
+   "basis": [
+    "cycle_number"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "cycle number"
+  },
+  "ndhcc:cytassist_used": {
+   "basis": [
+    "cytassist_used"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "cytassist used"
+  },
+  "ndhcc:data_use_conditions": {
+   "basis": [
+    "data_use_conditions"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "data use conditions"
+  },
+  "ndhcc:dataset_category": {
+   "basis": [
+    "dataset_category"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "dataset category"
+  },
+  "ndhcc:derivation": {
+   "basis": [
+    "derivation"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "derivation"
+  },
+  "ndhcc:derives_from": {
+   "basis": [
+    "derives_from"
+   ],
+   "concept_bearing": false,
+   "domain": "relation",
+   "graphs": [
+    "fusionKG:RO"
+   ],
+   "term": "derives from"
+  },
+  "ndhcc:description": {
+   "basis": [
+    "description"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "description"
+  },
+  "ndhcc:design_descriptors": {
+   "basis": [
+    "design_descriptors"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "design descriptors"
+  },
+  "ndhcc:dilution": {
+   "basis": [
+    "dilution"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "dilution"
+  },
+  "ndhcc:documentation_note": {
+   "basis": [
+    "documentation_note"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "documentation note"
+  },
+  "ndhcc:documentation_type": {
+   "basis": [
+    "documentation_type"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "documentation type"
+  },
+  "ndhcc:documentation_url": {
+   "basis": [
+    "documentation_url"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "documentation url"
+  },
+  "ndhcc:dose": {
+   "basis": [
+    "dose"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "dose"
+  },
+  "ndhcc:download_note": {
+   "basis": [
+    "download_note"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "download note"
+  },
+  "ndhcc:download_type": {
+   "basis": [
+    "download_type"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "download type"
+  },
+  "ndhcc:download_version": {
+   "basis": [
+    "download_version"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "download version"
+  },
+  "ndhcc:entity_role": {
+   "basis": [
+    "entity_role"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "entity role"
+  },
+  "ndhcc:entity_type": {
+   "basis": [
+    "entity_type"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "entity type"
+  },
+  "ndhcc:feature_extraction_parameters": {
+   "basis": [
+    "feature_extraction_parameters"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "feature extraction parameters"
+  },
+  "ndhcc:file_format": {
+   "basis": [
+    "file_format"
+   ],
+   "concept_bearing": true,
+   "domain": "not-loaded",
+   "no_route": "ontology not loaded",
+   "term": "file format"
+  },
+  "ndhcc:file_role": {
+   "basis": [
+    "file_role"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "file role"
+  },
+  "ndhcc:fragment_maximum_length": {
+   "basis": [
+    "fragment_maximum_length"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "fragment maximum length"
+  },
+  "ndhcc:fragment_mean_length": {
+   "basis": [
+    "fragment_mean_length"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "fragment mean length"
+  },
+  "ndhcc:fragment_minimum_length": {
+   "basis": [
+    "fragment_minimum_length"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "fragment minimum length"
+  },
+  "ndhcc:function_note": {
+   "basis": [
+    "function_note"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "function note"
+  },
+  "ndhcc:input_data": {
+   "basis": [
+    "input_data"
+   ],
+   "concept_bearing": true,
+   "domain": "relation",
+   "graphs": [
+    "fusionKG:RO"
+   ],
+   "term": "input data"
+  },
+  "ndhcc:instrument": {
+   "basis": [
+    "instrument"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "instrument"
+  },
+  "ndhcc:intervention_type": {
+   "basis": [
+    "intervention_type"
+   ],
+   "concept_bearing": true,
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "term": "intervention type"
+  },
+  "ndhcc:language": {
+   "basis": [
+    "language"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "language"
+  },
+  "ndhcc:last_modified": {
+   "basis": [
+    "last_modified"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "last modified"
+  },
+  "ndhcc:link_note": {
+   "basis": [
+    "link_note"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "link note"
+  },
+  "ndhcc:link_type": {
+   "basis": [
+    "link_type"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "link type"
+  },
+  "ndhcc:link_url": {
+   "basis": [
+    "link_url"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "link url"
+  },
+  "ndhcc:lot": {
+   "basis": [
+    "lot"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "lot"
+  },
+  "ndhcc:mapping_rate": {
+   "basis": [
+    "mapping_rate"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "mapping rate"
+  },
+  "ndhcc:measured": {
+   "basis": [
+    "measured"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "measured"
+  },
+  "ndhcc:measurement_type": {
+   "basis": [
+    "measurement_type"
+   ],
+   "concept_bearing": true,
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "term": "measurement type"
+  },
+  "ndhcc:media_type": {
+   "basis": [
+    "media_type"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "media type"
+  },
+  "ndhcc:model_label": {
+   "basis": [
+    "model_label"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "model label"
+  },
+  "ndhcc:multiplex_barcode": {
+   "basis": [
+    "multiplex_barcode"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "multiplex barcode"
+  },
+  "ndhcc:number_of_clusters": {
+   "basis": [
+    "number_of_clusters"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "number of clusters"
+  },
+  "ndhcc:number_of_features": {
+   "basis": [
+    "number_of_features"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "number of features"
+  },
+  "ndhcc:number_of_objects": {
+   "basis": [
+    "number_of_objects"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "number of objects"
+  },
+  "ndhcc:number_of_segmented_cells": {
+   "basis": [
+    "number_of_segmented_cells"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "number of segmented cells"
+  },
+  "ndhcc:observed_value": {
+   "basis": [
+    "observed_value"
+   ],
+   "concept_bearing": true,
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "term": "observed value"
+  },
+  "ndhcc:oligo_barcode_lower_strand": {
+   "basis": [
+    "oligo_barcode_lower_strand"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "oligo barcode lower strand"
+  },
+  "ndhcc:oligo_barcode_upper_strand": {
+   "basis": [
+    "oligo_barcode_upper_strand"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "oligo barcode upper strand"
+  },
+  "ndhcc:ome_metadata_valid": {
+   "basis": [
+    "ome_metadata_valid"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "ome metadata valid"
+  },
+  "ndhcc:operating_system": {
+   "basis": [
+    "operating_system"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "operating system"
+  },
+  "ndhcc:origin_species": {
+   "basis": [
+    "origin_species"
+   ],
+   "concept_bearing": true,
+   "domain": "not-loaded",
+   "no_route": "ontology not loaded",
+   "term": "origin species"
+  },
+  "ndhcc:other_target_description": {
+   "basis": [
+    "other_target_description"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "other target description"
+  },
+  "ndhcc:output_data": {
+   "basis": [
+    "output_data"
+   ],
+   "concept_bearing": true,
+   "domain": "relation",
+   "graphs": [
+    "fusionKG:RO"
+   ],
+   "term": "output data"
+  },
+  "ndhcc:package_dependencies_present": {
+   "basis": [
+    "package_dependencies_present"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "package dependencies present"
+  },
+  "ndhcc:parameters": {
+   "basis": [
+    "parameters"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "parameters"
+  },
+  "ndhcc:performed_at": {
+   "basis": [
+    "performed_at"
+   ],
+   "concept_bearing": false,
+   "domain": "relation",
+   "graphs": [
+    "fusionKG:RO"
+   ],
+   "term": "performed at"
+  },
+  "ndhcc:pixel_size": {
+   "basis": [
+    "pixel_size"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "pixel size"
+  },
+  "ndhcc:processing_level": {
+   "basis": [
+    "processing_level"
+   ],
+   "concept_bearing": true,
+   "domain": "not-loaded",
+   "no_route": "ontology not loaded",
+   "term": "processing level"
+  },
+  "ndhcc:produced_by": {
+   "basis": [
+    "produced_by"
+   ],
+   "concept_bearing": false,
+   "domain": "relation",
+   "graphs": [
+    "fusionKG:RO"
+   ],
+   "term": "produced by"
+  },
+  "ndhcc:projected_shape": {
+   "basis": [
+    "projected_shape"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "projected shape"
+  },
+  "ndhcc:protein_measured": {
+   "basis": [
+    "protein_measured"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "protein measured"
+  },
+  "ndhcc:protocol_type": {
+   "basis": [
+    "protocol_type"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "protocol type"
+  },
+  "ndhcc:protocol_uri": {
+   "basis": [
+    "protocol_uri"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "protocol uri"
+  },
+  "ndhcc:pubmed_id": {
+   "basis": [
+    "pubmed_id"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "pubmed id"
+  },
+  "ndhcc:pyramid": {
+   "basis": [
+    "pyramid"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "pyramid"
+  },
+  "ndhcc:rationale": {
+   "basis": [
+    "rationale"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "rationale"
+  },
+  "ndhcc:read_depth": {
+   "basis": [
+    "read_depth"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "read depth"
+  },
+  "ndhcc:reference_genome_build": {
+   "basis": [
+    "reference_genome_build"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "reference genome build"
+  },
+  "ndhcc:region_area": {
+   "basis": [
+    "region_area"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "region area"
+  },
+  "ndhcc:release_date": {
+   "basis": [
+    "release_date"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "release date"
+  },
+  "ndhcc:replicate_kind": {
+   "basis": [
+    "replicate_kind"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "replicate kind"
+  },
+  "ndhcc:repository_url": {
+   "basis": [
+    "repository_url"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "repository url"
+  },
+  "ndhcc:rna_integrity_number": {
+   "basis": [
+    "rna_integrity_number"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "rna integrity number"
+  },
+  "ndhcc:rna_measured": {
+   "basis": [
+    "rna_measured"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "rna measured"
+  },
+  "ndhcc:same_section_imaging_channels": {
+   "basis": [
+    "same_section_imaging_channels"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "same section imaging channels"
+  },
+  "ndhcc:segmentation_annotation_type": {
+   "basis": [
+    "segmentation_annotation_type"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "segmentation annotation type"
+  },
+  "ndhcc:segmentation_parameters": {
+   "basis": [
+    "segmentation_parameters"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "segmentation parameters"
+  },
+  "ndhcc:sha256": {
+   "basis": [
+    "sha256"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "sha256"
+  },
+  "ndhcc:short_reads": {
+   "basis": [
+    "short_reads"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "short reads"
+  },
+  "ndhcc:slide_serial_number": {
+   "basis": [
+    "slide_serial_number"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "slide serial number"
+  },
+  "ndhcc:software": {
+   "basis": [
+    "software"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "software"
+  },
+  "ndhcc:source_identifier": {
+   "basis": [
+    "source_identifier"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "source identifier"
+  },
+  "ndhcc:species": {
+   "basis": [
+    "species"
+   ],
+   "concept_bearing": true,
+   "domain": "not-loaded",
+   "no_route": "ontology not loaded",
+   "term": "species"
+  },
+  "ndhcc:status": {
+   "basis": [
+    "status"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "status"
+  },
+  "ndhcc:sub_cycle_number": {
+   "basis": [
+    "sub_cycle_number"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "sub cycle number"
+  },
+  "ndhcc:system_kind": {
+   "basis": [
+    "system_kind"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "system kind"
+  },
+  "ndhcc:target_depth": {
+   "basis": [
+    "target_depth"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "target depth"
+  },
+  "ndhcc:technology_platform": {
+   "basis": [
+    "technology_platform"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "technology platform"
+  },
+  "ndhcc:technology_type": {
+   "basis": [
+    "technology_type"
+   ],
+   "concept_bearing": true,
+   "domain": "no-seeded-route",
+   "no_route": "no seeded route for this field",
+   "term": "technology type"
+  },
+  "ndhcc:title": {
+   "basis": [
+    "title"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "title"
+  },
+  "ndhcc:total_unmapped_reads": {
+   "basis": [
+    "total_unmapped_reads"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "total unmapped reads"
+  },
+  "ndhcc:umi_tag": {
+   "basis": [
+    "umi_tag"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "umi tag"
+  },
+  "ndhcc:unit": {
+   "basis": [
+    "unit"
+   ],
+   "concept_bearing": true,
+   "domain": "not-loaded",
+   "no_route": "ontology not loaded",
+   "term": "unit"
+  },
+  "ndhcc:uri": {
+   "basis": [
+    "uri"
+   ],
+   "concept_bearing": false,
+   "domain": "identifier",
+   "no_route": "not a concept-bearing field",
+   "term": "uri"
+  },
+  "ndhcc:vendor": {
+   "basis": [
+    "vendor"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "vendor"
+  },
+  "ndhcc:version_label": {
+   "basis": [
+    "version_label"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "version label"
+  },
+  "ndhcc:working_distance": {
+   "basis": [
+    "working_distance"
+   ],
+   "concept_bearing": false,
+   "domain": "not-concept-bearing",
+   "no_route": "not a concept-bearing field",
+   "term": "working distance"
+  }
+ },
+ "format": "kg-bind-routing/1",
+ "graph_base": "https://w3id.org/skos/fusionKG/",
+ "rules": [
+  {
+   "domain": "identifier",
+   "graphs": null,
+   "no_route": "not a concept-bearing field",
+   "tokens": [
+    "gene_symbol",
+    "id",
+    "ids",
+    "code",
+    "license",
+    "project",
+    "program",
+    "programming_language",
+    "uri",
+    "url",
+    "sha256",
+    "barcode",
+    "serial_number",
+    "comments",
+    "description",
+    "title",
+    "note",
+    "pubmed",
+    "catalog_number",
+    "lot",
+    "command"
+   ]
+  },
+  {
+   "domain": "not-loaded",
+   "graphs": null,
+   "no_route": "ontology not loaded",
+   "tokens": [
+    "assay",
+    "species",
+    "format",
+    "formats",
+    "unit",
+    "units",
+    "level",
+    "data_subtype"
+   ]
+  },
+  {
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "no_route": null,
+   "tokens": [
+    "diagnosis",
+    "disease",
+    "tumor_type",
+    "cause_of_death"
+   ]
+  },
+  {
+   "domain": "anatomy",
+   "graphs": [
+    "fusionKG:UBERON"
+   ],
+   "no_route": null,
+   "tokens": [
+    "organ",
+    "tissue",
+    "site",
+    "anatomic"
+   ]
+  },
+  {
+   "domain": "cell-type",
+   "graphs": [
+    "fusionKG:CL"
+   ],
+   "no_route": null,
+   "tokens": [
+    "cell_type",
+    "cell_types",
+    "source_cell"
+   ]
+  },
+  {
+   "domain": "cell-line",
+   "graphs": [
+    "fusionKG:CLO"
+   ],
+   "no_route": null,
+   "tokens": [
+    "model_system_name",
+    "cell_line"
+   ]
+  },
+  {
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "no_route": null,
+   "tokens": [
+    "therapeutic_agents",
+    "agent",
+    "agents",
+    "drug",
+    "compound",
+    "treatment",
+    "therapy",
+    "regimen",
+    "pharmacotherapy",
+    "intervention"
+   ]
+  },
+  {
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "no_route": null,
+   "tokens": [
+    "clinical",
+    "test",
+    "ecog",
+    "gleason",
+    "vital",
+    "smoking",
+    "alcohol",
+    "menopause",
+    "response",
+    "observed",
+    "observation",
+    "measurement"
+   ]
+  },
+  {
+   "domain": "relation",
+   "graphs": [
+    "fusionKG:RO"
+   ],
+   "no_route": null,
+   "tokens": [
+    "derives_from",
+    "produced_by",
+    "performed_at",
+    "input_data",
+    "output_data"
+   ]
+  }
+ ],
+ "tool": "kg_bind",
+ "tool_version": "1.0.0",
+ "value_sets": {
+  "SageVS_003d53b5b3": {
+   "basis": [
+    "SOMATIC_VARIANTS_SAMPLE_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_02026aed30": {
+   "basis": [
+    "DISSOCIATION_METHOD"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_039862af07": {
+   "basis": [
+    "THERAPEUTIC_AGENTS"
+   ],
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "members": 6915
+  },
+  "SageVS_05024443d4": {
+   "basis": [
+    "recordingSource"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_0680669caa": {
+   "basis": [
+    "TARGET_TYPE",
+    "DatasetAssay"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_074f47b055": {
+   "basis": [
+    "METAL_ISOTOPE_ELEMENT_ABBREVIATION"
+   ],
+   "domain": "no-seeded-route",
+   "members": 116,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_08d33cc1ed": {
+   "basis": [
+    "MATRIX_TYPE",
+    "DatasetCategory"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_08e32a635e": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 39,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_0c0495da22": {
+   "basis": [
+    "controlType",
+    "ControlKindEnum"
+   ],
+   "domain": "no-seeded-route",
+   "members": 10,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_0ceacd67af": {
+   "basis": [
+    "proteinExtractSource"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_0d690792ef": {
+   "basis": [
+    "IMAGING_ASSAY_TYPE",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 14,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_0e5bd2071c": {
+   "basis": [
+    "METASTASIS_AT_DIAGNOSIS"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 4
+  },
+  "SageVS_117079e57b": {
+   "basis": [
+    "MATRIX_TYPE",
+    "DatasetCategory"
+   ],
+   "domain": "no-seeded-route",
+   "members": 6,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_11c87c59c6": {
+   "basis": [
+    "collectionMethod"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_147df47c97": {
+   "basis": [
+    "reprogrammingMethod"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_15594e9892": {
+   "basis": [
+    "CLINICAL_N_STAGE"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 26
+  },
+  "SageVS_15c74da9ae": {
+   "basis": [
+    "platform"
+   ],
+   "domain": "no-seeded-route",
+   "members": 122,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_17ee308b01": {
+   "basis": [
+    "LIBRARY_LAYOUT"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_182f7bd250": {
+   "basis": [
+    "IMAGE_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_18bf384b6e": {
+   "basis": [
+    "OFF_TREATMENT_REASON"
+   ],
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "members": 10
+  },
+  "SageVS_196de16d5c": {
+   "basis": [
+    "PRIMARY_DIAGNOSIS_NCI_THESAURUS_ID"
+   ],
+   "domain": "identifier",
+   "members": 21452,
+   "no_route": "not a concept-bearing field"
+  },
+  "SageVS_1ee03ccdff": {
+   "basis": [
+    "AJCC_STAGING_SYSTEM_EDITION"
+   ],
+   "domain": "no-seeded-route",
+   "members": 8,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_224c256f3f": {
+   "basis": [
+    "DATA_CATEGORY",
+    "DatasetCategory"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_22f52ffe9a": {
+   "basis": [
+    "project"
+   ],
+   "domain": "identifier",
+   "members": 7,
+   "no_route": "not a concept-bearing field"
+  },
+  "SageVS_26f94e1376": {
+   "basis": [
+    "referenceSet"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_288fc0b279": {
+   "basis": [
+    "IMAGE_MODALITY"
+   ],
+   "domain": "no-seeded-route",
+   "members": 1,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_28f9b51999": {
+   "basis": [
+    "assay",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 198,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_2928c39606": {
+   "basis": [
+    "ImageAssayType",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 14,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_2b8f7600b8": {
+   "basis": [
+    "READ_INDICATOR"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_2c48da05d8": {
+   "basis": [
+    "GENDER_IDENTITY",
+    "SEX"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_2f2e0d82f1": {
+   "basis": [
+    "CAUSE_OF_DEATH_SOURCE"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 7
+  },
+  "SageVS_2f5725bf5e": {
+   "basis": [
+    "SMOKING_HISTORY"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 8
+  },
+  "SageVS_2fe6ad40ff": {
+   "basis": [
+    "GLEASON_GRADE_GROUP"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 8
+  },
+  "SageVS_300eda1b54": {
+   "basis": [
+    "gasFlowTemperatureUnit"
+   ],
+   "domain": "not-loaded",
+   "members": 3,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_315a91b80c": {
+   "basis": [
+    "NORMALISATION_METHOD"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_321eca2917": {
+   "basis": [
+    "EXPERIMENTAL_STRATEGY_AND_DATA_SUBTYPES"
+   ],
+   "domain": "no-seeded-route",
+   "members": 1,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_35d5bd3184": {
+   "basis": [
+    "DISEASE_RESPONSE",
+    "RESPONSE"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 11
+  },
+  "SageVS_37c304b742": {
+   "basis": [
+    "METHOD_OF_DIAGNOSIS"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 27
+  },
+  "SageVS_399445f849": {
+   "basis": [
+    "MENOPAUSE_STATUS"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 10
+  },
+  "SageVS_3b053840eb": {
+   "basis": [
+    "IMMERSION"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_3e4973f306": {
+   "basis": [
+    "readStrandOrigin"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_3f555ba166": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 129,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_438f1291c4": {
+   "basis": [
+    "modelSpecies",
+    "species",
+    "DatasetSpecies"
+   ],
+   "domain": "not-loaded",
+   "members": 11,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_4428d3cef3": {
+   "basis": [
+    "PROGRESSION_OR_RECURRENCE_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_444bac92c4": {
+   "basis": [
+    "nucleicAcidSource"
+   ],
+   "domain": "no-seeded-route",
+   "members": 9,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_47188addf8": {
+   "basis": [
+    "expressionUnit"
+   ],
+   "domain": "not-loaded",
+   "members": 12,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_4a5cf501fe": {
+   "basis": [
+    "TUMOR_GRADE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 9,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_4c14a584d3": {
+   "basis": [
+    "assay",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 15,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_4e068a5106": {
+   "basis": [
+    "mosaicism"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_504b71b369": {
+   "basis": [
+    "libraryPrep"
+   ],
+   "domain": "no-seeded-route",
+   "members": 20,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_53c1848c88": {
+   "basis": [
+    "MOLECULAR_ANALYSIS_METHOD"
+   ],
+   "domain": "no-seeded-route",
+   "members": 22,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_53e1aaed1b": {
+   "basis": [
+    "LIBRARY_CONSTRUCTION_METHOD"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_5409e3adc0": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 9,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_5497ce428c": {
+   "basis": [
+    "SPIKE_IN",
+    "ControlKindEnum"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_54db28faa9": {
+   "basis": [
+    "modelSex",
+    "sex"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_5822abda96": {
+   "basis": [
+    "platform"
+   ],
+   "domain": "no-seeded-route",
+   "members": 26,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_589e313e72": {
+   "basis": [
+    "ALCOHOL_HISTORY_INDICATOR"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 8
+  },
+  "SageVS_5a3e513b53": {
+   "basis": [
+    "resourceType",
+    "FileRoleEnum"
+   ],
+   "domain": "no-seeded-route",
+   "members": 8,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_5a6a33a26d": {
+   "basis": [
+    "differentiationMethod"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_5cb6a607a2": {
+   "basis": [
+    "nucleicAcidType"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_5dd939a5ff": {
+   "basis": [
+    "LAST_KNOWN_DISEASE_STATUS"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 11
+  },
+  "SageVS_601f52425b": {
+   "basis": [
+    "FILE_FORMAT",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 3,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_63a2f62ba1": {
+   "basis": [
+    "organ"
+   ],
+   "domain": "anatomy",
+   "graphs": [
+    "fusionKG:UBERON"
+   ],
+   "members": 26
+  },
+  "SageVS_63d61916ac": {
+   "basis": [
+    "diagnosis"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 16
+  },
+  "SageVS_644cf71b2d": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 38,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_6477c48838": {
+   "basis": [
+    "TREATMENT_TYPE"
+   ],
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "members": 30
+  },
+  "SageVS_647e94b946": {
+   "basis": [
+    "resourceType",
+    "FileRoleEnum"
+   ],
+   "domain": "no-seeded-route",
+   "members": 9,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_68198e6404": {
+   "basis": [
+    "measurementTechnique",
+    "DatasetAssay"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 21
+  },
+  "SageVS_6965961d89": {
+   "basis": [
+    "program"
+   ],
+   "domain": "identifier",
+   "members": 2,
+   "no_route": "not a concept-bearing field"
+  },
+  "SageVS_6971ee5f1c": {
+   "basis": [
+    "ECOG_SCORE_PERFORMED"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 2
+  },
+  "SageVS_6a2151b3d1": {
+   "basis": [
+    "REVERSE_TRANSCRIPTION_PRIMER"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_6ce21e8542": {
+   "basis": [
+    "GENOMIC_REFERENCE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_6d24700d8a": {
+   "basis": [
+    "assay",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 49,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_717aecb330": {
+   "basis": [
+    "modelSystemName"
+   ],
+   "domain": "cell-line",
+   "graphs": [
+    "fusionKG:CLO"
+   ],
+   "members": 809
+  },
+  "SageVS_71ce6233f9": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 31,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_74da8eee8b": {
+   "basis": [
+    "modelSpecies",
+    "species",
+    "DatasetSpecies"
+   ],
+   "domain": "not-loaded",
+   "members": 13,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_768d85f811": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 48,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_77ab91934f": {
+   "basis": [
+    "ANNOTATION_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_77ffdf3da8": {
+   "basis": [
+    "PLATFORM"
+   ],
+   "domain": "no-seeded-route",
+   "members": 6,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_787c844e54": {
+   "basis": [
+    "dataCollectionMode"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_7915acdab5": {
+   "basis": [
+    "VARIANT_ORIGIN"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_7c91b343e7": {
+   "basis": [
+    "SEQUENCING_FILE_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_7cd70af004": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 38,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_7e7d061746": {
+   "basis": [
+    "TEST_UNITS"
+   ],
+   "domain": "not-loaded",
+   "members": 163,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_7fa4bfa6c6": {
+   "basis": [
+    "protocolAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 202,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_800a40b94a": {
+   "basis": [
+    "platform"
+   ],
+   "domain": "no-seeded-route",
+   "members": 99,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_804c74b8e2": {
+   "basis": [
+    "experimentalFactor"
+   ],
+   "domain": "no-seeded-route",
+   "members": 8,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_81f5579701": {
+   "basis": [
+    "SCRNASEQ_WORKFLOW_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_8268e00d40": {
+   "basis": [
+    "TRANSCRIPTOME_TYPE",
+    "DatasetAssay"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_82ebf3dc9c": {
+   "basis": [
+    "STAINING_METHOD"
+   ],
+   "domain": "no-seeded-route",
+   "members": 14,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_8677fac2a5": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 13,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_89045368d3": {
+   "basis": [
+    "modelSystemType"
+   ],
+   "domain": "no-seeded-route",
+   "members": 6,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_8a17b3e547": {
+   "basis": [
+    "SPATIAL_ASSAY_TYPE",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 2,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_8ba7c8c92f": {
+   "basis": [
+    "tumorType"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 51
+  },
+  "SageVS_8e6c74fdc8": {
+   "basis": [
+    "vacuumPressureUnit"
+   ],
+   "domain": "not-loaded",
+   "members": 54,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_903d7c86f1": {
+   "basis": [
+    "ENVIRONMENTAL_EXPOSURE_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 10,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_91383c46a6": {
+   "basis": [
+    "dataSubtype",
+    "ProcessingLevelEnum"
+   ],
+   "domain": "not-loaded",
+   "members": 6,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_935239f962": {
+   "basis": [
+    "SINGLE_CELL_ISOLATION_METHOD"
+   ],
+   "domain": "no-seeded-route",
+   "members": 6,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_93bdb3834c": {
+   "basis": [
+    "VARIANT_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 24,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_965bc2475d": {
+   "basis": [
+    "PLATFORM"
+   ],
+   "domain": "no-seeded-route",
+   "members": 8,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_9672d42df3": {
+   "basis": [
+    "FileSpecies",
+    "DatasetSpecies"
+   ],
+   "domain": "not-loaded",
+   "members": 29,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_96a22885e0": {
+   "basis": [
+    "genePerturbationType"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_96de6a8f71": {
+   "basis": [
+    "diagnosisAgeGroup"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 4
+  },
+  "SageVS_972835978b": {
+   "basis": [
+    "LIBRARY_SELECTION_METHOD"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_974f71fca7": {
+   "basis": [
+    "inheritance"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_98938d31d4": {
+   "basis": [
+    "PROGRESSION_OR_RECURRENCE_ANATOMIC_SITE_UBERON_CODE",
+    "THERAPY_ANATOMIC_SITE_UBERON_CODE",
+    "TISSUE_OR_ORGAN_OF_ORIGIN_UBERON_CODE"
+   ],
+   "domain": "identifier",
+   "members": 11276,
+   "no_route": "not a concept-bearing field"
+  },
+  "SageVS_998d6cfe55": {
+   "basis": [
+    "PATHOGENICITY"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_9a5e5311ce": {
+   "basis": [
+    "CELL_SEGMENTED_OBJECT_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_9f90af5963": {
+   "basis": [
+    "organ"
+   ],
+   "domain": "anatomy",
+   "graphs": [
+    "fusionKG:UBERON"
+   ],
+   "members": 24
+  },
+  "SageVS_a09b6030db": {
+   "basis": [
+    "TREATMENT_INTENT_TYPE"
+   ],
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "members": 7
+  },
+  "SageVS_a12e4adedb": {
+   "basis": [
+    "FileLongitudinalEventType"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_a263349b6c": {
+   "basis": [
+    "samplingAgeUnits"
+   ],
+   "domain": "not-loaded",
+   "members": 6,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_a3e9d52fd2": {
+   "basis": [
+    "MSI_STATUS"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_a70a6b4919": {
+   "basis": [
+    "FILE_FORMAT",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 3,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_aa52ec1d47": {
+   "basis": [
+    "TEST_ANALYTE_TYPE"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 11
+  },
+  "SageVS_aa553a4da9": {
+   "basis": [
+    "genePerturbationTechnology"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_aae7e20891": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 36,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_ad0bc71af4": {
+   "basis": [
+    "libraryPreparationMethod"
+   ],
+   "domain": "no-seeded-route",
+   "members": 20,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_ad67acac84": {
+   "basis": [
+    "genePerturbationType"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_b081b127df": {
+   "basis": [
+    "FileLevel",
+    "ProcessingLevelEnum"
+   ],
+   "domain": "not-loaded",
+   "members": 7,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_b13c4f715b": {
+   "basis": [
+    "SPECIES",
+    "DatasetSpecies"
+   ],
+   "domain": "not-loaded",
+   "members": 1,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_b18dcad17f": {
+   "basis": [
+    "assay",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 73,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_b1d1bb7c5e": {
+   "basis": [
+    "CAPTURE_AREA"
+   ],
+   "domain": "no-seeded-route",
+   "members": 6,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_b2e9bfd854": {
+   "basis": [
+    "sampleStatus"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_b39403a606": {
+   "basis": [
+    "SAME_SECTION_IMAGING_MODALITY"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_b54993a809": {
+   "basis": [
+    "DIMENSIONALITY_REDUCTION_METHOD"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_b6a305297d": {
+   "basis": [
+    "PHARMACOTHERAPY_TYPE"
+   ],
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "members": 5
+  },
+  "SageVS_b8b173a4ca": {
+   "basis": [
+    "FileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 81,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_b98882d3b8": {
+   "basis": [
+    "treatmentType"
+   ],
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "members": 9
+  },
+  "SageVS_ba80aeda18": {
+   "basis": [
+    "MOLECULAR_CONSEQUENCE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 12,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_be0bcb2d74": {
+   "basis": [
+    "platform"
+   ],
+   "domain": "no-seeded-route",
+   "members": 16,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_bedf5f1394": {
+   "basis": [
+    "hasIonizationSource"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_bf0885ac76": {
+   "basis": [
+    "IMAGE_TYPES"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_c0a628a60d": {
+   "basis": [
+    "DE_IDENTIFICATION_METHOD_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_c2c15cfbf2": {
+   "basis": [
+    "platform"
+   ],
+   "domain": "no-seeded-route",
+   "members": 13,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_c2fc84f33b": {
+   "basis": [
+    "ASSAY_TYPE",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 4,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_c33f4a14b5": {
+   "basis": [
+    "ENVIRONMENTAL_EXPOSURE",
+    "FAMILY_MEMBER_CANCER_HISTORY"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_c3451723e1": {
+   "basis": [
+    "FileAssay",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 381,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_c357e310ed": {
+   "basis": [
+    "cellType"
+   ],
+   "domain": "cell-type",
+   "graphs": [
+    "fusionKG:CL"
+   ],
+   "members": 35
+  },
+  "SageVS_c3b3a74f99": {
+   "basis": [
+    "assay",
+    "DatasetAssay"
+   ],
+   "domain": "not-loaded",
+   "members": 130,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_c3e2b3596f": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 118,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_c8cdc8d5ec": {
+   "basis": [
+    "license"
+   ],
+   "domain": "identifier",
+   "members": 46,
+   "no_route": "not a concept-bearing field"
+  },
+  "SageVS_ca12e9ff7b": {
+   "basis": [
+    "runType"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_cb14a74036": {
+   "basis": [
+    "LICENSE"
+   ],
+   "domain": "identifier",
+   "members": 1,
+   "no_route": "not a concept-bearing field"
+  },
+  "SageVS_cb917ca03b": {
+   "basis": [
+    "bodySite"
+   ],
+   "domain": "anatomy",
+   "graphs": [
+    "fusionKG:UBERON"
+   ],
+   "members": 19
+  },
+  "SageVS_ce5bc8fef0": {
+   "basis": [
+    "INITIAL_DISEASE_STATUS"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 6
+  },
+  "SageVS_d09ff4906a": {
+   "basis": [
+    "workflow"
+   ],
+   "domain": "no-seeded-route",
+   "members": 14,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_d1774f6899": {
+   "basis": [
+    "diagnosis"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 16
+  },
+  "SageVS_d3174e9afa": {
+   "basis": [
+    "cellType"
+   ],
+   "domain": "cell-type",
+   "graphs": [
+    "fusionKG:CL"
+   ],
+   "members": 43
+  },
+  "SageVS_d37a386df9": {
+   "basis": [
+    "GENE_SYMBOL"
+   ],
+   "domain": "identifier",
+   "members": 44923,
+   "no_route": "not a concept-bearing field"
+  },
+  "SageVS_d57b270b09": {
+   "basis": [
+    "QC_SPATIAL_UNIT"
+   ],
+   "domain": "not-loaded",
+   "members": 4,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_d75452510d": {
+   "basis": [
+    "tumorType"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 61
+  },
+  "SageVS_d89256b6c2": {
+   "basis": [
+    "sourceCell"
+   ],
+   "domain": "cell-type",
+   "graphs": [
+    "fusionKG:CL"
+   ],
+   "members": 8
+  },
+  "SageVS_dd801185c5": {
+   "basis": [
+    "organ"
+   ],
+   "domain": "anatomy",
+   "graphs": [
+    "fusionKG:UBERON"
+   ],
+   "members": 20
+  },
+  "SageVS_e10f67f69b": {
+   "basis": [
+    "ECOG_PERFORMANCE_STATUS"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 6
+  },
+  "SageVS_e21953b00a": {
+   "basis": [
+    "programmingLanguage"
+   ],
+   "domain": "identifier",
+   "members": 9,
+   "no_route": "not a concept-bearing field"
+  },
+  "SageVS_e3358f6eb5": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 6,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_e551cd2978": {
+   "basis": [
+    "dataType",
+    "DatasetCategory"
+   ],
+   "domain": "no-seeded-route",
+   "members": 58,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_e6cd2d9755": {
+   "basis": [
+    "NUCLEIC_ACID_SOURCE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_e7cf386111": {
+   "basis": [
+    "RACE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 8,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_e95b1271c8": {
+   "basis": [
+    "SCRNASEQ_WORKFLOW_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 11,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_e95f0c18d3": {
+   "basis": [
+    "resourceType",
+    "FileRoleEnum"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_ea2929b81c": {
+   "basis": [
+    "msTarget",
+    "DatasetAssay"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_ebbf3f3999": {
+   "basis": [
+    "fileFormat",
+    "DatasetFileFormats"
+   ],
+   "domain": "not-loaded",
+   "members": 16,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_ee57dfdd88": {
+   "basis": [
+    "TUMOR_CLASSIFICATION_CATEGORY"
+   ],
+   "domain": "no-seeded-route",
+   "members": 11,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_ee78d0dcce": {
+   "basis": [
+    "VITAL_STATUS"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 5
+  },
+  "SageVS_f047b8cca3": {
+   "basis": [
+    "CLINICAL_M_STAGE"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 9
+  },
+  "SageVS_f123383516": {
+   "basis": [
+    "fastingState",
+    "isPostMortem",
+    "isStranded"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_f13acb3cee": {
+   "basis": [
+    "CLINICAL_T_STAGE"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 37
+  },
+  "SageVS_f319daae8b": {
+   "basis": [
+    "PROGRESSION_OR_RECURRENCE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 7,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_f44e35e715": {
+   "basis": [
+    "tissue"
+   ],
+   "domain": "anatomy",
+   "graphs": [
+    "fusionKG:UBERON"
+   ],
+   "members": 93
+  },
+  "SageVS_f45ece876c": {
+   "basis": [
+    "TOOL_COMPATIBILITY"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_f4c0189923": {
+   "basis": [
+    "genomicReference"
+   ],
+   "domain": "no-seeded-route",
+   "members": 8,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_f5ea100a25": {
+   "basis": [
+    "nf1Genotype",
+    "nf2Genotype"
+   ],
+   "domain": "no-seeded-route",
+   "members": 4,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_f7077c389b": {
+   "basis": [
+    "EVIDENCE_OF_RECURRENCE_TYPE"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_f7a4fca830": {
+   "basis": [
+    "ionProperty"
+   ],
+   "domain": "no-seeded-route",
+   "members": 2,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_f8e3b65721": {
+   "basis": [
+    "ETHNIC_GROUP"
+   ],
+   "domain": "no-seeded-route",
+   "members": 5,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_f9893db346": {
+   "basis": [
+    "ageUnit",
+    "modelAgeUnit",
+    "timepointUnit"
+   ],
+   "domain": "not-loaded",
+   "members": 7,
+   "no_route": "ontology not loaded"
+  },
+  "SageVS_f993f85ad3": {
+   "basis": [
+    "platform"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_fb130b2560": {
+   "basis": [
+    "REGIMEN_OR_LINE_OF_THERAPY"
+   ],
+   "domain": "compound",
+   "graphs": [
+    "fusionKG:CHEBI",
+    "fusionKG:RXNORM"
+   ],
+   "members": 12
+  },
+  "SageVS_fe1bd2d96f": {
+   "basis": [
+    "CAUSE_OF_DEATH"
+   ],
+   "domain": "disease",
+   "graphs": [
+    "fusionKG:MONDO",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 86
+  },
+  "SageVS_fe73b66d65": {
+   "basis": [
+    "SEQUENCING_PLATFORM"
+   ],
+   "domain": "no-seeded-route",
+   "members": 10,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_ff125dbf39": {
+   "basis": [
+    "MOLECULAR_ANALYSIS_RESULT"
+   ],
+   "domain": "no-seeded-route",
+   "members": 14,
+   "no_route": "no seeded route for this field"
+  },
+  "SageVS_ff3d91bd23": {
+   "basis": [
+    "CLINICAL_BIOSPECIMEN_TYPE"
+   ],
+   "domain": "clinical",
+   "graphs": [
+    "fusionKG:LNC",
+    "fusionKG:SNOMEDCT_US"
+   ],
+   "members": 12
+  },
+  "SageVS_ff509ee687": {
+   "basis": [
+    "TUMOR_STAGED"
+   ],
+   "domain": "no-seeded-route",
+   "members": 3,
+   "no_route": "no seeded route for this field"
+  }
+ }
+}

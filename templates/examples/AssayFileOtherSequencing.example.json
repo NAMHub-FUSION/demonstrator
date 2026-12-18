@@ -1,0 +1,12 @@
+{
+ "Component": "AssayFileOtherSequencing",
+ "landscapeId": "BWH-Musculoskeletal-017-atac-homosapiens-a",
+ "datasetGroup": "BWH-Musculoskeletal-017-atac-homosapiens",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/780265c97a",
+ "assay": "ATAC-seq",
+ "dataType": "chromatin activity",
+ "fileFormat": "bed",
+ "processingLevel": "Level3",
+ "species": "Homo sapiens",
+ "comments": "ATAC-seq subset from GSE195688 with 2 samples. Includes BMP and TGF-beta treated pools with IDR-filtered peak calls."
+}

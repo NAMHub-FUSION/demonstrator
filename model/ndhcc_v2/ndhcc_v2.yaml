@@ -1,0 +1,22 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_v2
+name: ndhcc_v2
+title: NDHCC-LinkML v2 entry (QC and Context of Use v2 modules beside the pinned release)
+description: >-
+  Entry schema for the Wave 3 Lane F1 modules. It imports the landed release
+  entry (../ndhcc/ndhcc) unchanged and the two v2 modules (ndhcc_qc_v2 and
+  ndhcc_cou_v2). It defines no class, slot or enum of its own.
+version: 1.3.0-wave3f1.1
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ../ndhcc/ndhcc
+  - ndhcc_qc_v2
+  - ndhcc_cou_v2

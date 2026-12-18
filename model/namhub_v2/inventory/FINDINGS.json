@@ -1,0 +1,197 @@
+{
+  "findings": [
+    {
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/package/input-manifest.json",
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-01",
+      "severity": "note",
+      "statement": "The package's sources folder equals NAMs main byte for byte (20 files: 17 schema and contract files, proposals.json, MANIFEST.json, COVERAGE.md). The main files are the inputs and are not copied."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/package/input-manifest.json",
+        "specs/ndhcc_v2/RELEASE_RECORD.yaml"
+      ],
+      "id": "F-02",
+      "severity": "note",
+      "statement": "The 3,781-byte RELEASE_RECORD that the package lists as missing is specs/ndhcc_v2/RELEASE_RECORD.yaml on main. The blocker is resolved."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/package/PACKAGE_MANIFEST.json",
+        "references/namhub-v2/prompt/OPUS_IMPLEMENTATION_PROMPT.md"
+      ],
+      "id": "F-03",
+      "severity": "note",
+      "statement": "The package's copy of the governing prompt (19,713 bytes) differs from its own manifest (19,305 bytes) and from the governing handoff copy (24,176 bytes). The handoff copy governs and is the one copied here."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/namo-ec7a5fe/namo.yaml",
+        "references/namhub-v2/namo-ec7a5fe/namo.owl.ttl"
+      ],
+      "id": "F-04",
+      "severity": "gap",
+      "statement": "NAMO has no version field and its OWL has no versionInfo. The commit is the pin."
+    },
+    {
+      "cure": "Blocking for Level 2 use of those enums; cured by the NAMO-corrected unit.",
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/namo-ec7a5fe/namo.yaml",
+        "references/namhub-v2/namo-ec7a5fe/namo.owl.ttl"
+      ],
+      "id": "F-05",
+      "severity": "blocking",
+      "statement": "Seven NAMO enums are malformed (source_nodes, is_direct and relationship_types appear as permissible values) and two come out empty in the OWL."
+    },
+    {
+      "cure": "Blocking for a direct import; cured by a separate compile.",
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/namo-ec7a5fe/namo.yaml",
+        "specs/ndhcc/ndhcc_core.yaml",
+        "specs/ndhcc/ndhcc_isa.yaml"
+      ],
+      "id": "F-06",
+      "severity": "blocking",
+      "statement": "Name collisions between NAMHub and NAMO: NamedThing, Study, Dataset, ModelSystem and QuantityValue as classes; id and description as slots."
+    },
+    {
+      "cure": "Blocking; cured by the bridge.",
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/namo-ec7a5fe/namo.yaml",
+        "specs/ndhcc/ndhcc_core.yaml"
+      ],
+      "id": "F-07",
+      "severity": "blocking",
+      "statement": "Prefix conflicts: namo (NAMHub's GitHub form against NAMO's w3id form) and biolink."
+    },
+    {
+      "cure": "Blocking; cured by the bridge.",
+      "disposition": "open",
+      "evidence": [
+        "specs/ndhcc/ndhcc_isa.yaml",
+        "references/namhub-v2/namo-ec7a5fe/namo.yaml"
+      ],
+      "id": "F-08",
+      "severity": "blocking",
+      "statement": "NAMHub's NAMOBinding (specs/ndhcc/ndhcc_isa.yaml lines 845 to 868) assumes numeric NAMO ids and the InVitro, InSilico and InChemico categories that NAMO does not have."
+    },
+    {
+      "cure": "NAMHub's own gap, per the program owner.",
+      "disposition": "open",
+      "evidence": [
+        "specs/ndhcc/ndhcc_isa.yaml",
+        "specs/ndhcc/credibility.yaml",
+        "references/namhub-v2/namo-ec7a5fe/namo.yaml"
+      ],
+      "id": "F-09",
+      "severity": "gap",
+      "statement": "NAMO has no in chemico branch. NAMHub's NAMKindEnum and InChemicoCredibility have one."
+    },
+    {
+      "cure": "Collection obligation.",
+      "disposition": "open",
+      "evidence": [
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-10",
+      "severity": "gap",
+      "statement": "BWH-003/348ebc537f is declared Single-cell RNA-seq and described as single-cell and bulk reads."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-11",
+      "severity": "gap",
+      "statement": "BWH-010/7cd28f57f9 is declared mass spectrometry with OME-TIFF."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-12",
+      "severity": "gap",
+      "statement": "BWH-011/2266d72da0 is declared imaging with a Docker image and a GitHub repository."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-13",
+      "severity": "gap",
+      "statement": "JHU-011/61d6cc9be1 is declared immunohistochemistry with OME-TIFF and FASTQ."
+    },
+    {
+      "cure": "No merge.",
+      "disposition": "open",
+      "evidence": [
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-14",
+      "severity": "note",
+      "statement": "BWH-017: one identifier is reused by five canonical assets over three studies."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-15",
+      "severity": "gap",
+      "statement": "BWH-017/4a2abed37c has species Mus musculus while its description says human. The package does not flag it."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-16",
+      "severity": "gap",
+      "statement": "BWH-017/387dab67c7 is titled GSE267139 with GSE195688's description. The package does not flag it."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "records/ndhcc/landscape/proposals.json"
+      ],
+      "id": "F-17",
+      "severity": "gap",
+      "statement": "JHU-012/b91ac73d9e has no technology type."
+    },
+    {
+      "cure": "Each unit makes its own executable.",
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/package/tests/acceptance-fixtures.json"
+      ],
+      "id": "F-18",
+      "severity": "gap",
+      "statement": "The 52 acceptance fixtures are specifications without inputs; none is executable."
+    },
+    {
+      "disposition": "open",
+      "evidence": [
+        "references/namhub-v2/prompt/OPUS_IMPLEMENTATION_PROMPT.md",
+        "specs/ndhcc_v2/ndhcc_projection_v2.yaml"
+      ],
+      "id": "F-19",
+      "severity": "note",
+      "statement": "Sage and Synapse projections are parked (program owner, 2026-11-04 and 2026-11-08). The decision is recorded in the NAMHub v2.0 plan, outside this repository."
+    }
+  ],
+  "schema": "namhub-v2-baseline-findings/1",
+  "unit": "nams-u-namhub-v2-inventory"
+}

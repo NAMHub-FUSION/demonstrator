@@ -1,0 +1,154 @@
+{
+ "@context": {
+  "namhub": "https://w3id.org/ndhcc/linkml/",
+  "namo": "https://w3id.org/monarch-initiative/namo/",
+  "skos": "http://www.w3.org/2004/02/skos/core#",
+  "fusionLabel": {
+   "@id": "skos:altLabel"
+  }
+ },
+ "sage_model": {
+  "model": "nam-hub-models",
+  "version": "3.2.0",
+  "class": "Grants"
+ },
+ "layer": "catalogue",
+ "curator_class": "Grants",
+ "fields": [
+  {
+   "field": "grant_id",
+   "value_source": "curator",
+   "curator_slot": "grant_id",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/funded_by",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "grant_name",
+   "value_source": "curator",
+   "curator_slot": "grant_name",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/title",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "grant_number",
+   "value_source": "curator",
+   "curator_slot": "grant_number",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/grant_number",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "grant_type",
+   "value_source": "curator",
+   "curator_slot": "grant_type",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/grant_type",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "grant_institution",
+   "value_source": "curator",
+   "curator_slot": "grant_institution",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/grant_institution",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "abstract",
+   "value_source": "curator",
+   "curator_slot": "abstract",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/abstract",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "investigator",
+   "value_source": "curator",
+   "curator_slot": "investigator",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/investigators",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "funding_agency",
+   "value_source": "curator",
+   "curator_slot": "funding_agency",
+   "curator_range": "string",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/funding_agency",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  },
+  {
+   "field": "nih_reporter_link",
+   "value_source": "curator",
+   "curator_slot": "nih_reporter_link",
+   "curator_range": "uri",
+   "linkml_slot": {
+    "iri": "https://w3id.org/ndhcc/linkml/nih_reporter_link",
+    "relation": "skos:exactMatch",
+    "level": "slot"
+   },
+   "namo_slot": null,
+   "sage_source": null,
+   "list_state": "free text",
+   "values": []
+  }
+ ]
+}

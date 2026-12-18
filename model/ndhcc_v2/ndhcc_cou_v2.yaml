@@ -1,0 +1,447 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_cou_v2
+name: ndhcc_cou_v2
+title: NDHCC-LinkML Context of Use frameworks, governance and traceability (Wave 3, Lane F1 draft)
+description: >-
+  Extends the landed Context of Use module (ndhcc_cou, version 1.2.0-wave2r4)
+  so that the Context of Use is the hinge of the end-to-end NDHCC process
+  (landscape record to CoU to dataset to QC to results to analytics), as the
+  Wave 3 charge (decision-627) asks. Adds (1) CoUFramework, a modality-neutral
+  or modality-specific framework that states what a CoU must contain and who
+  governs it (FDA-NIH BEST, ASME V&V 40, the FDA ISTAND and DDT qualification
+  statement, OECD GD 211, ToxTemp, OECD GIVIMP, the OECD QSAR assessment
+  framework, the FDA CM&S credibility guidance), each pinned to the landed
+  CredibilityFrameworkEnum where it exists there; (2) GoverningAuthority with
+  a four-point scoring rubric of who governs the CoU (regulator, consortium or
+  programme, institution, investigator, none); (3) CoUTraceabilityAssessment,
+  an AssessmentResult scoring traceability from the CoU to data, to results
+  and to analytics on a four-point rubric; (4) CoUMapping, the hinge record
+  from one landscape survey record to its ContextOfUse, its categories
+  (modality-neutral and modality-specific), its frameworks, its governing
+  authority, its traceability and its QC applicability. Nothing in the landed
+  module is redefined. Draft only; relative import paths are an artefact of
+  the draft's location.
+version: 2.0.0-wave3f1-draft
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  obo: http://purl.obolibrary.org/obo/
+  NCIT: http://purl.obolibrary.org/obo/NCIT_
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ../ndhcc/ndhcc_core
+  - ../ndhcc/ndhcc_isa
+  - ../ndhcc/ndhcc_cou
+  - ../ndhcc/credibility
+  - ndhcc_qc_v2
+
+enums:
+
+  CoUFrameworkKindEnum:
+    description: Whether a CoU framework applies to every NAM or to one modality or NAM kind.
+    permissible_values:
+      modality_neutral:
+        description: Applies to any NAM whatever its modality (BEST, V&V 40, the qualification CoU statement).
+      modality_specific:
+        description: Applies to one NAM kind or data modality (OECD GIVIMP for in vitro and MPS, the QSAR assessment framework for in silico).
+
+  CoUNeutralCategoryEnum:
+    description: >-
+      The modality-neutral Context of Use category, the decision class the
+      NAM output informs. A superset of the landed UseTagEnum (ndhcc_cou
+      lines 59 to 73): the eleven landed values keep their names; the four
+      marked ADDED were needed to classify the 134 landscape narratives
+      without forcing (MEASUREMENTS.md section 4). The module update folds
+      them into UseTagEnum (UNITS.md U-F1-1, Q-F1-4).
+    permissible_values:
+      drug_efficacy_testing:
+      disease_modeling:
+      toxicity_prediction:
+      drug_safety_assessment:
+      drug_discovery_screening:
+      mechanism_elucidation:
+      biomarker_discovery:
+      model_development_or_characterisation:
+      regulatory_qualification:
+      data_infrastructure:
+      training_or_dissemination:
+      patient_or_donor_stratification:
+        description: ADDED. The output stratifies patients, donors or subpopulations (10 landscape rows).
+      pharmacokinetic_or_exposure_modeling:
+        description: ADDED. The output informs PK, toxicokinetic or exposure decisions (3 rows).
+      chemical_risk_assessment:
+        description: ADDED. The output informs a chemical risk assessment (the TAMU rows name it; 0 rows take it as primary because toxicity_prediction precedes it in the rule order).
+      not_stated:
+        description: ADDED. The narrative is NA, empty or a bare token (Protocol, Assays/Conditions, ImagingMetadata, InChemico/Biomaterials).
+
+  CoUSpecificCategoryEnum:
+    description: >-
+      The modality-specific Context of Use category: what the measurement
+      contributes to the decision, one per QC modality family. Derived from
+      the DatasetAssay label and the narrative by the Lane F1 rule table.
+    permissible_values:
+      transcriptomic_response_profiling:
+      single_cell_composition_and_state_profiling:
+      spatial_transcriptomic_profiling:
+      chromatin_accessibility_profiling:
+      protein_or_metabolite_quantification:
+      secreted_analyte_quantification:
+      immune_phenotyping:
+      morphology_and_marker_imaging:
+      biomechanical_characterisation:
+      phenotypic_screening:
+      electrophysiological_activity_readout:
+      in_silico_mechanistic_or_predictive_model:
+      pk_pd_modeling:
+      viability_and_cytotoxicity_readout:
+      clinical_phenotype_and_donor_stratification:
+      documentation_or_protocol:
+      not_determined:
+
+  GoverningAuthorityKindEnum:
+    description: Who governs the Context of Use, with the concept each kind is bound to (verified by label at OLS4, 2026-11-01, raw bodies in ols4/).
+    permissible_values:
+      regulator:
+        description: A regulatory agency or programme is named as the authority (OBI_0000450 regulatory agency; NCIT_C188863).
+        meaning: obo:OBI_0000450
+      regulator_oriented:
+        description: A regulatory decision class is named (risk assessment, safety decision, qualification) but no regulator is.
+      consortium_or_program:
+        description: A consortium or funding programme defines the CoU (NCIT_C61538 Consortium; NCIT_C39409 Funding Agency).
+        meaning: NCIT:C61538
+      institution_tdc:
+        description: The TDC or institution states a structured CoU (NCIT_C18240 Academia).
+        meaning: NCIT:C18240
+      investigator:
+        description: The data contribution lead states a free-text purpose (NCIT_C70793 sponsor, in the sense of the responsible party).
+      none:
+        description: No Context of Use is stated.
+
+  TraceabilityScoreEnum:
+    description: >-
+      The four-point rubric for traceability from the CoU to a plane, bound
+      to NCIT_C165841 Data Traceability. 0 none; 1 named; 2 linked; 3 bound.
+      The per-plane meaning is in DESIGN.md section 4.4.
+    permissible_values:
+      none_0:
+        description: Score 0. Nothing on that plane is named or linked.
+      named_1:
+        description: Score 1. Named in the narrative or the row, no KB record links to it.
+      linked_2:
+        description: Score 2. A KB record exists and links (a Dataset with formats, level and species; a populated QC template; an analytic artifact declared).
+      bound_3:
+        description: Score 3. Bound to observed material (DataFiles with locators; QCRun results; a Software or Container with digest).
+
+classes:
+
+  CoUFramework:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      A framework that states what a Context of Use must contain and who
+      governs it. Genus: a directive information entity (IAO_0000033).
+      Differentia: it enumerates CoU elements (question of interest,
+      decision, population, applicability domain, comparator, acceptance
+      criteria, biomarker category, risk pair) and names the authority that
+      issued it. Modality-neutral or modality-specific. Where the landed
+      CredibilityFrameworkEnum names the same edition, credibility_framework
+      pins it so one framework is not two records.
+    class_uri: ndhcc:CoUFramework
+    broad_mappings:
+      - obo:IAO_0000033
+    annotations:
+      identity: Keyed by (issuer, edition); path cou/framework/{framework_key}.
+    attributes:
+      framework_kind:
+        range: CoUFrameworkKindEnum
+        required: true
+        description: Modality-neutral or modality-specific.
+      issuer:
+        range: GoverningAuthority
+        inlined: true
+        description: The authority that issued the framework, with its rubric score.
+      credibility_framework:
+        range: CredibilityFrameworkEnum
+        description: The landed credibility edition this framework is, when it is one.
+      edition:
+        description: The edition or year, verbatim.
+      reference:
+        range: uriorcurie
+        description: The citable document (DOI, bookshelf id, guidance URL).
+      applies_to_nam_kinds:
+        range: NAMKindEnum
+        multivalued: true
+      applies_to_modalities:
+        range: QCModalityEnum
+        multivalued: true
+      required_elements:
+        range: CoUElement
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      licence_note:
+        description: Cited not redistributed, public domain, CC-BY, as the landed enum records it.
+
+  CoUElement:
+    description: One element a CoU framework requires, bound to the landed ContextOfUse slot that carries it.
+    attributes:
+      element_name:
+        required: true
+      ndhcc_slot:
+        range: uriorcurie
+        description: The ContextOfUse slot (ndhcc:question_of_interest, ndhcc:decision_supported, ndhcc:target_population, ndhcc:applicability_domain, ndhcc:reference_or_comparator, ndhcc:acceptance_criteria, ndhcc:biomarker_category).
+      source_statement:
+        description: The framework's own wording, verbatim or cited.
+
+  GoverningAuthority:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      Who governs a Context of Use, with the score the rubric gives it.
+      Genus: an organization or role (OBI_0000245 organization). Differentia:
+      it is the party whose acceptance makes the CoU binding, as read from
+      the narrative, never inferred from the submitter's affiliation.
+    class_uri: ndhcc:GoverningAuthority
+    broad_mappings:
+      - obo:OBI_0000245
+    annotations:
+      identity: Keyed by (authority_kind, name normalised); path cou/authority/{authority_key}.
+    attributes:
+      authority_kind:
+        range: GoverningAuthorityKindEnum
+        required: true
+      concept:
+        range: ControlledValue
+        inlined: true
+        description: The organisation or programme named, resolved (FDA, OECD, EPA, Complement-ARIE, NAMHub, a TDC).
+      score:
+        range: integer
+        required: true
+        minimum_value: 0
+        maximum_value: 4
+        description: The rubric score (DESIGN.md section 4.3). 4 regulator named; 3 regulator-oriented decision or consortium or programme; 2 structured institutional statement; 1 investigator free text; 0 none.
+      basis:
+        required: true
+        description: The phrase the score was read from, and whether it came from the ContextOfUse or the StudyAim.
+    rules:
+      - description: "R-F1-05 (round 2, B5): the authority kind fixes the score; regulator is 4."
+        preconditions:
+          slot_conditions:
+            authority_kind:
+              equals_string: regulator
+        postconditions:
+          slot_conditions:
+            score:
+              equals_number: 4
+      - description: "R-F1-05: regulator_oriented is 3."
+        preconditions:
+          slot_conditions:
+            authority_kind:
+              equals_string: regulator_oriented
+        postconditions:
+          slot_conditions:
+            score:
+              equals_number: 3
+      - description: "R-F1-05: consortium_or_program is 3."
+        preconditions:
+          slot_conditions:
+            authority_kind:
+              equals_string: consortium_or_program
+        postconditions:
+          slot_conditions:
+            score:
+              equals_number: 3
+      - description: "R-F1-05: institution_tdc is 2."
+        preconditions:
+          slot_conditions:
+            authority_kind:
+              equals_string: institution_tdc
+        postconditions:
+          slot_conditions:
+            score:
+              equals_number: 2
+      - description: "R-F1-05: investigator is 1."
+        preconditions:
+          slot_conditions:
+            authority_kind:
+              equals_string: investigator
+        postconditions:
+          slot_conditions:
+            score:
+              equals_number: 1
+      - description: "R-F1-05: none is 0."
+        preconditions:
+          slot_conditions:
+            authority_kind:
+              equals_string: none
+        postconditions:
+          slot_conditions:
+            score:
+              equals_number: 0
+
+  CoUTraceabilityAssessment:
+    is_a: AssessmentResult
+    description: >-
+      Traceability from one Context of Use to the data, results and analytics
+      planes, scored on the four-point rubric per plane. An AssessmentResult,
+      never a Boolean: the three scores sit in their own slots and
+      value_literal carries the total with its scale.
+    class_uri: ndhcc:CoUTraceabilityAssessment
+    close_mappings:
+      - NCIT:C165841
+    attributes:
+      to_data:
+        range: TraceabilityScoreEnum
+        required: true
+        description: Is there a Dataset with formats, processing level and species (2), DataFiles with locators (3), a name only (1), nothing (0).
+      to_results:
+        range: TraceabilityScoreEnum
+        required: true
+        description: Does an implemented modality-specific QC framework apply (2), a QCRun exist (3), only generic file integrity (1), nothing because the unit is not a file (0).
+      to_analytics:
+        range: TraceabilityScoreEnum
+        required: true
+        description: Is an analytic artifact declared as a format or a derived level (2), a Software or Container with digest bound (3), analysis only mentioned (1), nothing (0).
+      rubric_version:
+        required: true
+        description: The DESIGN.md section and lane round the rubric comes from.
+
+  CoUMapping:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      The hinge record from one landscape survey record to its Context of
+      Use and onward. Genus: a directive information entity (IAO_0000033).
+      Differentia: it binds the survey record, the ContextOfUse the ingestion
+      produced, the Assay and Dataset, the modality-neutral and
+      modality-specific categories, the frameworks that apply, the governing
+      authority with its score, the traceability assessment and the QC
+      applicability record, with the method, the review state and the
+      confidence. One per survey record; the end-to-end chain (landscape
+      record to CoU to dataset to QC to results to analytics) is walked from
+      this record.
+    class_uri: ndhcc:CoUMapping
+    broad_mappings:
+      - obo:IAO_0000033
+    annotations:
+      identity: Keyed by the survey record id; path cou/mapping/{record_key}.
+    attributes:
+      survey_record:
+        range: LandscapeSurveyRecord
+        required: true
+      landscape_id:
+      context_of_use:
+        range: ContextOfUse
+        description: The landed ContextOfUse record (on the Assay) this mapping classifies.
+      assay:
+        range: Assay
+      dataset:
+        range: Dataset
+      best_category:
+        range: BiomarkerCategoryEnum
+        required: true
+      neutral_category_primary:
+        range: CoUNeutralCategoryEnum
+        required: true
+      neutral_categories:
+        range: CoUNeutralCategoryEnum
+        multivalued: true
+      specific_category:
+        range: CoUSpecificCategoryEnum
+        required: true
+      frameworks:
+        range: CoUFramework
+        multivalued: true
+        description: The CoU frameworks whose elements the narrative satisfies or is judged against.
+      governing_authority:
+        range: GoverningAuthority
+        inlined: true
+        required: true
+      authority_score:
+        range: integer
+        required: true
+        minimum_value: 0
+        maximum_value: 4
+        description: >-
+          Round 2, B5. The governing authority's score repeated on the mapping, so that the rubric
+          invariant between score and confidence is a schema rule linkml-validate enforces (rules
+          below). R-F1-05 refuses a mapping whose authority_score differs from governing_authority.score
+          (a nested equality JSON Schema cannot state; the builder verb checks it, fixture
+          schema/fixtures/R-F1-05c_score_mismatch.yaml).
+      traceability:
+        range: CoUTraceabilityAssessment
+        inlined: true
+        required: true
+      qc_applicability:
+        range: QCApplicability
+        description: The QCApplicability record (ndhcc_qc_v2) for the same survey record; typed by range (round 2, C2), referenced by id, never inlined.
+      category_source:
+        description: cou_narrative, study_aim or none; which text the category was read from.
+      mapping_method:
+        range: ParseMethodEnum
+        required: true
+      review_state:
+        range: ReviewStateEnum
+        required: true
+      confidence:
+        range: MappingConfidenceEnum
+        required: true
+        description: provisional when the authority score is 0 or 1; high when a structured statement opens with a BEST category; else medium.
+      evidence_text:
+        description: The narrative phrase and the column the mapping rests on, verbatim.
+    rules:
+      - description: "R-F1-05 (round 2, B5): an authority score of 0 or 1 is always provisional confidence (Q-F1-8, a guess is never shown as a fact)."
+        preconditions:
+          slot_conditions:
+            authority_score:
+              maximum_value: 1
+        postconditions:
+          slot_conditions:
+            confidence:
+              equals_string: provisional
+      - description: "R-F1-05: an authority score of 2 or more is never provisional."
+        preconditions:
+          slot_conditions:
+            authority_score:
+              minimum_value: 2
+        postconditions:
+          slot_conditions:
+            confidence:
+              any_of:
+                - equals_string: high
+                - equals_string: medium
+                - equals_string: low
+
+  CoUMappingCatalogue:
+    description: The container for one build of CoU frameworks, authorities and mappings under one origin scope and instance base (R_ORIGIN_01). Not a tree_root.
+    annotations:
+      identity: One per build; id {base}cou/mapping-catalogue/{label}.
+    slots:
+      - origin_scope
+      - instance_base
+    attributes:
+      id:
+        identifier: true
+        range: uriorcurie
+      as_of:
+        range: datetime
+      frameworks:
+        range: CoUFramework
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The CoU frameworks of this build.
+      mappings:
+        range: CoUMapping
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: One mapping per landscape survey record.

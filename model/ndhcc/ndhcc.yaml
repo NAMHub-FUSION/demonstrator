@@ -1,0 +1,53 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc
+name: ndhcc
+title: NDHCC-LinkML version 1.1, the whole model (Wave 2, round 2)
+description: >-
+  The single entry point that imports every NDHCC-LinkML module: the core,
+  the ISA backbone with the Complement-ARIE extensions, Context of Use and
+  ingestion, the four plane stubs (quality, credibility, evidence, release),
+  the granular QC module and the projection-profile and Wave 3 stubs.
+  Generators run against this file.
+version: 1.2.0-wave2r4
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  ndhccd: https://data.namhub.org/ndhcc/
+  ndhccs: https://data.namhub.org/ndhcc-synthetic/
+  ndhccc: https://w3id.org/ndhcc/concept/
+  fusionKG: https://w3id.org/skos/fusionKG/
+  obo: http://purl.obolibrary.org/obo/
+  EFO: http://www.ebi.ac.uk/efo/EFO_
+  BAO: http://www.bioassayontology.org/bao#BAO_
+  AOPO: http://aopkb.org/aop_ontology#
+  edam: http://edamontology.org/
+  dsstox: https://comptox.epa.gov/dashboard/chemical/details/
+  prov: http://www.w3.org/ns/prov#
+  dcat: http://www.w3.org/ns/dcat#
+  dcterms: http://purl.org/dc/terms/
+  schema: http://schema.org/
+  skos: http://www.w3.org/2004/02/skos/core#
+  skosxl: http://www.w3.org/2008/05/skos-xl#
+  SSSOM: https://w3id.org/sssom/
+  xsd: http://www.w3.org/2001/XMLSchema#
+  isa: https://isa-specs.readthedocs.io/en/latest/isajson.html#
+  c2m2: https://osf.io/3sra4/#
+  sage: https://repo-prod.prod.sagebase.org/repo/v1/schema/type/registered/
+  biolink: https://w3id.org/biolink/vocab/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+  - ndhcc_isa
+  - ndhcc_cou
+  - quality
+  - credibility
+  - evidence
+  - release
+  - ndhcc_qc
+  - projection
+  - sage_machinery

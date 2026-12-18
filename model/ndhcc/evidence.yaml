@@ -1,0 +1,312 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_stubs_evidence
+name: evidence
+title: "NDHCC-LinkML evidence and claims plane stub (Wave 2, round 2b: Publication and Grant added)"
+description: >-
+  The Blueprint's Claim-Evidence-Assessment separation: KnowledgeClaim,
+  EvidenceRecord (ECO evidence type), AssertionActivity (ECO assertion
+  method, PROV-O activity and agent), ClaimAssessment (confidence as a
+  method-qualified result), AuthorityRank (deterministic precedence, not
+  certainty), ValidationStatus (conformance, not truth), Agreement
+  (concordance among assertions), and ClaimRelation so that contradictions
+  coexist. Authorities: ECO (Evidence and Conclusion Ontology, CC0, release
+  pinned by Lane B), PROV-O (W3C Recommendation 2013-04-30). Attachment
+  points: KnowledgeClaim.about is any NDHCC record (a NAM, an Assay, a
+  Dataset, a ContextOfUse); CredibilityEvidence.evidence_record points here.
+  Modality extension: Adverse Outcome Pathway links (AOP-Wiki identifiers)
+  for toxicology.
+version: 1.2.0-wave2r4
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+  - ndhcc_isa
+
+enums:
+
+  ClaimRelationEnum:
+    description: Relations among claims and between evidence and claims. Contradiction is recorded, never resolved by deletion.
+    permissible_values:
+      supports:
+      challenges:
+      qualifies:
+      replicates:
+      contradicts:
+      supersedes:
+
+  ValidationStatusEnum:
+    description: Conformance of the claim's record to its profile, not the truth of the claim.
+    permissible_values:
+      not_validated:
+      conformant:
+      nonconformant_with_findings:
+      waived:
+
+  AgreementEnum:
+    description: Concordance among independent assertions of the same claim.
+    permissible_values:
+      single_assertion:
+      concordant:
+      discordant:
+      not_assessed:
+
+classes:
+
+  KnowledgeClaim:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: The proposition under consideration, about one or more NDHCC records.
+    class_uri: ndhcc:KnowledgeClaim
+    attributes:
+      claim_text:
+        required: true
+      about:
+        range: uriorcurie
+        multivalued: true
+        required: true
+      asserted_by:
+        range: AssertionActivity
+      validation_status:
+        range: ValidationStatusEnum
+      agreement:
+        range: AgreementEnum
+      evidence:
+        range: EvidenceRecord
+        multivalued: true
+      assessments:
+        range: ClaimAssessment
+        multivalued: true
+
+  EvidenceRecord:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: Information used to support, challenge or contextualise a claim, typed with ECO and located in a source artifact.
+    class_uri: ndhcc:EvidenceRecord
+    exact_mappings:
+      - obo:ECO_0000000
+    attributes:
+      evidence_type:
+        range: ControlledValue
+        inlined: true
+        required: true
+        description: An ECO evidence term (for example ECO:0000006 experimental evidence), as a controlled value with its release.
+      source_artifact:
+        range: uriorcurie
+        description: The Dataset, DataFile, publication DOI or survey record the evidence is drawn from.
+      relation_to_claim:
+        range: ClaimRelationEnum
+      derived_from_activity:
+        range: uriorcurie
+        slot_uri: prov:wasGeneratedBy
+      cites:
+        range: Publication
+        multivalued: true
+        description: The publications the evidence is drawn from; round 2b, S-9.
+
+  Publication:
+    is_a: NamedThing
+    slot_usage:
+      title:
+        required: true
+    mixins:
+      - Provenanced
+    description: >-
+      A bibliographic record (round 2b, S-9): genus a publication
+      (IAO_0000311, an information content entity); differentia it is
+      identified by a PubMed id or a DOI and names its authors, journal and
+      year. The citable artifact an EvidenceRecord points at and a
+      GroundingCitation of kind kb_record resolves to. Born from the
+      namhub-pubmed-crawler manifest as derived records under the crawler's
+      service principal, or from a submitter. The four portal annotations
+      the crawler leaves as "Pending Annotation" (nam, study, data type,
+      assay) are empty slots plus a CurationTask, never the literal.
+    class_uri: ndhcc:Publication
+    broad_mappings:
+      - obo:IAO_0000311
+    annotations:
+      identity: Keyed by pubmed_id when present, else by doi, else by (title normalised, publication_year); path publication/{pub_key}.
+    attributes:
+      pubmed_id:
+        pattern: "^\\d+$"
+        description: The PubMed identifier (PMID), digits.
+      pubmed_link:
+        range: uri
+      doi:
+        range: uri
+        description: The DOI as an IRI (NCIT_C71462).
+      authors:
+        multivalued: true
+        description: The author list as published, one string per author (NCIT_C42781 Author).
+      journal:
+        description: Journal name (NCIT_C40976).
+      publication_year:
+        range: integer
+      keywords:
+        multivalued: true
+        description: Publication keywords or MeSH terms, verbatim.
+      open_access_status:
+        range: ControlledValue
+        inlined: true
+        description: Open Access, Restricted Access or Unknown as the crawler's Unpaywall lookup reports it, a ControlledValue.
+      about_studies:
+        range: uriorcurie
+        multivalued: true
+      about_grants:
+        range: uriorcurie
+        multivalued: true
+      about_nams:
+        range: uriorcurie
+        multivalued: true
+      about_datasets:
+        range: uriorcurie
+        multivalued: true
+      data_types:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: CURATOR Publications.data_type values, each resolved through the DataCategoryEnum value set.
+      assays:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: CURATOR Publications.assay values, each resolved through the AssayEnum value set.
+
+  Grant:
+    is_a: NamedThing
+    slot_usage:
+      source_identifier:
+        required: true
+    mixins:
+      - Provenanced
+    description: >-
+      A funding award (round 2b, S-6): genus a grant (OBI_0001636, an
+      information content entity recording an award of funds; NCIT_C16644
+      Grant as a close term); differentia it funds one or more
+      Investigations or Studies and is identified by the funder's number.
+      Not surfaced on the portal (CURATOR Grants); needed by the publication
+      crawler, which searches PubMed by grant number.
+    class_uri: ndhcc:Grant
+    broad_mappings:
+      - obo:OBI_0001636
+    close_mappings:
+      - obo:NCIT_C16644
+    annotations:
+      identity: Keyed by (funding_agency label, grant_number) when a number exists, else by source_identifier; path grant/{grant_key}.
+    attributes:
+      grant_number:
+        description: The funder's award number (NIH format such as UM1TR006029), verbatim.
+      grant_type:
+        description: The mechanism (UM1, R01), verbatim.
+      grant_institution:
+        range: Organization
+      abstract:
+        description: The award abstract, verbatim (IAO_0000315 abstract).
+      investigators:
+        range: Person
+        multivalued: true
+        description: The principal investigators named on the award (OBI_0000103 principal investigator role).
+      funding_agency:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The funder (NCIT_C39409 Funding Agency), a ControlledValue bound to ROR where resolvable.
+      nih_reporter_link:
+        range: uri
+      funds_investigations:
+        range: uriorcurie
+        multivalued: true
+      funds_studies:
+        range: uriorcurie
+        multivalued: true
+
+  AssertionActivity:
+    is_a: NamedThing
+    description: "Who or what asserted the claim and by which method (ECO assertion method: manual or automatic)."
+    class_uri: prov:Activity
+    attributes:
+      assertion_method:
+        range: ControlledValue
+        inlined: true
+        required: true
+        description: ECO assertion method term (ECO:0000218 manual assertion, ECO:0000203 automatic assertion).
+      agent:
+        range: uriorcurie
+        required: true
+        slot_uri: prov:wasAssociatedWith
+      performed_at:
+        range: datetime
+        slot_uri: prov:endedAtTime
+
+  ClaimAssessment:
+    is_a: AssessmentResult
+    description: A confidence, quality, relevance, risk-of-bias or regulatory-sufficiency judgement about a claim; several coexist.
+    class_uri: ndhcc:ClaimAssessment
+    attributes:
+      claim:
+        range: KnowledgeClaim
+        required: true
+      calibration_population:
+      authority_rank:
+        range: AuthorityRank
+        inlined: true
+
+  AuthorityRank:
+    description: Deterministic precedence among competing sources under a named policy. It is not a confidence.
+    class_uri: ndhcc:AuthorityRank
+    attributes:
+      rank:
+        range: integer
+        required: true
+      policy:
+        range: uriorcurie
+        required: true
+
+  ClaimRelation:
+    description: A typed relation between two claims, or between evidence and a claim, kept so that disagreement survives projection.
+    class_uri: ndhcc:ClaimRelation
+    attributes:
+      subject:
+        range: uriorcurie
+        required: true
+      relation:
+        range: ClaimRelationEnum
+        required: true
+      object:
+        range: uriorcurie
+        required: true
+      asserted_by:
+        range: AssertionActivity
+
+  # ----- modality extension stub -------------------------------------------
+
+  AOPLink:
+    description: >-
+      A link from a claim or an assay to an Adverse Outcome Pathway element
+      in AOP-Wiki (identifiers AOP:n, KE:n, KER:n; AOP-Wiki content CC-BY).
+      For toxicology assets (TAMU NDC, NCATS 3D-MOFIB).
+    class_uri: ndhcc:AOPLink
+    attributes:
+      aop_id:
+        range: uriorcurie
+        description: aop.wiki AOP identifier.
+      key_event_id:
+        range: uriorcurie
+      key_event_relationship_id:
+        range: uriorcurie
+      linked_record:
+        range: uriorcurie
+        required: true
+      evidence:
+        range: EvidenceRecord

@@ -1,0 +1,410 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_cou
+name: ndhcc_cou
+title: NDHCC-LinkML Context of Use and landscape ingestion (Wave 2, round 2)
+description: >-
+  Context of Use as a first-class resource, with the question of interest,
+  the decision supported, the target population, the applicability domain,
+  the FDA BEST biomarker category, use tags, the reference or comparator and
+  the acceptance criteria, each a record, never a free-text slot alone. The
+  submitted narrative is kept verbatim beside the structured parse with the
+  parse's method and review state. The module also carries the ingestion
+  record for the 17-column landscape survey and the container that holds a
+  whole landscape instantiation.
+version: 1.2.0-wave2r4
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ndhcc_core
+  - ndhcc_isa
+
+enums:
+
+  BiomarkerCategoryEnum:
+    description: >-
+      The FDA-NIH BEST (Biomarkers, EndpointS, and other Tools) Resource
+      biomarker categories, pinned to the BEST glossary as published by FDA
+      and NIH (NCBI Bookshelf NBK326791, first published 2016-01-28, updated
+      through 2021). Public domain (US Government work). The landscape
+      narrative opens with one of these in 94 of 134 rows (measured
+      2026-10-29).
+    permissible_values:
+      susceptibility_risk:
+        description: Indicates the potential for developing a disease or sensitivity to an exposure.
+      diagnostic:
+        description: Detects or confirms presence of a disease or condition.
+      monitoring:
+        description: Measured repeatedly to assess status of a disease or exposure.
+      prognostic:
+        description: Identifies likelihood of a clinical event, recurrence or progression.
+      predictive:
+        description: Identifies individuals more likely to experience an effect from an exposure or intervention.
+      pharmacodynamic_response:
+        description: Shows that a biological response has occurred in response to an exposure.
+      safety:
+        description: Indicates the likelihood, presence or extent of toxicity as an adverse effect.
+      not_stated:
+        description: The narrative names no BEST category.
+      not_applicable:
+        description: The narrative is "NA" or the asset is not a biomarker.
+
+  UseTagEnum:
+    description: >-
+      Use tags that open or recur in the Context of Use narratives, kept
+      as an open enumeration (values may be added by curation).
+    permissible_values:
+      drug_efficacy_testing:
+      disease_modeling:
+      toxicity_prediction:
+      drug_safety_assessment:
+      drug_discovery_screening:
+      mechanism_elucidation:
+      biomarker_discovery:
+      model_development_or_characterisation:
+      regulatory_qualification:
+      data_infrastructure:
+      training_or_dissemination:
+
+  DecisionConsequenceEnum:
+    description: ASME V&V 40 decision consequence, the severity of a wrong decision.
+    permissible_values:
+      low:
+      medium:
+      high:
+      not_assessed:
+
+  ModelInfluenceEnum:
+    description: ASME V&V 40 model influence, how much the decision rests on the model.
+    permissible_values:
+      low:
+      medium:
+      high:
+      not_assessed:
+
+  ParseMethodEnum:
+    permissible_values:
+      rule_based_lead_phrase:
+        description: The BEST category and use tag read from the narrative's opening phrase by a deterministic rule.
+      curator:
+      language_model_assisted:
+        description: Proposed by a model, queued for review, never written as endorsed.
+
+slots:
+  narrative_verbatim:
+    description: The submitted ContextOfUse text byte for byte, including the JSON array brackets if present.
+    required: true
+
+classes:
+
+  ContextOfUse:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      The Context of Use of a NAM or an assay: the role and scope of the
+      method in a decision, as the submitter states it. First class: it has
+      an IRI and it is the hinge every downstream plane keys on. The
+      narrative is kept verbatim; the structured parse sits beside it with
+      its method and review state. Nearest parent: OBI objective
+      specification (OBI_0000066 is the investigation; the CoU is an
+      information content entity, IAO_0000030, and the Blueprint's
+      credibility module names it).
+    class_uri: ndhcc:ContextOfUse
+    broad_mappings:
+      - obo:IAO_0000030
+    slots:
+      - narrative_verbatim
+    attributes:
+      parse_method:
+        range: ParseMethodEnum
+        required: true
+      review_state:
+        range: ReviewStateEnum
+        required: true
+      biomarker_category:
+        range: BiomarkerCategoryEnum
+        required: true
+        description: The FDA BEST category the narrative opens with, or not_stated.
+      biomarker_category_phrase:
+        description: The exact opening phrase the category was read from.
+      use_tags:
+        range: UseTagEnum
+        multivalued: true
+      question_of_interest:
+        range: QuestionOfInterest
+        inlined: true
+      decision_supported:
+        range: DecisionSupported
+        inlined: true
+      target_population:
+        range: TargetPopulation
+        inlined: true
+      applicability_domain:
+        range: ApplicabilityDomain
+        inlined: true
+      reference_or_comparator:
+        range: ReferenceOrComparator
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      acceptance_criteria:
+        range: AcceptanceCriterion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      disease_or_use_area:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: MONDO or EFO terms named in the narrative.
+      target_system:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: UBERON or CL terms for the tissue or cell the CoU concerns.
+      regulatory_frame:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: The regulatory programme named (FDA ISTAND, OECD TG, EPA), when any.
+      planning_state:
+        range: PlanningStateEnum
+        description: A survey CoU is a plan.
+
+  QuestionOfInterest:
+    description: >-
+      The specific question the NAM is used to answer (ASME V&V 40 step 1).
+      Verbatim where the narrative states it; otherwise derived with a stated method.
+    mixins:
+      - Provenanced
+    attributes:
+      question_text:
+        required: true
+      derivation_method:
+        range: ParseMethodEnum
+
+  DecisionSupported:
+    description: The decision the NAM output informs, and its V&V 40 risk pair (model influence, decision consequence).
+    attributes:
+      decision_text:
+        required: true
+      model_influence:
+        range: ModelInfluenceEnum
+      decision_consequence:
+        range: DecisionConsequenceEnum
+      decision_maker:
+        description: Who decides (sponsor, regulator, investigator), as stated.
+
+  TargetPopulation:
+    description: The population or system the decision concerns (patients, donors, chemicals, cell types).
+    attributes:
+      population_text:
+        required: true
+      species:
+        range: ControlledValue
+        inlined: true
+      disease:
+        range: ControlledValue
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      sex_or_strata:
+        description: Stated strata (sex, age, genotype), verbatim.
+
+  ApplicabilityDomain:
+    description: >-
+      The domain over which the NAM's output is claimed valid: chemical
+      space, concentration range, tissue, time window. For (Q)SAR models it
+      is OECD principle 3.
+    attributes:
+      domain_text:
+        required: true
+      chemical_space:
+        description: As stated (for example a library, a class, a range of logP).
+      concentration_range:
+        range: QuantityValue
+        inlined: true
+      time_window:
+        range: QuantityValue
+        inlined: true
+
+  ReferenceOrComparator:
+    description: >-
+      What the NAM's output is compared with, such as an in vivo reference, a
+      clinical outcome, a reference chemical set or a prior model.
+    attributes:
+      comparator_text:
+        required: true
+      comparator_kind:
+        range: ControlledValue
+        inlined: true
+      reference_dataset:
+        range: uriorcurie
+
+  AcceptanceCriterion:
+    description: >-
+      A prespecified, quantitative or categorical criterion the NAM must
+      meet (for example post-thaw viability at least 70 per cent). It is a
+      threshold as data; the result against it is a QualityAssessment or a
+      CredibilityAssessment, never a Boolean on the criterion.
+    attributes:
+      criterion_text:
+        required: true
+      metric:
+        range: ControlledValue
+        inlined: true
+      comparator_operator:
+        description: at_least, at_most, between, equals.
+      threshold:
+        range: QuantityValue
+        inlined: true
+      source_statement:
+        description: The survey or protocol sentence the criterion was read from.
+
+  # ----- the ingestion record ---------------------------------------------
+
+  LandscapeSurveyRecord:
+    is_a: NamedThing
+    mixins:
+      - Provenanced
+    description: >-
+      One row of a TDC landscape survey, the 17 columns kept verbatim as
+      submitted, with the file and line it came from. It is the evidence
+      record from which Investigation, Study, Assay, Dataset and
+      ContextOfUse are produced; it is never edited. One record per row,
+      134 in the Wave 1 landscape.
+    class_uri: ndhcc:LandscapeSurveyRecord
+    broad_mappings:
+      - prov:Entity
+    attributes:
+      LandscapeId:
+        required: true
+      Comments:
+      StudyAim:
+      StudyName:
+      DatasetName:
+      ContextOfUse:
+      DatasetAssay:
+      UploadByDate:
+      DatasetSpecies:
+      DatasetCategory:
+      DatasetDescription:
+      DatasetFileFormats:
+      ApplicableStandards:
+      DataContributionLead:
+      ExpectedNumberOfFiles:
+      DatasetProcessingLevel:
+      ExpectedNumberOfSamples:
+      DatasetGroup:
+        description: Landscape form 3.0.0 column (nam-hub-models 97bc15b); absent on 1.x rows. Round 2b, S-3.
+      DerivedFrom:
+        description: Landscape form 3.0.0 column; absent on 1.x rows.
+      FileRatio:
+        description: Landscape form 3.0.0 column, replacing ExpectedNumberOfFiles, which stays for 1.x rows and is retired in 3.0.0.
+      FileRatioUnit:
+        description: Landscape form 3.0.0 column; absent on 1.x rows.
+      landscape_form_version:
+        description: Which form the row came from, 1.x (17 columns, DatasetFileFormats as a JSON array, ExpectedNumberOfFiles) or 3.0.0 (20 columns, one row per file type, DatasetGroup, DerivedFrom, FileRatio, FileRatioUnit); set by the ingestion from the header set.
+      produces_assay:
+        range: Assay
+        description: The canonical Assay this row is evidence for.
+      produces_dataset:
+        range: Dataset
+      refusal:
+        range: Refusal
+        inlined: true
+        description: Set when the row was refused; then produces_assay is absent.
+
+  LandscapeSourceFile:
+    is_a: NamedThing
+    description: A submitted survey file, by sha256. A byte copy is recorded as duplicate_of and not re-ingested.
+    attributes:
+      file_name:
+        required: true
+      file_sha256:
+        required: true
+        pattern: "^[0-9a-f]{64}$"
+      row_count:
+        range: integer
+      column_order:
+        multivalued: true
+      duplicate_of:
+        range: LandscapeSourceFile
+      tdc:
+        range: TechnologyDevelopmentCenter
+
+  LandscapeInstantiation:
+    tree_root: true
+    description: >-
+      The container for one instantiation of the landscape: the source
+      files, the survey records, the TDCs, the Investigations with their
+      Studies and Assays, the NAMs, the findings and the refusals. This is
+      the shape linkml-validate checks and the shape the NDHCC-KB producer
+      walks.
+    annotations:
+      identity: The container is one ingestion run's output; its id is {base}landscape-instantiation/{run label}, and its origin_scope and instance_base govern every record inside it (R_ORIGIN_01).
+    slots:
+      - origin_scope
+      - instance_base
+    attributes:
+      id:
+        identifier: true
+        range: uriorcurie
+      as_of:
+        range: datetime
+      source_files:
+        range: LandscapeSourceFile
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      tdcs:
+        range: TechnologyDevelopmentCenter
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      investigations:
+        range: Investigation
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      nams:
+        range: NAM
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      survey_records:
+        range: LandscapeSurveyRecord
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      findings:
+        range: Finding
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Plain findings (duplicate files, study-name variants). Typed findings have their own lists below.
+      collision_findings:
+        range: CollisionFinding
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      source_variant_findings:
+        range: SourceVariantFinding
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      refusals:
+        range: Refusal
+        multivalued: true
+        inlined: true
+        inlined_as_list: true

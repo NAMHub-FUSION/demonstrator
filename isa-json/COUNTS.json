@@ -1,0 +1,97 @@
+{
+ "format": "namhub-v2-isa-json-counts/1",
+ "documents": 7,
+ "totals": {
+  "assays": 196,
+  "data_files": 278,
+  "namo_annotations": 38,
+  "studies": 36,
+  "studies_with_2plus_namo": 5,
+  "studies_with_namo": 32
+ },
+ "records": {
+  "investigations": 7,
+  "nam_studies": 36,
+  "assays": 196,
+  "datasets": 278
+ },
+ "namo": {
+  "assertions": 38,
+  "studies_with_assertion": 32,
+  "commit": "ec7a5fe9e322240eb10f94f5f801976ee914902c",
+  "corrected_build_sha256": "5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb"
+ },
+ "view": {
+  "entries": 281,
+  "refused_rows_not_in_records": 3,
+  "refused_landscape_ids": [
+   "NCATS-Toxicology-001",
+   "NCATS-Toxicology-002",
+   "NCATS-Toxicology-003"
+  ]
+ },
+ "findings_kinds": {
+  "information_gap": 16,
+  "refused_unregistered_prefix": 3,
+  "source_fact": 1,
+  "spelling_crosswalk": 188
+ },
+ "ontology_sources_used": [
+  "NAMO",
+  "OBI"
+ ],
+ "model_schema_files_followed": 19,
+ "per_document": {
+  "BWH-Musculoskeletal.isa.json": {
+   "assays": 43,
+   "data_files": 53,
+   "namo_annotations": 11,
+   "studies": 10,
+   "studies_with_2plus_namo": 3,
+   "studies_with_namo": 8
+  },
+  "CCHMC-GIDiseases.isa.json": {
+   "assays": 55,
+   "data_files": 94,
+   "namo_annotations": 7,
+   "studies": 5,
+   "studies_with_2plus_namo": 2,
+   "studies_with_namo": 4
+  },
+  "JHU-OrganoidIntelligence.isa.json": {
+   "assays": 8,
+   "data_files": 8,
+   "namo_annotations": 8,
+   "studies": 8,
+   "studies_with_namo": 8
+  },
+  "MIT-WomensHealth.isa.json": {
+   "assays": 49,
+   "data_files": 82,
+   "namo_annotations": 1,
+   "studies": 1,
+   "studies_with_namo": 1
+  },
+  "NCATS-FibrosisPathologies.isa.json": {
+   "assays": 12,
+   "data_files": 12,
+   "namo_annotations": 7,
+   "studies": 8,
+   "studies_with_namo": 7
+  },
+  "Stanford-CardiacOrganoids.isa.json": {
+   "assays": 13,
+   "data_files": 13,
+   "namo_annotations": 3,
+   "studies": 3,
+   "studies_with_namo": 3
+  },
+  "TAMU-ChemicalToxicology.isa.json": {
+   "assays": 16,
+   "data_files": 16,
+   "namo_annotations": 1,
+   "studies": 1,
+   "studies_with_namo": 1
+  }
+ }
+}

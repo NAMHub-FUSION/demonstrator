@@ -1,0 +1,1835 @@
+id: https://w3id.org/ndhcc/linkml/namhub_namo_layer
+name: namhub_namo_layer
+title: NAMHub v2.0 NAMO layer (generated from the corrected NAMO LinkML)
+version: 2.0.0-dev
+license: https://creativecommons.org/licenses/by/4.0/
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+default_prefix: ndhcc
+default_range: string
+imports:
+- linkml:types
+- ../ndhcc/ndhcc_core
+enums:
+  NAMOBiologicalOrganizationLevelEnum:
+    description: Generated from NAMO enum BiologicalOrganizationLevelEnum (corrected build).
+    permissible_values:
+      SUBCELLULAR:
+        description: Within a cell - subcellular components and molecular interactions
+      CELLULAR:
+        description: Individual cell level - single cell behavior and properties
+      CELLULAR_NEIGHBORHOOD:
+        description: Cell-cell interactions and local microenvironments
+      TISSUE:
+        description: Tissue-level organization and multicellular structures
+      ORGAN:
+        description: Organ-level physiology and function
+      SYSTEM:
+        description: Organ system and whole-body physiological integration
+  NAMOCaseOrControlEnum:
+    description: Generated from NAMO enum CaseOrControlEnum (corrected build).
+    permissible_values:
+      CASE:
+        meaning: OBI:0002492
+      CONTROL:
+        meaning: OBI:0002493
+  NAMOChannelConfigurationEnum:
+    description: Generated from NAMO enum ChannelConfigurationEnum (corrected build).
+    permissible_values:
+      PARALLEL:
+        description: Parallel channel configuration
+      SERIAL:
+        description: Serial/sequential channel configuration
+      BRANCHING:
+        description: Branching channel configuration
+      CIRCULAR:
+        description: Circular/loop channel configuration
+      SERPENTINE:
+        description: Serpentine channel pattern
+      Y_SHAPED:
+        description: Y-shaped channel junction
+      T_SHAPED:
+        description: T-shaped channel junction
+  NAMOCocultureConfigurationEnum:
+    description: Generated from NAMO enum CocultureConfigurationEnum (corrected build).
+    permissible_values:
+      DIRECT_CONTACT:
+        description: Cells in direct physical contact
+      TRANSWELL:
+        description: Cells separated by permeable membrane
+      CONDITIONED_MEDIA:
+        description: Cells exposed to media conditioned by other cells
+      MICROPATTERN:
+        description: Cells patterned in defined spatial arrangements
+      GRADIENT:
+        description: Cells exposed to chemical or physical gradients
+  NAMOComplexityLevelEnum:
+    description: Generated from NAMO enum ComplexityLevelEnum (corrected build).
+    permissible_values:
+      LOW:
+        description: Simple, well-defined system with limited variables
+      MODERATE:
+        description: Intermediate complexity with multiple interacting components
+      HIGH:
+        description: Complex system with many variables and emergent properties
+  NAMOCrossValidationMethodEnum:
+    description: Generated from NAMO enum CrossValidationMethodEnum (corrected build).
+    permissible_values:
+      K_FOLD:
+        description: K-fold cross-validation
+        meaning: OBI:0200032
+      STRATIFIED_K_FOLD:
+        description: Stratified k-fold cross-validation
+      LEAVE_ONE_OUT:
+        description: Leave-one-out cross-validation
+        meaning: OBI:0200033
+      TIME_SERIES_SPLIT:
+        description: Time series cross-validation
+      MONTE_CARLO:
+        description: Monte Carlo cross-validation
+  NAMODeviceMaterialEnum:
+    description: Generated from NAMO enum DeviceMaterialEnum (corrected build).
+    permissible_values:
+      PDMS:
+        description: Polydimethylsiloxane
+      GLASS:
+        description: Glass
+      PLASTIC:
+        description: Plastic (general)
+      POLYSTYRENE:
+        description: Polystyrene
+      POLYCARBONATE:
+        description: Polycarbonate
+      PMMA:
+        description: Poly(methyl methacrylate)
+      COC:
+        description: Cyclic olefin copolymer
+      SILICON:
+        description: Silicon
+      HYDROGEL:
+        description: Hydrogel materials
+  NAMODigitalTwinScopeEnum:
+    description: Generated from NAMO enum DigitalTwinScopeEnum (corrected build).
+    permissible_values:
+      ORGAN:
+        description: Digital twin of a specific organ
+      PATIENT:
+        description: Digital twin of an individual patient
+      POPULATION:
+        description: Digital twin representing a population
+        meaning: MAMO:0000028
+      PATHWAY:
+        description: Digital twin of biological pathways
+      DISEASE:
+        description: Digital twin of disease progression
+  NAMOFeatureTypeEnum:
+    description: Generated from NAMO enum FeatureTypeEnum (corrected build).
+    permissible_values:
+      MOLECULAR:
+        description: Molecular descriptors and chemical features
+      PHENOTYPIC:
+        description: Phenotypic and physiological features
+      GENOMIC:
+        description: Genomic and genetic features
+      TRANSCRIPTOMIC:
+        description: Gene expression features
+        meaning: EDAM:3308
+      PROTEOMIC:
+        description: Protein abundance and modification features
+        meaning: EDAM:0121
+      METABOLOMIC:
+        description: Metabolite concentration features
+        meaning: EDAM:3172
+      IMAGING:
+        description: Image-derived features
+        meaning: EDAM:3382
+      CLINICAL:
+        description: Clinical and demographic features
+      TEMPORAL:
+        description: Time-series and temporal features
+  NAMOFlowControlMethodEnum:
+    description: Generated from NAMO enum FlowControlMethodEnum (corrected build).
+    permissible_values:
+      SYRINGE_PUMP:
+        description: Syringe pump-driven flow
+      PERISTALTIC_PUMP:
+        description: Peristaltic pump-driven flow
+      GRAVITY_DRIVEN:
+        description: Gravity-driven flow
+      PRESSURE_DRIVEN:
+        description: Pressure-driven flow
+      ELECTROOSMOTIC:
+        description: Electroosmotic flow
+      CAPILLARY_ACTION:
+        description: Capillary action-driven flow
+      PNEUMATIC_VALVES:
+        description: Pneumatic valve control
+      MICROVALVES:
+        description: Integrated microvalves
+  NAMOIntegratedSensorEnum:
+    description: Generated from NAMO enum IntegratedSensorEnum (corrected build).
+    permissible_values:
+      TEER:
+        description: Trans-epithelial electrical resistance sensor
+      OXYGEN:
+        description: Oxygen sensor
+      PH:
+        description: pH sensor
+      TEMPERATURE:
+        description: Temperature sensor
+      PRESSURE:
+        description: Pressure sensor
+      FLOW_RATE:
+        description: Flow rate sensor
+      ELECTROCHEMICAL:
+        description: Electrochemical sensors
+      OPTICAL:
+        description: Optical sensors
+      IMPEDANCE:
+        description: Impedance sensors
+  NAMOInterfaceTypeEnum:
+    description: Generated from NAMO enum InterfaceTypeEnum (corrected build).
+    permissible_values:
+      AIR_LIQUID:
+        description: Air-liquid interface
+      LIQUID_LIQUID:
+        description: Liquid-liquid interface
+      CELL_CELL:
+        description: Direct cell-cell interface
+      TISSUE_TISSUE:
+        description: Tissue-tissue interface
+      VASCULAR_EPITHELIAL:
+        description: Vascular-epithelial interface
+  NAMOInterpretabilityLevelEnum:
+    description: Generated from NAMO enum InterpretabilityLevelEnum (corrected build).
+    permissible_values:
+      BLACK_BOX:
+        description: No interpretability - predictions only
+      INTERPRETABLE:
+        description: Some level of feature importance available
+      EXPLAINABLE:
+        description: Full mechanistic interpretation possible
+      CAUSAL:
+        description: Causal relationships can be inferred
+  NAMOMLAlgorithmEnum:
+    description: Generated from NAMO enum MLAlgorithmEnum (corrected build).
+    permissible_values:
+      RANDOM_FOREST:
+        description: Random Forest algorithm
+      SUPPORT_VECTOR_MACHINE:
+        description: Support Vector Machine
+        meaning: OBI:0000700
+      NEURAL_NETWORK:
+        description: Artificial Neural Networks
+      DEEP_LEARNING:
+        description: Deep learning models
+      GRADIENT_BOOSTING:
+        description: Gradient boosting methods
+        meaning: MESH:D000098404
+      LINEAR_REGRESSION:
+        description: Linear regression models
+        meaning: OBI:0200103
+      LOGISTIC_REGRESSION:
+        description: Logistic regression models
+        meaning: OBI:0200002
+      NAIVE_BAYES:
+        description: Naive Bayes classifier
+      K_MEANS:
+        description: K-means clustering
+        meaning: OBI:0200041
+      REINFORCEMENT_LEARNING:
+        description: Reinforcement learning approaches
+  NAMOMechanicalStimulationTypeEnum:
+    description: Generated from NAMO enum MechanicalStimulationTypeEnum (corrected build).
+    permissible_values:
+      CYCLIC_STRETCH:
+        description: Cyclic stretching
+      SHEAR_STRESS:
+        description: Fluid shear stress
+        meaning: EFO:0022075
+      COMPRESSION:
+        description: Compression forces
+      TENSION:
+        description: Tensile forces
+      HYDROSTATIC_PRESSURE:
+        description: Hydrostatic pressure
+        meaning: EFO:0000534
+      PULSATILE_FLOW:
+        description: Pulsatile flow
+      BREATHING_MOTION:
+        description: Breathing-like cyclic motion
+      PERISTALTIC_MOTION:
+        description: Peristaltic-like motion
+  NAMOMembraneTypeEnum:
+    description: Generated from NAMO enum MembraneTypeEnum (corrected build).
+    permissible_values:
+      POROUS_POLYMER:
+        description: Porous polymer membrane (e.g., PET, PC)
+      PDMS:
+        description: Polydimethylsiloxane membrane
+      COLLAGEN:
+        description: Collagen-based membrane
+      ECM_COATED:
+        description: Extracellular matrix-coated membrane
+      TRACK_ETCHED:
+        description: Track-etched membrane
+      ELECTROSPUN:
+        description: Electrospun fiber membrane
+      HYDROGEL:
+        description: Hydrogel membrane
+  NAMOMicrofluidicArchitectureEnum:
+    description: Generated from NAMO enum MicrofluidicArchitectureEnum (corrected build).
+    permissible_values:
+      SINGLE_CHANNEL:
+        description: Single channel design
+      TWO_CHANNEL:
+        description: Two-channel design with separated compartments
+      MULTI_CHANNEL:
+        description: Multiple channels (>2) design
+      LAYERED:
+        description: Layered/stacked channel architecture
+      RADIAL:
+        description: Radial channel architecture
+      NETWORK:
+        description: Network of interconnected channels
+  NAMOPBPKCompartmentEnum:
+    description: Generated from NAMO enum PBPKCompartmentEnum (corrected build).
+    permissible_values:
+      LIVER:
+        description: Hepatic compartment
+        meaning: UBERON:0002107
+      KIDNEY:
+        description: Renal compartment
+        meaning: UBERON:0002113
+      LUNG:
+        description: Pulmonary compartment
+        meaning: UBERON:0002048
+      BRAIN:
+        description: Central nervous system compartment
+        meaning: UBERON:0000955
+      HEART:
+        description: Cardiac compartment
+        meaning: UBERON:0000948
+      MUSCLE:
+        description: Skeletal muscle compartment
+        meaning: UBERON:0001134
+      FAT:
+        description: Adipose tissue compartment
+      SKIN:
+        description: Dermal compartment
+      BONE:
+        description: Bone tissue compartment
+      GI_TRACT:
+        description: Gastrointestinal tract compartment
+      PLASMA:
+        description: Plasma compartment
+        meaning: UBERON:0001969
+      BLOOD:
+        description: Blood compartment
+  NAMOPredictionOutcomeEnum:
+    description: Generated from NAMO enum PredictionOutcomeEnum (corrected build).
+    permissible_values:
+      TP:
+        description: True Positive
+      FP:
+        description: False Positive
+      TN:
+        description: True Negative
+      FN:
+        description: False Negative
+  NAMOPresenceEnum:
+    description: Generated from NAMO enum PresenceEnum (corrected build).
+    permissible_values:
+      PRESENT:
+        description: The entity is present
+      ABSENT:
+        description: The entity is absent
+      BELOW_DETECTION_LIMIT:
+        description: The entity is below the detection limit
+      ABOVE_DETECTION_LIMIT:
+        description: The entity is above the detection limit
+  NAMORatioTypeEnum:
+    description: Generated from NAMO enum RatioTypeEnum (corrected build).
+    permissible_values:
+      PERCENTAGE:
+        description: Percentage of total cells
+      ABSOLUTE:
+        description: Absolute cell numbers
+      FOLD:
+        description: Fold ratio relative to reference
+  NAMORelativeTimeEnum:
+    description: Generated from NAMO enum RelativeTimeEnum (corrected build).
+    permissible_values:
+      BEFORE: {}
+      AFTER: {}
+      AT_SAME_TIME_AS: {}
+  NAMOSurfaceCoatingEnum:
+    description: Generated from NAMO enum SurfaceCoatingEnum (corrected build).
+    permissible_values:
+      FIBRONECTIN:
+        description: Fibronectin coating
+        meaning: CHEBI:5058
+      COLLAGEN:
+        description: Collagen coating
+        meaning: CHEBI:3815
+      LAMININ:
+        description: Laminin coating
+        meaning: MESH:D007797
+      MATRIGEL:
+        description: Matrigel coating
+      POLY_L_LYSINE:
+        description: Poly-L-lysine coating
+        meaning: CHEBI:53412
+      GELATIN:
+        description: Gelatin coating
+        meaning: CHEBI:5291
+      RGD_PEPTIDE:
+        description: RGD peptide coating
+        meaning: NCIT:C13288
+      ANTI_FOULING:
+        description: Anti-fouling coating
+      OXYGEN_PLASMA:
+        description: Oxygen plasma treatment
+  NAMOThreeDArchitectureEnum:
+    description: Generated from NAMO enum ThreeDArchitectureEnum (corrected build).
+    permissible_values:
+      SPHEROID:
+        description: Spherical 3D cell aggregates
+      ORGANOID:
+        description: Self-organizing 3D structures with organ-like features
+      SCAFFOLD_BASED:
+        description: Cells grown on 3D scaffolds or matrices
+      HYDROGEL_EMBEDDED:
+        description: Cells embedded in hydrogel matrices
+      BIOPRINTED:
+        description: 3D bioprinted structures
+      HANGING_DROP:
+        description: Spheroids formed using hanging drop method
+classes:
+  NAMOLayerThing:
+    abstract: true
+    description: 'Root of the generated NAMO layer: a typed description inside a NAMHub record, identified only when NAMO''s class is.'
+    class_uri: ndhcc:NAMOLayerThing
+    attributes:
+      namo_type:
+        designates_type: true
+        range: string
+        description: The generated class name of this object (the type designator).
+  NAMOAnimalModel:
+    is_a: NAMOModelSystem
+    description: Generated from NAMO class AnimalModel (corrected build).
+    class_uri: ndhcc:NAMOAnimalModel
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/AnimalModel
+    attributes:
+      age_value:
+        range: QuantityValue
+        inlined: true
+        description: Chronological age of the animal at the time of study, as a numeric value with a unit.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/age_value
+      environment:
+        range: ControlledValue
+        inlined: true
+        description: The environmental conditions under which the animal model is maintained.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/environment
+      life_stage:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: UBERON:0000105 HsapDv:0000000 MmusDv:0000000
+        description: The developmental or life-cycle stage of the animal used in the model system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/life_stage
+      species:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: NCBITaxon:1
+        required: true
+        description: The species of the animal used in the model system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/species
+      strain:
+        range: ControlledValue
+        inlined: true
+        description: 'The specific strain of the animal used in the model system. Deliberately unconstrained beyond the class: LinkML dynamic enums cannot filter by taxonomic rank, so any NCBITaxon-rooted enum would be indistinguishable from SpeciesEnum.'
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/strain
+  NAMOBiologicalSystem:
+    is_a: NAMOLayerThing
+    description: Generated from NAMO class BiologicalSystem (corrected build).
+    class_uri: ndhcc:NAMOBiologicalSystem
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/BiologicalSystem
+  NAMOCellLineModel:
+    is_a: NAMOTwoDCellCulture
+    description: 'A model system based on immortalized cell lines that can be maintained in culture indefinitely. Examples: HepG2, A549, Caco-2, etc. Generated from NAMO class CellLineModel (corrected build).'
+    class_uri: ndhcc:NAMOCellLineModel
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/CellLineModel
+    attributes:
+      authentication_method:
+        range: string
+        description: Method used for cell line authentication (e.g., STR profiling, mycoplasma testing)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/authentication_method
+      passage_range:
+        range: string
+        description: Recommended passage number range for experimental use
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/passage_range
+  NAMOCellRatio:
+    is_a: NAMOLayerThing
+    description: Ratio specification for different cell types in co-culture systems. Generated from NAMO class CellRatio (corrected build).
+    class_uri: ndhcc:NAMOCellRatio
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/CellRatio
+    attributes:
+      cell_type:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: CL:0000000
+        description: The cell type for which the ratio is specified
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_type
+      ratio:
+        range: float
+        description: Proportion or ratio of this cell type (0.0-1.0 or absolute numbers)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/ratio
+      ratio_type:
+        range: NAMORatioTypeEnum
+        description: Type of ratio specification (percentage, absolute, fold)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/ratio_type
+  NAMOCellTypeCoverage:
+    is_a: NAMOLayerThing
+    description: Assessment of cell type representation and cellular diversity between systems. Generated from NAMO class CellTypeCoverage (corrected build).
+    class_uri: ndhcc:NAMOCellTypeCoverage
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/CellTypeCoverage
+    attributes:
+      cell_type_proportions:
+        range: NAMOCellTypeProportion
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: Quantitative comparison of cell type proportions.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_type_proportions
+      coverage_percentage:
+        range: float
+        description: Percentage of target cell types represented in the model system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/coverage_percentage
+      missing_cell_types:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: CL:0000000
+        multivalued: true
+        inlined_as_list: true
+        description: List of cell types present in biological system but missing in model.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/missing_cell_types
+      represented_cell_types:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: CL:0000000
+        multivalued: true
+        inlined_as_list: true
+        description: List of cell types present in both model and biological system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/represented_cell_types
+      single_cell_method:
+        range: string
+        description: Method used for single-cell analysis (e.g., scRNA-seq, flow cytometry).
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/single_cell_method
+  NAMOCellTypeProportion:
+    is_a: NAMOLayerThing
+    description: Quantitative comparison of cell type proportions between systems. Generated from NAMO class CellTypeProportion (corrected build).
+    class_uri: ndhcc:NAMOCellTypeProportion
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/CellTypeProportion
+    attributes:
+      biological_proportion:
+        range: float
+        description: Proportion of this cell type in the biological system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/biological_proportion
+      cell_type:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: CL:0000000
+        description: The cell type being compared.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_type
+      model_proportion:
+        range: float
+        description: Proportion of this cell type in the model system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/model_proportion
+      proportion_ratio:
+        range: float
+        description: Ratio of model to biological proportions.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/proportion_ratio
+  NAMOCellularSystem:
+    is_a: NAMONAMModel
+    abstract: true
+    description: Cell-based model systems that use living cells to model biological processes. Includes 2D cultures, 3D systems, and co-cultures. Conforms to MIACA (Minimal Information About a Cellular Assay) standards. Generated from NAMO class CellularSystem (corrected build).
+    class_uri: ndhcc:NAMOCellularSystem
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/CellularSystem
+    attributes:
+      cell_source:
+        range: string
+        description: Source of cells (e.g., primary, iPSC-derived, immortalized cell lines)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_source
+      cell_types:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: CL:0000000
+        multivalued: true
+        inlined_as_list: true
+        description: Cell types present in the cellular system
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_types
+      culture_conditions:
+        range: string
+        description: Standard culture conditions and media used
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/culture_conditions
+  NAMOChannelDimensions:
+    is_a: NAMOLayerThing
+    description: Dimensions of a microfluidic channel according to ISO 10991:2023 definitions for microchannel geometry and dimensions Generated from NAMO class ChannelDimensions (corrected build).
+    class_uri: ndhcc:NAMOChannelDimensions
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/ChannelDimensions
+    attributes:
+      channel_name:
+        range: string
+        description: Name or identifier of the channel (e.g., apical, basolateral, vascular)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/channel_name
+      height:
+        range: float
+        description: Height of the channel in micrometers
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/height
+      length:
+        range: float
+        description: Length of the channel in millimeters
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/length
+      width:
+        range: float
+        description: Width of the channel in micrometers
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/width
+  NAMOCoCulture:
+    is_a: NAMOCellularSystem
+    description: Co-culture systems combining multiple cell types to mimic microenvironments and cell-cell interactions. Generated from NAMO class CoCulture (corrected build).
+    class_uri: ndhcc:NAMOCoCulture
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/CoCulture
+    attributes:
+      cell_ratios:
+        range: NAMOCellRatio
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: Ratios of different cell types in the co-culture
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_ratios
+      coculture_configuration:
+        range: NAMOCocultureConfigurationEnum
+        description: Configuration of co-culture (direct contact, transwell, conditioned media)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/coculture_configuration
+      interaction_mechanisms:
+        range: string
+        multivalued: true
+        description: Mechanisms of cell-cell interaction (paracrine, direct contact, mechanical)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/interaction_mechanisms
+  NAMOConcordanceResult:
+    is_a: NAMOLayerThing
+    description: Generated from NAMO class ConcordanceResult (corrected build).
+    class_uri: ndhcc:NAMOConcordanceResult
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/ConcordanceResult
+    attributes:
+      cell_type_coverage:
+        range: string
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_type_coverage
+      functional_parity:
+        range: string
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/functional_parity
+      molecular_similarity:
+        range: string
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/molecular_similarity
+      pathway_concordance:
+        range: string
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pathway_concordance
+      phenotype_overlap:
+        range: string
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/phenotype_overlap
+      reproducibility:
+        range: string
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/reproducibility
+  NAMOCrossValidation:
+    is_a: NAMOLayerThing
+    description: Cross-validation strategy and results for ML models. Generated from NAMO class CrossValidation (corrected build).
+    class_uri: ndhcc:NAMOCrossValidation
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/CrossValidation
+    attributes:
+      cv_method:
+        range: NAMOCrossValidationMethodEnum
+        description: Type of cross-validation used
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cv_method
+      cv_score:
+        range: float
+        description: Average cross-validation score
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cv_score
+      cv_std:
+        range: float
+        description: Standard deviation of cross-validation scores
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cv_std
+      n_folds:
+        range: integer
+        description: Number of folds in cross-validation
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/n_folds
+  NAMODigitalTwin:
+    is_a: NAMOInSilicoModel
+    description: Computational replicas of biological systems for real-time prediction and personalized modeling. Generated from NAMO class DigitalTwin (corrected build).
+    class_uri: ndhcc:NAMODigitalTwin
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/DigitalTwin
+    attributes:
+      personalization_parameters:
+        range: string
+        multivalued: true
+        description: Parameters used for personalization (genetic, phenotypic, etc.)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/personalization_parameters
+      real_time_data_sources:
+        range: string
+        multivalued: true
+        description: Sources of real-time data for model updating
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/real_time_data_sources
+      twin_scope:
+        range: NAMODigitalTwinScopeEnum
+        description: Scope of digital twin (organ, patient, population)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/twin_scope
+      update_frequency:
+        range: string
+        description: Frequency of model updates based on new data
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/update_frequency
+  NAMODoseResponseSimilarity:
+    is_a: NAMOLayerThing
+    description: Comparison of dose-response relationships between model and biological systems. Generated from NAMO class DoseResponseSimilarity (corrected build).
+    class_uri: ndhcc:NAMODoseResponseSimilarity
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/DoseResponseSimilarity
+    attributes:
+      compound_tested:
+        range: string
+        description: Name of compound used in dose-response testing.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/compound_tested
+      correlation_coefficient:
+        range: float
+        description: Correlation coefficient between dose-response curves.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/correlation_coefficient
+      ec50_ratio:
+        range: float
+        description: Ratio of EC50 values between model and biological system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/ec50_ratio
+      max_response_ratio:
+        range: float
+        description: Ratio of maximum responses between systems.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/max_response_ratio
+  NAMODrugProperties:
+    is_a: NAMOLayerThing
+    description: Physicochemical and pharmacological properties of a drug in PBPK models. Generated from NAMO class DrugProperties (corrected build).
+    class_uri: ndhcc:NAMODrugProperties
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/DrugProperties
+    attributes:
+      clearance:
+        range: float
+        description: Total body clearance (L/h)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/clearance
+      logp:
+        range: float
+        description: Lipophilicity (log P)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/logp
+      molecular_weight:
+        range: float
+        description: Molecular weight (g/mol)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/molecular_weight
+      pka:
+        range: float
+        description: Acid dissociation constant
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pka
+      protein_binding:
+        range: float
+        description: Fraction bound to plasma proteins (0.0-1.0)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/protein_binding
+  NAMOEnrichmentStatistics:
+    is_a: NAMOLayerThing
+    description: Statistical measures for pathway enrichment analysis. Generated from NAMO class EnrichmentStatistics (corrected build).
+    class_uri: ndhcc:NAMOEnrichmentStatistics
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/EnrichmentStatistics
+    attributes:
+      enrichment_score:
+        range: float
+        description: Quantitative enrichment score.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/enrichment_score
+      genes_in_dataset:
+        range: integer
+        description: Number of genes from dataset found in pathway.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/genes_in_dataset
+      genes_in_pathway:
+        range: integer
+        description: Number of genes in the pathway.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/genes_in_pathway
+      p_value:
+        range: float
+        description: Statistical p-value for enrichment.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/p_value
+      q_value:
+        range: float
+        description: False discovery rate corrected p-value.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/q_value
+  NAMOFunctionalAssay:
+    is_a: NAMOLayerThing
+    description: A functional assay used to assess biological capabilities. Generated from NAMO class FunctionalAssay (corrected build).
+    class_uri: ndhcc:NAMOFunctionalAssay
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/FunctionalAssay
+    attributes:
+      assay_result:
+        range: float
+        description: Quantitative result of the assay.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/assay_result
+      assay_type:
+        range: string
+        description: Type of functional assay (e.g., TEER, permeability, metabolic activity).
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/assay_type
+      methodology:
+        range: string
+        description: Detailed methodology for the assay.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/methodology
+      reference_value:
+        range: float
+        description: Reference or control value for comparison.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/reference_value
+      units:
+        range: string
+        description: Units of measurement for the assay result.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/units
+  NAMOFunctionalParity:
+    is_a: NAMOLayerThing
+    description: Evaluation of functional capabilities and physiological responses between systems. Generated from NAMO class FunctionalParity (corrected build).
+    class_uri: ndhcc:NAMOFunctionalParity
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/FunctionalParity
+    attributes:
+      conserved_functions:
+        range: string
+        multivalued: true
+        description: List of biological functions conserved between model and biological system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/conserved_functions
+      dose_response_similarity:
+        range: NAMODoseResponseSimilarity
+        inlined: true
+        description: Comparison of dose-response relationships for therapeutic compounds.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/dose_response_similarity
+      functional_assays:
+        range: NAMOFunctionalAssay
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: List of functional assays used to assess parity.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/functional_assays
+      functional_similarity_score:
+        range: float
+        description: Quantitative score (0.0-1.0) representing functional similarity.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/functional_similarity_score
+      impaired_functions:
+        range: string
+        multivalued: true
+        description: List of functions that are impaired or absent in the model system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/impaired_functions
+  NAMOGene:
+    is_a: NAMOLayerThing
+    description: A gene entity with identifiers and expression information. Generated from NAMO class Gene (corrected build).
+    class_uri: ndhcc:NAMOGene
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/Gene
+    attributes:
+      adjusted_p_value:
+        range: float
+        description: Multiple testing corrected p-value.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/adjusted_p_value
+      ensembl_id:
+        range: string
+        description: Ensembl gene identifier.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/ensembl_id
+      entrez_id:
+        range: integer
+        description: NCBI Entrez gene identifier.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/entrez_id
+      fold_change:
+        range: float
+        description: Fold change in expression compared to control or reference.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/fold_change
+      gene_symbol:
+        range: string
+        description: Standard gene symbol (e.g., HGNC symbol for human genes).
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/gene_symbol
+      p_value:
+        range: float
+        description: Statistical p-value for differential expression.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/p_value
+  NAMOInSilicoModel:
+    is_a: NAMONAMModel
+    abstract: true
+    description: Computational models that simulate biological processes without physical biological components. Generated from NAMO class InSilicoModel (corrected build).
+    class_uri: ndhcc:NAMOInSilicoModel
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/InSilicoModel
+    attributes:
+      computational_method:
+        range: string
+        description: Primary computational method or algorithm used
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/computational_method
+      prediction_scope:
+        range: string
+        description: Scope and limitations of model predictions
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/prediction_scope
+      software_platform:
+        range: string
+        description: Software platform or programming language used
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/software_platform
+      validation_datasets:
+        range: string
+        multivalued: true
+        description: Datasets used for model training and validation
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/validation_datasets
+  NAMOMLModel:
+    is_a: NAMOInSilicoModel
+    description: Machine Learning and AI-based models for prediction, mechanism inference, and hypothesis generation. Generated from NAMO class MLModel (corrected build).
+    class_uri: ndhcc:NAMOMLModel
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/MLModel
+    attributes:
+      cross_validation:
+        range: NAMOCrossValidation
+        inlined: true
+        description: Cross-validation strategy and results
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cross_validation
+      feature_types:
+        range: NAMOFeatureTypeEnum
+        multivalued: true
+        description: Types of features used (molecular, phenotypic, imaging, etc.)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/feature_types
+      ml_algorithm:
+        range: NAMOMLAlgorithmEnum
+        description: Type of machine learning algorithm used
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/ml_algorithm
+      model_interpretability:
+        range: NAMOInterpretabilityLevelEnum
+        description: Level of model interpretability (black box, interpretable, explainable)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/model_interpretability
+      training_data_size:
+        range: integer
+        description: Size of training dataset
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/training_data_size
+  NAMOMechanicalStimulation:
+    is_a: NAMOLayerThing
+    description: Specification of mechanical forces applied to the model system Generated from NAMO class MechanicalStimulation (corrected build).
+    class_uri: ndhcc:NAMOMechanicalStimulation
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/MechanicalStimulation
+    attributes:
+      cyclic_stretch_percent:
+        range: float
+        description: Percentage of cyclic stretch applied (if applicable)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cyclic_stretch_percent
+      duration_minutes:
+        range: float
+        description: Duration of mechanical stimulation in minutes
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/duration_minutes
+      frequency_hz:
+        range: float
+        description: Frequency of mechanical stimulation in Hertz
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/frequency_hz
+      pressure_pascal:
+        range: float
+        description: Pressure applied in Pascals
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pressure_pascal
+      shear_stress:
+        range: float
+        description: Shear stress applied in dyn/cm²
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/shear_stress
+      stimulation_type:
+        range: NAMOMechanicalStimulationTypeEnum
+        multivalued: true
+        description: Type of mechanical stimulation applied
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/stimulation_type
+  NAMOMetabolicModel:
+    is_a: NAMOInSilicoModel
+    description: 'A model that simulates the metabolic processes of an organism or system. Examples: Virtual Physiological Human, ... Generated from NAMO class MetabolicModel (corrected build).'
+    class_uri: ndhcc:NAMOMetabolicModel
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/MetabolicModel
+  NAMOMicrofluidicDesign:
+    is_a: NAMOLayerThing
+    description: Detailed specification of a microfluidic device design including its architecture, materials, dimensions, and functional features. Terms aligned with ISO 10991:2023 Microfluidics Vocabulary standard. Generated from NAMO class MicrofluidicDesign (corrected build).
+    class_uri: ndhcc:NAMOMicrofluidicDesign
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/MicrofluidicDesign
+    attributes:
+      architecture_type:
+        range: NAMOMicrofluidicArchitectureEnum
+        description: The overall architecture type of the microfluidic device
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/architecture_type
+      channel_configuration:
+        range: NAMOChannelConfigurationEnum
+        multivalued: true
+        description: Configuration of channels (e.g., parallel, serial, branching)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/channel_configuration
+      channel_dimensions:
+        range: NAMOChannelDimensions
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: Dimensions of the channels in the device
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/channel_dimensions
+      flow_control_method:
+        range: NAMOFlowControlMethodEnum
+        multivalued: true
+        description: Methods used to control fluid flow in the device
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/flow_control_method
+      interface_type:
+        range: NAMOInterfaceTypeEnum
+        multivalued: true
+        description: Type of interface(s) present in the device
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/interface_type
+      material:
+        range: NAMODeviceMaterialEnum
+        multivalued: true
+        description: Materials used to construct the device
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/material
+      membrane_pore_size:
+        range: float
+        description: Pore size of the membrane in micrometers
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/membrane_pore_size
+      membrane_thickness:
+        range: float
+        description: Thickness of the membrane in micrometers
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/membrane_thickness
+      membrane_type:
+        range: NAMOMembraneTypeEnum
+        description: Type of membrane used in the device if applicable
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/membrane_type
+      number_of_channels:
+        range: integer
+        description: Total number of channels in the device
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/number_of_channels
+      sensors_integrated:
+        range: NAMOIntegratedSensorEnum
+        multivalued: true
+        description: Sensors integrated into the device for monitoring
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/sensors_integrated
+      special_features:
+        range: string
+        multivalued: true
+        description: Additional special features of the device (e.g., valves, mixers, gradient generators)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/special_features
+      surface_treatment:
+        range: NAMOSurfaceCoatingEnum
+        multivalued: true
+        description: Surface treatments or coatings applied to the device
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/surface_treatment
+  NAMOMicrophysiologicalSystem:
+    is_a: NAMONAMModel
+    abstract: true
+    description: Organ-/tissue-on-chip systems that integrate microfluidics, biomaterials, and living cells to replicate tissue-level physiology and dynamics. Conforms to ISO 22916:2022 interoperability requirements for dimensions, connections, and device classification. Generated from NAMO class MicrophysiologicalSystem (corrected build).
+    class_uri: ndhcc:NAMOMicrophysiologicalSystem
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/MicrophysiologicalSystem
+    attributes:
+      mechanical_forces:
+        range: NAMOMechanicalStimulation
+        inlined: true
+        description: Mechanical forces applied to the model system
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/mechanical_forces
+      microfluidic_design:
+        range: NAMOMicrofluidicDesign
+        inlined: true
+        description: Detailed design specifications of the microfluidic device
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/microfluidic_design
+      perfusion_system:
+        range: string
+        description: Description of perfusion and flow systems
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/perfusion_system
+      sensor_integration:
+        range: NAMOIntegratedSensorEnum
+        multivalued: true
+        description: Sensors integrated for real-time monitoring
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/sensor_integration
+  NAMOModelPerformance:
+    is_a: NAMOLayerThing
+    description: Statistical performance metrics for computational models. Generated from NAMO class ModelPerformance (corrected build).
+    class_uri: ndhcc:NAMOModelPerformance
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/ModelPerformance
+    attributes:
+      accuracy:
+        range: float
+        description: Overall accuracy of the model (0.0-1.0)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/accuracy
+      auc:
+        range: float
+        description: Area under the ROC curve
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/auc
+      r_squared:
+        range: float
+        description: R-squared value for regression models
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/r_squared
+      rmse:
+        range: float
+        description: Root mean square error
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/rmse
+      sensitivity:
+        range: float
+        description: Sensitivity/recall of the model (0.0-1.0)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/sensitivity
+      specificity:
+        range: float
+        description: Specificity of the model (0.0-1.0)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/specificity
+  NAMOModelSystem:
+    is_a: NAMOLayerThing
+    abstract: true
+    description: Generated from NAMO class ModelSystem (corrected build).
+    class_uri: ndhcc:NAMOModelSystem
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/ModelSystem
+    attributes:
+      models:
+        range: NAMOModelsRelationship
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/models
+  NAMOModelsRelationship:
+    is_a: NAMOLayerThing
+    description: Generated from NAMO class ModelsRelationship (corrected build).
+    class_uri: ndhcc:NAMOModelsRelationship
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/ModelsRelationship
+    attributes:
+      biological_system_modeled:
+        range: NAMOBiologicalSystem
+        inlined: true
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/biological_system_modeled
+      concordance:
+        range: NAMOConcordanceResult
+        inlined: true
+        description: Metrics used to assess the concordance between the model system and the biological system, such as sensitivity, specificity, and accuracy.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/concordance
+      is_computed:
+        range: boolean
+        description: Indicates whether the model is computed or derived from experimental data.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/is_computed
+      structured_concordance:
+        range: NAMOStructuredConcordanceResult
+        inlined: true
+        description: Detailed structured assessment of concordance between the model system and the biological system, with rich metadata and supporting evidence.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/structured_concordance
+  NAMOMolecularSimilarity:
+    is_a: NAMOLayerThing
+    description: Detailed assessment of molecular-level concordance between model and biological systems. Generated from NAMO class MolecularSimilarity (corrected build).
+    class_uri: ndhcc:NAMOMolecularSimilarity
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/MolecularSimilarity
+    attributes:
+      conserved_genes:
+        range: NAMOGene
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: List of genes with conserved expression patterns between model and target.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/conserved_genes
+      correlation_coefficient:
+        range: float
+        description: Pearson correlation coefficient for expression profiles.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/correlation_coefficient
+      data_source:
+        range: string
+        description: Source of molecular data (e.g., RNA-seq, proteomics, metabolomics).
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/data_source
+      differentially_expressed_genes:
+        range: NAMOGene
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: List of genes that are differentially expressed in the model system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/differentially_expressed_genes
+      methodology:
+        range: string
+        description: Description of experimental methods used for molecular comparison.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/methodology
+      similarity_score:
+        range: float
+        description: Quantitative similarity score (0.0-1.0) based on molecular profiles.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/similarity_score
+      statistical_significance:
+        range: NAMOStatisticalSignificance
+        inlined: true
+        description: Statistical measures of significance for the molecular similarity.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/statistical_significance
+  NAMONAMModel:
+    is_a: NAMOModelSystem
+    abstract: true
+    description: A New Approach Methodology (NAM) model, which is a type of model system that does not involve the use of animals. Generated from NAMO class NAMModel (corrected build).
+    class_uri: ndhcc:NAMONAMModel
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/NAMModel
+    attributes:
+      biological_organization_level:
+        range: NAMOBiologicalOrganizationLevelEnum
+        description: The level of biological organization represented by the model
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/biological_organization_level
+      complexity_level:
+        range: NAMOComplexityLevelEnum
+        description: Level of biological complexity represented (subcellular, cellular, tissue, organ, system)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/complexity_level
+      references:
+        range: NAMOReference
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: Literature references that describe, validate, or support this model
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/references
+      spatial_context:
+        range: string
+        description: Description of spatial organization and context captured by the model
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/spatial_context
+  NAMOOrganOnChip:
+    is_a: NAMOMicrophysiologicalSystem
+    description: 'A model system that simulates the physiological functions of an organ using a microfluidic device. Examples: Airway-on-chip, ... Aligned with ISO 10991:2023 microfluidics terminology. Generated from NAMO class OrganOnChip (corrected build).'
+    class_uri: ndhcc:NAMOOrganOnChip
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/OrganOnChip
+    attributes:
+      cell_source:
+        range: string
+        description: Source of cells (e.g., primary human cells, iPSC-derived, cell line, patient-derived)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_source
+      cell_types:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: CL:0000000
+        multivalued: true
+        inlined_as_list: true
+        description: Cell types present in the organ-on-chip model
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_types
+      organ_modeled:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: UBERON:0000062
+        description: The organ or anatomical structure being modeled (e.g., lung, airway, alveolus)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/organ_modeled
+  NAMOOrganoid:
+    is_a: NAMOThreeDCellCulture
+    description: A 3D cell culture system that self-organizes to recapitulate key structural and functional aspects of an organ or tissue Generated from NAMO class Organoid (corrected build).
+    class_uri: ndhcc:NAMOOrganoid
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/Organoid
+    attributes:
+      culture_system:
+        range: string
+        description: Culture system used (e.g., Matrigel dome, suspension culture, air-liquid interface)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/culture_system
+      differentiation_method:
+        range: string
+        description: Method used to differentiate cells into organoid (e.g., directed differentiation protocol)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/differentiation_method
+      organ_modeled:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: UBERON:0000062
+        description: The organ or tissue being modeled
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/organ_modeled
+  NAMOPBPKCompartment:
+    is_a: NAMOLayerThing
+    description: A physiological compartment in a PBPK model. Generated from NAMO class PBPKCompartment (corrected build).
+    class_uri: ndhcc:NAMOPBPKCompartment
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/PBPKCompartment
+    attributes:
+      blood_flow:
+        range: float
+        description: Blood flow to the compartment (L/h)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/blood_flow
+      compartment_type:
+        range: NAMOPBPKCompartmentEnum
+        description: Type of physiological compartment
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/compartment_type
+      partition_coefficient:
+        range: float
+        description: Tissue-to-plasma partition coefficient
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/partition_coefficient
+      volume:
+        range: float
+        description: Volume of the compartment (L)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/volume
+  NAMOPBPKModel:
+    is_a: NAMOInSilicoModel
+    description: Physiologically Based Pharmacokinetic models that simulate drug absorption, distribution, metabolism, and excretion. Generated from NAMO class PBPKModel (corrected build).
+    class_uri: ndhcc:NAMOPBPKModel
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/PBPKModel
+    attributes:
+      compartments:
+        range: NAMOPBPKCompartment
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: Physiological compartments included in the model
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/compartments
+      drug_properties:
+        range: NAMODrugProperties
+        inlined: true
+        description: Physicochemical and pharmacological properties modeled
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/drug_properties
+      elimination_pathways:
+        range: string
+        multivalued: true
+        description: Drug elimination and metabolism pathways included
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/elimination_pathways
+      species_modeled:
+        range: ControlledValue
+        inlined: true
+        description: Species for which the model is designed
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/species_modeled
+  NAMOPathway:
+    is_a: NAMOLayerThing
+    description: A biological pathway with activity and enrichment information. Generated from NAMO class Pathway (corrected build).
+    class_uri: ndhcc:NAMOPathway
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/Pathway
+    attributes:
+      activity_score:
+        range: float
+        description: Quantitative measure of pathway activity.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/activity_score
+      enrichment_score:
+        range: float
+        description: Statistical enrichment score for the pathway.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/enrichment_score
+      pathway_database:
+        range: string
+        description: Source database (e.g., KEGG, Reactome, GO).
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pathway_database
+      pathway_id:
+        range: string
+        description: Database-specific pathway identifier.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pathway_id
+  NAMOPathwayConcordance:
+    is_a: NAMOLayerThing
+    description: Assessment of biological pathway conservation and activity between model and biological systems. Generated from NAMO class PathwayConcordance (corrected build).
+    class_uri: ndhcc:NAMOPathwayConcordance
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/PathwayConcordance
+    attributes:
+      active_pathways:
+        range: NAMOPathway
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: List of biological pathways that are active in both systems.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/active_pathways
+      divergent_pathways:
+        range: NAMOPathway
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: List of pathways that show different activity patterns.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/divergent_pathways
+      enrichment_statistics:
+        range: NAMOEnrichmentStatistics
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: Statistical measures of pathway enrichment.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/enrichment_statistics
+      pathway_analysis_method:
+        range: string
+        description: Method used for pathway analysis (e.g., GSEA, Over-representation analysis).
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pathway_analysis_method
+      pathway_overlap_score:
+        range: float
+        description: Quantitative score (0.0-1.0) representing pathway overlap.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pathway_overlap_score
+  NAMOPhenotypeOverlap:
+    is_a: NAMOLayerThing
+    description: Comparison of phenotypic manifestations between model and biological systems. Generated from NAMO class PhenotypeOverlap (corrected build).
+    class_uri: ndhcc:NAMOPhenotypeOverlap
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/PhenotypeOverlap
+    attributes:
+      biological_specific_phenotypes:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: HP:0000118 MP:0000001
+        multivalued: true
+        inlined_as_list: true
+        description: List of phenotypes present only in the biological system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/biological_specific_phenotypes
+      model_specific_phenotypes:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: HP:0000118 MP:0000001
+        multivalued: true
+        inlined_as_list: true
+        description: List of phenotypes present only in the model system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/model_specific_phenotypes
+      phenotype_ontology:
+        range: string
+        description: Ontology used for phenotype classification (e.g., HPO, MP).
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/phenotype_ontology
+      phenotype_similarity_score:
+        range: float
+        description: Quantitative score (0.0-1.0) representing phenotypic similarity.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/phenotype_similarity_score
+      shared_phenotypes:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: HP:0000118 MP:0000001
+        multivalued: true
+        inlined_as_list: true
+        description: List of phenotypes present in both model and biological system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/shared_phenotypes
+  NAMOQSARModel:
+    is_a: NAMOInSilicoModel
+    description: Quantitative Structure-Activity Relationship models that predict chemical/biological activity from molecular structure. Generated from NAMO class QSARModel (corrected build).
+    class_uri: ndhcc:NAMOQSARModel
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/QSARModel
+    attributes:
+      activity_endpoint:
+        range: string
+        description: Biological activity or property being predicted
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/activity_endpoint
+      model_performance:
+        range: NAMOModelPerformance
+        inlined: true
+        description: Statistical performance metrics of the model
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/model_performance
+      molecular_descriptors:
+        range: string
+        multivalued: true
+        description: Types of molecular descriptors used (topological, electronic, etc.)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/molecular_descriptors
+      training_dataset_size:
+        range: integer
+        description: Number of compounds in training dataset
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/training_dataset_size
+  NAMOQualityControlMetric:
+    is_a: NAMOLayerThing
+    description: A quality control measure and its associated value. Generated from NAMO class QualityControlMetric (corrected build).
+    class_uri: ndhcc:NAMOQualityControlMetric
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/QualityControlMetric
+    attributes:
+      metric_name:
+        range: string
+        description: Name of the quality control metric.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/metric_name
+      metric_value:
+        range: float
+        description: Value of the quality control metric.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/metric_value
+      pass_fail_status:
+        range: boolean
+        description: Whether this metric passes quality control criteria.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pass_fail_status
+      threshold:
+        range: float
+        description: Acceptable threshold for this metric.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/threshold
+  NAMOReference:
+    is_a: NAMOLayerThing
+    description: A literature reference with identifier and title for citing published work. Generated from NAMO class Reference (corrected build).
+    class_uri: ndhcc:NAMOReference
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/Reference
+    attributes:
+      authors:
+        range: string
+        multivalued: true
+        description: Authors of the publication
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/authors
+      journal:
+        range: string
+        description: Journal or publication venue
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/journal
+      title:
+        range: string
+        required: true
+        description: Title of the referenced publication or dataset
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/title
+      url:
+        range: uri
+        description: URL to access the publication
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/url
+      year:
+        range: integer
+        description: Publication year
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/year
+  NAMOReproducibility:
+    is_a: NAMOLayerThing
+    description: Assessment of experimental reproducibility and consistency of the model system. Generated from NAMO class Reproducibility (corrected build).
+    class_uri: ndhcc:NAMOReproducibility
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/Reproducibility
+    attributes:
+      batch_to_batch_variation:
+        range: float
+        description: Measure of variation between different experimental batches.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/batch_to_batch_variation
+      coefficient_of_variation:
+        range: float
+        description: Coefficient of variation across experimental replicates.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/coefficient_of_variation
+      inter_laboratory_consistency:
+        range: float
+        description: Measure of consistency across different laboratories.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/inter_laboratory_consistency
+      quality_control_metrics:
+        range: NAMOQualityControlMetric
+        inlined: true
+        multivalued: true
+        inlined_as_list: true
+        description: List of quality control measures and their values.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/quality_control_metrics
+      replicate_count:
+        range: integer
+        description: Number of experimental replicates used in assessment.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/replicate_count
+      reproducibility_score:
+        range: float
+        description: Quantitative score (0.0-1.0) representing reproducibility.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/reproducibility_score
+  NAMOStatisticalSignificance:
+    is_a: NAMOLayerThing
+    description: Statistical measures of significance for molecular comparisons. Generated from NAMO class StatisticalSignificance (corrected build).
+    class_uri: ndhcc:NAMOStatisticalSignificance
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/StatisticalSignificance
+    attributes:
+      adjusted_p_value:
+        range: float
+        description: Multiple testing corrected p-value.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/adjusted_p_value
+      confidence_interval_lower:
+        range: float
+        description: Lower bound of confidence interval.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/confidence_interval_lower
+      confidence_interval_upper:
+        range: float
+        description: Upper bound of confidence interval.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/confidence_interval_upper
+      p_value:
+        range: float
+        description: Statistical p-value.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/p_value
+      statistical_test:
+        range: string
+        description: Name of statistical test used.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/statistical_test
+  NAMOStructuredConcordanceResult:
+    is_a: NAMOLayerThing
+    description: Detailed structured assessment of concordance between model and biological systems with rich metadata, evidence, and quantitative measures. Generated from NAMO class StructuredConcordanceResult (corrected build).
+    class_uri: ndhcc:NAMOStructuredConcordanceResult
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/StructuredConcordanceResult
+    attributes:
+      cell_type_coverage:
+        range: NAMOCellTypeCoverage
+        inlined: true
+        description: Assessment of cell type representation and cellular diversity.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/cell_type_coverage
+      functional_parity:
+        range: NAMOFunctionalParity
+        inlined: true
+        description: Evaluation of functional capabilities and physiological responses.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/functional_parity
+      molecular_similarity:
+        range: NAMOMolecularSimilarity
+        inlined: true
+        description: Detailed assessment of molecular-level similarity including gene expression, protein levels, and metabolic profiles.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/molecular_similarity
+      pathway_concordance:
+        range: NAMOPathwayConcordance
+        inlined: true
+        description: Assessment of biological pathway conservation and activity levels.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/pathway_concordance
+      phenotype_overlap:
+        range: NAMOPhenotypeOverlap
+        inlined: true
+        description: Comparison of phenotypic manifestations between model and biological system.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/phenotype_overlap
+      reproducibility:
+        range: NAMOReproducibility
+        inlined: true
+        description: Assessment of experimental reproducibility and consistency.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/reproducibility
+  NAMOThreeDCellCulture:
+    is_a: NAMOCellularSystem
+    description: Three-dimensional cell culture systems including spheroids and organoids. More physiologically relevant with 3D architecture. Generated from NAMO class ThreeDCellCulture (corrected build).
+    class_uri: ndhcc:NAMOThreeDCellCulture
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/ThreeDCellCulture
+    attributes:
+      matrix_composition:
+        range: string
+        description: Composition of extracellular matrix or scaffold material
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/matrix_composition
+      size_range:
+        range: string
+        description: Typical size range of 3D structures
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/size_range
+      three_d_architecture:
+        range: NAMOThreeDArchitectureEnum
+        description: Type of 3D architecture (spheroid, organoid, scaffold-based, etc.)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/three_d_architecture
+  NAMOTissueOnChip:
+    is_a: NAMOMicrophysiologicalSystem
+    description: Tissue-level microphysiological systems that model specific tissue functions and multi-cellular interactions. Aligned with ISO 10991:2023 microfluidics terminology. Generated from NAMO class TissueOnChip (corrected build).
+    class_uri: ndhcc:NAMOTissueOnChip
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/TissueOnChip
+    attributes:
+      anatomical_structure_modeled:
+        range: ControlledValue
+        inlined: true
+        annotations:
+          namo_closure_roots: UBERON:0010000
+        description: The anatomical structure being modeled — a tissue, organ, or other multicellular structure.
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/anatomical_structure_modeled
+      barrier_functions:
+        range: string
+        multivalued: true
+        description: Tissue barrier functions modeled (epithelial, endothelial, etc.)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/barrier_functions
+      tissue_architecture:
+        range: string
+        description: Description of tissue-level architecture and organization
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/tissue_architecture
+  NAMOTwoDCellCulture:
+    is_a: NAMOCellularSystem
+    description: Conventional monolayer cell cultures grown on flat surfaces. Simple but limited in physiological relevance. Generated from NAMO class TwoDCellCulture (corrected build).
+    class_uri: ndhcc:NAMOTwoDCellCulture
+    exact_mappings:
+    - https://w3id.org/monarch-initiative/namo/TwoDCellCulture
+    attributes:
+      confluence_level:
+        range: float
+        description: Typical confluence level maintained (0.0-1.0)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/confluence_level
+      passage_protocol:
+        range: string
+        description: Standard passaging protocol and frequency
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/passage_protocol
+      substrate_type:
+        range: string
+        description: Type of culture substrate (e.g., plastic, glass, coated surfaces)
+        exact_mappings:
+        - https://w3id.org/monarch-initiative/namo/substrate_type

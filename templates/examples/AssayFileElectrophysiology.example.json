@@ -1,0 +1,11 @@
+{
+ "Component": "AssayFileElectrophysiology",
+ "landscapeId": "JHU-OrganoidIntelligence-001",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/a7f1e5bf61",
+ "assay": "multi-electrode array",
+ "dataType": "electrophysiology",
+ "fileFormat": "NWB",
+ "processingLevel": "Level1",
+ "species": "Homo sapiens",
+ "comments": "Baseline Data"
+}

@@ -1,0 +1,688 @@
+{
+  "counts": {
+    "copied_inputs": 25,
+    "main_inputs": 25,
+    "total": 50
+  },
+  "design_version": "1.0",
+  "inputs": [
+    {
+      "bytes": 6274,
+      "origin": "main",
+      "path": "records/ndhcc/landscape/COVERAGE.md",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-records",
+      "sha256": "c4748be53b31ec96841e795682e8f33b5d6c7b9b11cde48154ce1f1459128c47"
+    },
+    {
+      "bytes": 5633,
+      "origin": "main",
+      "path": "records/ndhcc/landscape/MANIFEST.json",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-records",
+      "sha256": "37d7a5bdfd8c23419ff111c7e8800f011fca24d7c9b3055258ff22cade30653a"
+    },
+    {
+      "bytes": 3957229,
+      "origin": "main",
+      "path": "records/ndhcc/landscape/proposals.json",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-records",
+      "sha256": "398f897067a9040359a1600cfc2faa3785c6a11c2c6fe3d9cff76ae31331932e"
+    },
+    {
+      "bytes": 1481,
+      "origin": "copied",
+      "path": "references/namhub-v2/namo-ec7a5fe/LICENSE",
+      "pin": {
+        "kind": "namo_commit",
+        "value": "ec7a5fe9e322240eb10f94f5f801976ee914902c"
+      },
+      "role": "namo-pin",
+      "sha256": "a31a0ddb3e442e7d545c55b7ca70bc3b25107b6e02518e787f52afcdaabad878"
+    },
+    {
+      "bytes": 626,
+      "origin": "copied",
+      "path": "references/namhub-v2/namo-ec7a5fe/MANIFEST.txt",
+      "pin": {
+        "kind": "namo_commit",
+        "value": "ec7a5fe9e322240eb10f94f5f801976ee914902c"
+      },
+      "role": "namo-pin",
+      "sha256": "136a666677427548da76278b3b1e5eed11c63e3b8707fa9e257dc7f44a2c457a"
+    },
+    {
+      "bytes": 104711,
+      "origin": "copied",
+      "path": "references/namhub-v2/namo-ec7a5fe/SHA256SUMS.txt",
+      "pin": {
+        "kind": "namo_commit",
+        "value": "ec7a5fe9e322240eb10f94f5f801976ee914902c"
+      },
+      "role": "namo-pin",
+      "sha256": "e8b47ae454ac3a058e805afb6017eee36b7d06fdd116ee8a285ac76b7a2c9479"
+    },
+    {
+      "bytes": 216780,
+      "origin": "copied",
+      "path": "references/namhub-v2/namo-ec7a5fe/namo.owl.ttl",
+      "pin": {
+        "kind": "namo_commit",
+        "value": "ec7a5fe9e322240eb10f94f5f801976ee914902c"
+      },
+      "role": "namo-pin",
+      "sha256": "689178bfe9998340d6ab4326215ff84bcd983b5a5e6823a2210f39224e6eec11"
+    },
+    {
+      "bytes": 134372,
+      "origin": "copied",
+      "path": "references/namhub-v2/namo-ec7a5fe/namo.shacl.ttl",
+      "pin": {
+        "kind": "namo_commit",
+        "value": "ec7a5fe9e322240eb10f94f5f801976ee914902c"
+      },
+      "role": "namo-pin",
+      "sha256": "205d64b160416765ab2c361196ba715587351db61999589946dadd0486ac0217"
+    },
+    {
+      "bytes": 70192,
+      "origin": "copied",
+      "path": "references/namhub-v2/namo-ec7a5fe/namo.yaml",
+      "pin": {
+        "kind": "namo_commit",
+        "value": "ec7a5fe9e322240eb10f94f5f801976ee914902c"
+      },
+      "role": "namo-pin",
+      "sha256": "8108f2bdebf681214530a1f9581cc1a7e6a0075d77afe9efb97b525633e1f596"
+    },
+    {
+      "bytes": 9454,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/INTEGRATION_SPECIFICATION.md",
+      "pin": {
+        "kind": "sha256",
+        "value": "72726f75b534c94b932b8c4ea7977b7d5ab62559f293d00093559a2cc0cfdf33"
+      },
+      "role": "specification",
+      "sha256": "72726f75b534c94b932b8c4ea7977b7d5ab62559f293d00093559a2cc0cfdf33"
+    },
+    {
+      "bytes": 6124,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/PACKAGE_MANIFEST.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "596272364c70174097647a56f535420a4e71ef15b449c94d5e63ce45cc49622b"
+      },
+      "role": "specification",
+      "sha256": "596272364c70174097647a56f535420a4e71ef15b449c94d5e63ce45cc49622b"
+    },
+    {
+      "bytes": 4458,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/README.md",
+      "pin": {
+        "kind": "sha256",
+        "value": "e1ef2703e20cacdb5217dcee603b8397ad91cbb08f9d02ecf0f1952e5bfc6a73"
+      },
+      "role": "specification",
+      "sha256": "e1ef2703e20cacdb5217dcee603b8397ad91cbb08f9d02ecf0f1952e5bfc6a73"
+    },
+    {
+      "bytes": 1548,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/VERIFICATION_STATUS.md",
+      "pin": {
+        "kind": "sha256",
+        "value": "b82a914989029a29c6671dab91ac9cfa409deeb759c835be3e3e9eba048b57d7"
+      },
+      "role": "specification",
+      "sha256": "b82a914989029a29c6671dab91ac9cfa409deeb759c835be3e3e9eba048b57d7"
+    },
+    {
+      "bytes": 2450,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/VERIFIER_PROFILES.md",
+      "pin": {
+        "kind": "sha256",
+        "value": "406cb28d0bb6f1a6194150c9c61a67d45212aff17ea8a04560234fb73b92aa4b"
+      },
+      "role": "specification",
+      "sha256": "406cb28d0bb6f1a6194150c9c61a67d45212aff17ea8a04560234fb73b92aa4b"
+    },
+    {
+      "bytes": 345520,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/examples/bwh.cou-qc.source.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "8867a1b1d751621cd202d5ad8be9f5aefbf84d6eaecaaac7984069f73d5fa13d"
+      },
+      "role": "example",
+      "sha256": "8867a1b1d751621cd202d5ad8be9f5aefbf84d6eaecaaac7984069f73d5fa13d"
+    },
+    {
+      "bytes": 14280,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/examples/bwh.integration.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "28fde16f5c47334f99766ac09222faaeb5bd60e08237d44eb8480fe87a7cf01d"
+      },
+      "role": "example",
+      "sha256": "28fde16f5c47334f99766ac09222faaeb5bd60e08237d44eb8480fe87a7cf01d"
+    },
+    {
+      "bytes": 29736,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/examples/bwh.isa.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "1e3384c327a943bda0e50090ae8545fbce296cbe14b89e4d89d18e71e4c3d58b"
+      },
+      "role": "example",
+      "sha256": "1e3384c327a943bda0e50090ae8545fbce296cbe14b89e4d89d18e71e4c3d58b"
+    },
+    {
+      "bytes": 2293,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/examples/capture-graph-templates.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "d633d74e11957a06207bb52ac5cac3f1bfda1264a61509312ec586886114d2c6"
+      },
+      "role": "example",
+      "sha256": "d633d74e11957a06207bb52ac5cac3f1bfda1264a61509312ec586886114d2c6"
+    },
+    {
+      "bytes": 128060,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/examples/jhu.cou-qc.source.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "3b63bf1863ce1d4bd45892b8c47e1d347eec6f8b0b870621d43a0d280f739616"
+      },
+      "role": "example",
+      "sha256": "3b63bf1863ce1d4bd45892b8c47e1d347eec6f8b0b870621d43a0d280f739616"
+    },
+    {
+      "bytes": 13574,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/examples/jhu.integration.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "37ac5f1e2f85a700c43fc7fe894bd13931a41acf653f80b1416505aa6a9d4871"
+      },
+      "role": "example",
+      "sha256": "37ac5f1e2f85a700c43fc7fe894bd13931a41acf653f80b1416505aa6a9d4871"
+    },
+    {
+      "bytes": 15462,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/examples/jhu.isa.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "7ab513cc9a723a0d8380f1160c203e666cb5446bbd82cfb697b095dc007bd90d"
+      },
+      "role": "example",
+      "sha256": "7ab513cc9a723a0d8380f1160c203e666cb5446bbd82cfb697b095dc007bd90d"
+    },
+    {
+      "bytes": 3688,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/input-manifest.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "024d098f819fa2fd8bc7c885704a6a3780d7eb743179cf339087c9400debc004"
+      },
+      "role": "specification",
+      "sha256": "024d098f819fa2fd8bc7c885704a6a3780d7eb743179cf339087c9400debc004"
+    },
+    {
+      "bytes": 806989,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/lineage/bwh.source-records.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "ca6119e518009b3598a28c00e52f40a03720fcb5c915e73671dcfb9a6894ef64"
+      },
+      "role": "lineage",
+      "sha256": "ca6119e518009b3598a28c00e52f40a03720fcb5c915e73671dcfb9a6894ef64"
+    },
+    {
+      "bytes": 18867,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/lineage/isa-source-crosswalk.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "50a499c498af7df19a0b6893538a2aa855ba0c3a4bc437450734345f349d7673"
+      },
+      "role": "lineage",
+      "sha256": "50a499c498af7df19a0b6893538a2aa855ba0c3a4bc437450734345f349d7673"
+    },
+    {
+      "bytes": 331207,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/lineage/jhu.source-records.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "7aa022daa29ad4e1fd70ae5f494cd61ccac68681b78bf71c8d69a39ff63e900c"
+      },
+      "role": "lineage",
+      "sha256": "7aa022daa29ad4e1fd70ae5f494cd61ccac68681b78bf71c8d69a39ff63e900c"
+    },
+    {
+      "bytes": 5686,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/tests/acceptance-fixtures.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "7263a1d76575b61b4ee02ca40d7a2120d0bc6a42501d1f87e7de240bfc7c9d8c"
+      },
+      "role": "fixture",
+      "sha256": "7263a1d76575b61b4ee02ca40d7a2120d0bc6a42501d1f87e7de240bfc7c9d8c"
+    },
+    {
+      "bytes": 952,
+      "origin": "copied",
+      "path": "references/namhub-v2/package/tests/packaging-validation.json",
+      "pin": {
+        "kind": "sha256",
+        "value": "aded121e23eab07771881ae09730a017da3967a2f8338a06b95dae0bee9b6435"
+      },
+      "role": "fixture",
+      "sha256": "aded121e23eab07771881ae09730a017da3967a2f8338a06b95dae0bee9b6435"
+    },
+    {
+      "bytes": 24176,
+      "origin": "copied",
+      "path": "references/namhub-v2/prompt/OPUS_IMPLEMENTATION_PROMPT.md",
+      "pin": {
+        "kind": "sha256",
+        "value": "a211f87ea404dee28febc81ccaffb0cc6b06c532f4803bc26630d1261ad6166c"
+      },
+      "role": "prompt",
+      "sha256": "a211f87ea404dee28febc81ccaffb0cc6b06c532f4803bc26630d1261ad6166c"
+    },
+    {
+      "bytes": 12165,
+      "origin": "main",
+      "path": "services/kg_contract/kg_contract.py",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "f288ffba5f8f172c15ca74360cf5dfed3da1c5dd6c37d20f93706da9b6dc4e91"
+    },
+    {
+      "bytes": 23811,
+      "origin": "main",
+      "path": "services/kg_contract/ndhcc_kg_contract.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "efbcb05719e6b374405874cf5524221d56e503c0acd20152a0837a4ba3fb8a34"
+    },
+    {
+      "bytes": 7274,
+      "origin": "main",
+      "path": "services/kg_contract/terminology/ndhcc_qc_cou_terms.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "180ff166b796a21455534cc00ab4acb6d81dc21fda0afa2db2e7d8d992b250e9"
+    },
+    {
+      "bytes": 2295,
+      "origin": "main",
+      "path": "specs/ndhcc/RELEASE_RECORD.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "8ddbacec2c6c37f4f99f56ee0ac966738cf5b07436028dfaa42964f73ab3cab6"
+    },
+    {
+      "bytes": 11549,
+      "origin": "main",
+      "path": "specs/ndhcc/credibility.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "7f505e6aa5d21b8b8703750ffb01765b2244072d8b5b8690c7e5036a3e1bb413"
+    },
+    {
+      "bytes": 10409,
+      "origin": "main",
+      "path": "specs/ndhcc/evidence.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "7e3a7a59f9a0d282b255b79303b086d62a6ddf1ce5992d18349df366dd4f5795"
+    },
+    {
+      "bytes": 14273,
+      "origin": "main",
+      "path": "specs/ndhcc/landscape_value_map.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "1b42fb6abb497761227b4d9cf7d98dba0e76b66d704b223cdde826d319b12904"
+    },
+    {
+      "bytes": 1796,
+      "origin": "main",
+      "path": "specs/ndhcc/ndhcc.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "63860384080c961bf794ede8152309954f2b5e59f8780137ce3560c9f73b8ebe"
+    },
+    {
+      "bytes": 27495,
+      "origin": "main",
+      "path": "specs/ndhcc/ndhcc_core.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "e3a05e0e0c47873b12b9c03b55d130192ecfea09e732180d0039e644315f8c65"
+    },
+    {
+      "bytes": 13884,
+      "origin": "main",
+      "path": "specs/ndhcc/ndhcc_cou.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "20fe0901974337d0cc561057a811e76840306a6765e003229b53e811f4e1022b"
+    },
+    {
+      "bytes": 48002,
+      "origin": "main",
+      "path": "specs/ndhcc/ndhcc_isa.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "998894986cf662ecaca74c441fbc53fe795173816b45b4b9958f4dbaa9cb3242"
+    },
+    {
+      "bytes": 28340,
+      "origin": "main",
+      "path": "specs/ndhcc/ndhcc_qc.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "951fb2afdfa3f7eb44f233127fdd162875ba350f429397682cafc36ea09d6922"
+    },
+    {
+      "bytes": 33352,
+      "origin": "main",
+      "path": "specs/ndhcc/projection.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "73c0e93d4bf04e9b0ede227d387d9bdb70c6a25c7f9c4f1730bb88e3e6404e35"
+    },
+    {
+      "bytes": 9985,
+      "origin": "main",
+      "path": "specs/ndhcc/quality.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "10d06b2d87e7568d17031da5e8d1bc3d77d9f9c40be1db6ff932a5f7b6cf7817"
+    },
+    {
+      "bytes": 8428,
+      "origin": "main",
+      "path": "specs/ndhcc/release.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "f28a2e2176237a50d0f4f42d1153ec7013a6a7c8a568eedf81e059a2ac479b1c"
+    },
+    {
+      "bytes": 7582,
+      "origin": "main",
+      "path": "specs/ndhcc/sage_machinery.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "a1cd72b6779e40ffedb52e8ed9918f3f9133b9ce0524b930615227644310d227"
+    },
+    {
+      "bytes": 3781,
+      "origin": "main",
+      "path": "specs/ndhcc_v2/RELEASE_RECORD.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "89ec1dd326c21b56ef9ae196470447a3e05a74d3768009837b4c25e0005f9869"
+    },
+    {
+      "bytes": 3281,
+      "origin": "main",
+      "path": "specs/ndhcc_v2/RELEASE_RECORD_projection_v2.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "6ab4c9f5bbe69b73e69dfbb846c1751fc2a291698cba62b873e364867349922a"
+    },
+    {
+      "bytes": 18557,
+      "origin": "main",
+      "path": "specs/ndhcc_v2/ndhcc_cou_v2.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "7972cb71775a428328d962529b3eeaef08b823e31e6c6fcf66c1ad0b41f38b8b"
+    },
+    {
+      "bytes": 10702,
+      "origin": "main",
+      "path": "specs/ndhcc_v2/ndhcc_projection_v2.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "21defc606dc74c9c0d84e2d8c672b6d38a2bced901a247a76c0dacb88acc7a3c"
+    },
+    {
+      "bytes": 26175,
+      "origin": "main",
+      "path": "specs/ndhcc_v2/ndhcc_qc_v2.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "6c83ef222d556c915e9d8b8293b0b7d79b3378b1b6aca3e1df8ae1e813475da0"
+    },
+    {
+      "bytes": 668,
+      "origin": "main",
+      "path": "specs/ndhcc_v2/ndhcc_v2.yaml",
+      "pin": {
+        "kind": "nams_main_commit",
+        "value": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+      },
+      "role": "namhub-schema",
+      "sha256": "28a30a015a5f2bcd767b71e15f2c5fcb4fbbcc2703f5e13070cedcb46f7bc069"
+    }
+  ],
+  "package_sources": [
+    {
+      "bytes": 6274,
+      "main_path": "records/ndhcc/landscape/COVERAGE.md",
+      "package_path": "sources/COVERAGE.md",
+      "sha256": "c4748be53b31ec96841e795682e8f33b5d6c7b9b11cde48154ce1f1459128c47"
+    },
+    {
+      "bytes": 5633,
+      "main_path": "records/ndhcc/landscape/MANIFEST.json",
+      "package_path": "sources/MANIFEST.json",
+      "sha256": "37d7a5bdfd8c23419ff111c7e8800f011fca24d7c9b3055258ff22cade30653a"
+    },
+    {
+      "bytes": 2295,
+      "main_path": "specs/ndhcc/RELEASE_RECORD.yaml",
+      "package_path": "sources/RELEASE_RECORD.yaml",
+      "sha256": "8ddbacec2c6c37f4f99f56ee0ac966738cf5b07436028dfaa42964f73ab3cab6"
+    },
+    {
+      "bytes": 11549,
+      "main_path": "specs/ndhcc/credibility.yaml",
+      "package_path": "sources/credibility.yaml",
+      "sha256": "7f505e6aa5d21b8b8703750ffb01765b2244072d8b5b8690c7e5036a3e1bb413"
+    },
+    {
+      "bytes": 10409,
+      "main_path": "specs/ndhcc/evidence.yaml",
+      "package_path": "sources/evidence.yaml",
+      "sha256": "7e3a7a59f9a0d282b255b79303b086d62a6ddf1ce5992d18349df366dd4f5795"
+    },
+    {
+      "bytes": 12165,
+      "main_path": "services/kg_contract/kg_contract.py",
+      "package_path": "sources/kg_contract.py",
+      "sha256": "f288ffba5f8f172c15ca74360cf5dfed3da1c5dd6c37d20f93706da9b6dc4e91"
+    },
+    {
+      "bytes": 14273,
+      "main_path": "specs/ndhcc/landscape_value_map.yaml",
+      "package_path": "sources/landscape_value_map.yaml",
+      "sha256": "1b42fb6abb497761227b4d9cf7d98dba0e76b66d704b223cdde826d319b12904"
+    },
+    {
+      "bytes": 1796,
+      "main_path": "specs/ndhcc/ndhcc.yaml",
+      "package_path": "sources/ndhcc.yaml",
+      "sha256": "63860384080c961bf794ede8152309954f2b5e59f8780137ce3560c9f73b8ebe"
+    },
+    {
+      "bytes": 27495,
+      "main_path": "specs/ndhcc/ndhcc_core.yaml",
+      "package_path": "sources/ndhcc_core.yaml",
+      "sha256": "e3a05e0e0c47873b12b9c03b55d130192ecfea09e732180d0039e644315f8c65"
+    },
+    {
+      "bytes": 13884,
+      "main_path": "specs/ndhcc/ndhcc_cou.yaml",
+      "package_path": "sources/ndhcc_cou.yaml",
+      "sha256": "20fe0901974337d0cc561057a811e76840306a6765e003229b53e811f4e1022b"
+    },
+    {
+      "bytes": 18557,
+      "main_path": "specs/ndhcc_v2/ndhcc_cou_v2.yaml",
+      "package_path": "sources/ndhcc_cou_v2.yaml",
+      "sha256": "7972cb71775a428328d962529b3eeaef08b823e31e6c6fcf66c1ad0b41f38b8b"
+    },
+    {
+      "bytes": 48002,
+      "main_path": "specs/ndhcc/ndhcc_isa.yaml",
+      "package_path": "sources/ndhcc_isa.yaml",
+      "sha256": "998894986cf662ecaca74c441fbc53fe795173816b45b4b9958f4dbaa9cb3242"
+    },
+    {
+      "bytes": 23811,
+      "main_path": "services/kg_contract/ndhcc_kg_contract.yaml",
+      "package_path": "sources/ndhcc_kg_contract.yaml",
+      "sha256": "efbcb05719e6b374405874cf5524221d56e503c0acd20152a0837a4ba3fb8a34"
+    },
+    {
+      "bytes": 28340,
+      "main_path": "specs/ndhcc/ndhcc_qc.yaml",
+      "package_path": "sources/ndhcc_qc.yaml",
+      "sha256": "951fb2afdfa3f7eb44f233127fdd162875ba350f429397682cafc36ea09d6922"
+    },
+    {
+      "bytes": 26175,
+      "main_path": "specs/ndhcc_v2/ndhcc_qc_v2.yaml",
+      "package_path": "sources/ndhcc_qc_v2.yaml",
+      "sha256": "6c83ef222d556c915e9d8b8293b0b7d79b3378b1b6aca3e1df8ae1e813475da0"
+    },
+    {
+      "bytes": 668,
+      "main_path": "specs/ndhcc_v2/ndhcc_v2.yaml",
+      "package_path": "sources/ndhcc_v2.yaml",
+      "sha256": "28a30a015a5f2bcd767b71e15f2c5fcb4fbbcc2703f5e13070cedcb46f7bc069"
+    },
+    {
+      "bytes": 33352,
+      "main_path": "specs/ndhcc/projection.yaml",
+      "package_path": "sources/projection.yaml",
+      "sha256": "73c0e93d4bf04e9b0ede227d387d9bdb70c6a25c7f9c4f1730bb88e3e6404e35"
+    },
+    {
+      "bytes": 3957229,
+      "main_path": "records/ndhcc/landscape/proposals.json",
+      "package_path": "sources/proposals.json",
+      "sha256": "398f897067a9040359a1600cfc2faa3785c6a11c2c6fe3d9cff76ae31331932e"
+    },
+    {
+      "bytes": 9985,
+      "main_path": "specs/ndhcc/quality.yaml",
+      "package_path": "sources/quality.yaml",
+      "sha256": "10d06b2d87e7568d17031da5e8d1bc3d77d9f9c40be1db6ff932a5f7b6cf7817"
+    },
+    {
+      "bytes": 8428,
+      "main_path": "specs/ndhcc/release.yaml",
+      "package_path": "sources/release.yaml",
+      "sha256": "f28a2e2176237a50d0f4f42d1153ec7013a6a7c8a568eedf81e059a2ac479b1c"
+    }
+  ],
+  "pins": {
+    "namo_commit": "ec7a5fe9e322240eb10f94f5f801976ee914902c",
+    "nams_main_commit": "ded87735dce62e75f7d4bd2279cfb028f46107d2"
+  },
+  "schema": "namhub-v2-source-manifest/1",
+  "unit": "nams-u-namhub-v2-inventory"
+}

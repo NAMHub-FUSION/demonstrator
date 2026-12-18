@@ -1,0 +1,142 @@
+{
+  "format": "namhub-v2-tdc-abstracts/1",
+  "source": {
+    "path": "references/namhub-v2/tdc-abstracts/TDC_Abstracts_NIH_Reporter.xlsx",
+    "sha256": "593e240b78f0d23cfc38da12a00d37a0b57188200fbc9fbf21ef7e26b4f4b062",
+    "bytes": 20082,
+    "sheet": "Sheet1",
+    "headers": [
+      "Title of Application",
+      "NIH Reporter URL",
+      "Project Abstract",
+      "Contact PI",
+      "Highest Degree",
+      "Title",
+      "Email",
+      "Labaratory Website",
+      "Institution"
+    ],
+    "data_rows": 7
+  },
+  "records": [
+    {
+      "source_row": 2,
+      "tdc": "https://data.namhub.org/ndhcc/tdc/MIT-WomensHealth",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/MIT-WomensHealth",
+      "application_title": "NAMs for Clinical Translation of Therapeutics for Systemic Gynecology Diseases",
+      "reporter_url": "https://reporter.nih.gov/search/T35fhMuj4EGDeAjre9JENg/project-details/11305605",
+      "nih_application_id": "11305605",
+      "abstract": "Specific Aims: NAMs Technology Development Center for Women\u2019s Health, \u201cNAMs TDC-WH\u201d\nThe \u201cNAMs TDC-WH\u201d brings together an international multidisciplinary team, from basic scientists to clinical\npractitioners, lower the barriers for developing new drugs to treat a spectrum of gynecology disorders ranging\nfrom endometriosis to heavy menstrual bleeding and polycystic ovary syndrome (PCOS). This overarching\ngoal will be facilitated by an existing well-funded core infrastructure at MIT in Center for Gynepathology\nResearch that links clinicians, engineers, and scientists in academia and industry to build living patient avatars\nfor endometriosis, adenomyosis and other gynecology diseases (Figure 1. The living patient avatars that will\nbe rigorously tested and translated in the NAMS TDC-WH have been developed since their inception as\n\u201ccombinatorial NAMs\u201d. Computational systems biology and bioinformatics analysis of clinical data (deep\nphenotyping and -omics) guided the design and operation of microphysiological systems (MPS) to capture key\nbiological phenomena involved in disease and response to drugs, with performance of the MPS benchmarked\nagainst in vivo data. For this proposed project, we expand the computational and the clinical teams to capture\na more comprehensive picture of the patient population, including genetic diversity and evolving aspects of the\npain phenotype. We focus primarily here on combinatorial NAMs for female reproductive tissues, but include\nliver and other organ systems, recognizing the systemic nature of these diseases and the requirement that any\ndrugs developed with gynecology tissues as a target require metabolic and safety assessments in a systemic\nmanner. We test the hypothesis that pain phenotypes in humans relevant for endometriosis can be captured\nadequately via the combinatorial NAMs approach. The aims of the TDC-WH are to (i) elevate these\ntechnologies to the rigorous criteria needed for regulatory activities related to planning and interpreting human\nclinical trials for these drugs (ii) further strengthen the ties to the clinical phenotyping, genetics and\nbioinformatics communities whose input are needed to design physiologically relevant NAMs and benchmark\nthem against in vivo for specific therapeutic targets (iii) translate the NAMs into use via example pre-clinical\nuse cases in collaboration with Pharma. Finally, in addition to the technologies that have already been\ncommercialized or in the process of being commercialized, we aim to translate the new platform technologies\nunder development into wide availability through commercial partners. This will be accomplished through a\ncomprehensive spectrum of education and outreach activities, including videos, hands-on tutorials, and\ntranslation of alpha versions of technologies for early feedback on user experience.",
+      "contact_pi": {
+        "name_as_recorded": "GRIFFITH, LINDA G",
+        "highest_degree": "PhD",
+        "title": "Professor of Biological and Mechanical Engineering and MacVicar Fellow; ",
+        "email": "griff@mit.edu",
+        "laboratory_website": "http://lgglab.mit.edu/",
+        "institution": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY"
+      }
+    },
+    {
+      "source_row": 3,
+      "tdc": "https://data.namhub.org/ndhcc/tdc/Stanford-CardiacOrganoids",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/Stanford-CardiacOrganoids",
+      "application_title": "Advancing Personalized Cardiac Organoids - Converging In Vitro, In Chemico, and In Silico Models",
+      "reporter_url": "https://reporter.nih.gov/search/T35fhMuj4EGDeAjre9JENg/project-details/11305575",
+      "nih_application_id": "11305575",
+      "abstract": "Project Summary/Abstract\nCardiac disease remains the leading cause of mortality, yet existing models fail to capture the complexity\nnecessary for effective therapeutic development. COIN (Cardiac Organoids in Niches) integrates in silico, in\nchemico, and in vitro methodologies to engineer patient-specific cardiac niches, enhancing disease fidelity and\ntherapeutic screening. By leveraging AI-driven modeling, biomaterials engineering, and multi-omics analysis,\nCOIN establishes a scalable, reproducible NAMs platform for disease modeling and drug discovery. COIN\u2019s AI-\npowered niche design tailors cardiac microenvironments to genetic, sex, and age profiles, improving disease\nrelevance and therapeutic predictability. Innovations in biomaterials engineering refine extracellular matrix (ECM)\nproperties to replicate human cardiac physiology, while organoid villages enhance translational accuracy. Multi-\nscale validation ensures COIN models faithfully reproduce patient-specific disease phenotypes, supporting\nregulatory qualification and preclinical safety assessment. COIN collaborates with the VQN to establish\nregulatory validation benchmarks and with the NDHCC to facilitate FAIR-compliant multi-omics data-sharing.\nSupported by the nation\u2019s largest academic iPSC biobank and the Stanford Center for Genomics and\nPersonalized Medicine, COIN unites leading experts in bioinformatics, AI, biomaterials, and organoid\nengineering to develop standardized, regulatory-ready NAMs models. Comprehensive technical characterization\nensures functional validation, disease fidelity, and industry readiness. Training and outreach initiatives drive\ninterdisciplinary collaboration and workforce development, fostering broad industry adoption. By integrating\nmulti-scale modeling, high-throughput biomaterials engineering, and AI-driven analytics, COIN reduces reliance\non animal models, advances precision drug discovery, and establishes a gold-standard NAMs platform for\ncardiac medicine.",
+      "contact_pi": {
+        "name_as_recorded": "WU, JOSEPH C.",
+        "highest_degree": "MD PhD",
+        "title": "Director of the Stanford Cardiovascular Institute and the Simon H. Stertzer, MD, Professor of Medicine and Radiology",
+        "email": "joewu@stanford.edu",
+        "laboratory_website": "https://med.stanford.edu/wulab.html",
+        "institution": "STANFORD UNIVERSITY"
+      }
+    },
+    {
+      "source_row": 4,
+      "tdc": "https://data.namhub.org/ndhcc/tdc/JHU-OrganoidIntelligence",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/JHU-OrganoidIntelligence",
+      "application_title": "DROIDp \u2013 Drug Research Organoid-Integrated Development Platform: a Combinatorial NAM for Assessment of in vitro Learning and Memory in Drug and Chemical Testing",
+      "reporter_url": "https://reporter.nih.gov/search/CRFWUlrG8E2pEVVpd3KIPg/project-details/11304971",
+      "nih_application_id": "11304971",
+      "abstract": "The rates of neurodevelopmental disorders and Alzheimer\u2019s disease are rising, yet success in drug development and public health interventions remains limited. Developmental neurotoxicity testing is hindered by reliance on animal models, creating a backlog of untested chemicals. The proposal outlines a Drug Research Organoid-Integrated Development platform (DROIDp) \u2013 an in vitro neural system that combines human iPSCderived 3D brain organoids with advanced sensors in form of 2D and 3D microelectrode arrays, and AI-driven analytics \u2013 to develop a combinatorial New Approach Methodologies (NAMs) of learning and memory. This approach is a novel combinatorial NAMs, serving as a human-based alternative to traditional animal behavior studies in neuropharmacology and (developmental) neurotoxicology. In DROIDp, organoids will be stimulated using open- and closed-loop paradigms, measuring neural activity, synaptic plasticity, and network dynamics in response to stimuli to develop a set of neural learning metrics, which can assess neural function in disease settings or in response to neuroactive compounds. The study will evaluate organoids derived from both healthy individuals and patients with SYNGAP1-related disorders and Alzheimer\u2019s disease, testing their neural responses and sensitivity to pharmacological interventions. Data from electrophysiology, transcriptomics, and extracellular vesicle (EV) profiling will be analyzed using self-supervised learning and explainable AI (xAI) to correlate the in vitro data to clinical data to develop robust biomarkers for function. By enabling measurement of learning and memory processes in human neural tissue, the platform addresses a critical gap: current in vitro assays cannot capture higher-order neural responses, and evaluations of neurotoxicity or drug efficacy still rely on animal behavioral tests. This interdisciplinary project led by a team with a well-established history of collaboration, fostering a cohesive and productive working environment. The team\u2019s expertise spans neuroscience, toxicology, engineering, data science and neuroethics to drive a paradigm shift in drug development and chemical safety testing. DROIDp will advance neuroscience by enabling human-based models of neurodevelopmental and neurodegenerative disorders for studying disease mechanisms and evaluating candidate therapeutics. It will offer a more predictive tool for developmental neurotoxicity testing, capturing complex neural functions to improve risk assessment. Expected outcomes include a fully developed, standardized organoid platform demonstrating reliable readouts of learning and memory on the cellular level, reproducibility across batches and cell lines across many individuals, and responsiveness to known neuroactive compounds, yielding performance benchmarks ready for formal validation by the NIH Complement-ARIE network or regulatory agencies. Successful completion will deliver a combinatorial NAMs in neuroscience \u2013 a critical need identified by the Complement-ARIE program\u2019s consortium. This outcome is expected to significantly improve the predictive accuracy, efficiency, and ethical standards of preclinical drug discovery and toxicity screening.",
+      "contact_pi": {
+        "name_as_recorded": "SMIRNOVA, LENA ",
+        "highest_degree": "PhD",
+        "title": "Assistant Professor Environmental Health and Engineering Bloomberg School of Public Health",
+        "email": "lsmirno1@jhu.edu",
+        "laboratory_website": "https://www.lenasmirnovalab.com",
+        "institution": "JOHNS HOPKINS UNIVERSITY Center for Alternatives to Animal Testing (CAAT)"
+      }
+    },
+    {
+      "source_row": 5,
+      "tdc": "https://data.namhub.org/ndhcc/tdc/BWH-Musculoskeletal",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/BWH-Musculoskeletal",
+      "application_title": "Technology development center for integrative physiologic models of the human musculoskeletal system",
+      "reporter_url": "https://reporter.nih.gov/search/T35fhMuj4EGDeAjre9JENg/project-details/11304792",
+      "nih_application_id": "11304792",
+      "abstract": "Abstract\n Musculoskeletal (MSK) disorders affect approximately 126.6 million adults in the United States, accounting\nfor more than half of the adult population. The development of disease-modifying drugs (DMDs) for these\nconditions remains particularly challenging due to subjective clinical assessments, the absence of reliable\nanimal models that closely mimic human pathology, and the high costs associated with large-animal studies.\nMSK disorders are influenced by various factors, including environmental exposures, aging, hormonal\nchanges, degenerative diseases, and injuries, impacting individuals across all demographics. While surgical\ninterventions are sometimes an option, they often have high failure rates, leading to disability and progressive\ntissue deterioration. The financial burden is immense, with U.S. healthcare costs related to MSK conditions\nexceeding $400 billion annually.\n To overcome these challenges, innovative preclinical platforms incorporating human cells and tissues are\ncrucial for generating reliable data to support DMD development. Our team consists of experts with a strong\ntrack record in bioengineered systems that accurately replicate human MSK structures and functions.\nLeveraging our extensive experience with stem cells, organoids, and advanced in vitro culture platforms, we\npropose the establishment of an MSK New Approach Methodologies (NAMs)Technical Development Center\n(TDC) to drive the innovation of combinatory physiological models for muscle, cartilage, tendon, and\nintervertebral disc research.\n Through this initiative, we will investigate MSK pathologies\u2014including mechanical overloading,\ninflammation, and injury\u2014while considering key influences such as environmental exposures, aging, and\nhormonal effects. Additionally, by collaborating closely with the Consortium Steering Committee, the Validation\nand Qualification Network (VQN), and the NAMs Data Hub and Coordinating Center (NDHCC), the MSK NAMs\ndeveloped through this effort will be widely accessible to a broad range of downstream users.",
+      "contact_pi": {
+        "name_as_recorded": "ZHANG, Y. SHRIKE ",
+        "highest_degree": "PhD",
+        "title": "Associate Professor of Medicine",
+        "email": null,
+        "laboratory_website": "https://shrikezhang.com",
+        "institution": "BRIGHAM AND WOMEN'S HOSPITAL"
+      }
+    },
+    {
+      "source_row": 6,
+      "tdc": "https://data.namhub.org/ndhcc/tdc/TAMU-ChemicalToxicology",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/TAMU-ChemicalToxicology",
+      "application_title": "NAMs-Decisions Center: New Approach Methods for Decisions on Industrial and Consumer-Use Chemicals",
+      "reporter_url": "https://reporter.nih.gov/search/T35fhMuj4EGDeAjre9JENg/project-details/11303158",
+      "nih_application_id": "11303158",
+      "abstract": "PROJECT SUMMARY\nThe NAMs Decisions Center is a multidisciplinary team of scientists, engineers, modelers, and educators working\nto integrate New Approach Methodologies (NAMs) into regulatory decision-making for chemical safety\nassessment. The primary goal of the Center is to develop defined approaches for using mature combinatorial in\nvitro and in silico NAMs to enhance read-across methods, reducing reliance on animal testing. A key challenge\nin replacing traditional animal tests is proving sufficient similarity between chemicals, which is required for\nregulatory acceptance of read-across approaches. A systematic review of over 1,100 industry-proposed read-\nacross adaptations submitted to the European Chemicals Agency (ECHA) found that only 8% were accepted,\nprimarily due to insufficient toxicokinetic and toxicodynamic data\u2014gaps that NAMs could help fill. To address\nthis, the Center proposes five Specific Aims. Aim 1: Center Management and International Integration, will ensure\neffective governance through an Internal Steering Committee and guidance from an External Advisory\nCommittee with international representation from regulatory agencies, industry and NGOs. Aim 2: Developing\nPopulation-Based NAMs for Read-Across, will be focused on improving read-across approaches using\npopulation-based in vitro and in silico NAMs. This work will include complex in vitro models for gut permeability,\nliver metabolism, and renal clearance, population variability studies using human-derived cell panels, ion mobility\nspectrometry-mass spectrometry as a rapid tool for toxicokinetics, toxicodynamic variability assessment with\nhuman lymphoblast cell lines, these will be combined into population-toxicokinetics/toxicodynamics NAMs. Three\npilot projects focused on Center-relevant studies will be also included. Aim 3: NAMs Technology Development\nand Commercialization, will consist of three cores: Administrative Core will provide Center oversight, Data\nManagement & Bioinformatics Core will be responsible for data integration and biostatistics support, and NAMs\nResources Core will include resources for Device Fabrication and Transcriptomics. Aim 4: NAMs Qualification\nand Regulatory Acceptance, will ensure the robustness and reproducibility of the individual and combinatorial\nNAMs. With expertise in regulatory qualification, this Aim will help facilitate regulatory acceptance of Center-\ndeveloped NAMs-based approaches. Aim 5: Training, Outreach, and Stakeholder Engagement, will conduct\nEthical, Legal, and Social Implications (ELSI) research (identify stakeholder concerns, clarify validation\nexpectations, and refine communication strategies), workforce development & training (create NAMs education\nmaterials for high-school/college students, regulators, industry professionals, and academics), and Community\nEngagement (encourage regulatory adoption through targeted workshops and read-across case studies).\nOverall, the NAMs Decisions Center aims to revolutionize chemical safety assessments by integrating NAMs\ninto defined read-across approaches. By accelerating chemical evaluations and reducing reliance on animal\ntesting, this initiative will make a significant impact on public health and regulatory decision-making.",
+      "contact_pi": {
+        "name_as_recorded": "RUSYN, IVAN ",
+        "highest_degree": "MD PhD",
+        "title": "Professor, Veterinary Physiology and Pharmacology, College of Veterinary Medicine and Biomedical Sciences",
+        "email": "IRusyn@cvm.tamu.edu",
+        "laboratory_website": null,
+        "institution": "TEXAS A&M AGRILIFE RESEARCH"
+      }
+    },
+    {
+      "source_row": 7,
+      "tdc": "https://data.namhub.org/ndhcc/tdc/CCHMC-GIDiseases",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/CCHMC-GIDiseases",
+      "application_title": "Patient-specific, combinatorial NAMs for gastrointestinal diseases and drug response prediction",
+      "reporter_url": "https://reporter.nih.gov/search/T35fhMuj4EGDeAjre9JENg/project-details/11302052",
+      "nih_application_id": "11302052",
+      "abstract": "ABSTRACT\n Millions of people in the US are impacted by gastrointestinal diseases including Inflammatory Bowel\nDisease (IBD), Metabolic Disfunction Associated Steatotic Liver Disease (MASLD) and Pancreatitis. There are\nonly a small number of drugs for IBD and MASLD, and none for Pancreatitis, making this a critically significant\nclinical question. Animal models have proven inadequate surrogates for these diseases and reliance on current\npreclinical evaluations are considered to be among the most problematic steps in drug discovery. The goal of\nCincinnati Advanced NAM Development and Operational Research center (CANDOR) is to develop\ncombinatorial New Approach Methodologies (NAMs) that more accurately model the pathophysiologic\ncomplexity and drug responses in patients with these gastrointestinal (GI) diseases.\n We have established an interdisciplinary team of collaborators of clinicians, scientists, experimental and\ncomputational biologists with a history of developing in vitro organoid and in silico NAMs with a focus on\ninflammatory diseases of the GI tract. CANDOR will provide a collaborative pipeline starting with existing cohorts\nof deeply phenotyped patients with IBD, MASLD, and Pancreatitis. Clinical data and patient samples will be used\nto build in silico NAMs, based on molecular pathways and cell-cell interactions that corelate with patient outcome\nand drug response. Each disease will have a corresponding in vitro NAM comprising intestinal, liver, and\npancreatic organoids each with immune cells. Pluripotent stem cell banks have been generated from patients\nwith each of these diseases, and healthy controls, and all organoid platforms are established and benchmarked\nto human samples.\n The aims of CANDOR are to establish in vitro NAMs that accurately model clinical features of IBD,\nMASLD, and Pancreatitis; to build disease-focused in silico NAMs that are based on gene regulatory, cell-cell\ninteractions, and pharmacometric models from patients and combine these with data from in vitro NAMs; and to\nvalidate and disseminate combinatorial NAM technologies through training, outreach, and distribution.",
+      "contact_pi": {
+        "name_as_recorded": "WELLS, JAMES M",
+        "highest_degree": "PhD",
+        "title": "Professor of Pediatrics; Director for Research, Division of Endocrinology; Chief Scientific Officer,\u00a0Center for Stem Cell and Organoid Medicine (CuSTOM)",
+        "email": "james.wells@cchmc.org",
+        "laboratory_website": "https://www.cincinnatichildrens.org/research/divisions/d/dev-biology/labs/wells",
+        "institution": "CINCINNATI CHILDRENS HOSP MED CTR/UNIVERSITY OF CINCIINNATI"
+      }
+    },
+    {
+      "source_row": 8,
+      "tdc": "https://data.namhub.org/ndhcc/tdc/NCATS-FibrosisPathologies",
+      "investigation": "https://data.namhub.org/ndhcc/investigation/NCATS-FibrosisPathologies",
+      "application_title": "An Integrated Multiorgan Platform of 3D Microtissues to Model and Understand Interindividual Drug Susceptibility in Fibrotic Pathologies (3D-MOFIB)",
+      "reporter_url": null,
+      "nih_application_id": null,
+      "abstract": "We propose a comprehensive Technology Development Center (TDC) to generate and integrate functional\u00a0and transcriptomics multimodal data from a platform of 3D MultiOrgan models for FIBrosis (3D-MOFIB) with\u00a0computational methods to qualify combination in vitro/in silico New Approach Methodologies (NAMs) that predict safety\u00a0and efficacy of therapeutics for fibrotic pathologies. This TDC will address the critical need of generating large amounts of\u00a0high-quality data from validated in vitro NAMs to enable generation of reliable in silico NAMs. We will accomplish this by\u00a0leveraging: 1) existing multidisciplinary expertise in 3D microtissue models, assay development for drug discovery,\u00a0toxicology, computational pharmacology, drug screening, preclinical drug development in the NIEHS and NCATS\u00a0intramural labs, together with experts in fibrotic diseases in both NIH and academia; 2) infrastructure needed for\u00a0implementation including automation for high throughput screening (HTS) with 2D and 3D cell-based assays, numerous\u00a0compound libraries and automated compound management, automated cell culture and cell production scale-up,\u00a0laboratory information management system (LIMS) for HTS data collection and multi-modal data integration, analysis, and\u00a0sharing through existing Open Data Portals (ODP), and existing large data sets from toxicity and efficacy 2D HTS at NCATS,\u00a0and 3) long track record of collaborative research among the members of the team and the broader biomedical and patient\u00a0community, and open data sharing practices.\u00a0\u00a0",
+      "contact_pi": {
+        "name_as_recorded": "FERRER-ALEGRE, MARC",
+        "highest_degree": "PhD",
+        "title": "Director of the\u00a03-D Tissue Bioprinting Laboratory\u00a0and Acting Branch Chief of the Early Translational Branch within the NCATS Division of Preclinical Innovation",
+        "email": "ferrerm@mail.nih.gov",
+        "laboratory_website": null,
+        "institution": "NCATS"
+      }
+    }
+  ]
+}

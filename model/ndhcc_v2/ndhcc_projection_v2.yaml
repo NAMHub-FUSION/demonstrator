@@ -1,0 +1,236 @@
+id: https://w3id.org/ndhcc/linkml/ndhcc_projection_v2
+name: ndhcc_projection_v2
+title: "NDHCC-LinkML projection v2 (Lane F2, Wave 3): the Sage shape and element mapping as browsable KB records"
+description: >-
+  Lane F2 (NAMs Design Wave 3, decision-627), round 2, cure of the NAMs Verifier's blocking
+  condition B2 (namsverifier-finding-2bae5d6d9c6221f1). The landed ElementMapping
+  (specs/ndhcc/projection.yaml) carries no template, property, attach_class or relation attribute,
+  and the landed ProjectedShape carries no attach_class; yet every one of the 1,125 Sage element
+  mappings in services/projection/profile/projection_catalogue.yaml carries template, property,
+  attach_class and (1,101 of 1,125) core_relation, and the projection service serves attach_class,
+  lens_class, isa_element and c2m2_element on every shape (services/projection/service.py line 275).
+  No byte of specs/ndhcc/ may change (the release is pinned by RELEASE_RECORD.yaml and by the
+  projection profile, R-API-05), and LinkML has no partial extension of an imported class, so the
+  landed classes gain these attributes by specialisation: SageElementMapping is_a ElementMapping and
+  SageProjectedShape is_a ProjectedShape. The browser's Sage area (scaffold-sage-projections) enters
+  these two classes; its shape facet is attach_class and its mapping facet is core_relation, both
+  attributes of the level's entry class. Lands as specs/ndhcc_v2/ndhcc_projection_v2.yaml by the
+  unit nams-u-ndhcc-projection-v2-module, beside Lane F1's v2 modules; the only lines that change
+  at landing are the import lines. No em dash anywhere.
+version: 1.3.0-wave3f2.1
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  ndhccd: https://data.namhub.org/ndhcc/
+  schema: http://schema.org/
+  skos: http://www.w3.org/2004/02/skos/core#
+  semapv: https://w3id.org/semapv/vocab/
+  obo: http://purl.obolibrary.org/obo/
+  sage: https://repo-prod.prod.sagebase.org/repo/v1/schema/type/registered/
+  sagelm: https://w3id.org/ndhcc/sage-lens/
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ../ndhcc/ndhcc_core
+  - ../ndhcc/ndhcc_isa
+  - ../ndhcc/projection
+
+enums:
+  CoreRelationEnum:
+    description: >-
+      The SKOS mapping relation between a Sage property and the NDHCC element it is generated from,
+      as the catalogue's core_relation carries it (measured 2026-11-01: closeMatch 547, exactMatch 511,
+      broadMatch 43; absent on the 24 orphan rows whose ndhcc_element is ndhcc:NONE).
+    permissible_values:
+      skos:exactMatch:
+        description: The Sage property and the NDHCC element mean the same.
+        meaning: skos:exactMatch
+      skos:closeMatch:
+        description: The Sage property closely matches the NDHCC element.
+        meaning: skos:closeMatch
+      skos:broadMatch:
+        description: The Sage property is broader than the NDHCC element.
+        meaning: skos:broadMatch
+      skos:narrowMatch:
+        description: The Sage property is narrower than the NDHCC element (none in the catalogue today; kept so the value set is the SKOS mapping set).
+        meaning: skos:narrowMatch
+      skos:relatedMatch:
+        description: The Sage property is related to the NDHCC element (none in the catalogue today).
+        meaning: skos:relatedMatch
+
+classes:
+
+  SageProjectedShape:
+    is_a: ProjectedShape
+    description: >-
+      A ProjectedShape of a Sage JSON Schema template that also carries what the projection service
+      serves and the browser facets on: the attach class (the NDHCC class a record of this template
+      attaches to), the lens class, the ISA and C2M2 elements and the Sage origin key, read from the
+      catalogue's naming entry for the same template. Keyed exactly as ProjectedShape is.
+    class_uri: ndhcc:SageProjectedShape
+    annotations:
+      identity: Keyed by (template, sage_version), as ProjectedShape; IRI https://w3id.org/ndhcc/projection/sage/{template}/{sage_version}.
+    attributes:
+      attach_class:
+        range: uriorcurie
+        required: true
+        description: The NDHCC class (or OBO class the NDHCC class is bound to) a record of this template attaches to; the browser's shape-level facet.
+      lens_class:
+        description: The Sage-lens class whose class_uri is the registered Sage $id.
+      origin:
+        required: true
+        description: The Sage origin key (htan2, nf, ad, elite, mc2).
+      isa_element:
+        description: The ISA element the template's extension names.
+      c2m2_element:
+        description: The C2M2 element the template's extension names.
+      property_count:
+        range: integer
+        minimum_value: 0
+        description: The number of properties of the registered template.
+      element_mapping_count:
+        range: integer
+        minimum_value: 0
+        description: The number of SageElementMapping records whose template is this shape's template; the projector refuses a count that differs from the catalogue.
+    rules:
+      - description: A Sage projected shape is a Sage JSON Schema (shape_kind sage_json_schema); a shape of another kind is refused here (fixture R-F2-06).
+        preconditions:
+          slot_conditions:
+            shape_kind:
+              any_of:
+                - equals_string: sage_lens_linkml
+                - equals_string: curator_linkml
+        postconditions:
+          slot_conditions:
+            shape_kind:
+              equals_string: sage_json_schema
+
+  SageElementMapping:
+    is_a: ElementMapping
+    mixins:
+      - Provenanced
+    description: >-
+      One ElementMapping of the Sage profile as a KB record: the template and property it binds
+      (the key the catalogue carries on every row), the Sage property IRI and lens slot, the core
+      relation, confidence, rule and curator of the binding, the attach class, and the QC test and
+      context-of-use links. Rule-derived rows carry core_rule_id and core_justification
+      semapv:MappingChaining; rows reviewed one by one carry reviewed_one_by_one true and a
+      core_curator (238 of 1,125, measured 2026-11-01).
+    class_uri: ndhcc:SageElementMapping
+    annotations:
+      identity: Keyed by (projection_profile target, template, property); IRI https://data.namhub.org/ndhcc/projection/mapping/{target}/{template}/{property}; path projection/mapping/{target}/{template}/{property}.md.
+    attributes:
+      id:
+        range: uriorcurie
+        identifier: true
+        required: true
+      record_origin:
+        range: RecordOriginEnum
+        required: true
+      projection_profile:
+        range: ProjectionProfile
+        required: true
+        description: The profile whose element_mappings list this row came from.
+      projected_shape:
+        range: SageProjectedShape
+        required: true
+        description: The shape (template, sage_version) this mapping belongs to; the browser joins mapping to shape on template.
+      template:
+        required: true
+        description: The registered local name of the Sage template, equal to the shape's template.
+      property:
+        required: true
+        description: The Sage property name within the template; (template, property) is unique in the catalogue (1,125 of 1,125).
+      sage_property_iri:
+        range: uriorcurie
+        required: true
+        description: The Sage property IRI, sage:{template}#{property}.
+      lens_slot:
+        description: The Sage-lens slot name the property is generated from.
+      lens_slot_iri:
+        range: uriorcurie
+      core_element:
+        range: uriorcurie
+        required: true
+        description: The NDHCC element the binding resolves to; ndhcc:NONE for an orphan; equal to ndhcc_element on every catalogue row (1,125 of 1,125).
+      core_relation:
+        range: CoreRelationEnum
+        description: The SKOS relation of the binding; the browser's mapping-level facet; absent only on orphan rows.
+      core_confidence:
+        range: float
+        required: true
+        minimum_value: 0
+        maximum_value: 1
+      core_rule_id:
+        required: true
+        description: The hinge rule that produced the binding (HSC-nnn).
+      core_justification:
+        range: uriorcurie
+        description: semapv:MappingChaining for rule-derived rows, semapv:ManualMappingCuration for rows reviewed one by one.
+      core_curator:
+        range: uriorcurie
+        description: The curator who reviewed the row one by one; present exactly when reviewed_one_by_one is true.
+      reviewed_one_by_one:
+        range: boolean
+        required: true
+      attach_class:
+        range: uriorcurie
+        required: true
+        description: The attach class of the template, repeated on the row as the catalogue carries it.
+      isa_element:
+      c2m2_element:
+      value_set:
+        description: The Sage value list the property draws from, when it is an enumeration.
+      ontology_binding_scheme:
+        description: The terminology scheme the value set is bound to, when any.
+      qc_test_links:
+        range: uriorcurie
+        multivalued: true
+        description: QC test definitions whose metric reads this property.
+      context_of_use_link:
+        range: uriorcurie
+        multivalued: true
+        description: The NDHCC context-of-use element this property feeds.
+    rules:
+      - description: A binding to a real NDHCC element carries its core_relation; only an orphan (core_element ndhcc:NONE) may lack it (fixture R-F2-07).
+        preconditions:
+          slot_conditions:
+            core_relation:
+              value_presence: ABSENT
+        postconditions:
+          slot_conditions:
+            core_element:
+              equals_string: ndhcc:NONE
+      - description: A row reviewed one by one names its curator (fixture R-F2-08).
+        preconditions:
+          slot_conditions:
+            reviewed_one_by_one:
+              equals_string: "true"
+        postconditions:
+          slot_conditions:
+            core_curator:
+              value_presence: PRESENT
+
+  SageProjectedShapeCatalogue:
+    description: A list of SageProjectedShape records, the instance file the KB ingestion verb reads (one per template, 50 today).
+    tree_root: true
+    attributes:
+      shapes:
+        range: SageProjectedShape
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+
+  SageElementMappingCatalogue:
+    description: A list of SageElementMapping records, the instance file the KB ingestion verb reads (1,125 today).
+    tree_root: true
+    attributes:
+      mappings:
+        range: SageElementMapping
+        multivalued: true
+        inlined: true
+        inlined_as_list: true

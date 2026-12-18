@@ -1,0 +1,92 @@
+{
+ "families": {
+  "AssayFileCellBasedScreen": [
+   "ELISA",
+   "cell viability assay",
+   "high content screen",
+   "small molecule library screen"
+  ],
+  "AssayFileClinicalData": [
+   "clinical data"
+  ],
+  "AssayFileDigitalPathology": [
+   "histology"
+  ],
+  "AssayFileElectrophysiology": [
+   "multi-electrode array"
+  ],
+  "AssayFileFlowCytometry": [
+   "flow cytometry"
+  ],
+  "AssayFileImmunoMicroscopy": [
+   "immunofluorescence",
+   "immunohistochemistry"
+  ],
+  "AssayFileMassSpectrometry": [
+   "mass spectrometry",
+   "liquid chromatography/mass spectrometry"
+  ],
+  "AssayFileMicroscopy": [
+   "3D confocal imaging",
+   "confocal microscopy",
+   "fluorescence microscopy assay",
+   "live imaging",
+   "atomic force microscopy",
+   "brightfield microscopy",
+   "electron microscopy",
+   "calcium imaging",
+   "second harmonic generation imaging"
+  ],
+  "AssayFileOtherSequencing": [
+   "whole exome sequencing",
+   "ATAC-seq"
+  ],
+  "AssayFileRNASeq": [
+   "RNA-seq"
+  ],
+  "AssayFileSingleCellRNASeq": [
+   "single-cell RNA-seq"
+  ],
+  "AssayFileSingleNucleusATACSeq": [
+   "single cell ATAC-seq",
+   "single-nucleus ATAC-seq"
+  ],
+  "AssayFileSingleNucleusRNASeq": [
+   "single-nucleus RNA-seq"
+  ],
+  "AssayFileSpatialTranscriptomics": [
+   "spatial transcriptomics"
+  ],
+  "NAMInSilicoModel": [
+   "in silico synthesis"
+  ],
+  "unassigned": [
+   "Unknown"
+  ]
+ },
+ "format": "namhub-sage-assay-families/1",
+ "match": "a landscape DatasetAssay value is assigned when its letters and digits, lower-cased, equal those of a listed value",
+ "unassigned_reasons": {
+  "Unknown": "the row declares no assay; no template can take it"
+ },
+ "measured_2026_11_09": {
+  "AssayFileCellBasedScreen": 54,
+  "AssayFileClinicalData": 6,
+  "AssayFileDigitalPathology": 5,
+  "AssayFileElectrophysiology": 5,
+  "AssayFileFlowCytometry": 7,
+  "AssayFileImmunoMicroscopy": 19,
+  "AssayFileMassSpectrometry": 17,
+  "AssayFileMicroscopy": 32,
+  "AssayFileOtherSequencing": 17,
+  "AssayFileRNASeq": 14,
+  "AssayFileSingleCellRNASeq": 13,
+  "AssayFileSingleNucleusATACSeq": 20,
+  "AssayFileSingleNucleusRNASeq": 24,
+  "AssayFileSpatialTranscriptomics": 8,
+  "NAMInSilicoModel": 37,
+  "unassigned": 3,
+  "rows": 281,
+  "distinct_assay_values": 31
+ }
+}

@@ -1,0 +1,167 @@
+format: namhub-sage-templates-cache-key/1
+generator: namhub_sage_templates/1.1.0
+organization: NAMhub
+release_version: 0.2.0
+note: check reads every build argument, its path and its sha256 from here
+arguments:
+  entry:
+    path: specs/namhub_v2/namhub.yaml
+    sha256: c459c09a287889cae5e7669b3d9744a78517cacc7c9c607891122719aca65e52
+    release_version: 0.2.0
+    files:
+      specs/namhub_v2/namhub.yaml: ac416a6f4e576c97653a99a042cf0ca97da8ad73e0c441b100d1e9a9c4f85184
+      specs/namhub_v2/namhub_isa_v2.yaml: da1416aecb8124158c3198dbdf2b95214643b26c26fd6766cba010ead8cc103a
+      specs/namhub_v2/namhub_model_records.yaml: cc055cdd81afcd2be971e9fe6bee854ff94eeddc9614c2acba273bbf6804188c
+      specs/namhub_v2/namhub_namo_bridge.yaml: 0289b57039069518dd497329e77f6d07c18759febdfaf60dbdfe8c87594b4873
+      specs/namhub_v2/namhub_namo_layer.yaml: 5513f07caaf880d2e94ea65dc3f4ad9cf4c695cf0d5e8f0d0fdfc606e23807b0
+      specs/ndhcc/credibility.yaml: 7f505e6aa5d21b8b8703750ffb01765b2244072d8b5b8690c7e5036a3e1bb413
+      specs/ndhcc/evidence.yaml: 7e3a7a59f9a0d282b255b79303b086d62a6ddf1ce5992d18349df366dd4f5795
+      specs/ndhcc/ndhcc.yaml: 63860384080c961bf794ede8152309954f2b5e59f8780137ce3560c9f73b8ebe
+      specs/ndhcc/ndhcc_core.yaml: e3a05e0e0c47873b12b9c03b55d130192ecfea09e732180d0039e644315f8c65
+      specs/ndhcc/ndhcc_cou.yaml: 20fe0901974337d0cc561057a811e76840306a6765e003229b53e811f4e1022b
+      specs/ndhcc/ndhcc_isa.yaml: 998894986cf662ecaca74c441fbc53fe795173816b45b4b9958f4dbaa9cb3242
+      specs/ndhcc/ndhcc_qc.yaml: 951fb2afdfa3f7eb44f233127fdd162875ba350f429397682cafc36ea09d6922
+      specs/ndhcc/projection.yaml: 73c0e93d4bf04e9b0ede227d387d9bdb70c6a25c7f9c4f1730bb88e3e6404e35
+      specs/ndhcc/quality.yaml: 10d06b2d87e7568d17031da5e8d1bc3d77d9f9c40be1db6ff932a5f7b6cf7817
+      specs/ndhcc/release.yaml: f28a2e2176237a50d0f4f42d1153ec7013a6a7c8a568eedf81e059a2ac479b1c
+      specs/ndhcc/sage_machinery.yaml: a1cd72b6779e40ffedb52e8ed9918f3f9133b9ce0524b930615227644310d227
+      specs/ndhcc_v2/ndhcc_cou_v2.yaml: 7972cb71775a428328d962529b3eeaef08b823e31e6c6fcf66c1ad0b41f38b8b
+      specs/ndhcc_v2/ndhcc_qc_v2.yaml: 6c83ef222d556c915e9d8b8293b0b7d79b3378b1b6aca3e1df8ae1e813475da0
+      specs/ndhcc_v2/ndhcc_v2.yaml: 28a30a015a5f2bcd767b71e15f2c5fcb4fbbcc2703f5e13070cedcb46f7bc069
+  plan:
+    path: specs/namhub_v2/sage_templates/TEMPLATE_PLAN.yaml
+    sha256: 58a1922959187587371f4dd07d4262d6c2b2eacdfe83c7bf11d0c27affc4ec0e
+    release_version: 0.2.0
+    files:
+      specs/namhub_v2/sage_templates/TEMPLATE_PLAN.yaml: 58a1922959187587371f4dd07d4262d6c2b2eacdfe83c7bf11d0c27affc4ec0e
+  families:
+    path: specs/namhub_v2/sage_templates/ASSAY_FAMILIES.json
+    sha256: 785f5d23720fb2e18f8cb86ee1104de6d9224412cb10698fffa5ce7f4856d42e
+    release_version: 0.2.0
+    files:
+      specs/namhub_v2/sage_templates/ASSAY_FAMILIES.json: 785f5d23720fb2e18f8cb86ee1104de6d9224412cb10698fffa5ce7f4856d42e
+  curator:
+    path: releases/sage-projection/1.2.0/curator-linkml/namhub.yaml
+    sha256: 1cce03fc08f790d1228232ba73b1c71f25df1dd80e2659ea7d765de9b3dbac00
+    release_version: 0.2.0
+    files:
+      releases/sage-projection/1.2.0/curator-linkml/enums.yaml: 5584d26c3dc06a34cd7c206a36d3a125cef0c98df75f50b1b2673565ff9ab761
+      releases/sage-projection/1.2.0/curator-linkml/namhub.yaml: b9e6f8aa40894477ba26a31baff99a6c440bd433728ffa622a07a8974249a6a5
+  sage:
+    path: references/sage-schema
+    sha256: 4affe10c8e693e90844a2605b9353f9742b65bd2bf3448e94f0e9181bb24449e
+    release_version: 0.2.0
+    files:
+      references/sage-schema/HTAN2Organization-BulkWESLevel1.json: 36536d1128f42be825d706fcba6e95876d226ff4c3019257fc338b24d17d6a33
+      references/sage-schema/HTAN2Organization-BulkWESLevel2.json: 52339850a7d5124bb4eeae28d7d7877623bc9d60dd4c6da89271cc001664fce2
+      references/sage-schema/HTAN2Organization-BulkWESLevel3.json: 6a7b212edf88266672ba1f853803ace2c92599d6a1d758d4f3a4992c91a4e9f0
+      references/sage-schema/HTAN2Organization-ChannelMetadata.json: 87f4cb64e5b47f997346404e1ecdcd30f50914df00ffc04e517216603e4f3a24
+      references/sage-schema/HTAN2Organization-Demographics.json: e89e48d5905fd35380763a2a26a8b734f2e124a6b6b638d6b8d056c3af43ccc9
+      references/sage-schema/HTAN2Organization-Diagnosis.json: 0e9c9b09409cd5b3ddb83b218958318d3e03b0daea4925e13737307bff6e1f76
+      references/sage-schema/HTAN2Organization-DigitalPathologyData.json: 82a317006fb8546362f32f50517227d04d14113262451f1131acf1b5eda228c2
+      references/sage-schema/HTAN2Organization-Exposure.json: 599d7247fae085bc1a64059eb5c08914e15eda697fe0441fd5ee562fa95006bc
+      references/sage-schema/HTAN2Organization-FamilyHistory.json: 094eb62c0dad656ccf360bf5506ba16a9ee3a5a9438e16623e57f9360315c54f
+      references/sage-schema/HTAN2Organization-FollowUp.json: 2eece7c3bb7f52a22ee6ad90d2c95412c92575fb6d32d73a686a7c5c708d040d
+      references/sage-schema/HTAN2Organization-MolecularTest.json: e95bc33642fe16cc84396caceb1c88cf36a5f0ca7a6cdda226587e08f6f102c5
+      references/sage-schema/HTAN2Organization-MultiplexMicroscopyLevel2.json: 334e278a5925ff41712b959502233e2b20a201c0fdbb8b1a28cf52863c12f339
+      references/sage-schema/HTAN2Organization-MultiplexMicroscopyLevel3.json: 2a0d05b94fe464cfc8d727d1adfeada8b6dafac7fa7a130f7e8ebde2b29ac8f4
+      references/sage-schema/HTAN2Organization-MultiplexMicroscopyLevel4.json: 3e7a023b093bed2215134ed64a6641ab31df293ac83079d1efc2c66829b55540
+      references/sage-schema/HTAN2Organization-SpatialLevel1.json: 8822a64f95e5cb3c85179b0653a1baa1428408847dc5bf77a6739c62ca28ddf3
+      references/sage-schema/HTAN2Organization-SpatialLevel3.json: 5fc3bcfda4626fb3e3b0e957d7a51dfc57d50b27ae070c28bedcfa4e498606a4
+      references/sage-schema/HTAN2Organization-SpatialLevel4.json: cf36233ca44e0df94b1922cd4a5428c4399399c4651a06353da47019e6d78410
+      references/sage-schema/HTAN2Organization-SpatialPanel.json: 5ccadd2471fd78e8691638af9a797870e17896556398ede1077f86b7278185c6
+      references/sage-schema/HTAN2Organization-Therapy.json: 8c3af7003eeeaa19c95af5bfee81eab65e37779ee1800a5e27b90bdfa67d58b8
+      references/sage-schema/HTAN2Organization-VitalStatus.json: 7943599c601576b9cc7154fe250dc8f2cf0075b9641fd1595e5139cf0d8d28d2
+      references/sage-schema/HTAN2Organization-scRNALevel1.json: fc1f505196ecdb9e1668fb3e96c533999ecdefa03ee11467800704a2ce0c99f8
+      references/sage-schema/HTAN2Organization-scRNALevel2.json: 6364cf99f985b2effe65da0def8a80ebd3cc4c713bc69d1f0ee898417fe27b0e
+      references/sage-schema/HTAN2Organization-scRNALevel34.json: aef35669fd3644ca01b566db9b4534c5ba635cc85b4a46b685dcc5c8b837928f
+      references/sage-schema/HTAN2Organization-scRNALevel3and4.json: 3e92bca0c6c8898d6a8058e409f2e27cc1a2f5c4c6b19e8154a488be34f18ac6
+      references/sage-schema/MC2Center-ImagingLevel1-13.0.0.json: 67f468a012fe8c895eea7b4c1e07c3e3835eefe4717cb4fcb7932c7f7c02349b
+      references/sage-schema/org.synapse.nf-affinityproteomicstemplate.json: fd518c2a926aca6a577ca0a41489c5973afa3f918fe5904ca1d0d105506393d1
+      references/sage-schema/org.synapse.nf-analysisresulttemplate.json: 14bb35aaeac67640bddef87a1e96db9fe15927eab87e3fb35115fe1d8cb945ad
+      references/sage-schema/org.synapse.nf-animalindividualtemplate.json: 44998b1fd00ab6484d1422db19df3b1d6d1542630708847a0d06d0dc22dfafb5
+      references/sage-schema/org.synapse.nf-behavioralassaytemplate.json: 3623deec85ce1c3899317d5f8091b5b186de2737bb85883a1e9664d741020396
+      references/sage-schema/org.synapse.nf-biospecimentemplate.json: 1c68735401411f54f4afe6571cfcbbcd105aa7be46dad1dca53734f0899503ec
+      references/sage-schema/org.synapse.nf-celltissuephenotypingtemplate.json: 84713e0e8cf2137e970a042a3ad0669adacbd309274480ea653c42c4bcd235a0
+      references/sage-schema/org.synapse.nf-clinicalassaytemplate.json: 0e38cc462d5bf9839cd8d0d4915c6e768166776cedff1ed42593dd0c005f97e5
+      references/sage-schema/org.synapse.nf-electrophysiologyassaytemplate.json: 391faabc712773519701353a5e56e59b491bbda68021d06412194ed03cf43b17
+      references/sage-schema/org.synapse.nf-flowcytometrytemplate.json: ce3c491da07bb7499d94b1ab4f7d6b17bfddc9b0ae4740e85a74d99e825cf6fd
+      references/sage-schema/org.synapse.nf-generalmeasuredatatemplate.json: e7acfb23c6401cec37c505a359fa883aa2bf96f147a4626d9245a92650eac598
+      references/sage-schema/org.synapse.nf-massspecassaytemplate.json: c06e32c38d0803d63344bd2b3ac0e5404b2d74dbbe385f0476f5dbf2a8e14094
+      references/sage-schema/org.synapse.nf-pharmacokineticsassaytemplate.json: 4ed860413e404855c868cbe501c7931d9fd2b8c6a0889e0d25e5253e988867e2
+      references/sage-schema/org.synapse.nf-platebasedreporterassaytemplate.json: eda10a1566e0ce962920b63517a0611e9908decde7f654ed18d2b583542644f5
+      references/sage-schema/org.synapse.nf-processedaggregateddatatemplate.json: 0b07e2d2e47c6f192be5d7e235e2b38179c251169e4e1afffbfe4b46fd46e6ce
+      references/sage-schema/org.synapse.nf-processedalignedreadstemplate.json: 2ca4923041353fde2225ba9a5b2600e374f4d00004145bfeac2f978f671502d7
+      references/sage-schema/org.synapse.nf-processedmergeddatatemplate.json: a826587f591919005d6feca146285c74b11a263507545629204703f3ef9b614a
+      references/sage-schema/org.synapse.nf-proteomicsassaytemplate.json: 471e0c0f6ccc3d6c2b16fe3003b32bbc5304b1ab87672eaf2446b3f02a8b7b58
+      references/sage-schema/org.synapse.nf-protocoltemplate.json: b377b3ad96ee3fc4ea674c263604f60ba884ec531796f38a6bd54103d7635d03
+      references/sage-schema/org.synapse.nf-sourcecodetemplate.json: fe9899d53028603bb99b71362448ad4781c37beb87a8545475bc6db2f2af00bc
+      references/sage-schema/sage.schemas.ad-AssayATACSeqMetadataTemplate.json: 1fbda2bceebcd0fc99f65a0992d8c9349847cea4d3318f7c572b78120ee2154f
+      references/sage-schema/sage.schemas.ad-AssayRnaSeqMetadataTemplate.json: 32fe7f3c6d5a99a125e659bb56c4a6a15206f65ca29b2a38797c8557a2dc7d89
+      references/sage-schema/sage.schemas.ad-BiospecimenInvitroMetadataTemplate.json: 05fecae48ce3fe705bc0d64ff7d9aa0b14c47f0ceae480e7b5a202cc593a3904
+      references/sage-schema/sage.schemas.ad-BiospecimenMetadataTemplate.json: fe5b5d2048e9888b692b2be7def67e4d463dd3a62337bde7653d5f68202d1805
+      references/sage-schema/sage.schemas.elite-AssayMetabolomicsTemplate.json: 2c4967e145fcb7ff11d5ededb379720039957b3d4b2ca8afad35a4662316b7c5
+      references/sage-schema/sage.schemas.elite-ComputationalToolsTemplate.json: 9129aa283c35cbf03f276ddda09dadb01b860d1280308a9a31aeed7cd647210f
+  mirrors:
+    path: references/sage-schema-mirrors
+    sha256: 6f899a2df035a1ff24fa8e889bcdb512afebd408fa680b7b93a54c6436720c1a
+    release_version: 0.2.0
+    files:
+      references/sage-schema-mirrors/ClinicalAssayTemplate.json: 05531bac02698add1ccbaff561be1f5c65955a397f361e627e30ee0b1e989831
+      references/sage-schema-mirrors/ElectrophysiologyAssayTemplate.json: 37f5289a3a874f4531aac50fdd13d768b700afacb4ca6a6f466ecd80b673d1b7
+      references/sage-schema-mirrors/FlowCytometryTemplate.json: 6cc76fb7aad96a6cdeee13224316704399ef6911ef826fccd74dd56f620482c3
+      references/sage-schema-mirrors/HTAN.DigitalPathologyData-v1.5.0.json: 3325c0d3a9b8b94f680fb35305eef4b92e5163581fa62c8ab3dcc4e6640ccf7c
+      references/sage-schema-mirrors/ImmunoMicroscopyTemplate.json: ce4ca0cf860dbe1348d6ebda3b420361361afb2ef7541e127d9922b1cbc2b0ef
+      references/sage-schema-mirrors/MassSpecAssayTemplate.json: cad203cd33fb5a97bf3b8cf0ca8c6638b627a6d9e7e59144522f3be50270efbd
+      references/sage-schema-mirrors/MicroscopyAssayTemplate.json: 1552f80596126be0a06e4cb4c223b0fc474b3b80c658434121f767d42eb3a937
+      references/sage-schema-mirrors/RNASeqTemplate.json: 286fa1d6c107d33e973781bec1ff2b7b932419906ab5a5f4e7f64d67f56f0dd4
+      references/sage-schema-mirrors/SOURCES.json: 9cbd8505f58d564ac4a89d1a2912150eb420110af24d45ce81a6f340678f6bdb
+      references/sage-schema-mirrors/ScRNASeqTemplate.json: 1ce0344ca8f7290c8c594e69b7b1bd1e2383b66d315ba602b061271e48942488
+      references/sage-schema-mirrors/SpatialTranscriptomicsSequencingTemplate.json: afa9c4e045be9d87e12efdcf90fb581ae57591738c57393ce5026c7eca2e7602
+      references/sage-schema-mirrors/ark.SnATACseqAssayMetadataTemplate.json: 1a8e7ce5cf36438de938b188ae75a92df4dff0b39337e40c6abf1bab8b98dbc4
+      references/sage-schema-mirrors/ark.SnRNASeqAssayMetadataTemplate.json: 291fcf663cf0751c4b1e2bba3e273157b09ad1525df966154466913f93bc0214
+  sssom:
+    path: specs/ndhcc/bindings/ndhcc_kg_bindings.sssom.tsv
+    sha256: fa7846ae8b31ea42db96e2470e0c26a70c39d54ac75a082c3aa6e26356f407c5
+    release_version: 0.2.0
+    files:
+      specs/ndhcc/bindings/ndhcc_kg_bindings.sssom.tsv: fa7846ae8b31ea42db96e2470e0c26a70c39d54ac75a082c3aa6e26356f407c5
+  current:
+    path: specs/namhub_v2/landscape_release/CURRENT.json
+    sha256: a9c10fc49c7662ab539286f0fa3456154f4c140e5d44ba5e9b86b52c888943cc
+    release_version: 0.2.0
+    files:
+      specs/namhub_v2/landscape_release/CURRENT.json: a9c10fc49c7662ab539286f0fa3456154f4c140e5d44ba5e9b86b52c888943cc
+  landscape:
+    path: references/namhub-v2/landscape-2026-11-08
+    sha256: 4f609aa6f4da4c03920d3fcbe1e5d3d7485242e7dd5ad4f44f5d6983abdecda3
+    release_version: 0.2.0
+    files:
+      references/namhub-v2/landscape-2026-11-08/108558000_push_data3538764692067970742.csv: ce99d3d4d49db7a9565a5fb25d3ac140eea13b1289c4c4d3af32b4ae5fbb7c24
+      references/namhub-v2/landscape-2026-11-08/115748145_push_data2412730577936776254.csv: 1039cc36eebbc9919b43df52eb63c933be2959c8b501e3338700e05e4c8f8ba1
+      references/namhub-v2/landscape-2026-11-08/119950116_push_data1280733897573700794.csv: f433e4311a5548e2956bd49fb9b2e5b955e25c7ca8388dd04a3f118c075518ff
+      references/namhub-v2/landscape-2026-11-08/120205530_push_data6799449111995216587.csv: 81ff2a2591e84fa530dad7d89d5ca328d934c2d4da7e8281ee4612bd3daa6e4e
+      references/namhub-v2/landscape-2026-11-08/96488546_push_data12752989248743415391.csv: fae276d48800a9db20d4130fe2edfe26319f0e1918454819df03b58b136dd8c5
+      references/namhub-v2/landscape-2026-11-08/97091843_push_data11648957121327967817.csv: 04c103f10c9127d7fe5a90382b58b0742408f11a9241ae20bbce626791319c87
+      references/namhub-v2/landscape-2026-11-08/cchmc_landscape_v3.csv: 9efae4b1ebdf8237b32c50a629d26ccb7ad767780e35fb554fc95e2cf3021f24
+  records:
+    path: records/namhub_v2/landscape-2026-11-08
+    sha256: 429829265f531cec8ddc1705fdaa0b19cf02489fc849f9c320dc10ac69382945
+    release_version: 0.2.0
+    files:
+      records/namhub_v2/landscape-2026-11-08/NAMHUB_RELEASE.yaml: 08304b0abca3f45e932408a5e8b7c0c2bb7cb5167cc2b5226f345a2e6cf0a5f3
+  out:
+    path: releases/namhub-sage-templates/0.2.0
+    sha256: null
+    release_version: 0.2.0
+fixed_inputs:
+  isa_namo_view:
+    path: releases/namhub-v2-isa-namo-view/2026-11-08
+    release_version: 0.2.0
+    files:
+      releases/namhub-v2-isa-namo-view/2026-11-08/INFORMATION_GAPS.json: c68ededc354af056670ab3f89d23934b9286e97f17fd0e30b028268a7a8b86bb
+      releases/namhub-v2-isa-namo-view/2026-11-08/ISA_NAMO_VIEW.html: e170959d85a4e6eda8c5d3fae89b15a8039203ba9b9ec4ffe1e581598b8430d6
+      releases/namhub-v2-isa-namo-view/2026-11-08/ISA_NAMO_VIEW.json: 89f8c9965136e0ca03acd179d69c73c59a83ce3198e959d9e222b2f5e2672e3a
+      releases/namhub-v2-isa-namo-view/2026-11-08/ISA_NAMO_VIEW.md: fbecc3ba46b1f8e8a0ff8df4474f989376e6e1117c0fbf3b6527c5109dd018ae
+      releases/namhub-v2-isa-namo-view/2026-11-08/MAPPING_GAPS.json: d5b0d732785675e49242fa8579bd5cf6d33ffb36a826e59a2b6c9f7866f7ca19
+      releases/namhub-v2-isa-namo-view/2026-11-08/NAMO_CLASSIFICATIONS.yaml: 4d26d828386db65bc4a6c5c6a638f4b7cc43f0fcdb3761b73b466cc0b3ce50ed

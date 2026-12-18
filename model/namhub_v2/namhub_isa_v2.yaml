@@ -1,0 +1,296 @@
+id: https://w3id.org/ndhcc/linkml/namhub_isa_v2
+name: namhub_isa_v2
+title: NAMHub v2.0 ISA rules for this iteration (Investigation equals TDC, every NAM is a Study, assays and datasets from declarations, source versions with provenance)
+description: >-
+  Companion module of NAMHub LinkML v2.0 (unit nams-u-namhub-model-records5).
+  It adds v2 subclasses beside the frozen v1 classes, never redefining one
+  (an importing schema that redefines a class replaces it whole and loses its
+  attributes, measured 2026-11-08), so every v1 class, slot and record IRI is
+  unchanged. The v2.0 modelling rules of this iteration (ADR-007): an
+  ISA Investigation equals a TDC in this iteration; every NAM is a Study and
+  not every Study is a NAM; Assays and Datasets are captured from their
+  declarations in the landscape records. ADR-007 records where these rules
+  depart from the integration package. The ISA side is generic and
+  NAMO-optional for any experiment; NAMO is a layer on top used only when a
+  study is a NAM (ADR-010).
+version: 2.0.0-dev
+license: https://creativecommons.org/licenses/by/4.0/
+
+prefixes:
+  linkml: https://w3id.org/linkml/
+  ndhcc: https://w3id.org/ndhcc/linkml/
+  prov: http://www.w3.org/ns/prov#
+  isa: https://isa-specs.readthedocs.io/en/latest/isajson.html#
+  xsd: http://www.w3.org/2001/XMLSchema#
+
+default_prefix: ndhcc
+default_range: string
+
+imports:
+  - linkml:types
+  - ../ndhcc_v2/ndhcc_v2
+  - namhub_namo_bridge
+  - namhub_namo_layer
+
+enums:
+
+  LandscapeTemplateEnum:
+    description: The landscape form a source file follows, read from its header set.
+    permissible_values:
+      T1:
+        description: The first form, Synapse name "Landscape - <area> - <institution>", 17 columns.
+      T2:
+        description: The Data Landscape form, the same 17 columns; one file (NCATS version 10) adds five 3.0.0 columns (22).
+      T3:
+        description: The 3.0.0 form (Synapse name "Data Landscape v3" or "Data Landscape 3.0.0"), 20 columns, one row per dataset with DatasetGroup and DerivedFrom.
+
+  SourceVersionStatusEnum:
+    description: How a source file version stands against the v1 pins and the current-record rule.
+    permissible_values:
+      unchanged:
+        description: Byte-identical to a v1 pin.
+      revision:
+        description: A later version of the same Synapse entity as a superseded v1 pin.
+      new_entity:
+        description: A Synapse entity with no v1 pin.
+
+classes:
+
+  LandscapeSourceVersion:
+    is_a: LandscapeSourceFile
+    description: >-
+      One version of one Synapse landscape file, pinned by its bytes and
+      carrying its Synapse provenance as the release manifest records it. A
+      later version names the one it revises; no version is deleted or
+      edited. Whether it forms its TDC's current record follows the release's
+      rule: the T3 file where one exists, else the latest T2.
+    class_uri: ndhcc:LandscapeSourceVersion
+    broad_mappings:
+      - prov:Entity
+    attributes:
+      synapse_id:
+        required: true
+        pattern: "^syn[0-9]+$"
+      synapse_version:
+        range: integer
+        description: The Synapse version number; absent only for a superseded v1 file whose number was never recorded.
+      synapse_url:
+        range: uri
+      synapse_parent_id:
+        pattern: "^syn[0-9]+$"
+        description: The Synapse folder the file sits in (one per TDC project).
+      file_md5:
+        pattern: "^[0-9a-f]{32}$"
+        description: The MD5 Synapse records for the file.
+      file_bytes:
+        range: integer
+      template:
+        range: LandscapeTemplateEnum
+        required: true
+      created_by_principal:
+        description: The Synapse principal number of the creator, as recorded; no name is inferred.
+      created_on:
+        range: datetime
+      modified_by_principal:
+        description: The Synapse principal number of the last modifier, as recorded.
+      modified_on:
+        range: datetime
+      version_status:
+        range: SourceVersionStatusEnum
+        required: true
+      was_revision_of:
+        range: LandscapeSourceVersion
+        slot_uri: prov:wasRevisionOf
+        description: The earlier version this one revises.
+      is_current:
+        range: boolean
+        required: true
+        description: True when the file forms its TDC's current record (the T3 file where one exists, else the latest T2).
+      release_label:
+        description: The landscape release the version arrived in (for example 2026-11-08).
+
+  NAMHubInvestigation:
+    is_a: Investigation
+    description: >-
+      The v2 Investigation: in this iteration exactly one per TDC (ADR-007),
+      keyed and identified as the v1 Investigation it continues,
+      with the TDC's NIH application facts from the RePORTER abstracts
+      workbook. The TDC stays an Organization record; the two are linked one
+      to one and both IRIs are kept.
+    class_uri: ndhcc:NAMHubInvestigation
+    exact_mappings:
+      - isa:investigation
+    slot_usage:
+      tdc:
+        required: true
+    annotations:
+      one_per_tdc: linkml-validate does not enforce unique_keys (measured 2026-11-08), so the check verb refuses two Investigations of one TDC (MR-05).
+    unique_keys:
+      one_investigation_per_tdc:
+        unique_key_slots:
+          - tdc
+    attributes:
+      application_title:
+        description: The NIH application title, verbatim.
+      nih_application_id:
+        pattern: "^[0-9]+$"
+        description: The digits after project-details/ in the RePORTER URL; absent when the workbook has none (NCATS).
+      reporter_url:
+        range: uri
+      abstract:
+        description: The project abstract, verbatim; the Investigation's narrative description source.
+      contact_pi:
+        range: Person
+        description: The contact PI as recorded in the workbook, name and contact shown as recorded (the records are not patient data).
+      contact_pi_degree:
+      contact_pi_title:
+      contact_pi_email:
+      contact_pi_website:
+        range: uri
+      contact_pi_institution:
+        description: The institution string as recorded.
+
+  NAMStudy:
+    is_a: Study
+    description: >-
+      A NAM, which in NAMHub is a Study (ADR-007: every NAM is a Study, not
+      every Study is a NAM). Genus: Study (an ISA study, the
+      planned process OBI_0000066). Differentia: its product is a New Approach
+      Methodology, whose specification it carries (kind, systems, software,
+      context of use, NAMO classification). One record per v1 Study and NAM
+      pair: its id is the v1 NAM IRI and the v1 Study IRI is kept in
+      continues_iris, so both resolve to it. A Study that develops no NAM
+      stays a Study.
+    class_uri: ndhcc:NAMStudy
+    close_mappings:
+      - ndhcc:NAM
+    attributes:
+      continues_iris:
+        range: uriorcurie
+        multivalued: true
+        required: true
+        description: The v1 record IRIs this record continues (the v1 NAM IRI equals its id; the v1 Study IRI is listed here). Never empty, never reused by another record.
+      nam_spec_kind:
+        range: NAMKindEnum
+        required: true
+        description: The NAM's kind (v1 NAM.nam_kind).
+      nam_spec_concept:
+        range: uriorcurie
+        description: The provisional NAM concept IRI (v1 NAM.nam_concept).
+      nam_spec_uses_system:
+        range: NAMSystem
+        multivalued: true
+      nam_spec_uses_software:
+        range: Software
+        multivalued: true
+      nam_spec_components:
+        range: NAMStudy
+        multivalued: true
+        description: For a composite NAM, its member NAMs.
+      nam_spec_context_of_use:
+        range: ContextOfUse
+        multivalued: true
+      nam_spec_development_status:
+        range: DevelopmentStatusEnum
+      nam_spec_namo_bindings:
+        range: NAMOClassBinding
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: Its NAMO classifications, by full NAMO IRI and pin (the bridge's class; v1 NAMOBinding is not used).
+
+  NAMHubAssay:
+    is_a: Assay
+    description: >-
+      The v2 Assay, captured from the declaration that groups data: in the T3
+      form, one Assay per DatasetGroup; in the T1 and T2 forms, the v1
+      canonical asset key, one Assay per key.
+    class_uri: ndhcc:NAMHubAssay
+    attributes:
+      dataset_group:
+        description: The T3 DatasetGroup, verbatim; absent for a T1 or T2 Assay.
+      base_study_key:
+        description: The leading <prefix>-NNN of a T3 LandscapeId, or the named slug before the last -<letter>.
+
+  NAMHubDataset:
+    is_a: Dataset
+    description: >-
+      The v2 Dataset, one per declared row: in the T3 form each row is a
+      Dataset of its DatasetGroup's Assay; in the T1 and T2 forms, one per
+      canonical asset as in v1.
+    class_uri: ndhcc:NAMHubDataset
+    attributes:
+      landscape_id:
+        required: true
+        description: The submitted LandscapeId, verbatim.
+      derived_from_assay:
+        range: NAMHubAssay
+        multivalued: true
+        slot_uri: prov:wasDerivedFrom
+        description: The Assays (DatasetGroups) named in DerivedFrom.
+      file_ratio:
+        description: FileRatio, verbatim.
+      file_ratio_unit:
+        description: FileRatioUnit, verbatim.
+      source_versions:
+        range: LandscapeSourceVersion
+        multivalued: true
+        description: Every source version that declares this row, current and superseded.
+      namo_model_relationships:
+        range: NAMOModelsRelationship
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+        description: >-
+          NAMO characterizations this Dataset's data supports: the model's
+          relationship to the biological system it models, with NAMO's
+          concordance results (molecular, pathway, phenotype, cell-type
+          coverage, functional parity, reproducibility). Empty until results
+          exist; the landscape declares plans, not results.
+
+  NAMHubRelease:
+    tree_root: true
+    description: >-
+      The container one v2 production run validates: its source versions, the
+      v2 Investigations, NAMStudies, Studies, Assays and Datasets. The one
+      Investigation per TDC rule is a unique key on tdc.
+    class_uri: ndhcc:NAMHubRelease
+    attributes:
+      id:
+        identifier: true
+        range: uriorcurie
+      source_versions:
+        range: LandscapeSourceVersion
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      tdcs:
+        range: TechnologyDevelopmentCenter
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      investigations:
+        range: NAMHubInvestigation
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      nam_studies:
+        range: NAMStudy
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      studies:
+        range: Study
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      assays:
+        range: NAMHubAssay
+        multivalued: true
+        inlined: true
+        inlined_as_list: true
+      datasets:
+        range: NAMHubDataset
+        multivalued: true
+        inlined: true
+        inlined_as_list: true

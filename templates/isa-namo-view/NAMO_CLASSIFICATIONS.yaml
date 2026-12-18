@@ -1,0 +1,535 @@
+assertions:
+- id: https://data.namhub.org/ndhcc/classification/0bfc2d56a7
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/2b2464b4f8
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/2b2464b4f8
+    namo_class: https://w3id.org/monarch-initiative/namo/InSilicoModel
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: BWH-Musculoskeletal-012-a'
+- id: https://data.namhub.org/ndhcc/classification/cdf87b6bcf
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '17 landscape rows: BWH-Musculoskeletal-001-a, BWH-Musculoskeletal-002-fluor-a, BWH-Musculoskeletal-002-histo-a, BWH-Musculoskeletal-003-rnaseq-a, BWH-Musculoskeletal-003-scrna-a, BWH-Musculoskeletal-003-scrna-h5ad-a, BWH-Musculoskeletal-004-if-a, BWH-Musculoskeletal-004-shg-a, BWH-Musculoskeletal-005-a, BWH-Musculoskeletal-006-a, BWH-Musculoskeletal-007-articular-cartilage-organoids-viab-a, BWH-Musculoskeletal-007-ivd-nams-viab-a, BWH-Musculoskeletal-007-muscle-organoids-viab-a, BWH-Musculoskeletal-007-tendon-ligament-models-viab-a, BWH-Musculoskeletal-ivd-nams-ms-a, BWH-Musculoskeletal-ivd-nams-rnaseq-a, BWH-Musculoskeletal-tendon-ligament-models-em-a'
+- id: https://data.namhub.org/ndhcc/classification/52624e03c2
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/4d113205e2
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/4d113205e2
+    namo_class: https://w3id.org/monarch-initiative/namo/CoCulture
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: BWH-Musculoskeletal-015-a'
+- id: https://data.namhub.org/ndhcc/classification/4c4106fc06
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/4d113205e2
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/4d113205e2
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '4 landscape rows: BWH-Musculoskeletal-013-a, BWH-Musculoskeletal-013-h5ad-a, BWH-Musculoskeletal-014-histo-a, BWH-Musculoskeletal-014-live-a'
+- id: https://data.namhub.org/ndhcc/classification/e384c42f8b
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/770a47158c
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/770a47158c
+    namo_class: https://w3id.org/monarch-initiative/namo/InSilicoModel
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '3 landscape rows: BWH-Musculoskeletal-open-source-software-insilico-a, BWH-Musculoskeletal-open-source-software-insilico-b, BWH-Musculoskeletal-open-source-software-insilico-c'
+- id: https://data.namhub.org/ndhcc/classification/4f3e78a297
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8617bef0a3
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8617bef0a3
+    namo_class: https://w3id.org/monarch-initiative/namo/OrganOnChip
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: BWH-Musculoskeletal-017-conf3d-a'
+- id: https://data.namhub.org/ndhcc/classification/25fb2360ac
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8b52a97783
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8b52a97783
+    namo_class: https://w3id.org/monarch-initiative/namo/InSilicoModel
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: BWH-Musculoskeletal-016-a'
+- id: https://data.namhub.org/ndhcc/classification/3f163eb420
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8b52a97783
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/8b52a97783
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: BWH-Musculoskeletal-pilot2-drug-testing-panel-if-a'
+- id: https://data.namhub.org/ndhcc/classification/44470d8823
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d39fb33020
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d39fb33020
+    namo_class: https://w3id.org/monarch-initiative/namo/InSilicoModel
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '6 landscape rows: BWH-Musculoskeletal-008-cell-packing-atlas-insilico-a, BWH-Musculoskeletal-008-cell-packing-atlas-insilico-b, BWH-Musculoskeletal-008-tissue-dynamics-models-insilico-a, BWH-Musculoskeletal-008-tissue-dynamics-models-insilico-b, BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico-a, BWH-Musculoskeletal-008-tissue-mechanics-inference-insilico-b'
+- id: https://data.namhub.org/ndhcc/classification/390cc7f3c4
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d39fb33020
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d39fb33020
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '2 landscape rows: BWH-Musculoskeletal-muscle-organoids-live-a, BWH-Musculoskeletal-tendon-ligament-models-live-a'
+- id: https://data.namhub.org/ndhcc/classification/3b3a9a926a
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d3a135c52a
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d3a135c52a
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '9 landscape rows: BWH-Musculoskeletal-009-articular-cartilage-organoids-rnaseq-a, BWH-Musculoskeletal-009-muscle-organoids-rnaseq-a, BWH-Musculoskeletal-009-tendon-ligament-models-rnaseq-a, BWH-Musculoskeletal-010-articular-cartilage-organoids-ms-a, BWH-Musculoskeletal-010-muscle-organoids-ms-a, BWH-Musculoskeletal-010-tendon-ligament-models-ms-a, BWH-Musculoskeletal-011-a, BWH-Musculoskeletal-011-b, BWH-Musculoskeletal-011-ome-tiff-a'
+- id: https://data.namhub.org/ndhcc/classification/4f07973de4
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/3fbd64870e
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/3fbd64870e
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '21 landscape rows: CCHMC-GIDiseases-002-snatac-a, CCHMC-GIDiseases-002-snatac-b, CCHMC-GIDiseases-002-snatac-c, CCHMC-GIDiseases-002-snrna-a, CCHMC-GIDiseases-002-snrna-b, CCHMC-GIDiseases-002-snrna-c, CCHMC-GIDiseases-002-snrna-h5ad-a, CCHMC-GIDiseases-005-snatac-a, CCHMC-GIDiseases-005-snatac-b, CCHMC-GIDiseases-005-snatac-c, CCHMC-GIDiseases-005-snrna-a, CCHMC-GIDiseases-005-snrna-b, CCHMC-GIDiseases-005-snrna-c, CCHMC-GIDiseases-005-snrna-h5ad-a, CCHMC-GIDiseases-008-snatac-a, CCHMC-GIDiseases-008-snatac-b, CCHMC-GIDiseases-008-snatac-c, CCHMC-GIDiseases-008-snrna-a, CCHMC-GIDiseases-008-snrna-b, CCHMC-GIDiseases-008-snrna-c, CCHMC-GIDiseases-008-snrna-h5ad-a'
+- id: https://data.namhub.org/ndhcc/classification/ed2ef74481
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/46a02b8606
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/46a02b8606
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '7 landscape rows: CCHMC-GIDiseases-ibd-hio-mac-lines-wes-a, CCHMC-GIDiseases-ibd-hio-mac-lines-wes-b, CCHMC-GIDiseases-masld-hlo-mac-lines-wes-a, CCHMC-GIDiseases-masld-hlo-mac-lines-wes-b, CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-elisa-a, CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes-a, CCHMC-GIDiseases-pancreatitis-hpo-mac-lines-wes-b'
+- id: https://data.namhub.org/ndhcc/classification/74e4c03f87
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/6d155d2b0f
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/6d155d2b0f
+    namo_class: https://w3id.org/monarch-initiative/namo/InSilicoModel
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '4 landscape rows: CCHMC-GIDiseases-combinatorial-prs-insilico-a, CCHMC-GIDiseases-data-processing-pipelines-insilico-a, CCHMC-GIDiseases-data-processing-pipelines-insilico-b, CCHMC-GIDiseases-masld-digital-pathology-pipeline-insilico-a'
+- id: https://data.namhub.org/ndhcc/classification/5470299ca2
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/6d155d2b0f
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/6d155d2b0f
+    namo_class: https://w3id.org/monarch-initiative/namo/OrganOnChip
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: CCHMC-GIDiseases-pilot3-vlamps-liver-nam-elisa-a'
+- id: https://data.namhub.org/ndhcc/classification/2a910c27a1
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433
+    namo_class: https://w3id.org/monarch-initiative/namo/InSilicoModel
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '5 landscape rows: CCHMC-GIDiseases-009-a, CCHMC-GIDiseases-009-b, CCHMC-GIDiseases-012-a, CCHMC-GIDiseases-012-b, CCHMC-GIDiseases-012-h5ad-a'
+- id: https://data.namhub.org/ndhcc/classification/a288ae16c2
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433
+    namo_class: https://w3id.org/monarch-initiative/namo/MLModel
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '2 landscape rows: CCHMC-GIDiseases-011-a, CCHMC-GIDiseases-011-b'
+- id: https://data.namhub.org/ndhcc/classification/92029c202c
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/8ce0c30433
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '4 landscape rows: CCHMC-GIDiseases-010-ibd-pmx-qsp-model-insilico-a, CCHMC-GIDiseases-010-ibd-pmx-qsp-model-insilico-b, CCHMC-GIDiseases-010-masld-pmx-qsp-model-insilico-a, CCHMC-GIDiseases-010-masld-pmx-qsp-model-insilico-b'
+- id: https://data.namhub.org/ndhcc/classification/365adf5aa2
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/30106b0f3e
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/30106b0f3e
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: JHU-OrganoidIntelligence-012'
+- id: https://data.namhub.org/ndhcc/classification/6f94e68791
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/32367dceb0
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/32367dceb0
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: JHU-OrganoidIntelligence-013'
+- id: https://data.namhub.org/ndhcc/classification/ee94204075
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/57b310592d
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/57b310592d
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: JHU-OrganoidIntelligence-008'
+- id: https://data.namhub.org/ndhcc/classification/232f3dc180
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/5d1dc6c167
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/5d1dc6c167
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: JHU-OrganoidIntelligence-011'
+- id: https://data.namhub.org/ndhcc/classification/db8ba93577
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/a7f1e5bf61
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/a7f1e5bf61
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: JHU-OrganoidIntelligence-001'
+- id: https://data.namhub.org/ndhcc/classification/868a09b06f
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b7a8ba055f
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b7a8ba055f
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: JHU-OrganoidIntelligence-009'
+- id: https://data.namhub.org/ndhcc/classification/6eff78ba5b
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b95f769d56
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/b95f769d56
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: JHU-OrganoidIntelligence-002'
+- id: https://data.namhub.org/ndhcc/classification/1aaa39d94a
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/d335dadc01
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/d335dadc01
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: JHU-OrganoidIntelligence-010'
+- id: https://data.namhub.org/ndhcc/classification/5cc790109c
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/MIT-WomensHealth/1ee57e0d0d
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/MIT-WomensHealth/1ee57e0d0d
+    namo_class: https://w3id.org/monarch-initiative/namo/OrganOnChip
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '82 landscape rows: MIT-WomensHealth-001-rnaseq-a, MIT-WomensHealth-001-spatial-a, MIT-WomensHealth-001-spatial-h5ad-a, MIT-WomensHealth-002-a, MIT-WomensHealth-002-b, MIT-WomensHealth-004-a, MIT-WomensHealth-005-a, MIT-WomensHealth-006-a, MIT-WomensHealth-007-a, MIT-WomensHealth-008-a, MIT-WomensHealth-009-a, MIT-WomensHealth-010-a, MIT-WomensHealth-010-b, MIT-WomensHealth-011-a, MIT-WomensHealth-011-b, MIT-WomensHealth-012-a, MIT-WomensHealth-013-a, MIT-WomensHealth-017-a, MIT-WomensHealth-017-b, MIT-WomensHealth-017-c, MIT-WomensHealth-018-a, MIT-WomensHealth-018-b, MIT-WomensHealth-018-c, MIT-WomensHealth-019-a, MIT-WomensHealth-019-b, MIT-WomensHealth-019-c, MIT-WomensHealth-020-a, MIT-WomensHealth-020-b, MIT-WomensHealth-020-c, MIT-WomensHealth-021-a, MIT-WomensHealth-021-b, MIT-WomensHealth-021-c, MIT-WomensHealth-022-a, MIT-WomensHealth-022-b, MIT-WomensHealth-022-c, MIT-WomensHealth-023-bf-a, MIT-WomensHealth-023-bf-b, MIT-WomensHealth-023-bf-c, MIT-WomensHealth-023-bf-d,
+    MIT-WomensHealth-023-if-a, MIT-WomensHealth-023-if-b, MIT-WomensHealth-023-if-c, MIT-WomensHealth-023-if-d, MIT-WomensHealth-024-bf-a, MIT-WomensHealth-024-bf-b, MIT-WomensHealth-024-bf-c, MIT-WomensHealth-024-bf-d, MIT-WomensHealth-024-if-a, MIT-WomensHealth-024-if-b, MIT-WomensHealth-024-if-c, MIT-WomensHealth-024-if-d, MIT-WomensHealth-025-bf-a, MIT-WomensHealth-025-bf-b, MIT-WomensHealth-025-bf-c, MIT-WomensHealth-025-bf-d, MIT-WomensHealth-025-if-a, MIT-WomensHealth-025-if-b, MIT-WomensHealth-025-if-c, MIT-WomensHealth-025-if-d, MIT-WomensHealth-026-rnaseq-a, MIT-WomensHealth-026-spatial-a, MIT-WomensHealth-026-spatial-h5ad-a, MIT-WomensHealth-027-a, MIT-WomensHealth-027-h5ad-a, MIT-WomensHealth-028-a, MIT-WomensHealth-028-h5ad-a, MIT-WomensHealth-029-a, MIT-WomensHealth-030-em-a, MIT-WomensHealth-030-live-a, MIT-WomensHealth-031-em-a, MIT-WomensHealth-031-live-a, MIT-WomensHealth-adult-donor-liver-nams-lcms-a, MIT-WomensHealth-adult-donor-liver-nams-live-a, MIT-WomensHealth-adult-donor-liver-nams-ms-a,
+    MIT-WomensHealth-adult-donor-liver-nams-rnaseq-a, MIT-WomensHealth-liv2trans-translation-models-insilico-a, MIT-WomensHealth-patient-phenotype-ml-models-insilico-a, MIT-WomensHealth-pilot1-ipsc-microvascularized-liver-live-a, MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-ms-a, MIT-WomensHealth-pilot2-endometrium-hormone-drug-responses-rnaseq-a, MIT-WomensHealth-pilot3-innervated-lesion-nams-calcium-a, MIT-WomensHealth-pilot3-innervated-lesion-nams-rnaseq-a'
+- id: https://data.namhub.org/ndhcc/classification/64c5622978
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0d98b74740
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/0d98b74740
+    namo_class: https://w3id.org/monarch-initiative/namo/ThreeDCellCulture
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: NCATS-FibrosisPathologies-002'
+- id: https://data.namhub.org/ndhcc/classification/12c8b52246
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/57d07400a0
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/57d07400a0
+    namo_class: https://w3id.org/monarch-initiative/namo/ThreeDCellCulture
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: NCATS-FibrosisPathologies-004'
+- id: https://data.namhub.org/ndhcc/classification/665a357a16
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/8fdb72fadf
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/8fdb72fadf
+    namo_class: https://w3id.org/monarch-initiative/namo/ThreeDCellCulture
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: NCATS-FibrosisPathologies-006'
+- id: https://data.namhub.org/ndhcc/classification/a6eb15d111
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/9b40007ca6
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/9b40007ca6
+    namo_class: https://w3id.org/monarch-initiative/namo/ThreeDCellCulture
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: NCATS-FibrosisPathologies-007'
+- id: https://data.namhub.org/ndhcc/classification/2ab263f8ef
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ac544ff376
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ac544ff376
+    namo_class: https://w3id.org/monarch-initiative/namo/ThreeDCellCulture
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: NCATS-FibrosisPathologies-001'
+- id: https://data.namhub.org/ndhcc/classification/4aefc13f57
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ad732d0025
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/ad732d0025
+    namo_class: https://w3id.org/monarch-initiative/namo/ThreeDCellCulture
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: NCATS-FibrosisPathologies-005'
+- id: https://data.namhub.org/ndhcc/classification/21b7b794b7
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/bdf872c04b
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/NCATS-FibrosisPathologies/bdf872c04b
+    namo_class: https://w3id.org/monarch-initiative/namo/ThreeDCellCulture
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: NCATS-FibrosisPathologies-003'
+- id: https://data.namhub.org/ndhcc/classification/d92c8a6358
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/0fba41f97f
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/0fba41f97f
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '11 landscape rows: Stanford-CardiacOrganoids-001, Stanford-CardiacOrganoids-002, Stanford-CardiacOrganoids-003, Stanford-CardiacOrganoids-004, Stanford-CardiacOrganoids-005, Stanford-CardiacOrganoids-006, Stanford-CardiacOrganoids-007, Stanford-CardiacOrganoids-008, Stanford-CardiacOrganoids-009, Stanford-CardiacOrganoids-010, Stanford-CardiacOrganoids-011'
+- id: https://data.namhub.org/ndhcc/classification/db8285a18a
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/1e3201dc62
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/1e3201dc62
+    namo_class: https://w3id.org/monarch-initiative/namo/Organoid
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: Stanford-CardiacOrganoids-012'
+- id: https://data.namhub.org/ndhcc/classification/87201253bc
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/d49387daaa
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/Stanford-CardiacOrganoids/d49387daaa
+    namo_class: https://w3id.org/monarch-initiative/namo/CellularSystem
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '1 landscape rows: Stanford-CardiacOrganoids-012'
+- id: https://data.namhub.org/ndhcc/classification/23660c315c
+  record_origin: derived
+  classified: https://data.namhub.org/ndhcc/nam/TAMU-ChemicalToxicology/564c01b9ca
+  namo_binding:
+    subject: https://data.namhub.org/ndhcc/nam/TAMU-ChemicalToxicology/564c01b9ca
+    namo_class: https://w3id.org/monarch-initiative/namo/OrganOnChip
+    namo_pin:
+      namo_commit: ec7a5fe9e322240eb10f94f5f801976ee914902c
+      corrected_build_sha256: 5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb
+    relation: classified_as
+    assertion_method: machine_rule
+    review_state: machine_parsed
+  does_not_assert: any physical realization, any typed model configuration, any curator review
+  description: '16 landscape rows: TAMU-ChemicalToxicology-001, TAMU-ChemicalToxicology-002, TAMU-ChemicalToxicology-003, TAMU-ChemicalToxicology-004, TAMU-ChemicalToxicology-005, TAMU-ChemicalToxicology-006, TAMU-ChemicalToxicology-007, TAMU-ChemicalToxicology-008, TAMU-ChemicalToxicology-009, TAMU-ChemicalToxicology-010, TAMU-ChemicalToxicology-011, TAMU-ChemicalToxicology-012, TAMU-ChemicalToxicology-013, TAMU-ChemicalToxicology-014, TAMU-ChemicalToxicology-015, TAMU-ChemicalToxicology-016'

@@ -1,0 +1,3152 @@
+{
+ "classes": [
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "QuantityValue",
+     "multivalued": false,
+     "namo_attribute": "age_value",
+     "namo_range": "QuantityValue",
+     "reason": null,
+     "required": false,
+     "rule": "quantity_value"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "environment",
+     "namo_range": "EnvironmentalExposure",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [
+      "UBERON:0000105",
+      "HsapDv:0000000",
+      "MmusDv:0000000"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "life_stage",
+     "namo_range": "LifeStage",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [
+      "NCBITaxon:1"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "species",
+     "namo_range": "OrganismTaxon",
+     "reason": null,
+     "required": true,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "strain",
+     "namo_range": "OrganismTaxon",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    }
+   ],
+   "generated_name": "NAMOAnimalModel",
+   "is_a": "ModelSystem",
+   "namo_class": "AnimalModel",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/AnimalModel",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": true,
+   "attributes": [],
+   "generated_name": null,
+   "is_a": null,
+   "namo_class": "BiolinkEntity",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/BiolinkEntity",
+   "reason": "Biolink stand-in root; terms are carried as NAMHub ControlledValue",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": "NAMOBiologicalSystem",
+   "is_a": "NamedThing",
+   "namo_class": "BiologicalSystem",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/BiologicalSystem",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": null,
+   "is_a": "BiolinkEntity",
+   "namo_class": "Cell",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/Cell",
+   "reason": "Biolink stand-in; carried as ControlledValue bound to CL",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "authentication_method",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "passage_range",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOCellLineModel",
+   "is_a": "TwoDCellCulture",
+   "namo_class": "CellLineModel",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/CellLineModel",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [
+      "CL:0000000"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "cell_type",
+     "namo_range": "Cell",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "ratio",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMORatioTypeEnum",
+     "multivalued": false,
+     "namo_attribute": "ratio_type",
+     "namo_range": "RatioTypeEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    }
+   ],
+   "generated_name": "NAMOCellRatio",
+   "is_a": null,
+   "namo_class": "CellRatio",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/CellRatio",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOCellTypeProportion",
+     "multivalued": true,
+     "namo_attribute": "cell_type_proportions",
+     "namo_range": "CellTypeProportion",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "coverage_percentage",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [
+      "CL:0000000"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": true,
+     "namo_attribute": "missing_cell_types",
+     "namo_range": "Cell",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [
+      "CL:0000000"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": true,
+     "namo_attribute": "represented_cell_types",
+     "namo_range": "Cell",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "single_cell_method",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOCellTypeCoverage",
+   "is_a": "NamedThing",
+   "namo_class": "CellTypeCoverage",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/CellTypeCoverage",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "biological_proportion",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [
+      "CL:0000000"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "cell_type",
+     "namo_range": "Cell",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "model_proportion",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "proportion_ratio",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOCellTypeProportion",
+   "is_a": null,
+   "namo_class": "CellTypeProportion",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/CellTypeProportion",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": true,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "cell_source",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [
+      "CL:0000000"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": true,
+     "namo_attribute": "cell_types",
+     "namo_range": "Cell",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "culture_conditions",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOCellularSystem",
+   "is_a": "NAMModel",
+   "namo_class": "CellularSystem",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/CellularSystem",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "channel_name",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "height",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "length",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "width",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOChannelDimensions",
+   "is_a": null,
+   "namo_class": "ChannelDimensions",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/ChannelDimensions",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOCellRatio",
+     "multivalued": true,
+     "namo_attribute": "cell_ratios",
+     "namo_range": "CellRatio",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOCocultureConfigurationEnum",
+     "multivalued": false,
+     "namo_attribute": "coculture_configuration",
+     "namo_range": "CocultureConfigurationEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "interaction_mechanisms",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOCoCulture",
+   "is_a": "CellularSystem",
+   "namo_class": "CoCulture",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/CoCulture",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "cell_type_coverage",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "functional_parity",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "molecular_similarity",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "pathway_concordance",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "phenotype_overlap",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "reproducibility",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOConcordanceResult",
+   "is_a": null,
+   "namo_class": "ConcordanceResult",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/ConcordanceResult",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOCrossValidationMethodEnum",
+     "multivalued": false,
+     "namo_attribute": "cv_method",
+     "namo_range": "CrossValidationMethodEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "cv_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "cv_std",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "n_folds",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOCrossValidation",
+   "is_a": null,
+   "namo_class": "CrossValidation",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/CrossValidation",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": true,
+     "namo_attribute": "model_systems",
+     "namo_range": "ModelSystem",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    },
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": true,
+     "namo_attribute": "studies",
+     "namo_range": "Study",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    }
+   ],
+   "generated_name": null,
+   "is_a": null,
+   "namo_class": "Dataset",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/Dataset",
+   "reason": "NAMHub Dataset is assay-produced; NAMO's aggregate Dataset is a different kind (ADR-003)",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "personalization_parameters",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "real_time_data_sources",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMODigitalTwinScopeEnum",
+     "multivalued": false,
+     "namo_attribute": "twin_scope",
+     "namo_range": "DigitalTwinScopeEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "update_frequency",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMODigitalTwin",
+   "is_a": "InSilicoModel",
+   "namo_class": "DigitalTwin",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/DigitalTwin",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "compound_tested",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "correlation_coefficient",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "ec50_ratio",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "max_response_ratio",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMODoseResponseSimilarity",
+   "is_a": null,
+   "namo_class": "DoseResponseSimilarity",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/DoseResponseSimilarity",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "clearance",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "logp",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "molecular_weight",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "pka",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "protein_binding",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMODrugProperties",
+   "is_a": null,
+   "namo_class": "DrugProperties",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/DrugProperties",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "enrichment_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "genes_in_dataset",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "genes_in_pathway",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "p_value",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "q_value",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOEnrichmentStatistics",
+   "is_a": null,
+   "namo_class": "EnrichmentStatistics",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/EnrichmentStatistics",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": null,
+   "is_a": "BiolinkEntity",
+   "namo_class": "EnvironmentalExposure",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/EnvironmentalExposure",
+   "reason": "Biolink stand-in; carried as ControlledValue",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "assay_result",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "assay_type",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "methodology",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "reference_value",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "units",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOFunctionalAssay",
+   "is_a": "NamedThing",
+   "namo_class": "FunctionalAssay",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/FunctionalAssay",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "conserved_functions",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMODoseResponseSimilarity",
+     "multivalued": false,
+     "namo_attribute": "dose_response_similarity",
+     "namo_range": "DoseResponseSimilarity",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOFunctionalAssay",
+     "multivalued": true,
+     "namo_attribute": "functional_assays",
+     "namo_range": "FunctionalAssay",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "functional_similarity_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "impaired_functions",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOFunctionalParity",
+   "is_a": "NamedThing",
+   "namo_class": "FunctionalParity",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/FunctionalParity",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "adjusted_p_value",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "ensembl_id",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "entrez_id",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "fold_change",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "gene_symbol",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "p_value",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOGene",
+   "is_a": "NamedThing",
+   "namo_class": "Gene",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/Gene",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": null,
+   "is_a": "BiolinkEntity",
+   "namo_class": "GrossAnatomicalStructure",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/GrossAnatomicalStructure",
+   "reason": "Biolink stand-in; carried as ControlledValue bound to UBERON",
+   "status": "excluded"
+  },
+  {
+   "abstract": true,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "computational_method",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "prediction_scope",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "software_platform",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "validation_datasets",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOInSilicoModel",
+   "is_a": "NAMModel",
+   "namo_class": "InSilicoModel",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/InSilicoModel",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": null,
+   "is_a": "BiolinkEntity",
+   "namo_class": "LifeStage",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/LifeStage",
+   "reason": "Biolink stand-in; carried as ControlledValue bound to UBERON, HsapDv, MmusDv",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOCrossValidation",
+     "multivalued": false,
+     "namo_attribute": "cross_validation",
+     "namo_range": "CrossValidation",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOFeatureTypeEnum",
+     "multivalued": true,
+     "namo_attribute": "feature_types",
+     "namo_range": "FeatureTypeEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOMLAlgorithmEnum",
+     "multivalued": false,
+     "namo_attribute": "ml_algorithm",
+     "namo_range": "MLAlgorithmEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOInterpretabilityLevelEnum",
+     "multivalued": false,
+     "namo_attribute": "model_interpretability",
+     "namo_range": "InterpretabilityLevelEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "training_data_size",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOMLModel",
+   "is_a": "InSilicoModel",
+   "namo_class": "MLModel",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/MLModel",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "cyclic_stretch_percent",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "duration_minutes",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "frequency_hz",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "pressure_pascal",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "shear_stress",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOMechanicalStimulationTypeEnum",
+     "multivalued": true,
+     "namo_attribute": "stimulation_type",
+     "namo_range": "MechanicalStimulationTypeEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    }
+   ],
+   "generated_name": "NAMOMechanicalStimulation",
+   "is_a": "NamedThing",
+   "namo_class": "MechanicalStimulation",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/MechanicalStimulation",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": "NAMOMetabolicModel",
+   "is_a": "InSilicoModel",
+   "namo_class": "MetabolicModel",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/MetabolicModel",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOMicrofluidicArchitectureEnum",
+     "multivalued": false,
+     "namo_attribute": "architecture_type",
+     "namo_range": "MicrofluidicArchitectureEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOChannelConfigurationEnum",
+     "multivalued": true,
+     "namo_attribute": "channel_configuration",
+     "namo_range": "ChannelConfigurationEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOChannelDimensions",
+     "multivalued": true,
+     "namo_attribute": "channel_dimensions",
+     "namo_range": "ChannelDimensions",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOFlowControlMethodEnum",
+     "multivalued": true,
+     "namo_attribute": "flow_control_method",
+     "namo_range": "FlowControlMethodEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOInterfaceTypeEnum",
+     "multivalued": true,
+     "namo_attribute": "interface_type",
+     "namo_range": "InterfaceTypeEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMODeviceMaterialEnum",
+     "multivalued": true,
+     "namo_attribute": "material",
+     "namo_range": "DeviceMaterialEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "membrane_pore_size",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "membrane_thickness",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOMembraneTypeEnum",
+     "multivalued": false,
+     "namo_attribute": "membrane_type",
+     "namo_range": "MembraneTypeEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "number_of_channels",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOIntegratedSensorEnum",
+     "multivalued": true,
+     "namo_attribute": "sensors_integrated",
+     "namo_range": "IntegratedSensorEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "special_features",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOSurfaceCoatingEnum",
+     "multivalued": true,
+     "namo_attribute": "surface_treatment",
+     "namo_range": "SurfaceCoatingEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    }
+   ],
+   "generated_name": "NAMOMicrofluidicDesign",
+   "is_a": "NamedThing",
+   "namo_class": "MicrofluidicDesign",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/MicrofluidicDesign",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": true,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOMechanicalStimulation",
+     "multivalued": false,
+     "namo_attribute": "mechanical_forces",
+     "namo_range": "MechanicalStimulation",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOMicrofluidicDesign",
+     "multivalued": false,
+     "namo_attribute": "microfluidic_design",
+     "namo_range": "MicrofluidicDesign",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "perfusion_system",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOIntegratedSensorEnum",
+     "multivalued": true,
+     "namo_attribute": "sensor_integration",
+     "namo_range": "IntegratedSensorEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    }
+   ],
+   "generated_name": "NAMOMicrophysiologicalSystem",
+   "is_a": "NAMModel",
+   "namo_class": "MicrophysiologicalSystem",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/MicrophysiologicalSystem",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "accuracy",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "auc",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "r_squared",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "rmse",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "sensitivity",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "specificity",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOModelPerformance",
+   "is_a": null,
+   "namo_class": "ModelPerformance",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/ModelPerformance",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": true,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOModelsRelationship",
+     "multivalued": true,
+     "namo_attribute": "models",
+     "namo_range": "ModelsRelationship",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    }
+   ],
+   "generated_name": "NAMOModelSystem",
+   "is_a": "NamedThing",
+   "namo_class": "ModelSystem",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/ModelSystem",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOBiologicalSystem",
+     "multivalued": false,
+     "namo_attribute": "biological_system_modeled",
+     "namo_range": "BiologicalSystem",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOConcordanceResult",
+     "multivalued": false,
+     "namo_attribute": "concordance",
+     "namo_range": "ConcordanceResult",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "boolean",
+     "multivalued": false,
+     "namo_attribute": "is_computed",
+     "namo_range": "boolean",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOStructuredConcordanceResult",
+     "multivalued": false,
+     "namo_attribute": "structured_concordance",
+     "namo_range": "StructuredConcordanceResult",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    }
+   ],
+   "generated_name": "NAMOModelsRelationship",
+   "is_a": null,
+   "namo_class": "ModelsRelationship",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/ModelsRelationship",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOGene",
+     "multivalued": true,
+     "namo_attribute": "conserved_genes",
+     "namo_range": "Gene",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "correlation_coefficient",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "data_source",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOGene",
+     "multivalued": true,
+     "namo_attribute": "differentially_expressed_genes",
+     "namo_range": "Gene",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "methodology",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "similarity_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOStatisticalSignificance",
+     "multivalued": false,
+     "namo_attribute": "statistical_significance",
+     "namo_range": "StatisticalSignificance",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    }
+   ],
+   "generated_name": "NAMOMolecularSimilarity",
+   "is_a": "NamedThing",
+   "namo_class": "MolecularSimilarity",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/MolecularSimilarity",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": true,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOBiologicalOrganizationLevelEnum",
+     "multivalued": false,
+     "namo_attribute": "biological_organization_level",
+     "namo_range": "BiologicalOrganizationLevelEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOComplexityLevelEnum",
+     "multivalued": false,
+     "namo_attribute": "complexity_level",
+     "namo_range": "ComplexityLevelEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOReference",
+     "multivalued": true,
+     "namo_attribute": "references",
+     "namo_range": "Reference",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "spatial_context",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMONAMModel",
+   "is_a": "ModelSystem",
+   "namo_class": "NAMModel",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/NAMModel",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": null,
+   "is_a": null,
+   "namo_class": "NamedThing",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/NamedThing",
+   "reason": "replaced by NAMHub NamedThing (identity, title, description, provenance)",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "cell_source",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [
+      "CL:0000000"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": true,
+     "namo_attribute": "cell_types",
+     "namo_range": "Cell",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [
+      "UBERON:0000062"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "organ_modeled",
+     "namo_range": "GrossAnatomicalStructure",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    }
+   ],
+   "generated_name": "NAMOOrganOnChip",
+   "is_a": "MicrophysiologicalSystem",
+   "namo_class": "OrganOnChip",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/OrganOnChip",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": null,
+   "is_a": "BiolinkEntity",
+   "namo_class": "OrganismTaxon",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/OrganismTaxon",
+   "reason": "Biolink stand-in; carried as ControlledValue bound to NCBITaxon",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "culture_system",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "differentiation_method",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [
+      "UBERON:0000062"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "organ_modeled",
+     "namo_range": "GrossAnatomicalStructure",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    }
+   ],
+   "generated_name": "NAMOOrganoid",
+   "is_a": "ThreeDCellCulture",
+   "namo_class": "Organoid",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/Organoid",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "blood_flow",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOPBPKCompartmentEnum",
+     "multivalued": false,
+     "namo_attribute": "compartment_type",
+     "namo_range": "PBPKCompartmentEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "partition_coefficient",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "volume",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOPBPKCompartment",
+   "is_a": "NamedThing",
+   "namo_class": "PBPKCompartment",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/PBPKCompartment",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOPBPKCompartment",
+     "multivalued": true,
+     "namo_attribute": "compartments",
+     "namo_range": "PBPKCompartment",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMODrugProperties",
+     "multivalued": false,
+     "namo_attribute": "drug_properties",
+     "namo_range": "DrugProperties",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "elimination_pathways",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "species_modeled",
+     "namo_range": "OrganismTaxon",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    }
+   ],
+   "generated_name": "NAMOPBPKModel",
+   "is_a": "InSilicoModel",
+   "namo_class": "PBPKModel",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/PBPKModel",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "activity_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "enrichment_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "pathway_database",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "pathway_id",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOPathway",
+   "is_a": "NamedThing",
+   "namo_class": "Pathway",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/Pathway",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOPathway",
+     "multivalued": true,
+     "namo_attribute": "active_pathways",
+     "namo_range": "Pathway",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOPathway",
+     "multivalued": true,
+     "namo_attribute": "divergent_pathways",
+     "namo_range": "Pathway",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOEnrichmentStatistics",
+     "multivalued": true,
+     "namo_attribute": "enrichment_statistics",
+     "namo_range": "EnrichmentStatistics",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "pathway_analysis_method",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "pathway_overlap_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOPathwayConcordance",
+   "is_a": "NamedThing",
+   "namo_class": "PathwayConcordance",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/PathwayConcordance",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [
+      "HP:0000118",
+      "MP:0000001"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": true,
+     "namo_attribute": "biological_specific_phenotypes",
+     "namo_range": "PhenotypicFeature",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [
+      "HP:0000118",
+      "MP:0000001"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": true,
+     "namo_attribute": "model_specific_phenotypes",
+     "namo_range": "PhenotypicFeature",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "phenotype_ontology",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "phenotype_similarity_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [
+      "HP:0000118",
+      "MP:0000001"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": true,
+     "namo_attribute": "shared_phenotypes",
+     "namo_range": "PhenotypicFeature",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    }
+   ],
+   "generated_name": "NAMOPhenotypeOverlap",
+   "is_a": "NamedThing",
+   "namo_class": "PhenotypeOverlap",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/PhenotypeOverlap",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [],
+   "generated_name": null,
+   "is_a": "BiolinkEntity",
+   "namo_class": "PhenotypicFeature",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/PhenotypicFeature",
+   "reason": "Biolink stand-in; carried as ControlledValue bound to HP, MP",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "activity_endpoint",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOModelPerformance",
+     "multivalued": false,
+     "namo_attribute": "model_performance",
+     "namo_range": "ModelPerformance",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "molecular_descriptors",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "training_dataset_size",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOQSARModel",
+   "is_a": "InSilicoModel",
+   "namo_class": "QSARModel",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/QSARModel",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "metric_name",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "metric_value",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "boolean",
+     "multivalued": false,
+     "namo_attribute": "pass_fail_status",
+     "namo_range": "boolean",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "threshold",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOQualityControlMetric",
+   "is_a": null,
+   "namo_class": "QualityControlMetric",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/QualityControlMetric",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": false,
+     "namo_attribute": "has_numeric_value",
+     "namo_range": "double",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    },
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": false,
+     "namo_attribute": "has_unit",
+     "namo_range": "uriorcurie",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    }
+   ],
+   "generated_name": null,
+   "is_a": null,
+   "namo_class": "QuantityValue",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/QuantityValue",
+   "reason": "NAMHub's own QuantityValue is used (collision, ADR-001)",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "authors",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": false,
+     "namo_attribute": "id",
+     "namo_range": "uriorcurie",
+     "reason": "carried by NAMHub identity (id, name, description) or the namo_type designator (type)",
+     "required": true,
+     "rule": null
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "journal",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "title",
+     "namo_range": "string",
+     "reason": null,
+     "required": true,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "uri",
+     "multivalued": false,
+     "namo_attribute": "url",
+     "namo_range": "uri",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "year",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOReference",
+   "is_a": null,
+   "namo_class": "Reference",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/Reference",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "batch_to_batch_variation",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "coefficient_of_variation",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "inter_laboratory_consistency",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOQualityControlMetric",
+     "multivalued": true,
+     "namo_attribute": "quality_control_metrics",
+     "namo_range": "QualityControlMetric",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "integer",
+     "multivalued": false,
+     "namo_attribute": "replicate_count",
+     "namo_range": "integer",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "reproducibility_score",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOReproducibility",
+   "is_a": "NamedThing",
+   "namo_class": "Reproducibility",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/Reproducibility",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "adjusted_p_value",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "confidence_interval_lower",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "confidence_interval_upper",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "p_value",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "statistical_test",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOStatisticalSignificance",
+   "is_a": null,
+   "namo_class": "StatisticalSignificance",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/StatisticalSignificance",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOCellTypeCoverage",
+     "multivalued": false,
+     "namo_attribute": "cell_type_coverage",
+     "namo_range": "CellTypeCoverage",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOFunctionalParity",
+     "multivalued": false,
+     "namo_attribute": "functional_parity",
+     "namo_range": "FunctionalParity",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOMolecularSimilarity",
+     "multivalued": false,
+     "namo_attribute": "molecular_similarity",
+     "namo_range": "MolecularSimilarity",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOPathwayConcordance",
+     "multivalued": false,
+     "namo_attribute": "pathway_concordance",
+     "namo_range": "PathwayConcordance",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOPhenotypeOverlap",
+     "multivalued": false,
+     "namo_attribute": "phenotype_overlap",
+     "namo_range": "PhenotypeOverlap",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOReproducibility",
+     "multivalued": false,
+     "namo_attribute": "reproducibility",
+     "namo_range": "Reproducibility",
+     "reason": null,
+     "required": false,
+     "rule": "generated_class"
+    }
+   ],
+   "generated_name": "NAMOStructuredConcordanceResult",
+   "is_a": null,
+   "namo_class": "StructuredConcordanceResult",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/StructuredConcordanceResult",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": false,
+     "namo_attribute": "biological_context",
+     "namo_range": "string",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    },
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": false,
+     "namo_attribute": "context_of_use",
+     "namo_range": "string",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    },
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": false,
+     "namo_attribute": "endpoints",
+     "namo_range": "string",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    },
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": false,
+     "namo_attribute": "perturbations",
+     "namo_range": "string",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    },
+    {
+     "closure_roots": [],
+     "generated": false,
+     "mapped_range": null,
+     "multivalued": false,
+     "namo_attribute": "plan_comparators",
+     "namo_range": "string",
+     "reason": "the class is not generated",
+     "required": false,
+     "rule": null
+    }
+   ],
+   "generated_name": null,
+   "is_a": "NamedThing",
+   "namo_class": "Study",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/Study",
+   "reason": "ISA Study and NAMStudy carry it; mapped as a gap, not mirrored",
+   "status": "excluded"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "matrix_composition",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "size_range",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "NAMOThreeDArchitectureEnum",
+     "multivalued": false,
+     "namo_attribute": "three_d_architecture",
+     "namo_range": "ThreeDArchitectureEnum",
+     "reason": null,
+     "required": false,
+     "rule": "static_enum"
+    }
+   ],
+   "generated_name": "NAMOThreeDCellCulture",
+   "is_a": "CellularSystem",
+   "namo_class": "ThreeDCellCulture",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/ThreeDCellCulture",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [
+      "UBERON:0010000"
+     ],
+     "generated": true,
+     "mapped_range": "ControlledValue",
+     "multivalued": false,
+     "namo_attribute": "anatomical_structure_modeled",
+     "namo_range": "GrossAnatomicalStructure",
+     "reason": null,
+     "required": false,
+     "rule": "stand_in_term"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": true,
+     "namo_attribute": "barrier_functions",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "tissue_architecture",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOTissueOnChip",
+   "is_a": "MicrophysiologicalSystem",
+   "namo_class": "TissueOnChip",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/TissueOnChip",
+   "reason": null,
+   "status": "generated"
+  },
+  {
+   "abstract": false,
+   "attributes": [
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "float",
+     "multivalued": false,
+     "namo_attribute": "confluence_level",
+     "namo_range": "float",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "passage_protocol",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    },
+    {
+     "closure_roots": [],
+     "generated": true,
+     "mapped_range": "string",
+     "multivalued": false,
+     "namo_attribute": "substrate_type",
+     "namo_range": "string",
+     "reason": null,
+     "required": false,
+     "rule": "type"
+    }
+   ],
+   "generated_name": "NAMOTwoDCellCulture",
+   "is_a": "CellularSystem",
+   "namo_class": "TwoDCellCulture",
+   "namo_iri": "https://w3id.org/monarch-initiative/namo/TwoDCellCulture",
+   "reason": null,
+   "status": "generated"
+  }
+ ],
+ "counts": {
+  "dynamic_enums": 9,
+  "excluded_classes": 11,
+  "generated_classes": 45,
+  "generated_enums": 24
+ },
+ "enums": [
+  {
+   "closure_roots": [
+    "UBERON:0010000"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "AnatomicalStructureEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOBiologicalOrganizationLevelEnum",
+   "kind": "static",
+   "namo_enum": "BiologicalOrganizationLevelEnum",
+   "values": 6
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOCaseOrControlEnum",
+   "kind": "static",
+   "namo_enum": "CaseOrControlEnum",
+   "values": 2
+  },
+  {
+   "closure_roots": [
+    "CL:0000000"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "CellTypeEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOChannelConfigurationEnum",
+   "kind": "static",
+   "namo_enum": "ChannelConfigurationEnum",
+   "values": 7
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOCocultureConfigurationEnum",
+   "kind": "static",
+   "namo_enum": "CocultureConfigurationEnum",
+   "values": 5
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOComplexityLevelEnum",
+   "kind": "static",
+   "namo_enum": "ComplexityLevelEnum",
+   "values": 3
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOCrossValidationMethodEnum",
+   "kind": "static",
+   "namo_enum": "CrossValidationMethodEnum",
+   "values": 5
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMODeviceMaterialEnum",
+   "kind": "static",
+   "namo_enum": "DeviceMaterialEnum",
+   "values": 9
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMODigitalTwinScopeEnum",
+   "kind": "static",
+   "namo_enum": "DigitalTwinScopeEnum",
+   "values": 5
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOFeatureTypeEnum",
+   "kind": "static",
+   "namo_enum": "FeatureTypeEnum",
+   "values": 9
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOFlowControlMethodEnum",
+   "kind": "static",
+   "namo_enum": "FlowControlMethodEnum",
+   "values": 8
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOIntegratedSensorEnum",
+   "kind": "static",
+   "namo_enum": "IntegratedSensorEnum",
+   "values": 9
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOInterfaceTypeEnum",
+   "kind": "static",
+   "namo_enum": "InterfaceTypeEnum",
+   "values": 5
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOInterpretabilityLevelEnum",
+   "kind": "static",
+   "namo_enum": "InterpretabilityLevelEnum",
+   "values": 4
+  },
+  {
+   "closure_roots": [
+    "OBI:0000272"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "InvestigativeProtocolEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [
+    "UBERON:0000105",
+    "HsapDv:0000000",
+    "MmusDv:0000000"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "LifeStageEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOMLAlgorithmEnum",
+   "kind": "static",
+   "namo_enum": "MLAlgorithmEnum",
+   "values": 10
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOMechanicalStimulationTypeEnum",
+   "kind": "static",
+   "namo_enum": "MechanicalStimulationTypeEnum",
+   "values": 8
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOMembraneTypeEnum",
+   "kind": "static",
+   "namo_enum": "MembraneTypeEnum",
+   "values": 7
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOMicrofluidicArchitectureEnum",
+   "kind": "static",
+   "namo_enum": "MicrofluidicArchitectureEnum",
+   "values": 6
+  },
+  {
+   "closure_roots": [
+    "UBERON:0000062"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "OrganEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOPBPKCompartmentEnum",
+   "kind": "static",
+   "namo_enum": "PBPKCompartmentEnum",
+   "values": 12
+  },
+  {
+   "closure_roots": [
+    "HP:0000118",
+    "MP:0000001"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "PhenotypeEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOPredictionOutcomeEnum",
+   "kind": "static",
+   "namo_enum": "PredictionOutcomeEnum",
+   "values": 4
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOPresenceEnum",
+   "kind": "static",
+   "namo_enum": "PresenceEnum",
+   "values": 4
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMORatioTypeEnum",
+   "kind": "static",
+   "namo_enum": "RatioTypeEnum",
+   "values": 3
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMORelativeTimeEnum",
+   "kind": "static",
+   "namo_enum": "RelativeTimeEnum",
+   "values": 3
+  },
+  {
+   "closure_roots": [
+    "OBI:0000094"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "SampleProcessingEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [
+    "NCBITaxon:1"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "SpeciesEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [
+    "OBI:0500000"
+   ],
+   "generated_name": null,
+   "kind": "dynamic",
+   "namo_enum": "StudyDesignEnum",
+   "values": 0
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOSurfaceCoatingEnum",
+   "kind": "static",
+   "namo_enum": "SurfaceCoatingEnum",
+   "values": 9
+  },
+  {
+   "closure_roots": [],
+   "generated_name": "NAMOThreeDArchitectureEnum",
+   "kind": "static",
+   "namo_enum": "ThreeDArchitectureEnum",
+   "values": 6
+  }
+ ],
+ "format": "namhub-v2-namo-layer-catalogue/1",
+ "source": {
+  "path": "specs/namhub_v2/namo_corrected/namo.yaml",
+  "sha256": "5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb"
+ }
+}

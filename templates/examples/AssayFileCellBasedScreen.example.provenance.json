@@ -1,0 +1,166 @@
+{
+ "template": "NAMhub-AssayFileCellBasedScreen-0.2.0",
+ "written": true,
+ "landscape_id": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab-a",
+ "source_file": "120205530_push_data6799449111995216587.csv",
+ "row_number": 12,
+ "assay_family": "AssayFileCellBasedScreen",
+ "selection": "the first current row, by LandscapeId, of the template's family",
+ "skipped_rows": [],
+ "fields": [
+  {
+   "field": "Component",
+   "value": "AssayFileCellBasedScreen",
+   "origin": {
+    "kind": "template constant"
+   }
+  },
+  {
+   "field": "landscapeId",
+   "value": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab-a",
+   "origin": {
+    "kind": "landscape column",
+    "column": "LandscapeId",
+    "steps": [
+     {
+      "declared": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab-a",
+      "rule": "verbatim",
+      "label": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab-a"
+     }
+    ]
+   }
+  },
+  {
+   "field": "datasetGroup",
+   "value": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetGroup",
+    "steps": [
+     {
+      "declared": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab",
+      "rule": "verbatim",
+      "label": "BWH-Musculoskeletal-007-articular-cartilage-organoids-viab"
+     }
+    ]
+   }
+  },
+  {
+   "field": "namStudy",
+   "value": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/30d91e08a1",
+   "origin": {
+    "kind": "unit 4b release",
+    "path": "dataset, assay, study, NAMStudy"
+   }
+  },
+  {
+   "field": "assay",
+   "value": "cell viability assay",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetAssay",
+    "steps": [
+     {
+      "declared": "cell viability assay",
+      "rule": "exact",
+      "label": "cell viability assay",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "dataType",
+   "value": "cellular physiology",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetCategory",
+    "steps": [
+     {
+      "declared": "cellular physiology",
+      "rule": "exact",
+      "label": "cellular physiology",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "fileFormat",
+   "value": "csv",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetFileFormat",
+    "steps": [
+     {
+      "declared": "csv",
+      "rule": "exact",
+      "label": "csv",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "processingLevel",
+   "value": "Level3",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetProcessingLevel",
+    "steps": [
+     {
+      "declared": "Level 3",
+      "rule": "letters and digits, case ignored",
+      "label": "Level3",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "species",
+   "value": "Homo sapiens",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetSpecies",
+    "steps": [
+     {
+      "declared": "Homo sapiens",
+      "rule": "exact",
+      "label": "Homo sapiens",
+      "label_source": "sage"
+     }
+    ]
+   }
+  }
+ ],
+ "information_gaps": [
+  {
+   "field": "derivedFrom",
+   "reason": "blank in the landscape row"
+  },
+  {
+   "field": "comments",
+   "reason": "blank in the landscape row"
+  }
+ ],
+ "fields_not_declared_in_landscape": [
+  "resourceType",
+  "derivedFrom",
+  "dataSubtype",
+  "modelSystemName",
+  "specimenID",
+  "parentSpecimenID",
+  "platform",
+  "comments",
+  "experimentalTimepoint",
+  "timepointUnit",
+  "readout",
+  "compoundName",
+  "compoundDoseUnit",
+  "plateFormat",
+  "reporterGene",
+  "compoundDose",
+  "cellType"
+ ]
+}

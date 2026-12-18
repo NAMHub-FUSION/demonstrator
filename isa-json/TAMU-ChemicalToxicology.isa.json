@@ -1,0 +1,1828 @@
+{
+  "@id": "https://data.namhub.org/ndhcc/investigation/TAMU-ChemicalToxicology",
+  "identifier": "https://data.namhub.org/ndhcc/investigation/TAMU-ChemicalToxicology",
+  "filename": "i_TAMU-ChemicalToxicology.txt",
+  "title": "NAMs-Decisions Center: New Approach Methods for Decisions on Industrial and Consumer-Use Chemicals",
+  "description": "PROJECT SUMMARY\nThe NAMs Decisions Center is a multidisciplinary team of scientists, engineers, modelers, and educators working\nto integrate New Approach Methodologies (NAMs) into regulatory decision-making for chemical safety\nassessment. The primary goal of the Center is to develop defined approaches for using mature combinatorial in\nvitro and in silico NAMs to enhance read-across methods, reducing reliance on animal testing. A key challenge\nin replacing traditional animal tests is proving sufficient similarity between chemicals, which is required for\nregulatory acceptance of read-across approaches. A systematic review of over 1,100 industry-proposed read-\nacross adaptations submitted to the European Chemicals Agency (ECHA) found that only 8% were accepted,\nprimarily due to insufficient toxicokinetic and toxicodynamic data\u2014gaps that NAMs could help fill. To address\nthis, the Center proposes five Specific Aims. Aim 1: Center Management and International Integration, will ensure\neffective governance through an Internal Steering Committee and guidance from an External Advisory\nCommittee with international representation from regulatory agencies, industry and NGOs. Aim 2: Developing\nPopulation-Based NAMs for Read-Across, will be focused on improving read-across approaches using\npopulation-based in vitro and in silico NAMs. This work will include complex in vitro models for gut permeability,\nliver metabolism, and renal clearance, population variability studies using human-derived cell panels, ion mobility\nspectrometry-mass spectrometry as a rapid tool for toxicokinetics, toxicodynamic variability assessment with\nhuman lymphoblast cell lines, these will be combined into population-toxicokinetics/toxicodynamics NAMs. Three\npilot projects focused on Center-relevant studies will be also included. Aim 3: NAMs Technology Development\nand Commercialization, will consist of three cores: Administrative Core will provide Center oversight, Data\nManagement & Bioinformatics Core will be responsible for data integration and biostatistics support, and NAMs\nResources Core will include resources for Device Fabrication and Transcriptomics. Aim 4: NAMs Qualification\nand Regulatory Acceptance, will ensure the robustness and reproducibility of the individual and combinatorial\nNAMs. With expertise in regulatory qualification, this Aim will help facilitate regulatory acceptance of Center-\ndeveloped NAMs-based approaches. Aim 5: Training, Outreach, and Stakeholder Engagement, will conduct\nEthical, Legal, and Social Implications (ELSI) research (identify stakeholder concerns, clarify validation\nexpectations, and refine communication strategies), workforce development & training (create NAMs education\nmaterials for high-school/college students, regulators, industry professionals, and academics), and Community\nEngagement (encourage regulatory adoption through targeted workshops and read-across case studies).\nOverall, the NAMs Decisions Center aims to revolutionize chemical safety assessments by integrating NAMs\ninto defined read-across approaches. By accelerating chemical evaluations and reducing reliance on animal\ntesting, this initiative will make a significant impact on public health and regulatory decision-making.",
+  "submissionDate": "",
+  "publicReleaseDate": "",
+  "ontologySourceReferences": [
+    {
+      "name": "NAMO",
+      "file": "https://github.com/monarch-initiative/namo",
+      "version": "ec7a5fe9e322240eb10f94f5f801976ee914902c",
+      "description": "NAMO is unversioned (view mapping gap f_namo_unversioned); pinned by commit and the corrected build's sha256",
+      "comments": [
+        {
+          "name": "corrected build sha256",
+          "value": "5714d01bf7453ec63985b748930de583311294b70eb761552260221a885b92cb"
+        }
+      ]
+    }
+  ],
+  "publications": [],
+  "people": [
+    {
+      "@id": "https://data.namhub.org/ndhcc/person/717bf58c6b",
+      "lastName": "RUSYN",
+      "firstName": "IVAN",
+      "email": "IRusyn@cvm.tamu.edu",
+      "affiliation": "TEXAS A&M AGRILIFE RESEARCH",
+      "roles": [
+        {
+          "annotationValue": "contact PI",
+          "termSource": "",
+          "termAccession": "",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "investigation.contact_pi"
+            }
+          ]
+        }
+      ],
+      "comments": [
+        {
+          "name": "NAMHub person name (verbatim)",
+          "value": "RUSYN, IVAN "
+        },
+        {
+          "name": "NAMHub contact_pi_degree",
+          "value": "MD PhD"
+        },
+        {
+          "name": "NAMHub contact_pi_title",
+          "value": "Professor, Veterinary Physiology and Pharmacology, College of Veterinary Medicine and Biomedical Sciences"
+        }
+      ]
+    }
+  ],
+  "studies": [
+    {
+      "@id": "https://data.namhub.org/ndhcc/nam/TAMU-ChemicalToxicology/564c01b9ca",
+      "filename": "s_TAMU-ChemicalToxicology_564c01b9ca.txt",
+      "identifier": "https://data.namhub.org/ndhcc/nam/TAMU-ChemicalToxicology/564c01b9ca",
+      "title": "NAMs Decisions Center",
+      "description": "Develop, qualify, and integrate individual and combinatorial New Approach Methodologies (NAMs) including MPS devices, IMS-MS, and transcriptomics to support chemical safety decisions.",
+      "publications": [],
+      "people": [],
+      "studyDesignDescriptors": [
+        {
+          "annotationValue": "composite_nam",
+          "termSource": "",
+          "termAccession": "",
+          "comments": [
+            {
+              "name": "NAMHub source",
+              "value": "NAMStudy.nam_spec_kind (NAMKindEnum)"
+            },
+            {
+              "name": "NAMHub term resolution",
+              "value": "unresolved"
+            },
+            {
+              "name": "NAMHub note",
+              "value": "NAMKindEnum value carries no meaning in the model"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/classification/23660c315c",
+          "annotationValue": "OrganOnChip",
+          "termSource": "NAMO",
+          "termAccession": "https://w3id.org/monarch-initiative/namo/OrganOnChip",
+          "comments": [
+            {
+              "name": "NAMO classification record",
+              "value": "https://data.namhub.org/ndhcc/classification/23660c315c"
+            },
+            {
+              "name": "NAMO relation",
+              "value": "classified_as"
+            },
+            {
+              "name": "NAMO assertion method",
+              "value": "machine_rule"
+            },
+            {
+              "name": "NAMO review state",
+              "value": "machine_parsed"
+            },
+            {
+              "name": "NAMO rule id",
+              "value": "R01"
+            },
+            {
+              "name": "NAMO matched text",
+              "value": "MPS (R01: 16 rows)"
+            },
+            {
+              "name": "NAMO state",
+              "value": "machine_proposed"
+            },
+            {
+              "name": "NAMO provisional",
+              "value": "true"
+            },
+            {
+              "name": "NAMO supporting rows",
+              "value": "TAMU-ChemicalToxicology-001, TAMU-ChemicalToxicology-002, TAMU-ChemicalToxicology-003, TAMU-ChemicalToxicology-004, TAMU-ChemicalToxicology-005, TAMU-ChemicalToxicology-006, TAMU-ChemicalToxicology-007, TAMU-ChemicalToxicology-008, TAMU-ChemicalToxicology-009, TAMU-ChemicalToxicology-010, TAMU-ChemicalToxicology-011, TAMU-ChemicalToxicology-012, TAMU-ChemicalToxicology-013, TAMU-ChemicalToxicology-014, TAMU-ChemicalToxicology-015, TAMU-ChemicalToxicology-016"
+            },
+            {
+              "name": "NAMO does not assert",
+              "value": "any physical realization, any typed model configuration, any curator review"
+            }
+          ]
+        }
+      ],
+      "protocols": [],
+      "materials": {
+        "sources": [],
+        "samples": [],
+        "otherMaterials": []
+      },
+      "processSequence": [],
+      "assays": [
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-001/0729138719",
+          "filename": "a_TAMU-ChemicalToxicology-001_0729138719.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Massspectrometry",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-001/0729138719",
+              "name": "TAMU-ChemicalToxicology-001",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Gut and Liver IMS-MS Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-001"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-001"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-002/8486228a09",
+          "filename": "a_TAMU-ChemicalToxicology-002_8486228a09.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Massspectrometry",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-002/8486228a09",
+              "name": "TAMU-ChemicalToxicology-002",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Renal IMS-MS Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-002"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-002"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-003/5b53242501",
+          "filename": "a_TAMU-ChemicalToxicology-003_5b53242501.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Massspectrometry",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-003/5b53242501",
+              "name": "TAMU-ChemicalToxicology-003",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "LCLs IMS-MS Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-003"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-003"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-004/571f27f9e6",
+          "filename": "a_TAMU-ChemicalToxicology-004_571f27f9e6.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Massspectrometry",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-004/571f27f9e6",
+              "name": "TAMU-ChemicalToxicology-004",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Technical Characterization IMS-MS Method Qualification"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-004"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Metadata"
+                },
+                {
+                  "name": "NAMHub data file type",
+                  "value": "not mapped: processing level Metadata has no ISA data type"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-004"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-005/5d8864f40b",
+          "filename": "a_TAMU-ChemicalToxicology-005_5d8864f40b.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "RNA-seq",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-005/5d8864f40b",
+              "name": "TAMU-ChemicalToxicology-005",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Gut and Liver High-Throughput Transcriptomics Resource Dose-Response RNA-seq"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-005"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-005"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-006/0d7c565947",
+          "filename": "a_TAMU-ChemicalToxicology-006_0d7c565947.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "RNA-seq",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-006/0d7c565947",
+              "name": "TAMU-ChemicalToxicology-006",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Renal High-Throughput Transcriptomics Resource Dose-Response RNA-seq"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-006"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-006"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-007/453b423724",
+          "filename": "a_TAMU-ChemicalToxicology-007_453b423724.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Cellviabilityassay",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-007/453b423724",
+              "name": "TAMU-ChemicalToxicology-007",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Gut and Liver Biomarker Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-007"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-007"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-008/30c921b83e",
+          "filename": "a_TAMU-ChemicalToxicology-008_30c921b83e.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "3Dconfocalimaging",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-008/30c921b83e",
+              "name": "TAMU-ChemicalToxicology-008",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Gut and Liver Imaging Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-008"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-008"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-009/60caa4c358",
+          "filename": "a_TAMU-ChemicalToxicology-009_60caa4c358.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Cellviabilityassay",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-009/60caa4c358",
+              "name": "TAMU-ChemicalToxicology-009",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Renal Proximal Tubule Biomarker Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-009"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-009"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-010/7739c4e388",
+          "filename": "a_TAMU-ChemicalToxicology-010_7739c4e388.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Fluorescencemicroscopyassay",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-010/7739c4e388",
+              "name": "TAMU-ChemicalToxicology-010",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Renal Proximal Tubule Imaging Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-010"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-010"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-011/d4dedf454e",
+          "filename": "a_TAMU-ChemicalToxicology-011_d4dedf454e.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Cellviabilityassay",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-011/d4dedf454e",
+              "name": "TAMU-ChemicalToxicology-011",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Population-Based Systemic Toxicity NAM Cytotoxicity and Uptake Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-011"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-011"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-012/96dd57dd78",
+          "filename": "a_TAMU-ChemicalToxicology-012_96dd57dd78.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Insilicosynthesis",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-012/96dd57dd78",
+              "name": "TAMU-ChemicalToxicology-012",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Combinatorial NAMs Toxicokinetic and Toxicodynamic Models and Code"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-012"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Auxiliary"
+                },
+                {
+                  "name": "NAMHub data file type",
+                  "value": "not mapped: processing level Auxiliary has no ISA data type"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-012"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-013/6fcb195895",
+          "filename": "a_TAMU-ChemicalToxicology-013_6fcb195895.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Cellviabilityassay",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-013/6fcb195895",
+              "name": "TAMU-ChemicalToxicology-013",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Device Fabrication Resource Design Specifications and QC Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-013"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Metadata"
+                },
+                {
+                  "name": "NAMHub data file type",
+                  "value": "not mapped: processing level Metadata has no ISA data type"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-013"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-014/a032e05733",
+          "filename": "a_TAMU-ChemicalToxicology-014_a032e05733.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Cellviabilityassay",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-014/a032e05733",
+              "name": "TAMU-ChemicalToxicology-014",
+              "type": "Derived Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Pilot Projects Nanoparticle and Transporter Biomarker Data"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-014"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level2"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-014"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-015/0c1f5fb226",
+          "filename": "a_TAMU-ChemicalToxicology-015_0c1f5fb226.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "3Dconfocalimaging",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-015/0c1f5fb226",
+              "name": "TAMU-ChemicalToxicology-015",
+              "type": "Raw Data File",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Pilot Projects Confocal Imaging"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-015"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Level1"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-015"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        },
+        {
+          "@id": "https://data.namhub.org/ndhcc/assay/TAMU-ChemicalToxicology-016/776a84262f",
+          "filename": "a_TAMU-ChemicalToxicology-016_776a84262f.txt",
+          "measurementType": {
+            "annotationValue": "",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub note",
+                "value": "measurement type not declared in the v2 records"
+              }
+            ]
+          },
+          "technologyType": {
+            "annotationValue": "Insilicosynthesis",
+            "termSource": "",
+            "termAccession": "",
+            "comments": [
+              {
+                "name": "NAMHub term resolution",
+                "value": "unresolved"
+              },
+              {
+                "name": "NAMHub resolution state",
+                "value": "not_attempted"
+              }
+            ]
+          },
+          "dataFiles": [
+            {
+              "@id": "https://data.namhub.org/ndhcc/dataset/TAMU-ChemicalToxicology-016/776a84262f",
+              "name": "TAMU-ChemicalToxicology-016",
+              "comments": [
+                {
+                  "name": "NAMHub record",
+                  "value": "NAMHubDataset"
+                },
+                {
+                  "name": "NAMHub dataset title",
+                  "value": "Pilot Projects 3D Computational Kidney Model"
+                },
+                {
+                  "name": "NAMHub landscape id",
+                  "value": "TAMU-ChemicalToxicology-016"
+                },
+                {
+                  "name": "NAMHub processing level",
+                  "value": "Auxiliary"
+                },
+                {
+                  "name": "NAMHub data file type",
+                  "value": "not mapped: processing level Auxiliary has no ISA data type"
+                },
+                {
+                  "name": "NAMHub source version",
+                  "value": "https://data.namhub.org/ndhcc/source-version/syn76403834.7"
+                },
+                {
+                  "name": "Synapse id",
+                  "value": "syn76403834.7"
+                },
+                {
+                  "name": "NAMHub record state",
+                  "value": "planned (landscape survey)"
+                }
+              ]
+            }
+          ],
+          "materials": {
+            "samples": [],
+            "otherMaterials": []
+          },
+          "characteristicCategories": [],
+          "unitCategories": [],
+          "processSequence": [],
+          "comments": [
+            {
+              "name": "NAMHub record",
+              "value": "NAMHubAssay"
+            },
+            {
+              "name": "NAMHub study IRI (v1)",
+              "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+            },
+            {
+              "name": "NAMHub record state",
+              "value": "planned (landscape survey)"
+            },
+            {
+              "name": "NAMHub landscape_id",
+              "value": "TAMU-ChemicalToxicology-016"
+            },
+            {
+              "name": "NAMHub species",
+              "value": "Homosapiens"
+            },
+            {
+              "name": "NAMHub species term resolution",
+              "value": "unresolved (not_attempted)"
+            }
+          ]
+        }
+      ],
+      "factors": [],
+      "characteristicCategories": [],
+      "unitCategories": [],
+      "comments": [
+        {
+          "name": "NAMHub record",
+          "value": "NAMStudy"
+        },
+        {
+          "name": "NAMHub continues IRI",
+          "value": "https://data.namhub.org/ndhcc/study/TAMU-ChemicalToxicology/564c01b9ca"
+        },
+        {
+          "name": "NAMHub study name (verbatim)",
+          "value": "NAMs Decisions Center"
+        },
+        {
+          "name": "NAMHub record state",
+          "value": "planned (landscape survey)"
+        },
+        {
+          "name": "NAMO classes on this study",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "name": "NAMHub record",
+      "value": "NAMHubInvestigation"
+    },
+    {
+      "name": "NAMHub release",
+      "value": "https://data.namhub.org/ndhcc/release/namhub-v2-landscape-2026-11-08"
+    },
+    {
+      "name": "NAMHub TDC",
+      "value": "https://data.namhub.org/ndhcc/tdc/TAMU-ChemicalToxicology"
+    },
+    {
+      "name": "NAMHub TDC title",
+      "value": "TAMU Chemical Toxicology TDC"
+    },
+    {
+      "name": "NAMHub TDC short name",
+      "value": "NDC"
+    },
+    {
+      "name": "NAMHub application title",
+      "value": "NAMs-Decisions Center: New Approach Methods for Decisions on Industrial and Consumer-Use Chemicals"
+    },
+    {
+      "name": "NIH application id",
+      "value": "11303158"
+    },
+    {
+      "name": "NIH RePORTER URL",
+      "value": "https://reporter.nih.gov/search/T35fhMuj4EGDeAjre9JENg/project-details/11303158"
+    },
+    {
+      "name": "NAMHub generator",
+      "value": "isa_json_prototype.py (NAMHub v2.0 unit 6 prototype)"
+    },
+    {
+      "name": "NAMHub status",
+      "value": "PROTOTYPE: NAMO classifications are machine_proposed and provisional"
+    }
+  ]
+}

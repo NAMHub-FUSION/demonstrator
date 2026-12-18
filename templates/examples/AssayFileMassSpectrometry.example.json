@@ -1,0 +1,11 @@
+{
+ "Component": "AssayFileMassSpectrometry",
+ "landscapeId": "BWH-Musculoskeletal-010-articular-cartilage-organoids-ms-a",
+ "datasetGroup": "BWH-Musculoskeletal-010-articular-cartilage-organoids-ms",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d3a135c52a",
+ "assay": "mass spectrometry",
+ "dataType": "proteomics",
+ "fileFormat": "ome-tiff",
+ "processingLevel": "Level1",
+ "species": "Homo sapiens"
+}

@@ -1,0 +1,31 @@
+{
+ "abstract_branch": 21,
+ "classes": {
+  "CellularSystem": 1,
+  "CoCulture": 1,
+  "InSilicoModel": 20,
+  "MLModel": 2,
+  "OrganOnChip": 100,
+  "Organoid": 85,
+  "ThreeDCellCulture": 7
+ },
+ "classification_assertions": 38,
+ "gap_kind_sizes": {
+  "a_isa_without_namo": 3,
+  "b_namhub_without_namo": 2,
+  "c_namo_study_dataset_vs_isa": 2,
+  "d_biolink_standins": 6,
+  "e_unused_obi_enums": 3,
+  "f_namo_unversioned": 1,
+  "g_closure_roots_unenforced": 1,
+  "h_abstract_branch_only": 21,
+  "i_no_namo_cue": 12,
+  "j_unregistered_prefix": 3
+ },
+ "no_proposal": 62,
+ "proposals": 216,
+ "rows_admitted": 278,
+ "rows_current": 281,
+ "rows_refused": 3,
+ "rows_unjoinable": 0
+}

@@ -1,0 +1,12 @@
+{
+ "Component": "AssayFileSingleNucleusATACSeq",
+ "landscapeId": "CCHMC-GIDiseases-001-snatac-a",
+ "datasetGroup": "CCHMC-GIDiseases-001-snatac",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/3fbd64870e",
+ "assay": "single-nucleus ATAC-seq",
+ "dataType": "chromatin activity",
+ "fileFormat": "bed",
+ "processingLevel": "Level3",
+ "species": "Homo sapiens",
+ "comments": "This currently has all 36 patient samples snRNA-seq (72 fastq, 36 bam, 1 tsv, 36 h5) and snATACseq (72 fastq, 36 bam, 36 bam, 36 h5), Whole exome DNA sequencing (36 CRAM, 36 VCF)"
+}

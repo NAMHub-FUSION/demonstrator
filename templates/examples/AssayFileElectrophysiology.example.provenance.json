@@ -1,0 +1,162 @@
+{
+ "template": "NAMhub-AssayFileElectrophysiology-0.2.0",
+ "written": true,
+ "landscape_id": "JHU-OrganoidIntelligence-001",
+ "source_file": "97091843_push_data11648957121327967817.csv",
+ "row_number": 2,
+ "assay_family": "AssayFileElectrophysiology",
+ "selection": "the first current row, by LandscapeId, of the template's family",
+ "skipped_rows": [],
+ "fields": [
+  {
+   "field": "Component",
+   "value": "AssayFileElectrophysiology",
+   "origin": {
+    "kind": "template constant"
+   }
+  },
+  {
+   "field": "landscapeId",
+   "value": "JHU-OrganoidIntelligence-001",
+   "origin": {
+    "kind": "landscape column",
+    "column": "LandscapeId",
+    "steps": [
+     {
+      "declared": "JHU-OrganoidIntelligence-001",
+      "rule": "verbatim",
+      "label": "JHU-OrganoidIntelligence-001"
+     }
+    ]
+   }
+  },
+  {
+   "field": "namStudy",
+   "value": "https://data.namhub.org/ndhcc/nam/JHU-OrganoidIntelligence/a7f1e5bf61",
+   "origin": {
+    "kind": "unit 4b release",
+    "path": "dataset, assay, study, NAMStudy"
+   }
+  },
+  {
+   "field": "assay",
+   "value": "multi-electrode array",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetAssay",
+    "steps": [
+     {
+      "declared": "Multi-electrodearray",
+      "rule": "letters and digits, case ignored",
+      "label": "multi-electrode array",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "dataType",
+   "value": "electrophysiology",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetCategory",
+    "steps": [
+     {
+      "declared": "Electrophysiology",
+      "rule": "letters and digits, case ignored",
+      "label": "electrophysiology",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "fileFormat",
+   "value": "NWB",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetFileFormat",
+    "steps": [
+     {
+      "declared": "NWB",
+      "rule": "exact",
+      "label": "NWB",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "processingLevel",
+   "value": "Level1",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetProcessingLevel",
+    "steps": [
+     {
+      "declared": "Level1",
+      "rule": "exact",
+      "label": "Level1",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "species",
+   "value": "Homo sapiens",
+   "origin": {
+    "kind": "landscape column",
+    "column": "DatasetSpecies",
+    "steps": [
+     {
+      "declared": "Homosapiens",
+      "rule": "letters and digits, case ignored",
+      "label": "Homo sapiens",
+      "label_source": "sage"
+     }
+    ]
+   }
+  },
+  {
+   "field": "comments",
+   "value": "Baseline Data",
+   "origin": {
+    "kind": "landscape column",
+    "column": "Comments",
+    "steps": [
+     {
+      "declared": "Baseline Data",
+      "rule": "verbatim",
+      "label": "Baseline Data"
+     }
+    ]
+   }
+  }
+ ],
+ "information_gaps": [
+  {
+   "field": "datasetGroup",
+   "reason": "blank in the landscape row"
+  },
+  {
+   "field": "derivedFrom",
+   "reason": "blank in the landscape row"
+  }
+ ],
+ "fields_not_declared_in_landscape": [
+  "resourceType",
+  "datasetGroup",
+  "derivedFrom",
+  "dataSubtype",
+  "modelSystemName",
+  "specimenID",
+  "parentSpecimenID",
+  "platform",
+  "recordingTechnique",
+  "electrodeType",
+  "recordingSource",
+  "experimentalTimepoint",
+  "timepointUnit"
+ ]
+}

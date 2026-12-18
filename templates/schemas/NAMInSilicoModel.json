@@ -1,0 +1,341 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "NAMhub-NAMInSilicoModel-0.2.0",
+  "title": "NAMInSilicoModel",
+  "description": "NAMHub in silico model (resource) template with NAMO conditionals, projected from NAMHub LinkML v2.0. Fields are bound to their LinkML v2 and NAMO IRIs in the mapping file.",
+  "type": "object",
+  "properties": {
+    "Component": {
+      "title": "Component",
+      "description": "The template this record follows.",
+      "type": "string",
+      "const": "NAMInSilicoModel"
+    },
+    "resourceType": {
+      "title": "resourceType",
+      "description": "Resource classes. Most resource entities expected to be some type of \"experimental data\" and further specified via `dataType`.",
+      "type": "string",
+      "enum": [
+        "experimentalData",
+        "manifest",
+        "metadata",
+        "protocol",
+        "report",
+        "result",
+        "tool",
+        "weblink",
+        "workflow report",
+        "Not assigned",
+        "analysis",
+        "computationalNotebook",
+        "softwareTool"
+      ]
+    },
+    "namoModelClass": {
+      "title": "namoModelClass",
+      "description": "The configuration described in NAMO's terms: one object of a concrete generated NAMO model class (namo_type names it, for example NAMOOrganoid or NAMOPBPKModel), with NAMO's slots for that class. Absent when only NAMO's branch is known; then a classification assertion names the branch's NAMO IRI and the missing slots are information gaps.",
+      "type": "string",
+      "enum": [
+        "DigitalTwin",
+        "InSilicoModel",
+        "MLModel",
+        "MetabolicModel",
+        "PBPKModel",
+        "QSARModel"
+      ]
+    },
+    "namStudy": {
+      "title": "namStudy",
+      "description": "The NAMStudies (NAMs) whose model this configuration specifies.",
+      "type": "string"
+    },
+    "toolType": {
+      "title": "toolType",
+      "description": "A type of application software: a discrete software entity can have more than one type. Multiple values permitted, comma separated",
+      "type": "string"
+    },
+    "softwareType": {
+      "title": "softwareType",
+      "description": "TBD",
+      "type": "string"
+    },
+    "programmingLanguage": {
+      "title": "programmingLanguage",
+      "description": "A computer programming language.",
+      "type": "string",
+      "enum": [
+        "Python",
+        "R",
+        "MATLAB",
+        "Java",
+        "C",
+        "C++",
+        "C#",
+        "Javascript",
+        "bash"
+      ]
+    },
+    "toolLicense": {
+      "title": "toolLicense",
+      "description": "Software or data usage license. Multiple values permitted, comma separated",
+      "type": "string"
+    },
+    "toolVersion": {
+      "title": "toolVersion",
+      "description": "Version information (typically a version number) of the software applicable to this entry",
+      "type": "string"
+    },
+    "toolDoi": {
+      "title": "toolDoi",
+      "description": "The Digital Object Identifier (DOI) associated with the computational tool",
+      "type": "string"
+    },
+    "toolHomepage": {
+      "title": "toolHomepage",
+      "description": "Homepage of the software, or some URL that best serves this purpose",
+      "type": "string"
+    },
+    "computationalMethod": {
+      "title": "computationalMethod",
+      "description": "Primary computational method or algorithm used",
+      "type": "string"
+    },
+    "softwarePlatform": {
+      "title": "softwarePlatform",
+      "description": "Software platform or programming language used",
+      "type": "string"
+    },
+    "predictionScope": {
+      "title": "predictionScope",
+      "description": "Scope and limitations of model predictions",
+      "type": "string"
+    },
+    "mlAlgorithm": {
+      "title": "mlAlgorithm",
+      "description": "Type of machine learning algorithm used",
+      "type": "string",
+      "enum": [
+        "RANDOM_FOREST",
+        "SUPPORT_VECTOR_MACHINE",
+        "NEURAL_NETWORK",
+        "DEEP_LEARNING",
+        "GRADIENT_BOOSTING",
+        "LINEAR_REGRESSION",
+        "LOGISTIC_REGRESSION",
+        "NAIVE_BAYES",
+        "K_MEANS",
+        "REINFORCEMENT_LEARNING"
+      ]
+    },
+    "featureTypes": {
+      "title": "featureTypes",
+      "description": "Types of features used (molecular, phenotypic, imaging, etc.)",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "MOLECULAR",
+          "PHENOTYPIC",
+          "GENOMIC",
+          "TRANSCRIPTOMIC",
+          "PROTEOMIC",
+          "METABOLOMIC",
+          "IMAGING",
+          "CLINICAL",
+          "TEMPORAL"
+        ]
+      }
+    },
+    "modelInterpretability": {
+      "title": "modelInterpretability",
+      "description": "Level of model interpretability (black box, interpretable, explainable)",
+      "type": "string",
+      "enum": [
+        "BLACK_BOX",
+        "INTERPRETABLE",
+        "EXPLAINABLE",
+        "CAUSAL"
+      ]
+    },
+    "twinScope": {
+      "title": "twinScope",
+      "description": "Scope of digital twin (organ, patient, population)",
+      "type": "string",
+      "enum": [
+        "ORGAN",
+        "PATIENT",
+        "POPULATION",
+        "PATHWAY",
+        "DISEASE"
+      ]
+    },
+    "activityEndpoint": {
+      "title": "activityEndpoint",
+      "description": "Biological activity or property being predicted",
+      "type": "string"
+    },
+    "compartmentTypes": {
+      "title": "compartmentTypes",
+      "description": "Type of physiological compartment",
+      "type": "string",
+      "enum": [
+        "LIVER",
+        "KIDNEY",
+        "LUNG",
+        "BRAIN",
+        "HEART",
+        "MUSCLE",
+        "FAT",
+        "SKIN",
+        "BONE",
+        "GI_TRACT",
+        "PLASMA",
+        "BLOOD"
+      ]
+    }
+  },
+  "required": [
+    "Component",
+    "namoModelClass"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "namoModelClass": {
+            "not": {
+              "enum": [
+                "QSARModel"
+              ]
+            }
+          }
+        },
+        "required": [
+          "namoModelClass"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "activityEndpoint"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "namoModelClass": {
+            "not": {
+              "enum": [
+                "PBPKModel"
+              ]
+            }
+          }
+        },
+        "required": [
+          "namoModelClass"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "compartmentTypes"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "namoModelClass": {
+            "not": {
+              "enum": [
+                "MLModel"
+              ]
+            }
+          }
+        },
+        "required": [
+          "namoModelClass"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "featureTypes"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "namoModelClass": {
+            "not": {
+              "enum": [
+                "MLModel"
+              ]
+            }
+          }
+        },
+        "required": [
+          "namoModelClass"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "mlAlgorithm"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "namoModelClass": {
+            "not": {
+              "enum": [
+                "MLModel"
+              ]
+            }
+          }
+        },
+        "required": [
+          "namoModelClass"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "modelInterpretability"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "namoModelClass": {
+            "not": {
+              "enum": [
+                "DigitalTwin"
+              ]
+            }
+          }
+        },
+        "required": [
+          "namoModelClass"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "twinScope"
+          ]
+        }
+      }
+    }
+  ]
+}

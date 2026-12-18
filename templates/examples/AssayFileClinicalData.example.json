@@ -1,0 +1,10 @@
+{
+ "Component": "AssayFileClinicalData",
+ "landscapeId": "CCHMC-GIDiseases-ibd-intestinal-biopsies-clin-a",
+ "datasetGroup": "CCHMC-GIDiseases-ibd-intestinal-biopsies-clin",
+ "namStudy": "https://data.namhub.org/ndhcc/nam/CCHMC-GIDiseases/3fbd64870e",
+ "assay": "clinical data",
+ "dataType": "clinical",
+ "processingLevel": "Level1",
+ "species": "Homo sapiens"
+}

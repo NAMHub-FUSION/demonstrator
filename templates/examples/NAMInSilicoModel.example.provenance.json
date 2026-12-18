@@ -1,0 +1,76 @@
+{
+ "template": "NAMhub-NAMInSilicoModel-0.2.0",
+ "written": true,
+ "landscape_id": "BWH-Musculoskeletal-008-cell-packing-atlas-insilico-a",
+ "source_file": "120205530_push_data6799449111995216587.csv",
+ "row_number": 16,
+ "assay_family": "NAMInSilicoModel",
+ "selection": "the first current row, by LandscapeId, for which unit 4d proposes a class this template lists",
+ "skipped_rows": [
+  {
+   "landscape_id": "BWH-Musculoskeletal-006-a",
+   "reason": "unit 4d proposes Organoid, a class this template does not list"
+  }
+ ],
+ "fields": [
+  {
+   "field": "Component",
+   "value": "NAMInSilicoModel",
+   "origin": {
+    "kind": "template constant"
+   }
+  },
+  {
+   "field": "namoModelClass",
+   "value": "InSilicoModel",
+   "origin": {
+    "kind": "unit 4d view",
+    "rule": "R11",
+    "matched_text": "In silico",
+    "state": "machine_proposed",
+    "provisional": true,
+    "branch_only": true
+   }
+  },
+  {
+   "field": "namStudy",
+   "value": "https://data.namhub.org/ndhcc/nam/BWH-Musculoskeletal/d39fb33020",
+   "origin": {
+    "kind": "unit 4b release",
+    "path": "dataset, assay, study, NAMStudy"
+   }
+  }
+ ],
+ "information_gaps": [],
+ "fields_not_declared_in_landscape": [
+  "resourceType",
+  "toolType",
+  "softwareType",
+  "programmingLanguage",
+  "toolLicense",
+  "toolVersion",
+  "toolDoi",
+  "toolHomepage",
+  "computationalMethod",
+  "softwarePlatform",
+  "predictionScope",
+  "mlAlgorithm",
+  "featureTypes",
+  "modelInterpretability",
+  "twinScope",
+  "activityEndpoint",
+  "compartmentTypes"
+ ],
+ "view_information_gaps": [
+  "biological_organization_level",
+  "complexity_level",
+  "computational_method",
+  "models",
+  "prediction_scope",
+  "references",
+  "software_platform",
+  "spatial_context",
+  "validation_datasets"
+ ],
+ "provisional": "the class is machine-proposed by unit 4d and awaits curator review"
+}
